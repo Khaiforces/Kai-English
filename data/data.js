@@ -112,6 +112,70 @@ const wordFormationQuestionBank = Object.fromEntries(
     ])
 );
 
+const prepositionQuestionRows = {
+    time: [
+        ["All applications for the management trainee program must be submitted _______ October 15 at the latest.", ["(A) until", "(B) by", "(C) during", "(D) for"], 1, "Động từ 'submitted' (nộp - chốt hạn) kèm 'at the latest' đi với giới từ chỉ hạn chót: by."],
+        ["The warranty on this commercial laser printer remains valid _______ November 30 of next year.", ["(A) by", "(B) until", "(C) within", "(D) during"], 1, "Động từ 'remains valid' (kéo dài hiệu lực liên tục tới mốc) đi với: until."],
+        ["All online orders are processed and shipped _______ two business days of purchase.", ["(A) within", "(B) since", "(C) until", "(D) at"], 0, "Trong vòng một khoảng thời gian tối đa ('two business days') dùng: within."],
+        ["Visitors are reminded to turn off mobile phones _______ the keynote presentation.", ["(A) for", "(B) during", "(C) while", "(D) since"], 1, "'the keynote presentation' là cụm danh từ chỉ sự kiện → dùng giới từ: during (while là liên từ phải đi với S + V)."],
+        ["Our flagship store will host special workshops _______ the entire autumn season.", ["(A) throughout", "(B) between", "(C) among", "(D) since"], 0, "'throughout the entire autumn season' = trong suốt cả mùa thu."],
+        ["Passengers must present valid photo identification _______ boarding the express ferry.", ["(A) prior to", "(B) because", "(C) until", "(D) since"], 0, "Trước danh động từ 'boarding' mang nghĩa 'trước khi' → dùng cụm giới từ: prior to."],
+        ["_______ January 1, all regional branch offices will adopt the updated reimbursement policy.", ["(A) As of", "(B) During", "(C) Within", "(D) Until"], 0, "'As of + mốc thời gian' mang nghĩa 'kể từ ngày...' (bắt đầu có hiệu lực chính sách mới)."],
+        ["The annual technology expo is scheduled to open _______ Monday morning at nine o'clock.", ["(A) in", "(B) at", "(C) on", "(D) by"], 2, "Khi có thứ cụ thể ('Monday morning') luôn dùng giới từ: on."],
+        ["Mr. Tanaka has led the software quality division _______ more than eight years.", ["(A) since", "(B) for", "(C) during", "(D) within"], 1, "Đi với khoảng thời gian có số đếm ('more than eight years') ở thì hiện tại hoàn thành dùng: for."],
+        ["Please notify the facilities desk _______ Friday afternoon if your team needs extra chairs.", ["(A) until", "(B) while", "(C) by", "(D) during"], 2, "'notify ... by Friday afternoon' = thông báo muộn nhất trước chiều thứ Sáu."]
+    ],
+    place: [
+        ["Free Wi-Fi access is available _______ the entire convention center for all registered guests.", ["(A) throughout", "(B) among", "(C) between", "(D) during"], 0, "'throughout the entire convention center' = ở khắp toàn bộ trung tâm hội nghị."],
+        ["The accounting department has been relocated to a suite _______ the fourth floor.", ["(A) in", "(B) on", "(C) at", "(D) into"], 1, "Số tầng lầu trong tòa nhà luôn đi với giới từ: on."],
+        ["Ms. Carter's office is located directly _______ the main conference room.", ["(A) between", "(B) among", "(C) across from", "(D) through"], 2, "Cụm giới từ chỉ vị trí 'đối diện ngay trước mặt' là: across from."],
+        ["A shuttle stop sits conveniently _______ the hotel entrance and the train station.", ["(A) among", "(B) between", "(C) throughout", "(D) along"], 1, "Có 2 địa điểm nối bằng 'and' ('the hotel entrance and the train station') → dùng: between."],
+        ["The new logistics warehouse is situated _______ the city's central cargo port.", ["(A) adjacent to", "(B) between", "(C) among", "(D) during"], 0, "Cụm giới từ 'adjacent to' = nằm sát ngay cạnh."],
+        ["Security cameras were installed _______ the main hallway leading to the laboratory.", ["(A) between", "(B) along", "(C) among", "(D) within"], 1, "Dọc theo hành lang ('the main hallway') dùng: along."],
+        ["The executive committee will choose one proposal _______ the twelve entries submitted this week.", ["(A) between", "(B) among", "(C) opposite", "(D) beside"], 1, "Chọn từ một tập hợp nhiều hơn 2 đối tượng ('the twelve entries') → dùng: among."],
+        ["Delivery drivers must enter _______ the loading gate on Oak Street after six o'clock.", ["(A) through", "(B) among", "(C) between", "(D) beside"], 0, "Đi xuyên qua cổng kiểm soát ('the loading gate') dùng: through."],
+        ["Please wait _______ the reception desk until a human resources officer greets you.", ["(A) at", "(B) into", "(C) among", "(D) across"], 0, "Chỉ một điểm vị trí cụ thể trong sảnh ('the reception desk') dùng: at."],
+        ["Customers can walk _______ the pedestrian bridge to reach the riverside parking lot.", ["(A) among", "(B) across", "(C) between", "(D) since"], 1, "Đi băng ngang qua bề mặt cây cầu ('the pedestrian bridge') dùng: across."]
+    ],
+    conjunction: [
+        ["_______ the heavy morning rain, nearly three hundred attendees arrived for the opening session.", ["(A) Although", "(B) Despite", "(C) Because", "(D) Even though"], 1, "Sau chỗ trống là cụm danh từ 'the heavy morning rain' (không có V chia thì) mang nghĩa nhượng bộ → chọn: Despite."],
+        ["Several afternoon flights were delayed _______ severe fog around the coastal runway.", ["(A) because", "(B) due to", "(C) although", "(D) since"], 1, "Phía sau là cụm danh từ 'severe fog...' nên cần giới từ chỉ nguyên nhân: due to."],
+        ["All employees are encouraged to join the wellness program _______ their current department.", ["(A) regardless of", "(B) although", "(C) because", "(D) unless"], 0, "'regardless of + danh từ' = bất kể, không phân biệt bộ phận nào."],
+        ["_______ a competitive base salary, full-time staff receive quarterly performance bonuses.", ["(A) In addition to", "(B) Because", "(C) Despite", "(D) Instead"], 0, "'In addition to + N' = ngoài ra / thêm vào mức lương cơ bản."],
+        ["To save paper, the agency decided to send digital brochures _______ printed catalogs.", ["(A) instead of", "(B) because of", "(C) although", "(D) despite"], 0, "'instead of + N' = thay vì gửi danh mục in giấy."],
+        ["Please contact Mr. Nguyen if you have any questions _______ your recent travel reimbursement.", ["(A) regarding", "(B) regardless", "(C) although", "(D) because of"], 0, "'regarding + N' = về vấn đề / liên quan tới khoản hoàn ứng công tác."],
+        ["The downtown fitness center is open seven days a week _______ major national holidays.", ["(A) except for", "(B) in spite of", "(C) due to", "(D) although"], 0, "'except for + N' = ngoại trừ các ngày lễ lớn."],
+        ["_______ the minor software update, the customer portal operated smoothly throughout the weekend.", ["(A) In spite of", "(B) Even though", "(C) Because", "(D) Whereas"], 0, "Phía sau là cụm danh từ 'the minor software update' → chọn giới từ nhượng bộ: In spite of."],
+        ["Attendance at the annual shareholder meeting surged _______ strong fourth-quarter earnings.", ["(A) owing to", "(B) because", "(C) although", "(D) unless"], 0, "Cụm giới từ trang trọng 'owing to' (= because of) đứng trước cụm danh từ 'strong fourth-quarter earnings'."],
+        ["_______ its compact size, the portable projector displays remarkably crisp text in bright rooms.", ["(A) Although", "(B) Despite", "(C) Because of", "(D) Since"], 1, "Trước cụm danh từ 'its compact size' mang nghĩa tương phản → chọn: Despite."]
+    ],
+    collocation: [
+        ["_______ accordance with city safety ordinances, all emergency exits must remain unobstructed.", ["(A) In", "(B) On", "(C) By", "(D) With"], 0, "Cụm giới từ cố định 'In accordance with' = Tuân theo đúng quy định của..."],
+        ["All employees who wish to take paid leave must notify their supervisor _______ least three days ahead.", ["(A) at", "(B) in", "(C) on", "(D) for"], 0, "Cụm cố định 'at least' = ít nhất là."],
+        ["_______ behalf of the executive board, I would like to welcome our new regional director.", ["(A) In", "(B) On", "(C) At", "(D) By"], 1, "Cụm cố định 'On behalf of' = Thay mặt cho ai / tổ chức nào."],
+        ["Ms. Sato has been put in charge _______ coordinating vendor deliveries for the trade expo.", ["(A) for", "(B) of", "(C) with", "(D) to"], 1, "Cụm cố định 'in charge of + V-ing/N' = phụ trách việc gì."],
+        ["Every department manager is directly responsible _______ approving monthly travel budgets.", ["(A) for", "(B) to", "(C) with", "(D) at"], 0, "Tính từ 'responsible' luôn đi với giới từ: for (responsible for + V-ing/N)."],
+        ["Part-time staff who work over twenty hours a week are eligible _______ dental coverage.", ["(A) with", "(B) to", "(C) for", "(D) at"], 2, "Cụm chuẩn TOEIC 'eligible for' = đủ điều kiện hưởng quyền lợi gì."],
+        ["All manufacturing subcontractors must strictly comply _______ international labor guidelines.", ["(A) to", "(B) with", "(C) for", "(D) of"], 1, "Động từ 'comply' luôn đi với giới từ: with (tuân thủ theo)."],
+        ["In response _______ customer feedback, the café extended its weekday breakfast hours.", ["(A) for", "(B) with", "(C) to", "(D) at"], 2, "Cụm cố định 'In response to' = Để phản hồi lại."],
+        ["Please verify that the new accounting software is compatible _______ your existing hardware.", ["(A) with", "(B) for", "(C) of", "(D) by"], 0, "Tính từ 'compatible' đi với giới từ: with (tương thích với)."],
+        ["Promotional airfares listed on this brochure are subject _______ change without prior notice.", ["(A) for", "(B) to", "(C) with", "(D) in"], 1, "Cụm cố định 'subject to + N' = có thể thay đổi / chịu sự áp dụng của."]
+    ]
+};
+
+const prepositionQuestionBank = Object.fromEntries(
+    Object.entries(prepositionQuestionRows).map(([wordType, rows]) => [
+        wordType,
+        rows.map(([q, options, correctIndex, explanation], index) => ({
+            q: `${index + 1}. ${q}`,
+            options,
+            correctIndex,
+            explanation,
+            wordType
+        }))
+    ])
+);
+
 window.DAU_DATA = {
     // 1. DANH SÁCH ĐỀ THI THỬ (MOCK TESTS)
     mockTests: [],
@@ -132,6 +196,12 @@ window.DAU_DATA = {
 
     // 6. KHO 300 CỤM ĐỘNG TỪ TOEIC (300 ESSENTIAL PHRASAL VERBS - 25 LESSONS)
     phrasalVerbTopics: window.PHRASAL_VERBS_300_TOPICS || [],
+
+    // 6B. KHO 180 COLLOCATIONS TOEIC (15 LESSONS)
+    collocationTopics: window.TOEIC_COLLOCATIONS_TOPICS || [],
+
+    // 6C. KHO 240 CẶP PARAPHRASING & SYNONYMS TOEIC (20 LESSONS)
+    paraphrasingTopics: window.TOEIC_PARAPHRASING_TOPICS || [],
 
     // 7. TRỌN BỘ 22 CHUYÊN ĐỀ NGỮ PHÁP TOEIC TRỌNG TÂM (GRAMMAR TOPICS + MINI QUIZ PART 5)
     grammarTopics: [
@@ -752,37 +822,36 @@ window.DAU_DATA = {
             titleVi: "GIỚI TỪ",
             title: "PREPOSITIONS — GIỚI TỪ",
             group: "Nhóm 3: Từ loại & Cấu trúc",
-            level: "Mục tiêu 500 - 850+",
+            level: "Mục tiêu 500 - 900+ (Chiếm ~9% đề thi)",
             icon: "fa-map-pin",
-            summary: "Cách dùng giới từ chỉ thời gian (in, on, at, by, until, during, within, throughout), giới từ nơi chốn và các cụm giới từ thương mại cố định.",
+            summary: "Hệ thống 4 bài học Giới từ chuẩn ETS: (1) Thời gian (by vs. until, during/for/within), (2) Nơi chốn & Phương hướng (between/among, across/through), (3) Phân biệt Giới từ vs. Liên từ (despite vs. although, due to vs. because) và (4) Cụm giới từ cố định Part 5–6.",
             formulas: [
                 {
-                    rule: "1. Phân biệt 'By' (Muộn nhất là) vs. 'Until' (Cho đến tận)",
-                    detail: "'By + mốc thời gian' đi với hành động hoàn tất tại 1 điểm (submit, complete, finish, notify). 'Until + mốc thời gian' đi với hành động kéo dài liên tục (remain, wait, stay, be valid).",
-                    suffixes: "submit/finish + BY Friday  <=>  remain open/valid + UNTIL Friday",
-                    example: "This promotional voucher is valid [until] December 31."
+                    rule: "Bài 1: Giới từ Thời gian — Chốt hạn (By) vs. Kéo dài (Until) & During/Within",
+                    detail: "'By' đi với hành động hoàn tất 1 lần (submit, finish, complete); 'Until' đi với trạng thái kéo dài (remain, stay, valid). 'During' + N sự kiện; 'For / Within' + khoảng thời gian có số đếm.",
+                    suffixes: "submit + BY Friday | remain valid + UNTIL Friday | WITHIN 48 hours | AS OF May 1",
+                    example: "All applications must be submitted [by] Friday, while the booth stays open [until] Sunday."
                 },
                 {
-                    rule: "2. Phân biệt 'During / For / Within / Throughout'",
-                    detail: "During + N (trong suốt kỳ/buổi). For + khoảng thời gian có số đếm (for 3 weeks). Within + khoảng thời gian (trong vòng...). Throughout + N (khắp nơi / suốt cả năm).",
-                    suffixes: "within 24 hours  |  throughout the year  |  prior to (= before)",
-                    example: "All online orders are shipped [within] two business days."
+                    rule: "Bài 2: Giới từ Nơi chốn & Hướng — At/On/In, Between vs. Among & Across/Through",
+                    detail: "On + tầng/tên đường; At + số nhà/điểm cụ thể; In + phòng/tòa nhà/thành phố. Between dùng cho 2 đối tượng (A and B); Among dùng cho 3+ đối tượng.",
+                    suffixes: "ON the 4th floor | BETWEEN A and B | AMONG 3+ items | THROUGHOUT the building",
+                    example: "The café sits [between] the bank and the bookstore [on] the ground floor."
+                },
+                {
+                    rule: "Bài 3: Giới từ vs. Liên từ — Nhìn 2 giây sau chỗ trống (+ N/V-ing vs. + S+V)",
+                    detail: "Sau chỗ trống chỉ có cụm danh từ hoặc V-ing → chọn Giới từ (despite, in spite of, because of, due to, regardless of). Có động từ chia thì (S + V) → chọn Liên từ (although, because).",
+                    suffixes: "Despite / Due to + N/V-ing  <=>  Although / Because + S + V",
+                    example: "[Despite] the heavy rain, attendance surged [due to] the keynote speaker."
+                },
+                {
+                    rule: "Bài 4: Cụm Giới từ cố định ETS (Prep + N + Prep, Adj + Prep & V + Prep)",
+                    detail: "Học thuộc nguyên cụm 3 từ và cặp tính từ/động từ đi kèm giới từ để chọn đáp án Part 5–6 ngay trong 2 giây.",
+                    suffixes: "in accordance with | on behalf of | in charge of | eligible for | comply with | subject to",
+                    example: "[In] accordance with safety policy, all staff are eligible [for] protective gear."
                 }
             ],
-            questions: [
-                {
-                    q: "1. All applications for the management trainee program must be submitted _______ October 15 at the latest.",
-                    options: ["(A) until", "(B) by", "(C) during", "(D) for"],
-                    correctIndex: 1,
-                    explanation: "Động từ 'submitted' (nộp - hành động chốt hạn) kèm 'at the latest' (muộn nhất là) luôn đi với giới từ chỉ hạn chót (B) by."
-                },
-                {
-                    q: "2. Free Wi-Fi access is available _______ the entire convention center for all registered guests.",
-                    options: ["(A) throughout", "(B) among", "(C) between", "(D) during"],
-                    correctIndex: 0,
-                    explanation: "'throughout the entire convention center' = ở khắp toàn bộ trung tâm hội nghị -> chọn (A) throughout."
-                }
-            ]
+            practiceQuestionsByType: prepositionQuestionBank
         },
         {
             id: "gram-17-conjunctions",

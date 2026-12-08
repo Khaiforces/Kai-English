@@ -645,47 +645,482 @@ window.GRAMMAR_LECTURES = {
 
     // ======================= 16. PREPOSITIONS =======================
     "gram-16-prepositions": {
-        intro: "Giới từ đứng trước danh từ/cụm danh từ/V-ing để chỉ thời gian, nơi chốn, phương tiện, nguyên nhân... TOEIC chú trọng giới từ thời gian và cụm giới từ cố định.",
+        intro: "Chuyên đề Giới từ (Prepositions) gồm 4 bài học trọng tâm: (1) Thời gian, (2) Nơi chốn & Phương hướng, (3) Giới từ vs. Liên từ và (4) Cụm giới từ cố định ETS — kèm bẫy kinh điển và 40 câu luyện theo từng nhóm.",
+        summaryTitle: "Tổng kết: Quy trình 3 bước & 4 Bẫy Giới từ ETS",
+        summaryPracticeHint: "Làm riêng từng nhóm 10 câu để phản xạ nhanh trong Part 5–6",
         sections: [
             {
-                heading: "1. Giới từ chỉ thời gian",
-                table: {
-                    head: ["Giới từ", "Cách dùng", "Ví dụ"],
-                    rows: [
-                        ["at", "giờ, thời điểm", "at 9 a.m., at noon"],
-                        ["on", "ngày, thứ, ngày tháng", "on Monday, on May 5"],
-                        ["in", "tháng, năm, mùa, buổi; sau một khoảng thời gian", "in 2025, in two weeks"],
-                        ["by", "hạn chót (muộn nhất là)", "submit by Friday"],
-                        ["until / till", "kéo dài đến khi", "open until 10 p.m."],
-                        ["within", "trong vòng", "within 30 days"],
-                        ["during", "trong suốt (+ N sự kiện)", "during the meeting"],
-                        ["for", "khoảng thời gian", "for three years"],
-                        ["since", "từ mốc (HTHT)", "since 2020"],
-                        ["throughout", "suốt cả", "throughout the year"],
-                        ["prior to / ahead of", "trước", "prior to departure"]
-                    ]
-                }
-            },
-            {
-                heading: "2. Giới từ chỉ nơi chốn và phương hướng",
+                heading: "Bài 1: Giới từ Thời gian (Time Prepositions)",
+                visual: {
+                    wordTypeKey: "time",
+                    wordTypeLabel: "Thời gian",
+                    shortTitle: "Giới từ Thời gian",
+                    subtitle: "at/on/in • by vs. until • during/for/within",
+                    color: "indigo",
+                    icon: "fa-clock",
+                    coreTitle: "Nhận diện & Cách dùng Giới từ Thời gian",
+                    coreShortTitle: "Bảng & Cách dùng",
+                    coreSubtitle: "4 nhóm giới từ • 4 công thức ăn điểm",
+                    positionsHeading: "4 Công thức thời gian ăn điểm nhanh",
+                    trapHeading: "Bẫy giới từ thời gian hay nhầm",
+                    trapIntro: "Chú ý sự khác biệt nhỏ về mốc thời gian và động từ đi kèm trong đề ETS.",
+                    suffixGroups: [
+                        { suffix: "at / on / in", meaning: "Giờ (at) • Ngày/Thứ (on) • Tháng/Năm/Khoảng (in)", examples: ["at 9 a.m.", "on Monday", "on May 5", "in two weeks"] },
+                        { suffix: "by / until / before", meaning: "Hạn chót (by) • Kéo dài đến tận (until)", examples: ["by Friday", "by noon", "until 10 p.m.", "before departure"] },
+                        { suffix: "for / during / since", meaning: "Số lượng (for) • Sự kiện (during) • Mốc quá khứ (since)", examples: ["for three years", "during the meeting", "since 2020"] },
+                        { suffix: "within / throughout / prior to", meaning: "Trong vòng • Suốt cả • Trước khi", examples: ["within 30 days", "throughout the year", "prior to departure", "as of Monday"] }
+                    ],
+                    positions: [
+                        { label: "Công thức 1", formula: "submit / complete / finish + BY + mốc", desc: "Hành động hoàn tất tại hoặc trước hạn chót (muộn nhất là...)", example: "Please submit your expense report **by** Friday afternoon." },
+                        { label: "Công thức 2", formula: "remain / stay / valid + UNTIL + mốc", desc: "Trạng thái hoặc hành động kéo dài liên tục đến mốc thời gian", example: "The promotional voucher remains valid **until** December 31." },
+                        { label: "Công thức 3", formula: "DURING + cụm Danh từ (sự kiện/kỳ)", desc: "Không đi với con số đếm thời gian — luôn đi cùng danh từ chỉ kỳ/sự kiện", example: "Mobile phones must be silenced **during** the orientation." },
+                        { label: "Công thức 4", formula: "WITHIN + khoảng thời gian / PRIOR TO + N", desc: "Trong vòng bao lâu kể từ nay; 'prior to' trang trọng bằng 'before'", example: "Orders ship **within** 48 hours; inspect packages **prior to** signing." }
+                    ],
+                    focusBlocks: [
+                        {
+                            kind: "decisionSplit",
+                            title: "Phân biệt nhanh By vs. Until (Hạn chót vs. Kéo dài)",
+                            subtitle: "Nhìn động từ chính đứng trước chỗ trống để chọn đúng trong 3 giây",
+                            branches: [
+                                {
+                                    badge: "BY + mốc",
+                                    title: "Hành động chốt hạn (Hoàn tất 1 lần)",
+                                    tone: "indigo",
+                                    rule: "Đi với submit, complete, finish, notify, send, arrive, at the latest.",
+                                    examples: ["All forms must be submitted **by** October 15.", "Notify human resources **by** 5 p.m."]
+                                },
+                                {
+                                    badge: "UNTIL + mốc",
+                                    title: "Hành động kéo dài liên tục",
+                                    tone: "emerald",
+                                    rule: "Đi với remain, stay, wait, keep open, be valid, continue.",
+                                    examples: ["The museum will stay open **until** 9 p.m.", "This discount is valid **until** Sunday."]
+                                }
+                            ]
+                        },
+                        {
+                            kind: "decisionSplit",
+                            title: "Phân biệt During vs. For vs. Within",
+                            subtitle: "Nhìn danh từ đứng ngay sau chỗ trống để loại đáp án sai",
+                            branches: [
+                                {
+                                    badge: "DURING + N",
+                                    title: "Trong suốt một sự kiện / thời kỳ",
+                                    tone: "violet",
+                                    rule: "Theo sau là danh từ xác định (the meeting, the summer, the renovation).",
+                                    examples: ["Refreshments were served **during** the intermission."]
+                                },
+                                {
+                                    badge: "FOR / WITHIN + số",
+                                    title: "Khoảng thời gian có số đếm",
+                                    tone: "amber",
+                                    rule: "For = kéo dài bao lâu; Within = hoàn thành trong vòng tối đa bao lâu.",
+                                    examples: ["He worked here **for** five years.", "Replies arrive **within** two business days."]
+                                }
+                            ]
+                        }
+                    ],
+                    trapGroups: [
+                        {
+                            title: "Nhóm giới từ trang trọng hay thay 'before / from / after' trong ETS",
+                            note: "Xuất hiện liên tục trong Email & Thông báo Part 5–7",
+                            words: [
+                                { word: "prior to", meaning: "trước khi (= before)" },
+                                { word: "ahead of", meaning: "trước thời hạn / lịch trình" },
+                                { word: "as of", meaning: "kể từ ngày (hiệu lực mới)" },
+                                { word: "following", meaning: "ngay sau khi (= after)" },
+                                { word: "throughout", meaning: "suốt cả khoảng thời gian" },
+                                { word: "pending", meaning: "trong khi chờ đợi" }
+                            ]
+                        }
+                    ],
+                    comparisonSection: {
+                        title: "Cặp giới từ thời gian cực dễ nhầm trong đề ETS",
+                        subtitle: "Đọc kỹ nghĩa và động từ đi kèm để không mất điểm oan",
+                        pairs: [
+                            {
+                                title: "Cặp 1: in time vs. on time",
+                                items: [
+                                    { word: "on time", tag: "Đúng giờ hẹn", tone: "emerald", meaning: "Đúng giờ theo lịch trình (The train arrived **on time**)." },
+                                    { word: "in time", tag: "Kịp lúc", tone: "indigo", meaning: "Kịp trước khi quá muộn (**in time** for the flight)." }
+                                ]
+                            },
+                            {
+                                title: "Cặp 2: for + số vs. during + N",
+                                items: [
+                                    { word: "for three days", tag: "Có số đếm", tone: "amber", meaning: "Chỉ độ dài thời gian (stay **for** three days)." },
+                                    { word: "during the three-day event", tag: "Danh từ sự kiện", tone: "violet", meaning: "Bản chất sau 'during' là danh từ 'event'." }
+                                ]
+                            },
+                            {
+                                title: "Cặp 3: as of vs. since",
+                                items: [
+                                    { word: "as of next Monday", tag: "Hiệu lực từ mốc", tone: "rose", meaning: "Dùng được cho cả hiện tại và tương lai (**As of** May 1, rates change)." },
+                                    { word: "since 2020", tag: "Mốc quá khứ", tone: "slate", meaning: "Thường kéo theo thì Hiện tại hoàn thành (has grown **since** 2020)." }
+                                ]
+                            },
+                            {
+                                title: "Cặp 4: by vs. until",
+                                items: [
+                                    { word: "complete by Friday", tag: "Chốt hạn", tone: "indigo", meaning: "Xong muộn nhất vào thứ Sáu." },
+                                    { word: "remain open until Friday", tag: "Kéo dài", tone: "emerald", meaning: "Mở liên tục từ nay cho tới hết thứ Sáu." }
+                                ]
+                            }
+                        ]
+                    }
+                },
                 points: [
-                    "at (điểm cụ thể), in (không gian bao quanh), on (bề mặt, tầng, đường).",
-                    "across from / opposite (đối diện), next to / beside, between (giữa 2), among (giữa nhiều), along (dọc theo), throughout (khắp)."
+                    "Gặp mốc ngày cụ thể (**May 5**, **Monday morning**, **weekday evenings**) → luôn chọn **on** (không chọn in dù có 'morning/evening').",
+                    "Chú ý cụm **as of + ngày** dùng để thông báo chính sách mới bắt đầu có hiệu lực (cả tương lai và hiện tại).",
+                    "Sau **during** tuyệt đối không đi với từ chỉ số lượng thuần túy (như *during 3 days* là sai, phải là *for 3 days*)."
                 ]
             },
             {
-                heading: "3. Cụm giới từ hay gặp trong TOEIC",
+                heading: "Bài 2: Giới từ Nơi chốn & Phương hướng (Place & Direction)",
+                visual: {
+                    wordTypeKey: "place",
+                    wordTypeLabel: "Nơi chốn",
+                    shortTitle: "Nơi chốn & Hướng",
+                    subtitle: "at/on/in • between vs. among • across/through/along",
+                    color: "emerald",
+                    icon: "fa-location-dot",
+                    coreTitle: "Nhận diện Giới từ Nơi chốn & Phương hướng",
+                    coreShortTitle: "Bảng & Vị trí",
+                    coreSubtitle: "4 nhóm vị trí • 4 mẫu câu địa điểm",
+                    positionsHeading: "4 Mẫu câu địa điểm hay gặp",
+                    trapHeading: "Bẫy giới từ nơi chốn & chỉ đường",
+                    trapIntro: "Phân biệt kỹ số lượng đối tượng (2 vs. 3+) và hình thái chuyển động trong Part 1 & Part 5.",
+                    suffixGroups: [
+                        { suffix: "at / on / in", meaning: "Điểm cụ thể (at) • Bề mặt/Tầng (on) • Không gian kín (in)", examples: ["at the entrance", "on the second floor", "in the warehouse"] },
+                        { suffix: "next to / adjacent to / opposite", meaning: "Ngay sát cạnh • Đối diện bên kia đường", examples: ["next to the bank", "adjacent to the lobby", "across from the station"] },
+                        { suffix: "between / among", meaning: "Giữa 2 đối tượng (between) • Giữa 3+ (among)", examples: ["between the two offices", "among all employees"] },
+                        { suffix: "across / through / along / throughout", meaning: "Băng qua bề mặt • Xuyên qua • Dọc theo • Khắp nơi", examples: ["across the street", "through the tunnel", "along the river", "throughout the building"] }
+                    ],
+                    positions: [
+                        { label: "Mẫu 1", formula: "ON + tầng lầu / tên đường / bề mặt", desc: "Tầng tòa nhà, đường phố (không số nhà) và màn hình/trang giấy đều dùng 'on'", example: "The accounting office is located **on** the fourth floor." },
+                        { label: "Mẫu 2", formula: "BETWEEN + A and B", desc: "Thấy từ 'and' nối 2 đối tượng hoặc số 2 phía sau → chọn ngay 'between'", example: "The café sits **between** the bookstore and the pharmacy." },
+                        { label: "Mẫu 3", formula: "AMONG + Danh từ số nhiều (3+)", desc: "Giữa một nhóm đông người, nhân viên, ứng viên hoặc quốc gia", example: "He is the most experienced architect **among** the candidates." },
+                        { label: "Mẫu 4", formula: "THROUGHOUT + tòa nhà / khu vực / nước", desc: "Lan tỏa hoặc có mặt ở khắp mọi nơi bên trong một phạm vi rộng", example: "Free Wi-Fi is available **throughout** the entire convention center." }
+                    ],
+                    focusBlocks: [
+                        {
+                            kind: "decisionSplit",
+                            title: "Phân biệt Between vs. Among",
+                            subtitle: "Dựa vào số lượng đối tượng đứng sau giới từ",
+                            branches: [
+                                {
+                                    badge: "BETWEEN (2)",
+                                    title: "Giữa 2 vật / 2 người / 2 mốc",
+                                    tone: "emerald",
+                                    rule: "Dùng khi có 2 đối tượng rõ ràng (A and B) hoặc cặp số/giờ.",
+                                    examples: ["Choose **between** the morning and afternoon shifts.", "Deliveries arrive **between** 1 p.m. and 3 p.m."]
+                                },
+                                {
+                                    badge: "AMONG (3+)",
+                                    title: "Giữa 3 đối tượng trở lên / tập thể",
+                                    tone: "indigo",
+                                    rule: "Theo sau là danh từ số nhiều hoặc danh từ tập hợp (staff, peers, branches).",
+                                    examples: ["The bonus will be shared **among** all twelve team members."]
+                                }
+                            ]
+                        },
+                        {
+                            kind: "decisionSplit",
+                            title: "Phân biệt Across vs. Through vs. Along",
+                            subtitle: "Hình dung không gian di chuyển (bề mặt, đường ống, đường thẳng)",
+                            branches: [
+                                {
+                                    badge: "ACROSS / ALONG",
+                                    title: "Trên bề mặt mở hoặc dọc theo mép",
+                                    tone: "amber",
+                                    rule: "Across = băng ngang qua bề mặt (street, bridge); Along = đi dọc theo (corridor, coast).",
+                                    examples: ["Walk **across** the footbridge.", "Plants are arranged **along** the hallway."]
+                                },
+                                {
+                                    badge: "THROUGH",
+                                    title: "Đi xuyên qua không gian 3D / cổng",
+                                    tone: "violet",
+                                    rule: "Dùng khi đi qua bên trong đường hầm, cửa, công viên hoặc quy trình.",
+                                    examples: ["Visitors enter **through** the main lobby doors."]
+                                }
+                            ]
+                        }
+                    ],
+                    trapGroups: [
+                        {
+                            title: "Từ đồng nghĩa vị trí chuyên dùng trong Part 1 & Part 5",
+                            note: "Gặp thường xuyên ở câu hỏi mô tả vị trí tòa nhà / văn phòng",
+                            words: [
+                                { word: "adjacent to", meaning: "nằm sát cạnh (= next to)" },
+                                { word: "across from", meaning: "đối diện (= opposite)" },
+                                { word: "within walking distance", meaning: "trong khoảng đi bộ tới được" },
+                                { word: "alongside", meaning: "dọc sát bên cạnh" }
+                            ]
+                        }
+                    ],
+                    comparisonSection: {
+                        title: "Cặp từ vị trí dễ đánh lừa thị giác",
+                        subtitle: "Cẩn thận các cặp giống mặt chữ nhưng khác hẳn loại từ và nghĩa",
+                        pairs: [
+                            {
+                                title: "Cặp 1: beside vs. besides",
+                                items: [
+                                    { word: "beside", tag: "Bên cạnh (Vị trí)", tone: "emerald", meaning: "Đứng ngay bên cạnh cái gì (Sit **beside** the window)." },
+                                    { word: "besides", tag: "Ngoài ra (Bổ sung)", tone: "indigo", meaning: "Bên cạnh đó, thêm vào đó (**Besides** salary, we offer bonuses)." }
+                                ]
+                            },
+                            {
+                                title: "Cặp 2: on the floor vs. in the building",
+                                items: [
+                                    { word: "on the third floor", tag: "Tầng lầu", tone: "amber", meaning: "Số tầng luôn đi với giới từ **on**." },
+                                    { word: "in the building", tag: "Không gian kín", tone: "slate", meaning: "Bên trong tòa nhà, phòng ban, thành phố dùng **in**." }
+                                ]
+                            }
+                        ]
+                    }
+                },
                 points: [
-                    "according to, in accordance with, in charge of, on behalf of, in response to, in addition to, regardless of, instead of, as of (kể từ), in terms of, with regard to, due to, owing to, because of, thanks to, despite, in spite of, except for, aside from.",
-                    "Tính từ + giới từ: responsible for, eligible for, familiar with, aware of, capable of, compatible with, similar to, subject to."
+                    "Phân biệt nhanh: **at** + địa chỉ có số nhà (*at 45 Oak Street*); **on** + tên đường (*on Oak Street*); **in** + thành phố/quốc gia.",
+                    "**Opposite** tự thân là giới từ, KHÔNG thêm 'to' phía sau (*opposite the station*, không dùng *opposite to* trong TOEIC hiện đại).",
+                    "Cụm **throughout + địa điểm** (khắp tòa nhà/khu vực) rất hay đi kèm từ *entire* hoặc *whole*."
+                ]
+            },
+            {
+                heading: "Bài 3: Giới từ Phân biệt với Liên từ (Prep vs. Conjunction)",
+                visual: {
+                    wordTypeKey: "conjunction",
+                    wordTypeLabel: "Giới từ vs Liên từ",
+                    shortTitle: "Giới từ vs. Liên từ",
+                    subtitle: "because of vs. because • despite vs. although",
+                    color: "violet",
+                    icon: "fa-code-branch",
+                    coreTitle: "Nhóm Giới từ Nguyên nhân, Nhượng bộ & Phạm vi",
+                    coreShortTitle: "Bảng & Công thức",
+                    coreSubtitle: "4 nhóm nghĩa • Quy tắc + N/V-ing vs. S+V",
+                    positionsHeading: "Công thức vàng phân biệt trong 3 giây",
+                    trapHeading: "Bẫy giới từ nối câu kinh điển Part 5–6",
+                    trapIntro: "90% câu hỏi dạng này chỉ cần đếm xem sau chỗ trống là Cụm Danh Từ hay Mệnh Đề (S + V).",
+                    suffixGroups: [
+                        { suffix: "because of / due to / owing to", meaning: "Bởi vì (+ N / V-ing)", examples: ["because of heavy rain", "due to budget cuts", "owing to high demand"] },
+                        { suffix: "despite / in spite of / regardless of", meaning: "Mặc dù / Bất chấp (+ N / V-ing)", examples: ["despite the delay", "in spite of bad weather", "regardless of experience"] },
+                        { suffix: "in addition to / instead of / besides", meaning: "Thêm vào / Thay vì (+ N / V-ing)", examples: ["in addition to salary", "instead of driving", "besides English"] },
+                        { suffix: "regarding / concerning / except for", meaning: "Về vấn đề / Ngoại trừ (+ N)", examples: ["regarding your order", "concerning the policy", "except for Sundays"] }
+                    ],
+                    positions: [
+                        { label: "Quy tắc 1", formula: "[Giới từ] + Cụm Danh từ / V-ing", desc: "Phía sau KHÔNG có động từ chia thì → chắc chắn chọn Giới từ", example: "**Despite** the strict deadline, the engineers delivered on time." },
+                        { label: "Quy tắc 2", formula: "[Liên từ] + Chủ ngữ (S) + Động từ (V)", desc: "Phía sau có đủ S + V chia thì → loại hết Giới từ, chọn Liên từ", example: "**Although** the deadline was strict, the engineers delivered on time." },
+                        { label: "Quy tắc 3", formula: "DUE TO / OWING TO + Danh từ", desc: "Rất hay mở đầu câu hoặc đứng sau 'to be' để nêu nguyên nhân trang trọng", example: "The flight was delayed **due to** mechanical issues." },
+                        { label: "Quy tắc 4", formula: "REGARDLESS OF + Danh từ / Wh-clause", desc: "Nghĩa 'bất kể điều gì' — cực kỳ phổ biến trong thông báo tuyển dụng", example: "All staff receive safety training **regardless of** their role." }
+                    ],
+                    focusBlocks: [
+                        {
+                            kind: "decisionSplit",
+                            title: "Cặp kinh điển 1: Despite / In spite of vs. Although",
+                            subtitle: "Cùng nghĩa 'mặc dù' nhưng khác hoàn toàn cấu trúc theo sau",
+                            branches: [
+                                {
+                                    badge: "DESPITE / IN SPITE OF",
+                                    title: "+ Danh từ / V-ing (Giới từ)",
+                                    tone: "violet",
+                                    rule: "Không bao giờ dùng 'despite of'. Sau chỗ trống chỉ có cụm danh từ hoặc V-ing.",
+                                    examples: ["**Despite** his busy schedule, Mr. Lee attended.", "**In spite of** rising costs, prices stayed flat."]
+                                },
+                                {
+                                    badge: "ALTHOUGH / EVEN THOUGH",
+                                    title: "+ S + V chia thì (Liên từ)",
+                                    tone: "emerald",
+                                    rule: "Bắt buộc phải có động từ chia thì theo sau chủ ngữ.",
+                                    examples: ["**Although** he had a busy schedule, Mr. Lee attended."]
+                                }
+                            ]
+                        },
+                        {
+                            kind: "decisionSplit",
+                            title: "Cặp kinh điển 2: Because of / Due to vs. Because",
+                            subtitle: "Kiểm tra có động từ chia thì sau chỗ trống hay không",
+                            branches: [
+                                {
+                                    badge: "BECAUSE OF / DUE TO",
+                                    title: "+ Cụm Danh từ (Giới từ)",
+                                    tone: "indigo",
+                                    rule: "Dùng khi phía sau chỉ là sự việc dạng danh từ (the storm, high demand).",
+                                    examples: ["Sales surged **due to** the holiday campaign."]
+                                },
+                                {
+                                    badge: "BECAUSE / SINCE / AS",
+                                    title: "+ S + V chia thì (Liên từ)",
+                                    tone: "amber",
+                                    rule: "Dùng khi phía sau là một mệnh đề hoàn chỉnh.",
+                                    examples: ["Sales surged **because** the holiday campaign attracted new buyers."]
+                                }
+                            ]
+                        }
+                    ],
+                    trapGroups: [
+                        {
+                            title: "Giới từ dạng V-ing & V-ed hay bị nhầm là Động từ",
+                            note: "Đứng đầu câu hoặc giữa câu kèm ngay danh từ — dịch là 'về / ngoại trừ / bao gồm'",
+                            words: [
+                                { word: "regarding", meaning: "về việc (= about)" },
+                                { word: "concerning", meaning: "liên quan đến" },
+                                { word: "including", meaning: "bao gồm cả" },
+                                { word: "excluding", meaning: "không bao gồm, loại trừ" },
+                                { word: "given", meaning: "xét đến việc (= considering)" }
+                            ]
+                        }
+                    ],
+                    comparisonSection: {
+                        title: "Cặp giới từ nối ý rất dễ chọn nhầm nghĩa",
+                        subtitle: "Đọc lướt nghĩa câu để tránh bẫy cùng ngữ pháp nhưng trái nghĩa",
+                        pairs: [
+                            {
+                                title: "Cặp 1: regarding vs. regardless of",
+                                items: [
+                                    { word: "regarding", tag: "Về vấn đề", tone: "indigo", meaning: "Giới thiệu chủ đề đang nói tới (questions **regarding** billing)." },
+                                    { word: "regardless of", tag: "Bất chấp, không kể", tone: "rose", meaning: "Không phụ thuộc vào điều gì (**regardless of** age or background)." }
+                                ]
+                            },
+                            {
+                                title: "Cặp 2: except for vs. in addition to",
+                                items: [
+                                    { word: "except for", tag: "Ngoại trừ", tone: "amber", meaning: "Loại ra khỏi danh sách (Open daily **except for** holidays)." },
+                                    { word: "in addition to", tag: "Ngoài ra còn", tone: "emerald", meaning: "Cộng thêm vào (**In addition to** a bonus, staff get extra leave)." }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                points: [
+                    "Nhìn 2 giây sau chỗ trống: thấy động từ chia thì (is, was, has, V-ed...) → **loại ngay** despite, because of, due to, during.",
+                    "Cẩn thận bẫy **'despite of'** — đáp án này luôn sai ngữ pháp, chỉ có **despite** hoặc **in spite of**.",
+                    "Cụm **due to the fact that + S + V** tương đương với **because + S + V**."
+                ]
+            },
+            {
+                heading: "Bài 4: Cụm Giới từ cố định ETS (Prepositional Collocations)",
+                visual: {
+                    wordTypeKey: "collocation",
+                    wordTypeLabel: "Cụm cố định",
+                    shortTitle: "Cụm cố định ETS",
+                    subtitle: "Adj + Prep • V + Prep • Prep + N",
+                    color: "amber",
+                    icon: "fa-link",
+                    coreTitle: "Cụm Giới từ cố định xuất hiện dày đặc",
+                    coreShortTitle: "Nhóm cụm cố định",
+                    coreSubtitle: "4 nhóm Collocation • 4 mẫu Part 5–6",
+                    positionsHeading: "4 Mẫu Collocation kinh điển Part 5–6",
+                    trapHeading: "Cụm giới từ hay gài bẫy mất điểm",
+                    trapIntro: "Học thuộc nguyên cụm 3 từ giúp điền đáp án Part 5–6 trong 2 giây mà không cần dịch cả câu.",
+                    suffixGroups: [
+                        { suffix: "Adj + Prep", meaning: "Tính từ đi kèm giới từ cố định", examples: ["responsible for", "eligible for", "familiar with", "subject to"] },
+                        { suffix: "V + Prep", meaning: "Động từ + giới từ bắt buộc", examples: ["comply with", "apologize for", "participate in", "rely on"] },
+                        { suffix: "Prep + N + Prep", meaning: "Cụm giới từ thương mại kinh điển", examples: ["in accordance with", "on behalf of", "in charge of", "in response to"] },
+                        { suffix: "Prep + N (Trạng ngữ)", meaning: "Cụm cố định đầu/cuối câu", examples: ["in advance", "at least", "in detail", "on schedule"] }
+                    ],
+                    positions: [
+                        { label: "Mẫu 1", formula: "IN + accordance with / charge of / response to", desc: "Cụm 3 từ bắt đầu bằng 'in' xuất hiện cực nhiều trong văn bản hành chính", example: "**In accordance with** safety rules, helmets are mandatory." },
+                        { label: "Mẫu 2", formula: "ON + behalf of / schedule / sale / display", desc: "Thay mặt ai đó (on behalf of) hoặc đúng tiến độ (on schedule)", example: "**On behalf of** the management team, thank you for joining us." },
+                        { label: "Mẫu 3", formula: "be + eligible FOR / responsible FOR / subject TO", desc: "Nhìn tính từ đứng trước chỗ trống để chọn giới từ khớp cặp", example: "All full-time employees are eligible **for** health benefits." },
+                        { label: "Mẫu 4", formula: "at least / in advance / free of charge", desc: "Cụm trạng ngữ chốt cuối câu thông báo thời hạn hoặc chi phí", example: "Please book conference rooms at least two days **in advance**." }
+                    ],
+                    focusBlocks: [
+                        {
+                            kind: "wordChips",
+                            title: "6 Cụm Prep + N + Prep kinh điển nhất TOEIC",
+                            subtitle: "Gặp là chọn ngay — gần như đề thi nào cũng xuất hiện ít nhất 1–2 cụm",
+                            badge: "6 cụm vàng",
+                            tone: "amber",
+                            items: [
+                                { word: "in accordance with", meaning: "tuân theo, đúng với quy định" },
+                                { word: "on behalf of", meaning: "thay mặt cho ai / tổ chức" },
+                                { word: "in charge of", meaning: "phụ trách, chịu trách nhiệm" },
+                                { word: "in response to", meaning: "để phản hồi, đáp lại" },
+                                { word: "with regard to", meaning: "liên quan tới vấn đề" },
+                                { word: "in terms of", meaning: "xét về mặt, phương diện" }
+                            ]
+                        },
+                        {
+                            kind: "wordChips",
+                            title: "6 Cụm Tính từ + Giới từ hay thi nhất Part 5",
+                            subtitle: "Thường đứng ngay sau động từ 'be / become / remain'",
+                            badge: "6 cụm Adj + Prep",
+                            tone: "indigo",
+                            items: [
+                                { word: "eligible for", meaning: "đủ điều kiện hưởng quyền lợi" },
+                                { word: "responsible for", meaning: "chịu trách nhiệm về" },
+                                { word: "familiar with", meaning: "quen thuộc, thành thạo với" },
+                                { word: "compatible with", meaning: "tương thích với thiết bị/hệ thống" },
+                                { word: "subject to", meaning: "có thể thay đổi / phụ thuộc vào" },
+                                { word: "aware of", meaning: "nhận thức, nắm được thông tin" }
+                            ]
+                        }
+                    ],
+                    trapGroups: [
+                        {
+                            title: "Động từ đi kèm giới từ cố định (không thêm bừa 'to / for / about')",
+                            note: "Bấm vào từng cụm để nghe phát âm và ghi nhớ cả cặp",
+                            words: [
+                                { word: "comply with", meaning: "tuân thủ theo quy định" },
+                                { word: "participate in", meaning: "tham gia vào sự kiện" },
+                                { word: "specialize in", meaning: "chuyên về lĩnh vực" },
+                                { word: "depend on", meaning: "phụ thuộc vào" },
+                                { word: "contribute to", meaning: "đóng góp vào" },
+                                { word: "refrain from", meaning: "kiềm chế, tránh làm gì" }
+                            ]
+                        }
+                    ],
+                    comparisonSection: {
+                        title: "Cặp cụm giới từ giống mặt chữ nhưng khác hẳn nghĩa",
+                        subtitle: "Đề TOEIC rất thích đặt cả 2 cụm này vào 4 đáp án A–D",
+                        pairs: [
+                            {
+                                title: "Cặp 1: in charge of vs. free of charge",
+                                items: [
+                                    { word: "in charge of", tag: "Phụ trách", tone: "indigo", meaning: "Chịu trách nhiệm quản lý (Ms. Kim is **in charge of** payroll)." },
+                                    { word: "free of charge", tag: "Miễn phí", tone: "emerald", meaning: "Không mất tiền (Parking is provided **free of charge**)." }
+                                ]
+                            },
+                            {
+                                title: "Cặp 2: at the end of vs. in the end",
+                                items: [
+                                    { word: "at the end of", tag: "+ Danh từ (Cuối...)", tone: "amber", meaning: "Thời điểm kết thúc của cái gì (**at the end of** this month)." },
+                                    { word: "in the end", tag: "Đứng độc lập (Cuối cùng thì)", tone: "rose", meaning: "Không đi với 'of', nghĩa là sau cùng (**In the end**, they agreed)." }
+                                ]
+                            },
+                            {
+                                title: "Cặp 3: on behalf of vs. in favor of",
+                                items: [
+                                    { word: "on behalf of", tag: "Thay mặt", tone: "indigo", meaning: "Đại diện phát biểu hoặc ký thay (**on behalf of** the board)." },
+                                    { word: "in favor of", tag: "Ủng hộ", tone: "emerald", meaning: "Tán thành phương án nào (voted **in favor of** the plan)." }
+                                ]
+                            },
+                            {
+                                title: "Cặp 4: familiar with vs. similar to",
+                                items: [
+                                    { word: "familiar with", tag: "Quen thuộc với", tone: "violet", meaning: "Biết rõ cách dùng (**familiar with** the new software)." },
+                                    { word: "similar to", tag: "Tương tự với", tone: "slate", meaning: "Giống với cái khác (a design **similar to** last year's model)." }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                points: [
+                    "Khi gặp câu hỏi cụm giới từ (`_____ accordance with`, `_____ behalf of`), chỉ cần kiểm tra đúng từ mở đầu đi cặp theo thói quen.",
+                    "Chú ý **subject to** mang nghĩa *'có thể bị áp dụng / có thể thay đổi theo'* (vd: *prices are subject to change*)."
                 ]
             }
         ],
         traps: [
-            "Nhầm 'by' và 'until': submit/complete/finish đi với 'by'; stay/remain/wait/valid đi với 'until'.",
-            "Giới từ không đi với mệnh đề (S + V) – nếu sau chỗ trống là mệnh đề thì phải là liên từ."
+            "Nhầm **by** (chốt hạn: *submit, finish, complete*) và **until** (kéo dài: *remain, stay, open, valid*).",
+            "Chọn giới từ (**despite, because of, due to, during**) khi phía sau chỗ trống có đầy đủ **S + V chia thì**.",
+            "Bẫy thừa giới từ như **despite of** (sai) hoặc **opposite to** / **discuss about** / **attend to** (sai nghĩa gốc).",
+            "Nhầm cặp mặt chữ: **beside** (bên cạnh) vs. **besides** (ngoài ra); **in charge of** (phụ trách) vs. **free of charge** (miễn phí)."
         ],
-        tips: ["Học giới từ theo cụm (collocation) thay vì học riêng lẻ."]
+        tips: [
+            "Bước 1 — Nhìn **sau chỗ trống**: có động từ chia thì (S + V) → loại ngay toàn bộ Giới từ, giữ lại Liên từ.",
+            "Bước 2 — Nhìn **động từ / tính từ phía trước**: kiểm tra xem có đi theo cặp cố định (*comply with, eligible for, submit by*) không.",
+            "Bước 3 — Xét **ngữ cảnh thời gian/nơi chốn**: chốt hạn (*by*) vs. kéo dài (*until*); 2 đối tượng (*between*) vs. 3+ (*among*)."
+        ]
     },
 
     // ======================= 17. CONJUNCTIONS =======================

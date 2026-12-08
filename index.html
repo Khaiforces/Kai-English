@@ -5,6 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kai Toeic - Nền tảng Luyện Thi TOEIC 4 Kỹ Năng Toàn Diện</title>
     <meta name="description" content="Luyện thi TOEIC 4 kỹ năng Nghe, Nói, Đọc, Viết miễn phí. Đề thi thử ETS sát đề thật, chấm điểm tự động, giải thích song ngữ chi tiết và AI chấm Writing/Speaking." />
+    <link rel="canonical" href="https://kaienglish.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://kaienglish.com/" />
+    <meta property="og:title" content="Kai Toeic - Nền tảng Luyện Thi TOEIC 4 Kỹ Năng Toàn Diện" />
+    <meta property="og:description" content="Luyện thi TOEIC 4 kỹ năng Nghe, Nói, Đọc, Viết miễn phí. Đề thi thử ETS sát đề thật, chấm điểm tự động, giải thích song ngữ chi tiết và AI chấm Writing/Speaking." />
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome 6 -->
@@ -228,7 +233,7 @@
             <div class="space-y-1">
                 <button onclick="app.navigate('vocabulary'); app.toggleMobileMenu()" class="w-full text-left px-3 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-slate-100 flex items-center justify-between">
                     <span class="flex items-center gap-2.5"><i class="fa-solid fa-layer-group text-purple-600 w-5"></i> Từ vựng</span>
-                    <span class="text-[10px] font-bold bg-purple-100 text-purple-700 px-2 py-0.5 rounded-full">600 Từ + 300 PV</span>
+                    <span class="text-[10px] font-bold bg-purple-100 text-purple-700 px-2 py-0.5 rounded-full">4 bộ • 1.320 mục</span>
                 </button>
                 <div class="pl-8 pr-2 space-y-1">
                     <button onclick="app.openVocabSection('600-words'); app.toggleMobileMenu()" class="w-full text-left px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:bg-purple-50 hover:text-purple-700 flex items-center gap-2">
@@ -236,6 +241,12 @@
                     </button>
                     <button onclick="app.openVocabSection('300-phrasal'); app.toggleMobileMenu()" class="w-full text-left px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:bg-cyan-50 hover:text-cyan-700 flex items-center gap-2">
                         <i class="fa-solid fa-puzzle-piece text-cyan-600 w-4"></i> 300 Phrasal Verbs
+                    </button>
+                    <button onclick="app.openVocabSection('collocations'); app.toggleMobileMenu()" class="w-full text-left px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:bg-amber-50 hover:text-amber-700 flex items-center gap-2">
+                        <i class="fa-solid fa-link text-amber-600 w-4"></i> 180 Collocations TOEIC
+                    </button>
+                    <button onclick="app.openVocabSection('paraphrasing'); app.toggleMobileMenu()" class="w-full text-left px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:bg-rose-50 hover:text-rose-700 flex items-center gap-2">
+                        <i class="fa-solid fa-right-left text-rose-600 w-4"></i> 240 Paraphrasing TOEIC
                     </button>
                 </div>
             </div>
@@ -296,6 +307,14 @@
                             <span class="w-1.5 h-1.5 rounded-full bg-cyan-500"></span>
                             <span>300 Phrasal Verbs</span>
                         </button>
+                        <button id="sidebar-sub-collocations" onclick="app.openVocabSection('collocations')" class="w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-amber-50 hover:text-amber-700 transition flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                            <span>180 Collocations</span>
+                        </button>
+                        <button id="sidebar-sub-paraphrasing" onclick="app.openVocabSection('paraphrasing')" class="w-full text-left px-2.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-rose-50 hover:text-rose-700 transition flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>
+                            <span>240 Paraphrasing</span>
+                        </button>
                     </div>
                 </div>
 
@@ -349,7 +368,7 @@
                         <li><a href="#" onclick="app.navigate('listening'); return false;" class="hover:text-white transition">Luyện Nghe Chép Chính Tả (Dictation)</a></li>
                         <li><a href="#" onclick="app.navigate('reading'); return false;" class="hover:text-white transition">Đọc hiểu Part 7 Song Ngữ Anh-Việt</a></li>
                         <li><a href="#" onclick="app.navigate('speaking-writing'); return false;" class="hover:text-white transition">Phòng thi ảo TOEIC Speaking & Writing</a></li>
-                        <li><a href="#" onclick="app.openVocabSection('600-words'); return false;" class="hover:text-white transition">Từ vựng: 600 Từ vựng TOEIC & 300 Phrasal Verbs</a></li>
+                        <li><a href="#" onclick="app.openVocabSection('600-words'); return false;" class="hover:text-white transition">Từ vựng: 600 Từ TOEIC, 300 Phrasal Verbs, 180 Collocations &amp; 240 Paraphrasing</a></li>
                     </ul>
                 </div>
 
@@ -697,7 +716,11 @@
 
     <!-- Scripts -->
     <script src="data/vocab_data.js"></script>
+    <script src="data/vocab_enrichment.js"></script>
+    <script src="data/vocab_slugs.js"></script>
     <script src="data/phrasal_verbs_data.js"></script>
+    <script src="data/collocations_data.js"></script>
+    <script src="data/paraphrasing_data.js"></script>
     <script src="data/grammar_lectures.js"></script>
     <script src="data/data.js"></script>
     <script src="data/mock_tests_data.js"></script>
@@ -726,6 +749,12 @@
     <script src="reading/level-4/test-02.js?v=20261121"></script>
     <script src="reading/level-5/test-01.js?v=20261116b"></script>
     <script src="reading/level-6/test-01.js?v=20261116b"></script>
-    <script src="app.js?v=20261122c"></script>
+    <script src="app.js?v=20261126a"></script>
+    <script src="js/exam.js?v=20261126a"></script>
+    <script src="js/listening.js?v=20261126a"></script>
+    <script src="js/reading_sw.js?v=20261126a"></script>
+    <script src="js/vocab.js?v=20261126a"></script>
+    <script src="js/grammar.js?v=20261126a"></script>
+    <script src="js/translator.js?v=20261126a"></script>
 </body>
 </html>
