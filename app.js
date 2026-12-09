@@ -18,8 +18,8 @@ const GOOGLE_CLIENT_ID_KEY = "KAI_TOEIC_GOOGLE_CLIENT_ID_V1";
 // Cấu hình Supabase Auth (URL + anon key)
 const SUPABASE_URL_KEY = "KAI_TOEIC_SUPABASE_URL_V1";
 const SUPABASE_ANON_KEY = "KAI_TOEIC_SUPABASE_ANON_KEY_V1";
-const DEFAULT_SUPABASE_URL = "https://odlnhfaygiotcyehuysw.supabase.co";
-const DEFAULT_SUPABASE_ANON_KEY = "sb_publishable_4Gim-4AGEqRCeNXSVp8Xzw_P3_Lz8CB";
+const DEFAULT_SUPABASE_URL = "https://hblaqxeltpulixmyakic.supabase.co";
+const DEFAULT_SUPABASE_ANON_KEY = "sb_publishable_y3mFpPnEBnxgKKudh6GgpQ_fwAvR_Yf";
 
 const app = {
     firebaseApp: null,
