@@ -1,0 +1,17 @@
+{
+  "name": "kai-english",
+  "compatibility_date": "2026-12-09",
+  "assets": {
+    "directory": "."
+  },
+  "routes": [
+    {
+      "pattern": "kaienglish.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.kaienglish.com",
+      "custom_domain": true
+    }
+  ]
+}

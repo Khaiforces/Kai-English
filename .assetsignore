@@ -1,0 +1,17 @@
+.git
+.github
+.vscode
+content
+tools
+graphify-out
+node_modules
+server.js
+users_db.json
+AGENTS.md
+HANDOFF.md
+wrangler.jsonc
+.gitignore
+.assetsignore
+.env
+.env.*
+voice-samples.html
