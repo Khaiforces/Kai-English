@@ -351,6 +351,33 @@ Object.assign(app, {
     // ================= 7. PHÒNG LUYỆN NÓI (SPEAKING) & VIẾT (WRITING) AI =================
     renderSpeakingWriting(container) {
         const isWriting = this.state.swTab === "writing";
+        container.innerHTML = `
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
+                <div class="bg-white rounded-3xl border border-slate-200 shadow-lg p-8 sm:p-12 space-y-5">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl">
+                        <i class="fa-solid ${isWriting ? 'fa-pen-nib' : 'fa-microphone-lines'}"></i>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-extrabold uppercase tracking-wider border border-amber-200">
+                        <i class="fa-solid fa-clock"></i> Coming Soon
+                    </span>
+                    <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
+                        ${isWriting ? 'Phòng Luyện Viết (TOEIC Writing)' : 'Phòng Luyện Nói (TOEIC Speaking)'} sắp ra mắt
+                    </h1>
+                    <p class="text-sm sm:text-base text-slate-600 max-w-xl mx-auto leading-relaxed">
+                        Tính năng luyện ${isWriting ? 'viết câu theo tranh, phản hồi Email & Opinion Essay' : 'Read Aloud, miêu tả tranh & trả lời câu hỏi'} kèm AI chấm chữa chi tiết đang được hoàn thiện. Trong thời gian chờ đợi, bạn có thể luyện đầy đủ Listening, Reading, Từ vựng và Ngữ pháp!
+                    </p>
+                    <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                        <button onclick="app.navigate('mock-tests')" class="px-5 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-md transition">
+                            <i class="fa-solid fa-file-circle-check mr-1.5"></i> Làm Đề Thi Thử
+                        </button>
+                        <button onclick="app.navigate('listening')" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-sm transition">
+                            <i class="fa-solid fa-headphones mr-1.5"></i> Luyện Nghe
+                        </button>
+                    </div>
+                </div>
+            </div>
+        `;
+        return;
 
         if (!(window.DAU_DATA.speakingPrompts || []).length && !(window.DAU_DATA.writingPrompts || []).length) {
             this.renderEmptyState(container, "Chưa có đề Speaking / Writing", "Mục luyện nói và viết đang trống. Hãy thêm đề vào <code class=\"rounded bg-slate-100 px-1.5 py-0.5\">speakingPrompts</code> và <code class=\"rounded bg-slate-100 px-1.5 py-0.5\">writingPrompts</code> trong <code class=\"rounded bg-slate-100 px-1.5 py-0.5\">data.js</code> rồi tải lại trang.");

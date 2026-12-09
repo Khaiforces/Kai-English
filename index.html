@@ -10,6 +10,9 @@
     <meta property="og:url" content="https://kaienglish.com/" />
     <meta property="og:title" content="Kai Toeic - Nền tảng Luyện Thi TOEIC 4 Kỹ Năng Toàn Diện" />
     <meta property="og:description" content="Luyện thi TOEIC 4 kỹ năng Nghe, Nói, Đọc, Viết miễn phí. Đề thi thử ETS sát đề thật, chấm điểm tự động, giải thích song ngữ chi tiết và AI chấm Writing/Speaking." />
+    <meta property="og:image" content="https://kaienglish.com/assets/images/brand/logo-og.jpg" />
+    <link rel="icon" type="image/png" href="assets/images/brand/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/images/brand/apple-touch-icon.png" />
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome 6 -->
@@ -161,9 +164,7 @@
         <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
             <!-- Logo Kai Toeic -->
             <a href="#home" onclick="app.navigate('home'); return false;" class="flex items-center gap-2.5 group shrink-0">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-600 to-indigo-700 flex items-center justify-center text-white shadow-md shadow-brand-500/20 group-hover:scale-105 transition">
-                    <i class="fa-solid fa-graduation-cap text-lg"></i>
-                </div>
+                <img src="assets/images/brand/icon.png" alt="Kai Toeic Logo" class="w-10 h-10 rounded-xl shadow-md shadow-brand-500/20 group-hover:scale-105 transition object-cover" />
                 <div>
                     <div class="flex items-center gap-1.5">
                         <span class="font-extrabold text-xl tracking-tight text-slate-900">Kai <span class="text-brand-600">Toeic</span></span>
@@ -184,17 +185,19 @@
                     <i class="fa-solid fa-headphones text-indigo-600"></i>
                     <span>Nghe</span>
                 </button>
-                <button data-nav="speaking" onclick="app.navigate('speaking')" class="nav-btn px-4 py-2 rounded-xl text-sm font-bold text-slate-700 hover:bg-white hover:shadow-sm transition flex items-center gap-2">
-                    <i class="fa-solid fa-microphone-lines text-rose-600"></i>
+                <button data-nav="speaking" onclick="app.navigate('speaking')" class="nav-btn px-4 py-2 rounded-xl text-sm font-bold text-slate-500 hover:bg-white hover:shadow-sm transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-microphone-lines text-rose-400"></i>
                     <span>Nói</span>
+                    <span class="bg-slate-200 text-slate-600 text-[10px] font-bold px-1.5 py-0.5 rounded-full">Soon</span>
                 </button>
                 <button data-nav="reading" onclick="app.navigate('reading')" class="nav-btn px-4 py-2 rounded-xl text-sm font-bold text-slate-700 hover:bg-white hover:shadow-sm transition flex items-center gap-2">
                     <i class="fa-solid fa-book-open-reader text-amber-600"></i>
                     <span>Đọc</span>
                 </button>
-                <button data-nav="writing" onclick="app.navigate('writing')" class="nav-btn px-4 py-2 rounded-xl text-sm font-bold text-slate-700 hover:bg-white hover:shadow-sm transition flex items-center gap-2">
-                    <i class="fa-solid fa-pen-nib text-purple-600"></i>
+                <button data-nav="writing" onclick="app.navigate('writing')" class="nav-btn px-4 py-2 rounded-xl text-sm font-bold text-slate-500 hover:bg-white hover:shadow-sm transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-pen-nib text-purple-400"></i>
                     <span>Viết</span>
+                    <span class="bg-slate-200 text-slate-600 text-[10px] font-bold px-1.5 py-0.5 rounded-full">Soon</span>
                 </button>
             </nav>
 
@@ -262,14 +265,16 @@
                 <button onclick="app.navigate('listening'); app.toggleMobileMenu()" class="text-left px-3 py-2.5 rounded-xl text-xs font-bold text-slate-700 bg-slate-50 hover:bg-slate-100 flex items-center gap-2">
                     <i class="fa-solid fa-headphones text-indigo-600"></i> Nghe
                 </button>
-                <button onclick="app.navigate('speaking'); app.toggleMobileMenu()" class="text-left px-3 py-2.5 rounded-xl text-xs font-bold text-slate-700 bg-slate-50 hover:bg-slate-100 flex items-center gap-2">
-                    <i class="fa-solid fa-microphone-lines text-rose-600"></i> Nói
+                <button onclick="app.navigate('speaking'); app.toggleMobileMenu()" class="text-left px-3 py-2.5 rounded-xl text-xs font-bold text-slate-500 bg-slate-50 hover:bg-slate-100 flex items-center justify-between gap-2">
+                    <span class="flex items-center gap-2"><i class="fa-solid fa-microphone-lines text-rose-400"></i> Nói</span>
+                    <span class="text-[10px] font-bold bg-slate-200 text-slate-600 px-1.5 py-0.5 rounded-full">Soon</span>
                 </button>
                 <button onclick="app.navigate('reading'); app.toggleMobileMenu()" class="text-left px-3 py-2.5 rounded-xl text-xs font-bold text-slate-700 bg-slate-50 hover:bg-slate-100 flex items-center gap-2">
                     <i class="fa-solid fa-book-open-reader text-amber-600"></i> Đọc
                 </button>
-                <button onclick="app.navigate('writing'); app.toggleMobileMenu()" class="text-left px-3 py-2.5 rounded-xl text-xs font-bold text-slate-700 bg-slate-50 hover:bg-slate-100 flex items-center gap-2">
-                    <i class="fa-solid fa-pen-nib text-purple-600"></i> Viết
+                <button onclick="app.navigate('writing'); app.toggleMobileMenu()" class="text-left px-3 py-2.5 rounded-xl text-xs font-bold text-slate-500 bg-slate-50 hover:bg-slate-100 flex items-center justify-between gap-2">
+                    <span class="flex items-center gap-2"><i class="fa-solid fa-pen-nib text-purple-400"></i> Viết</span>
+                    <span class="text-[10px] font-bold bg-slate-200 text-slate-600 px-1.5 py-0.5 rounded-full">Soon</span>
                 </button>
                 <button onclick="app.navigate('dashboard'); app.toggleMobileMenu()" class="text-left px-3 py-2.5 rounded-xl text-xs font-bold text-slate-700 bg-slate-50 hover:bg-slate-100 flex items-center gap-2">
                     <i class="fa-solid fa-chart-line text-teal-600"></i> Tiến độ
@@ -346,16 +351,14 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-800">
                 <div>
                     <div class="flex items-center gap-2.5 mb-4">
-                        <div class="w-9 h-9 rounded-xl bg-brand-600 flex items-center justify-center text-white">
-                            <i class="fa-solid fa-graduation-cap"></i>
-                        </div>
+                        <img src="assets/images/brand/icon.png" alt="Kai Toeic Logo" class="w-9 h-9 rounded-xl object-cover" />
                         <span class="font-extrabold text-xl text-white">Kai <span class="text-brand-400">Toeic</span></span>
                     </div>
                     <p class="text-sm text-slate-400 leading-relaxed mb-4">
                         Nền tảng luyện thi TOEIC 4 kỹ năng (Listening, Reading, Speaking, Writing) trực tuyến thông minh với kho đề ETS sát thực tế và trợ lý AI chấm chữa chi tiết.
                     </p>
                     <div class="flex items-center gap-3 text-slate-300">
-                        <a href="#home" onclick="app.showToast('Đã mở trang Fanpage Kai Toeic!'); return false;" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-brand-600 flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61597052332019" target="_blank" rel="noopener noreferrer" aria-label="Fanpage Facebook Kai Toeic" title="Fanpage Facebook Kai Toeic" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-brand-600 flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
                         <a href="#home" onclick="app.showToast('Đã mở kênh YouTube Kai Toeic!'); return false;" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-rose-600 flex items-center justify-center transition"><i class="fa-brands fa-youtube"></i></a>
                         <a href="#home" onclick="app.showToast('Đã mở kênh TikTok Kai Toeic!'); return false;" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-slate-700 flex items-center justify-center transition"><i class="fa-brands fa-tiktok"></i></a>
                     </div>
@@ -367,7 +370,7 @@
                         <li><a href="#" onclick="app.navigate('mock-tests'); return false;" class="hover:text-white transition">Thi thử TOEIC Online (Full 200 câu)</a></li>
                         <li><a href="#" onclick="app.navigate('listening'); return false;" class="hover:text-white transition">Luyện Nghe Chép Chính Tả (Dictation)</a></li>
                         <li><a href="#" onclick="app.navigate('reading'); return false;" class="hover:text-white transition">Đọc hiểu Part 7 Song Ngữ Anh-Việt</a></li>
-                        <li><a href="#" onclick="app.navigate('speaking-writing'); return false;" class="hover:text-white transition">Phòng thi ảo TOEIC Speaking & Writing</a></li>
+                        <li><a href="#" onclick="app.navigate('speaking-writing'); return false;" class="hover:text-white transition">Phòng thi TOEIC Speaking & Writing <span class="text-[11px] text-amber-400">(Coming soon)</span></a></li>
                         <li><a href="#" onclick="app.openVocabSection('600-words'); return false;" class="hover:text-white transition">Từ vựng: 600 Từ TOEIC, 300 Phrasal Verbs, 180 Collocations &amp; 240 Paraphrasing</a></li>
                     </ul>
                 </div>

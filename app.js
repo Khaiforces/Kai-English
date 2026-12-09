@@ -14,6 +14,7 @@ const STORAGE_KEY = "DAU_TOEIC_STATE_V1";
 const ACCOUNTS_STORAGE_KEY = "KAI_TOEIC_GOOGLE_ACCOUNTS_V1";
 const FIREBASE_CONFIG_KEY = "KAI_TOEIC_FIREBASE_CONFIG_V1";
 const GOOGLE_CLIENT_ID_KEY = "KAI_TOEIC_GOOGLE_CLIENT_ID_V1";
+const DEFAULT_GOOGLE_CLIENT_ID = "756384530238-adp8k715o68cc8orutaq7t518bo6fsl6.apps.googleusercontent.com";
 
 // Cấu hình Supabase Auth (URL + anon key)
 const SUPABASE_URL_KEY = "KAI_TOEIC_SUPABASE_URL_V1";
@@ -1215,240 +1216,116 @@ const app = {
         ` : "";
 
         container.innerHTML = `
-            <div class="flex min-h-[86vh] bg-white">
-                <!-- Cột Trái: Form Đăng nhập -->
-                <div class="flex flex-1 flex-col justify-center px-6 py-10 lg:px-14 lg:w-1/2">
-                    <div class="mx-auto w-full max-w-md">
-                        <!-- Logo Brand -->
-                        <a href="#home" onclick="app.navigate('home'); return false;" class="flex items-center gap-2.5 mb-8 group w-fit">
-                            <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-600 to-indigo-700 flex items-center justify-center text-white shadow-md shadow-brand-500/20">
-                                <i class="fa-solid fa-graduation-cap text-xl"></i>
-                            </div>
-                            <span class="text-2xl font-extrabold tracking-tight text-slate-900">Kai <span class="text-brand-600">Toeic</span></span>
-                        </a>
+            <div class="min-h-[86vh] bg-gradient-to-b from-brand-50/70 via-white to-slate-50 flex items-center justify-center px-4 sm:px-6 lg:px-8 py-10">
+                <div class="w-full max-w-5xl bg-white rounded-3xl shadow-xl shadow-slate-200/80 border border-slate-200/90 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+                    <!-- Cột Trái: Form Đăng nhập -->
+                    <div class="lg:col-span-7 p-7 sm:p-10 lg:p-12 flex flex-col justify-center">
+                        <div class="mx-auto w-full max-w-md">
+                            <!-- Logo Brand -->
+                            <a href="#home" onclick="app.navigate('home'); return false;" class="inline-flex items-center gap-2.5 mb-7 group">
+                                <img src="assets/images/brand/icon.png" alt="Kai Toeic Logo" class="w-10 h-10 rounded-xl shadow-sm object-cover group-hover:scale-105 transition" />
+                                <span class="text-xl font-extrabold tracking-tight text-slate-900">Kai <span class="text-brand-600">Toeic</span></span>
+                            </a>
 
-                        <!-- Tiêu đề -->
-                        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
-                            ${this.loginMode === "signup" ? "Tạo tài khoản mới" : "Chào mừng bạn quay lại"}
-                        </h1>
-                        <p class="mt-2 text-sm sm:text-base text-slate-500">
-                            Đăng nhập nhanh bằng Google để tiếp tục học và tự động sao lưu toàn bộ tiến độ.
-                        </p>
+                            <!-- Tiêu đề -->
+                            <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                                Đăng nhập Kai Toeic
+                            </h1>
+                            <p class="mt-2 text-sm text-slate-500">
+                                Sử dụng tài khoản Google để đăng nhập hoặc tạo tài khoản mới chỉ với một chạm.
+                            </p>
 
-                        <!-- Thông báo lỗi / trạng thái nếu có -->
-                        <div id="login-alert-box" class="hidden mt-4 rounded-xl bg-rose-50 border border-rose-200 p-4 text-sm text-rose-600"></div>
+                            <!-- Thông báo lỗi / trạng thái nếu có -->
+                            <div id="login-alert-box" class="hidden mt-4 rounded-xl bg-rose-50 border border-rose-200 p-3.5 text-sm text-rose-600"></div>
 
-                        <!-- Nút chính: Đăng nhập với Google -->
-                        <div class="mt-6 space-y-3">
-                            <button
-                                type="button"
-                                onclick="app.signInWithGoogleDauEnglish()"
-                                class="w-full flex items-center justify-center gap-3 rounded-xl bg-gradient-to-r from-brand-600 via-indigo-600 to-emerald-600 hover:opacity-95 px-6 py-4 text-base font-extrabold text-white shadow-lg shadow-brand-600/25 transition-all hover:scale-[1.01] active:scale-[0.99]"
-                            >
-                                <div class="w-6 h-6 rounded-full bg-white flex items-center justify-center shrink-0 shadow-sm">
-                                    <svg class="h-4 w-4" viewBox="0 0 24 24">
+                            <!-- Nút chính: Tiếp tục với Google -->
+                            <div class="mt-7 space-y-3">
+                                <button
+                                    type="button"
+                                    onclick="app.signInWithGoogleDauEnglish()"
+                                    class="w-full flex items-center justify-center gap-3 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 hover:border-brand-400 px-5 py-4 text-sm sm:text-base font-bold text-slate-800 shadow-sm hover:shadow transition-all active:scale-[0.99]"
+                                >
+                                    <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24">
                                         <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
                                         <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
                                         <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
                                         <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
                                     </svg>
-                                </div>
-                                <span>Đăng nhập với Google</span>
-                            </button>
-
-                            <!-- Nút Google Identity Services chính chủ (nếu đã gắn Client ID riêng) -->
-                            <div id="g-signin-official-btn" class="flex justify-center"></div>
-                        </div>
-
-                        <!-- Mục thu gọn: Đăng nhập bằng email/mật khẩu -->
-                        <div class="mt-6">
-                            <button
-                                type="button"
-                                onclick="app.toggleEmailLoginSection()"
-                                class="flex w-full items-center justify-center gap-2 text-xs sm:text-sm font-semibold text-slate-500 hover:text-slate-800 transition-colors py-2"
-                            >
-                                <span>${this.loginMode === "signup" ? "Hoặc đăng ký bằng email và mật khẩu" : "Đã có tài khoản email? Đăng nhập bằng email/mật khẩu"}</span>
-                                <i class="fa-solid fa-chevron-down text-xs transition-transform ${this.showEmailLogin ? 'rotate-180' : ''}"></i>
-                            </button>
-
-                            <form
-                                id="dauenglish-email-form"
-                                onsubmit="app.handleSupabaseEmailAuth(event)"
-                                class="${this.showEmailLogin ? 'mt-4 space-y-4' : 'hidden'}"
-                            >
-                                ${this.loginMode === "signup" ? `
-                                    <div>
-                                        <label for="login-fullname" class="block text-xs font-bold text-slate-700 mb-1.5">Họ và tên hiển thị</label>
-                                        <div class="relative">
-                                            <i class="fa-regular fa-user absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
-                                            <input
-                                                id="login-fullname"
-                                                type="text"
-                                                placeholder="Nguyễn Minh Anh"
-                                                class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white py-3 pl-10 pr-4 text-sm text-slate-900 focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-500/20"
-                                            />
-                                        </div>
-                                    </div>
-                                ` : ""}
-                                <div>
-                                    <label for="login-email" class="block text-xs font-bold text-slate-700 mb-1.5">Email</label>
-                                    <div class="relative">
-                                        <i class="fa-regular fa-envelope absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
-                                        <input
-                                            id="login-email"
-                                            type="email"
-                                            required
-                                            placeholder="you@example.com"
-                                            class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white py-3 pl-10 pr-4 text-sm text-slate-900 focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-500/20"
-                                        />
-                                    </div>
-                                </div>
-                                <div>
-                                    <label for="login-password" class="block text-xs font-bold text-slate-700 mb-1.5">Mật khẩu</label>
-                                    <div class="relative">
-                                        <i class="fa-solid fa-lock absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
-                                        <input
-                                            id="login-password"
-                                            type="password"
-                                            required
-                                            placeholder="••••••••"
-                                            class="w-full rounded-xl border border-slate-300 bg-slate-50/60 focus:bg-white py-3 pl-10 pr-11 text-sm text-slate-900 focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-500/20"
-                                        />
-                                        <button
-                                            type="button"
-                                            onclick="const p = document.getElementById('login-password'); p.type = p.type === 'password' ? 'text' : 'password';"
-                                            class="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700"
-                                        >
-                                            <i class="fa-regular fa-eye"></i>
-                                        </button>
-                                    </div>
-                                </div>
-                                <button
-                                    type="submit"
-                                    id="email-auth-submit-btn"
-                                    class="w-full flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-slate-100 hover:bg-slate-200 px-6 py-3 text-sm font-extrabold text-slate-900 transition-all"
-                                >
-                                    <span>${this.loginMode === "signup" ? "Đăng ký & Sao lưu tự động" : "Đăng nhập bằng Email"}</span>
-                                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                                    <span>Đăng nhập / Đăng ký với Google</span>
                                 </button>
-                            </form>
-                        </div>
+                            </div>
 
-                        <!-- Danh sách các tài khoản Google đã từng đăng nhập trên trình duyệt này -->
-                        ${savedAccountsHtml}
+                            <!-- Danh sách tài khoản đã lưu trên trình duyệt -->
+                            ${savedAccountsHtml}
 
-                        <!-- Chuyển đổi Đăng nhập / Đăng ký -->
-                        <p class="mt-7 text-center text-sm text-slate-500">
-                            ${this.loginMode === "signup"
-                                ? `Đã có tài khoản? <button type="button" onclick="app.switchLoginMode('signin')" class="font-extrabold text-brand-600 hover:underline">Đăng nhập ngay</button>`
-                                : `Chưa có tài khoản? <button type="button" onclick="app.switchLoginMode('signup')" class="font-extrabold text-brand-600 hover:underline">Đăng ký ngay</button>`
-                            }
-                        </p>
-
-                        <!-- Tùy chọn cấu hình OAuth 4 Bước (Backend Authorization Code Flow) -->
-                        <div class="mt-6 pt-4 border-t border-slate-100">
-                            <div class="flex items-center justify-between text-xs text-slate-400">
+                            <!-- Quay lại trang chủ -->
+                            <div class="mt-8 flex items-center justify-between text-xs sm:text-sm text-slate-500 pt-4 border-t border-slate-100">
                                 <button type="button" onclick="app.navigate('home')" class="hover:text-brand-600 font-semibold">
                                     &larr; Quay lại trang chủ
                                 </button>
-                                <button type="button" onclick="document.getElementById('advanced-oauth-box').classList.toggle('hidden')" class="hover:text-brand-600 font-semibold flex items-center gap-1">
-                                    <i class="fa-solid fa-sliders"></i>
-                                    <span>Cấu hình OAuth 4 Bước (Client ID & Secret)</span>
-                                </button>
+                                <span class="text-xs text-slate-400"><i class="fa-solid fa-shield-halved text-emerald-500 mr-1"></i>Bảo mật qua Google</span>
                             </div>
 
-                            <div id="advanced-oauth-box" class="${this.showOAuthConfigPanel ? '' : 'hidden'} mt-3 p-4 rounded-2xl bg-slate-50 border border-slate-200 text-left space-y-3">
-                                <div class="text-xs font-extrabold text-slate-800 flex items-center justify-between">
-                                    <span><i class="fa-solid fa-shield-halved text-brand-600 mr-1"></i>Quy trình 4 bước Google OAuth 2.0 (Backend)</span>
-                                    <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold ${this.isBackendOAuthConfigured ? 'bg-emerald-100 text-emerald-700' : 'bg-amber-100 text-amber-800'}">
-                                        ${this.isBackendOAuthConfigured ? 'Đã kết nối Backend OAuth' : 'Chế độ tự động / Cấu hình'}
-                                    </span>
+                            ${this.showOAuthConfigPanel ? `
+                                <div id="advanced-oauth-box" class="mt-4 p-4 rounded-2xl bg-slate-50 border border-slate-200 text-left space-y-2.5">
+                                    <div class="text-xs font-extrabold text-slate-800">Cấu hình Google OAuth (Backend Local)</div>
+                                    <input type="text" id="google-client-id-input" value="${this.escapeHtml(savedClientId)}" placeholder="Google Client ID" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-mono bg-white" />
+                                    <input type="password" id="google-client-secret-input" placeholder="Google Client Secret" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-mono bg-white" />
+                                    <button type="button" onclick="app.saveBackendOAuthConfig()" class="px-3.5 py-1.5 rounded-xl bg-slate-900 text-white font-bold text-xs">Lưu vào Server</button>
                                 </div>
-                                <div class="text-[11px] text-slate-600 space-y-1 bg-white p-2.5 rounded-xl border border-slate-200/80">
-                                    <div><strong>Bước 1:</strong> Redirect sang <code>accounts.google.com/o/oauth2/v2/auth</code></div>
-                                    <div><strong>Bước 2:</strong> Chọn tài khoản & cấp quyền trên Google</div>
-                                    <div><strong>Bước 3:</strong> Google trả <code>Authorization Code</code> về <code>/auth/google/callback</code></div>
-                                    <div><strong>Bước 4:</strong> Server đổi Code lấy <code>Access Token</code> ngầm & tự tạo/khôi phục tài khoản</div>
-                                </div>
-                                <div class="space-y-2">
-                                    <input
-                                        type="text"
-                                        id="google-client-id-input"
-                                        value="${this.escapeHtml(savedClientId)}"
-                                        placeholder="Google Client ID (...apps.googleusercontent.com)"
-                                        class="w-full px-3 py-2 rounded-xl border border-slate-300 focus:border-brand-600 outline-none text-xs font-mono bg-white"
-                                    />
-                                    <input
-                                        type="password"
-                                        id="google-client-secret-input"
-                                        placeholder="Google Client Secret (GOCSPX-... dùng cho Bước 4 trên Backend)"
-                                        class="w-full px-3 py-2 rounded-xl border border-slate-300 focus:border-brand-600 outline-none text-xs font-mono bg-white"
-                                    />
-                                    <div class="text-[10px] text-slate-500">
-                                        Callback URI cần thêm vào Google Cloud Console: <code class="bg-slate-200 px-1 py-0.5 rounded text-slate-800 font-bold">${this.escapeHtml(this.backendRedirectUri)}</code>
-                                    </div>
-                                    <div class="flex items-center justify-between gap-2 pt-1">
-                                        <button type="button" onclick="app.startFourStepOAuthDemo()" class="text-[11px] font-extrabold text-brand-600 hover:underline">
-                                            <i class="fa-solid fa-play mr-1"></i>Chạy thử Quy trình 4 Bước ngay
-                                        </button>
-                                        <button type="button" onclick="app.saveBackendOAuthConfig()" class="px-3.5 py-1.5 rounded-xl bg-slate-900 hover:bg-brand-600 text-white font-bold text-xs shrink-0 transition">
-                                            Lưu vào Server
-                                        </button>
-                                    </div>
-                                </div>
-                            </div>
+                            ` : ""}
                         </div>
                     </div>
-                </div>
 
-                <!-- Cột Phải: Banner Học tập & Thống kê Tiến độ (bố cục lg:w-1/2) -->
-                <div class="hidden lg:flex lg:w-1/2 bg-gradient-to-br from-slate-900 via-indigo-950 to-brand-900 text-white p-12 flex-col justify-between relative overflow-hidden">
-                    <div class="relative z-10">
-                        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-bold text-amber-300">
-                            <i class="fa-solid fa-cloud-arrow-up"></i>
-                            <span>Đồng bộ đám mây tự động theo tài khoản Google</span>
-                        </span>
-                        <h2 class="mt-6 text-3xl font-extrabold leading-tight">
-                            Học mọi lúc, mọi nơi.<br/>
-                            <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 to-emerald-300">Không bao giờ mất tiến độ.</span>
-                        </h2>
-                        <p class="mt-3 text-slate-300 text-sm leading-relaxed max-w-md">
-                            Ngay khi bạn đăng nhập với Google hoặc Email, toàn bộ điểm thi thử ETS 2026, 600 từ vựng TOEIC, 300 Phrasal Verbs, 180 Collocations và 240 Paraphrasing sẽ được gắn liền với tài khoản của bạn.
-                        </p>
-                    </div>
+                    <!-- Cột Phải: Giới thiệu gọn & Tin cậy -->
+                    <div class="hidden lg:flex lg:col-span-5 bg-gradient-to-br from-brand-600 via-brand-700 to-indigo-800 text-white p-10 flex-col justify-between relative overflow-hidden">
+                        <div class="relative z-10 space-y-4">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 border border-white/20 text-xs font-bold text-white">
+                                <i class="fa-solid fa-shield-halved text-emerald-300"></i>
+                                <span>Bảo mật &amp; Miễn phí</span>
+                            </span>
+                            <h2 class="text-2xl xl:text-3xl font-extrabold leading-snug">
+                                Lưu giữ hành trình<br/>chinh phục TOEIC của bạn
+                            </h2>
+                            <p class="text-blue-100 text-sm leading-relaxed">
+                                Đăng nhập để quản lý hồ sơ học tập, theo dõi điểm thi thử và tổng hợp từ vựng theo từng tài khoản.
+                            </p>
+                        </div>
 
-                    <!-- Thẻ minh họa dữ liệu được đồng bộ -->
-                    <div class="relative z-10 my-8 bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 space-y-4">
-                        <div class="flex items-center justify-between border-b border-white/10 pb-4">
-                            <div class="flex items-center gap-3">
-                                <div class="w-10 h-10 rounded-xl bg-emerald-400/20 text-emerald-300 flex items-center justify-center font-bold">
-                                    <i class="fa-solid fa-check-double"></i>
+                        <div class="relative z-10 space-y-3 my-6">
+                            <div class="p-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 flex items-start gap-3">
+                                <div class="w-9 h-9 rounded-xl bg-white/15 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-file-circle-check text-emerald-300"></i>
                                 </div>
                                 <div>
-                                    <div class="text-sm font-extrabold">Trạng thái sao lưu tài khoản</div>
-                                    <div class="text-xs text-slate-300">Tự động cập nhật sau mỗi câu trả lời</div>
+                                    <div class="text-sm font-bold">Phòng Thi Thử 200 Câu</div>
+                                    <div class="text-xs text-blue-100 mt-0.5">Chấm điểm Listening &amp; Reading kèm giải thích song ngữ.</div>
                                 </div>
                             </div>
-                            <span class="px-2.5 py-1 rounded-full bg-emerald-400/20 text-emerald-300 text-xs font-extrabold">Real-time Sync</span>
+                            <div class="p-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 flex items-start gap-3">
+                                <div class="w-9 h-9 rounded-xl bg-white/15 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-headphones text-amber-300"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm font-bold">Luyện Nghe &amp; 1.320+ Từ Vựng</div>
+                                    <div class="text-xs text-blue-100 mt-0.5">Nghe chép chính tả từng câu, Flashcard &amp; quiz ôn tập.</div>
+                                </div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 flex items-start gap-3">
+                                <div class="w-9 h-9 rounded-xl bg-white/15 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-graduation-cap text-cyan-300"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm font-bold">22 Chuyên Đề Ngữ Pháp &amp; Đọc Hiểu</div>
+                                    <div class="text-xs text-blue-100 mt-0.5">Lý thuyết trọng tâm, bài tập thực hành &amp; Part 5–7 song ngữ.</div>
+                                </div>
+                            </div>
                         </div>
 
-                        <div class="grid grid-cols-2 gap-3 text-left">
-                            <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
-                                <div class="text-xs text-slate-300">4 Kho Từ Vựng ETS</div>
-                                <div class="text-lg font-extrabold text-amber-300 mt-0.5">600 + 300 + 180 + 240</div>
-                                <div class="text-[11px] text-emerald-300 mt-1"><i class="fa-solid fa-circle-check mr-1"></i>Lưu từng từ đã thuộc</div>
-                            </div>
-                            <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
-                                <div class="text-xs text-slate-300">Lịch Sử Phòng Thi ETS</div>
-                                <div class="text-lg font-extrabold text-white mt-0.5">Full 4 Kỹ Năng</div>
-                                <div class="text-[11px] text-emerald-300 mt-1"><i class="fa-solid fa-circle-check mr-1"></i>Lưu điểm Nghe, Đọc, Nói, Viết</div>
-                            </div>
+                        <div class="relative z-10 flex items-center justify-between text-xs text-blue-100/90 pt-4 border-t border-white/15">
+                            <span>kaienglish.com</span>
+                            <span><i class="fa-solid fa-lock mr-1"></i>Supabase &amp; Google OAuth</span>
                         </div>
-                    </div>
-
-                    <div class="relative z-10 flex items-center justify-between text-xs text-slate-400">
-                        <span>© 2026 Kai Toeic • Nền tảng Luyện thi TOEIC 4 Kỹ Năng</span>
-                        <span class="text-emerald-300 font-bold"><i class="fa-solid fa-lock mr-1"></i>Bảo mật OAuth 2.0</span>
                     </div>
                 </div>
             </div>
@@ -1486,8 +1363,8 @@ const app = {
             return;
         }
 
-        // Ưu tiên 2: Nếu người dùng đã điền Google Client ID trên trình duyệt -> Mở cửa sổ accounts.google.com
-        const clientId = localStorage.getItem(GOOGLE_CLIENT_ID_KEY);
+        // Ưu tiên 2: Dùng Google Client ID trực tiếp (Google Identity Services) -> hiện tên App "Kai English" thay vì supabase.co
+        const clientId = localStorage.getItem(GOOGLE_CLIENT_ID_KEY) || DEFAULT_GOOGLE_CLIENT_ID;
         if (clientId) {
             // Nếu VS Code Live Server mở bằng 127.0.0.1, tự động chuyển sang localhost cùng cổng để Google OAuth không báo lỗi Origin
             if (window.location.hostname === "127.0.0.1") {
@@ -1690,7 +1567,7 @@ const app = {
     },
 
     initGoogleIdentityButton() {
-        const clientId = localStorage.getItem(GOOGLE_CLIENT_ID_KEY);
+        const clientId = localStorage.getItem(GOOGLE_CLIENT_ID_KEY) || DEFAULT_GOOGLE_CLIENT_ID;
         if (!clientId || typeof google === "undefined" || !google.accounts) return;
 
         try {
@@ -1705,22 +1582,11 @@ const app = {
                 }
             });
 
-            // 2. Khởi tạo Google One Tap / Nút Sign-In chính chủ
+            // 2. Khởi tạo Google One Tap
             google.accounts.id.initialize({
                 client_id: clientId,
                 callback: (response) => this.handleGoogleCredentialJwt(response)
             });
-
-            const btnContainer = document.getElementById("g-signin-official-btn");
-            if (btnContainer) {
-                google.accounts.id.renderButton(btnContainer, {
-                    theme: "outline",
-                    size: "large",
-                    text: "continue_with",
-                    shape: "pill",
-                    width: 320
-                });
-            }
         } catch (err) {
             console.warn("Lỗi khởi tạo Google Identity Services:", err);
         }
@@ -1756,6 +1622,13 @@ const app = {
     async handleGoogleCredentialJwt(response) {
         if (!response || !response.credential) return;
         try {
+            // Đồng bộ phiên đăng nhập với Supabase (khi bật Skip nonce checks)
+            if (this.supabaseClient) {
+                this.supabaseClient.auth.signInWithIdToken({
+                    provider: "google",
+                    token: response.credential
+                }).catch(() => {});
+            }
             // Giải mã JWT ID Token trả về trực tiếp từ Google
             const base64Url = response.credential.split(".")[1];
             const base64 = base64Url.replace(/-/g, "+").replace(/_/g, "/");
@@ -1792,8 +1665,8 @@ const app = {
             return;
         }
 
-        // Ưu tiên 2: Nếu đã nhập Google OAuth Client ID -> Mở cửa sổ Popup thật của accounts.google.com
-        const clientId = localStorage.getItem(GOOGLE_CLIENT_ID_KEY);
+        // Ưu tiên 2: Dùng Google OAuth Client ID trực tiếp -> Mở cửa sổ Popup thật của accounts.google.com
+        const clientId = localStorage.getItem(GOOGLE_CLIENT_ID_KEY) || DEFAULT_GOOGLE_CLIENT_ID;
         if (clientId && typeof google !== "undefined" && google.accounts) {
             if (!this.googleTokenClient) {
                 this.initGoogleIdentityButton();
@@ -1923,117 +1796,118 @@ const app = {
     },
 
     renderHome(container) {
-        const latestScore = this.state.examHistory.length > 0
-            ? this.state.examHistory[0].totalScore
-            : 685;
+        const hasExamHistory = this.state.examHistory.length > 0;
+        const latestScore = hasExamHistory ? this.state.examHistory[0].totalScore : null;
 
         container.innerHTML = `
-            <!-- HERO SECTION -->
-            <section class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-indigo-950 to-brand-900 text-white py-14 sm:py-20">
+            <!-- HERO SECTION (GIỚI THIỆU MỚI) -->
+            <section class="relative overflow-hidden bg-gradient-to-b from-brand-50/90 via-white to-slate-50 border-b border-slate-200/80 py-12 sm:py-16">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                         <div class="lg:col-span-7 space-y-6">
-                            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-md text-xs sm:text-sm font-semibold text-amber-300">
-                                <i class="fa-solid fa-sparkles"></i>
-                                <span>Nền tảng Luyện thi TOEIC 4 Kỹ năng #1 Việt Nam</span>
+                            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-brand-200 shadow-sm text-xs sm:text-sm font-bold text-brand-700">
+                                <img src="assets/images/brand/icon.png" alt="Kai Toeic" class="w-5 h-5 rounded-md object-cover" />
+                                <span>Kai Toeic • Nền tảng tự học TOEIC miễn phí</span>
                             </div>
-                            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
-                                Chinh phục <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 to-emerald-300">800+ TOEIC</span> Cấp tốc cùng Kai Toeic
+                            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight text-slate-900">
+                                Luyện thi TOEIC 4 kỹ năng
+                                <span class="block text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-indigo-600">bài bản &amp; trực quan</span>
                             </h1>
-                            <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
-                                Hệ thống luyện đề <strong>ETS 2026</strong> sát thực tế 99%, chấm điểm tự động kèm giải thích song ngữ từng câu. Tích hợp <strong>Luyện Nghe Chép Chính Tả</strong>, <strong>Đọc Part 7 Click-tra-từ</strong> và <strong>AI Chấm Điểm Speaking & Writing</strong> tức thì.
+                            <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
+                                Hệ thống tự học toàn diện với <strong>đề thi thử 200 câu</strong> kèm audio bản ngữ, chế độ <strong>Nghe chép chính tả</strong> từng câu, đọc hiểu <strong>Part 5–7 song ngữ</strong>, kho từ vựng có phát âm và 22 chuyên đề ngữ pháp trọng tâm.
                             </p>
 
-                            <div class="flex flex-wrap items-center gap-3.5 pt-2">
-                                <button onclick="app.startExam('ets-2026-test-1')" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-slate-950 font-extrabold text-sm sm:text-base shadow-xl shadow-amber-500/25 transition transform hover:-translate-y-0.5 flex items-center gap-2">
-                                    <i class="fa-solid fa-play"></i> Làm Đề Thi Thử ETS 2026 Ngay
+                            <div class="flex flex-wrap items-center gap-3.5 pt-1">
+                                <button onclick="app.navigate('mock-tests')" class="px-6 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-extrabold text-sm sm:text-base shadow-lg shadow-brand-600/25 transition transform hover:-translate-y-0.5 flex items-center gap-2">
+                                    <i class="fa-solid fa-play"></i> Bắt đầu Thi thử 200 câu
                                 </button>
-                                <button onclick="app.navigate('speaking-writing')" class="px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm sm:text-base backdrop-blur-sm transition flex items-center gap-2">
-                                    <i class="fa-solid fa-robot text-emerald-400"></i> Trải nghiệm AI Chấm Writing
+                                <button onclick="app.navigate('listening')" class="px-5 py-3.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 font-bold text-sm sm:text-base shadow-sm transition flex items-center gap-2">
+                                    <i class="fa-solid fa-headphones text-brand-600"></i> Luyện Nghe Chép Chính Tả
                                 </button>
                             </div>
 
-                            <!-- Stats -->
-                            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-lg">
+                            <!-- Điểm nhấn thực tế -->
+                            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200 max-w-xl">
                                 <div>
-                                    <div class="text-2xl sm:text-3xl font-extrabold text-white">120+</div>
-                                    <div class="text-xs text-slate-300">Bộ đề ETS chuẩn mới</div>
+                                    <div class="text-xl sm:text-2xl font-extrabold text-slate-900">200 câu</div>
+                                    <div class="text-xs text-slate-500">Đề thi thử chuẩn Listening &amp; Reading</div>
                                 </div>
                                 <div>
-                                    <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400">5.000+</div>
-                                    <div class="text-xs text-slate-300">Câu hỏi giải thích chi tiết</div>
+                                    <div class="text-xl sm:text-2xl font-extrabold text-brand-600">1.320+ mục</div>
+                                    <div class="text-xs text-slate-500">600 Từ, 300 PV, 180 Colloc &amp; 240 Para</div>
                                 </div>
                                 <div>
-                                    <div class="text-2xl sm:text-3xl font-extrabold text-amber-300">85.000+</div>
-                                    <div class="text-xs text-slate-300">Học viên đạt mục tiêu</div>
+                                    <div class="text-xl sm:text-2xl font-extrabold text-emerald-600">22 bài</div>
+                                    <div class="text-xs text-slate-500">Chuyên đề ngữ pháp &amp; bài tập</div>
                                 </div>
                             </div>
                         </div>
 
-                        <!-- Interactive Preview Card on Right -->
+                        <!-- Card Lộ trình học nhanh -->
                         <div class="lg:col-span-5">
-                            <div class="bg-white text-slate-800 rounded-2xl p-6 shadow-2xl border border-slate-100 relative">
-                                <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-4">
-                                    <div class="flex items-center gap-2.5">
-                                        <div class="w-10 h-10 rounded-xl bg-brand-100 text-brand-600 flex items-center justify-center font-bold">
-                                            <i class="fa-solid fa-bolt"></i>
-                                        </div>
+                            <div class="bg-white rounded-2xl p-6 shadow-xl shadow-slate-200/70 border border-slate-200/90 space-y-4">
+                                <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                                    <div class="flex items-center gap-3">
+                                        <img src="assets/images/brand/icon.png" alt="Kai Toeic" class="w-10 h-10 rounded-xl shadow-sm object-cover" />
                                         <div>
-                                            <h3 class="font-extrabold text-slate-900 text-sm">Bảng Điều Khiển Học Tập</h3>
-                                            <p class="text-xs text-slate-500">Ước tính điểm TOEIC hiện tại của bạn</p>
+                                            <h3 class="font-extrabold text-slate-900 text-base">Bắt đầu học nhanh</h3>
+                                            <p class="text-xs text-slate-500">Chọn kỹ năng bạn muốn luyện ngay hôm nay</p>
                                         </div>
                                     </div>
-                                    <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-extrabold">${latestScore} / 990</span>
+                                    ${hasExamHistory
+                                        ? `<span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-extrabold">${latestScore} / 990</span>`
+                                        : `<span class="px-2.5 py-1 rounded-full bg-brand-50 text-brand-700 text-xs font-bold border border-brand-200">Miễn phí</span>`}
                                 </div>
 
-                                <!-- Quick Question Of The Day -->
-                                <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 mb-4">
-                                    <div class="flex items-center justify-between mb-2">
-                                        <span class="text-[11px] font-extrabold uppercase tracking-wider text-brand-600 bg-brand-50 px-2 py-0.5 rounded border border-brand-200">Thử thách Part 5 mỗi ngày</span>
-                                        <span class="text-xs text-slate-400">Câu hỏi #104</span>
-                                    </div>
-                                    <p class="text-sm font-semibold text-slate-800 mb-3">
-                                        "All visitors must _______ their security badges at the reception desk before entering the research laboratory."
-                                    </p>
-                                    <div id="hero-mini-quiz" class="grid grid-cols-2 gap-2 text-xs">
-                                        <button onclick="app.answerHeroMiniQuiz('A')" class="p-2.5 rounded-lg border border-slate-200 bg-white hover:border-brand-500 text-left font-semibold transition">(A) obtain</button>
-                                        <button onclick="app.answerHeroMiniQuiz('B')" class="p-2.5 rounded-lg border border-slate-200 bg-white hover:border-brand-500 text-left font-semibold transition">(B) obtenable</button>
-                                        <button onclick="app.answerHeroMiniQuiz('C')" class="p-2.5 rounded-lg border border-slate-200 bg-white hover:border-brand-500 text-left font-semibold transition">(C) obtaining</button>
-                                        <button onclick="app.answerHeroMiniQuiz('D')" class="p-2.5 rounded-lg border border-slate-200 bg-white hover:border-brand-500 text-left font-semibold transition">(D) obtained</button>
-                                    </div>
-                                    <div id="hero-mini-feedback" class="hidden mt-3 p-2.5 rounded-lg text-xs"></div>
+                                <div class="space-y-2.5">
+                                    <button onclick="app.navigate('mock-tests')" class="w-full p-3.5 rounded-xl bg-slate-50 hover:bg-brand-50 border border-slate-200 hover:border-brand-300 flex items-center justify-between gap-3 transition text-left group">
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-9 h-9 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-file-circle-check"></i></div>
+                                            <div>
+                                                <div class="text-sm font-extrabold text-slate-900 group-hover:text-brand-700">1. Phòng Thi Thử ETS</div>
+                                                <div class="text-xs text-slate-500">Chấm điểm tự động &amp; giải thích song ngữ từng câu</div>
+                                            </div>
+                                        </div>
+                                        <i class="fa-solid fa-chevron-right text-xs text-slate-400 group-hover:text-brand-600"></i>
+                                    </button>
+
+                                    <button onclick="app.navigate('listening')" class="w-full p-3.5 rounded-xl bg-slate-50 hover:bg-indigo-50 border border-slate-200 hover:border-indigo-300 flex items-center justify-between gap-3 transition text-left group">
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-headphones"></i></div>
+                                            <div>
+                                                <div class="text-sm font-extrabold text-slate-900 group-hover:text-indigo-700">2. Luyện Nghe theo Level</div>
+                                                <div class="text-xs text-slate-500">Nghe chép chính tả &amp; chọn đáp án Part 1–4</div>
+                                            </div>
+                                        </div>
+                                        <i class="fa-solid fa-chevron-right text-xs text-slate-400 group-hover:text-indigo-600"></i>
+                                    </button>
+
+                                    <button onclick="app.navigate('reading')" class="w-full p-3.5 rounded-xl bg-slate-50 hover:bg-amber-50 border border-slate-200 hover:border-amber-300 flex items-center justify-between gap-3 transition text-left group">
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-9 h-9 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-book-open"></i></div>
+                                            <div>
+                                                <div class="text-sm font-extrabold text-slate-900 group-hover:text-amber-700">3. Luyện Đọc &amp; Ngữ Pháp</div>
+                                                <div class="text-xs text-slate-500">Part 5–7 song ngữ, click tra từ vựng tức thì</div>
+                                            </div>
+                                        </div>
+                                        <i class="fa-solid fa-chevron-right text-xs text-slate-400 group-hover:text-amber-600"></i>
+                                    </button>
+
+                                    <button onclick="app.openVocabSection('600-words')" class="w-full p-3.5 rounded-xl bg-slate-50 hover:bg-purple-50 border border-slate-200 hover:border-purple-300 flex items-center justify-between gap-3 transition text-left group">
+                                        <div class="flex items-center gap-3">
+                                            <div class="w-9 h-9 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-layer-group"></i></div>
+                                            <div>
+                                                <div class="text-sm font-extrabold text-slate-900 group-hover:text-purple-700">4. Kho Từ Vựng TOEIC</div>
+                                                <div class="text-xs text-slate-500">Flashcard, phát âm audio &amp; quiz ghi nhớ</div>
+                                            </div>
+                                        </div>
+                                        <i class="fa-solid fa-chevron-right text-xs text-slate-400 group-hover:text-purple-600"></i>
+                                    </button>
                                 </div>
 
-                                <!-- 4 Skills Shortcut Pills -->
-                                <div class="grid grid-cols-2 gap-2.5">
-                                    <button onclick="app.navigate('listening')" class="p-3 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-900 flex items-center gap-2.5 transition text-left">
-                                        <i class="fa-solid fa-headphones text-indigo-600 text-lg"></i>
-                                        <div>
-                                            <div class="text-xs font-extrabold">Luyện Nghe</div>
-                                            <div class="text-[11px] text-indigo-600">Chép chính tả Part 1-4</div>
-                                        </div>
-                                    </button>
-                                    <button onclick="app.navigate('reading')" class="p-3 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 flex items-center gap-2.5 transition text-left">
-                                        <i class="fa-solid fa-book-open text-amber-600 text-lg"></i>
-                                        <div>
-                                            <div class="text-xs font-extrabold">Luyện Đọc</div>
-                                            <div class="text-[11px] text-amber-700">Part 5, 6, 7 Song ngữ</div>
-                                        </div>
-                                    </button>
-                                    <button onclick="app.navigate('speaking-writing')" class="p-3 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-900 flex items-center gap-2.5 transition text-left">
-                                        <i class="fa-solid fa-pen-nib text-rose-600 text-lg"></i>
-                                        <div>
-                                            <div class="text-xs font-extrabold">Nói & Viết AI</div>
-                                            <div class="text-[11px] text-rose-600">Chấm sửa lỗi tức thì</div>
-                                        </div>
-                                    </button>
-                                    <button onclick="app.openVocabSection('600-words')" class="p-3 rounded-xl bg-purple-50 hover:bg-purple-100 text-purple-900 flex items-center gap-2.5 transition text-left">
-                                        <i class="fa-solid fa-layer-group text-purple-600 text-lg"></i>
-                                        <div>
-                                            <div class="text-xs font-extrabold">Từ Vựng TOEIC</div>
-                                            <div class="text-[11px] text-purple-600">600 Từ, 300 PV & 180 Colloc</div>
-                                        </div>
-                                    </button>
+                                <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                                    <span><i class="fa-solid fa-microphone-lines text-rose-400 mr-1"></i> Speaking &amp; Writing AI</span>
+                                    <button onclick="app.navigate('speaking-writing')" class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 font-bold hover:bg-amber-200 transition">Coming soon</button>
                                 </div>
                             </div>
                         </div>
@@ -2081,13 +1955,14 @@ const app = {
                     </div>
 
                     <!-- Feature 4 -->
-                    <div onclick="app.navigate('speaking-writing')" class="cursor-pointer group bg-white p-6 rounded-2xl border border-slate-200 hover:border-brand-500 shadow-sm hover:shadow-xl transition">
-                        <div class="w-12 h-12 rounded-2xl bg-rose-100 text-rose-600 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition">
+                    <div onclick="app.navigate('speaking-writing')" class="cursor-pointer group bg-slate-50/70 p-6 rounded-2xl border border-dashed border-slate-300 hover:border-amber-400 shadow-sm transition relative">
+                        <span class="absolute top-5 right-5 px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 text-[11px] font-extrabold border border-amber-200">Coming soon</span>
+                        <div class="w-12 h-12 rounded-2xl bg-rose-100/80 text-rose-500 flex items-center justify-center text-xl mb-4">
                             <i class="fa-solid fa-wand-magic-sparkles"></i>
                         </div>
                         <h3 class="font-extrabold text-lg text-slate-900 mb-2">4. AI Chấm Điểm Speaking & Writing</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed mb-4">Thu âm bài nói, viết Email và Essay trực tiếp trên web. Hệ thống AI phân tích ngữ pháp, từ vựng, độ trôi chảy và gợi ý bài mẫu điểm cao.</p>
-                        <span class="text-xs font-extrabold text-brand-600 group-hover:underline">Thử AI chấm bài &rarr;</span>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4">Tính năng thu âm bài nói, viết Email và Essay kèm AI phân tích ngữ pháp, từ vựng và gợi ý bài mẫu đang được hoàn thiện và sẽ sớm ra mắt.</p>
+                        <span class="text-xs font-extrabold text-amber-700">Sắp ra mắt &rarr;</span>
                     </div>
 
                     <!-- Feature 5 -->
