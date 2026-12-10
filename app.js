@@ -1234,7 +1234,7 @@ const app = {
                         <div class="mx-auto w-full max-w-md">
                             <!-- Logo Brand -->
                             <a href="#home" onclick="app.navigate('home'); return false;" class="inline-flex items-center gap-2.5 mb-7 group">
-                                <img src="assets/images/brand/icon.png" alt="Witkivo Logo" class="w-10 h-10 rounded-xl shadow-sm object-cover group-hover:scale-105 transition" />
+                                <img src="assets/images/brand/icon.png?v=20261211" alt="Witkivo Logo" class="w-10 h-10 rounded-xl shadow-sm object-cover group-hover:scale-105 transition" />
                                 <span class="text-xl font-extrabold tracking-tight text-slate-900">Wit<span class="text-brand-600">kivo</span></span>
                             </a>
 
@@ -1817,7 +1817,7 @@ const app = {
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                         <div class="lg:col-span-7 space-y-6">
                             <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-brand-200 shadow-sm text-xs sm:text-sm font-bold text-brand-700">
-                                <img src="assets/images/brand/icon.png" alt="Witkivo" class="w-5 h-5 rounded-md object-cover" />
+                                <img src="assets/images/brand/icon.png?v=20261211" alt="Witkivo" class="w-5 h-5 rounded-md object-cover" />
                                 <span>Witkivo • Nền tảng tự học ngoại ngữ miễn phí</span>
                             </div>
                             <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight text-slate-900">
@@ -1859,7 +1859,7 @@ const app = {
                             <div class="bg-white rounded-2xl p-6 shadow-xl shadow-slate-200/70 border border-slate-200/90 space-y-4">
                                 <div class="flex items-center justify-between border-b border-slate-100 pb-4">
                                     <div class="flex items-center gap-3">
-                                        <img src="assets/images/brand/icon.png" alt="Witkivo" class="w-10 h-10 rounded-xl shadow-sm object-cover" />
+                                        <img src="assets/images/brand/icon.png?v=20261211" alt="Witkivo" class="w-10 h-10 rounded-xl shadow-sm object-cover" />
                                         <div>
                                             <h3 class="font-extrabold text-slate-900 text-base">Bắt đầu học nhanh</h3>
                                             <p class="text-xs text-slate-500">Chọn kỹ năng bạn muốn luyện ngay hôm nay</p>
