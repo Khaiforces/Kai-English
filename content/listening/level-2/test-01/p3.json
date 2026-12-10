@@ -109,16 +109,16 @@
     "part": 3,
     "passageTitle": "Questions 35-37 refer to the following conversation:",
     "audioScript": "Woman: Hello, I'd like to reserve a table for eight people this Friday evening at seven o'clock.\nMan: Let me check our schedule. Our main dining area is full at seven, but we have a quiet private room available at seven thirty.\nWoman: Seven thirty works fine for our team dinner. Is there any extra charge for the private room?\nMan: No extra fee at all. May I have your name and phone number to confirm the booking?",
-    "questionText": "What does the man ask the woman for at the end?",
+    "questionText": "Why does the man ask for the woman's name and phone number?",
     "options": [
-      "A credit card deposit",
-      "Her contact information",
-      "A list of menu choices",
-      "The company address"
+      "To confirm the restaurant booking",
+      "To add her to a mailing list",
+      "To check whether she is a member",
+      "To save a parking space for her"
     ],
-    "correct": "B",
-    "translation": "Câu hỏi: Cuối cuộc gọi, người đàn ông hỏi xin người phụ nữ điều gì?\n(A) Một khoản đặt cọc bằng thẻ tín dụng\n(B) Thông tin liên hệ của cô ấy\n(C) Danh sách các món ăn đã chọn\n(D) Địa chỉ công ty",
-    "explanation": "Người đàn ông hỏi xin tên và số điện thoại ('your name and phone number') để xác nhận đặt chỗ, được diễn đạt lại thành (B) 'contact information'.",
+    "correct": "A",
+    "translation": "Câu hỏi: Vì sao người đàn ông hỏi tên và số điện thoại của người phụ nữ?\n(A) Để xác nhận việc đặt bàn\n(B) Để thêm cô ấy vào danh sách nhận thư quảng cáo\n(C) Để kiểm tra xem cô ấy có phải thành viên không\n(D) Để giữ một chỗ đỗ xe cho cô ấy",
+    "explanation": "Người đàn ông nói \"May I have your name and phone number to confirm the booking?\", tức là ông cần thông tin liên hệ để xác nhận việc đặt bàn, nên (A) đúng. (B), (C) và (D) không được nhắc đến trong hội thoại.",
     "vocab": [
       ["extra charge", "n", "phụ phí"],
       ["booking", "n", "lượt đặt chỗ"],
@@ -424,16 +424,16 @@
     "part": 3,
     "passageTitle": "Questions 50-52 refer to the following conversation:",
     "audioScript": "Man: Hi Sarah, I just finished setting up your new company tablet.\nWoman: Thanks so much, Tom! Does it already have my work email and calendar on it?\nMan: Yes, both are ready to go. You just need to type in a new personal password the first time you open your email.\nWoman: Got it. Should I return my old tablet to the IT office today?",
-    "questionText": "What does Sarah ask about at the end of the conversation?",
+    "questionText": "What will Sarah probably do with her old tablet?",
     "options": [
-      "Where to buy a tablet cover",
-      "When her old device should be returned",
-      "How to back up old photos",
-      "Who will train the new interns"
+      "Return it to the IT office",
+      "Sell it to a coworker",
+      "Keep it at home",
+      "Give it to a new intern"
     ],
-    "correct": "B",
-    "translation": "Câu hỏi: Sarah hỏi về điều gì vào cuối cuộc trò chuyện?\n(A) Mua bao da máy tính bảng ở đâu\n(B) Khi nào nên trả lại thiết bị cũ\n(C) Cách sao lưu ảnh cũ\n(D) Ai sẽ đào tạo thực tập sinh mới",
-    "explanation": "Câu cuối Sarah hỏi: 'Should I return my old tablet to the IT office today?' (Hôm nay tôi có nên trả lại máy cũ cho phòng IT không?), đúng với (B).",
+    "correct": "A",
+    "translation": "Câu hỏi: Sarah có lẽ sẽ làm gì với chiếc máy tính bảng cũ?\n(A) Trả lại phòng IT\n(B) Bán cho một đồng nghiệp\n(C) Giữ ở nhà\n(D) Đưa cho một thực tập sinh mới",
+    "explanation": "Sarah hỏi \"Should I return my old tablet to the IT office today?\", cho thấy cô ấy sẽ mang chiếc máy tính bảng cũ trả lại phòng IT, nên (A) đúng. Ba phương án còn lại không có thông tin trong bài.",
     "vocab": [
       ["return", "v", "trả lại"],
       ["device", "n", "thiết bị"],
@@ -718,16 +718,16 @@
     "part": 3,
     "passageTitle": "Questions 65-67 refer to the following conversation:",
     "audioScript": "Woman: Good morning, welcome to Riverside Bank. What brings you in today?\nMan: Hello. I recently started a small design company, and I'd like to open a business checking account.\nWoman: Congratulations on your new business! Did you bring your business license and two forms of photo identification?\nMan: Yes, I have my passport, driver's license, and the registration papers right here in this folder.",
-    "questionText": "What type of company did the man start?",
+    "questionText": "What can be inferred about the man's company?",
     "options": [
-      "A delivery company",
-      "A design company",
-      "A coffee shop",
-      "A consulting firm"
+      "It opened recently",
+      "It has many employees",
+      "It is moving to a new office",
+      "It sells office furniture"
     ],
-    "correct": "B",
-    "translation": "Câu hỏi: Người đàn ông đã thành lập loại hình công ty nào?\n(A) Một công ty giao hàng\n(B) Một công ty thiết kế\n(C) Một quán cà phê\n(D) Một công ty tư vấn",
-    "explanation": "Người đàn ông nói rõ: 'I recently started a small design company' (Tôi mới mở một công ty thiết kế nhỏ), nên (B) đúng.",
+    "correct": "A",
+    "translation": "Câu hỏi: Có thể suy ra điều gì về công ty của người đàn ông?\n(A) Công ty mới mở gần đây\n(B) Công ty có nhiều nhân viên\n(C) Công ty đang chuyển đến văn phòng mới\n(D) Công ty bán đồ nội thất văn phòng",
+    "explanation": "Người đàn ông nói \"I recently started a small design company\" — công ty nhỏ và mới thành lập gần đây, nên (A) đúng. (B) sai vì công ty nhỏ; (C) và (D) không được nhắc đến.",
     "vocab": [
       ["congratulations", "n", "lời chúc mừng"],
       ["identification", "n", "giấy tờ tùy thân"],

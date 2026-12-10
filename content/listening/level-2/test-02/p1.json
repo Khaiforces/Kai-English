@@ -1,0 +1,140 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "imageType": "desk_writing",
+    "imageCaption": "Một người đang cầm bút viết vào cuốn sổ mở trên bàn làm việc, bên cạnh có máy tính xách tay và một cốc nước.",
+    "imageUrl": "listening/images/lv2-test-02/part1/q1.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A person is writing in a notebook beside a laptop.",
+      "Someone is closing a laptop at the end of a meeting.",
+      "A stack of books is falling off the corner of a desk.",
+      "A worker is pouring water into a glass."
+    ],
+    "correct": "A",
+    "translation": "(A) Một người đang viết vào sổ tay bên cạnh chiếc máy tính xách tay.\n(B) Ai đó đang gập máy tính xách tay lại vào cuối cuộc họp.\n(C) Một chồng sách đang bị rơi khỏi góc bàn.\n(D) Một nhân viên đang rót nước vào ly.",
+    "explanation": "Phương án (A) mô tả đúng cảnh người đó đang cầm bút viết vào cuốn sổ mở trên bàn, ngay cạnh chiếc laptop và ly nước. Các phương án (B), (C), (D) đều sai về hành động.",
+    "vocab": [
+      ["notebook", "n", "sổ tay"],
+      ["beside", "prep", "bên cạnh"],
+      ["stack", "n", "chồng (sách, tài liệu)"],
+      ["pour", "v", "rót, đổ"]
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "imageType": "cafe_barista",
+    "imageCaption": "Một nam nhân viên pha chế đứng phía sau quầy, đang vận hành máy pha cà phê espresso trong quán cà phê.",
+    "imageUrl": "listening/images/lv2-test-02/part1/q2.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A customer is reading a menu near the café entrance.",
+      "A barista is operating an espresso machine behind a counter.",
+      "Several coffee cups are being packed into cardboard boxes.",
+      "A waiter is sweeping the floor next to the window."
+    ],
+    "correct": "B",
+    "translation": "(A) Một khách hàng đang đọc thực đơn gần lối vào quán cà phê.\n(B) Một nhân viên pha chế đang vận hành máy pha cà phê sau quầy.\n(C) Nhiều cốc cà phê đang được đóng vào thùng các-tông.\n(D) Một bồi bàn đang quét sàn nhà cạnh cửa sổ.",
+    "explanation": "Phương án (B) khớp với hình ảnh nam barista đứng sau quầy và thao tác trên máy pha cà phê espresso. Các phương án (A), (C), (D) không xuất hiện trong ảnh.",
+    "vocab": [
+      ["barista", "n", "nhân viên pha chế cà phê"],
+      ["operate", "v", "vận hành, sử dụng"],
+      ["counter", "n", "quầy pha chế, quầy hàng"],
+      ["sweep", "v", "quét dọn"]
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "imageType": "grocery_produce",
+    "imageCaption": "Trái cây và rau củ tươi (chuối, táo, cam) được bày biện gọn gàng trong các thùng gỗ và trên kệ bên trong cửa hàng tạp hóa.",
+    "imageUrl": "listening/images/lv2-test-02/part1/q3.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A shopper is weighing vegetables on a hanging scale.",
+      "Empty wooden crates are piled outside a store.",
+      "Fresh fruit is displayed in wooden bins inside a grocery store.",
+      "A clerk is wiping price signs on a glass door."
+    ],
+    "correct": "C",
+    "translation": "(A) Một người mua hàng đang cân rau củ trên cân treo.\n(B) Các thùng gỗ rỗng được chất đống bên ngoài cửa hàng.\n(C) Trái cây tươi được trưng bày trong các thùng gỗ bên trong cửa hàng thực phẩm.\n(D) Một nhân viên đang lau các bảng giá trên cửa kính.",
+    "explanation": "Phương án (C) mô tả chính xác cảnh chuối, táo, cam được xếp trong các thùng gỗ và kệ bên trong cửa hàng tạp hóa. Các phương án (A), (B), (D) mô tả người hoặc vật không có trong ảnh.",
+    "vocab": [
+      ["display", "v", "trưng bày, bày bán"],
+      ["wooden bin", "n", "thùng gỗ"],
+      ["grocery store", "n", "cửa hàng tạp hóa, thực phẩm"],
+      ["crate", "n", "thùng hàng"]
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "imageType": "street_cycling",
+    "imageCaption": "Một người đàn ông đang đạp xe dọc theo con phố thành phố, bên cạnh có các ô tô đang đỗ và đang di chuyển.",
+    "imageUrl": "listening/images/lv2-test-02/part1/q4.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A mechanic is repairing a bicycle tire on a sidewalk.",
+      "Cars are parked inside an underground parking garage.",
+      "Pedestrians are waiting at a crosswalk in the rain.",
+      "A man is riding a bicycle along a city street."
+    ],
+    "correct": "D",
+    "translation": "(A) Một thợ sửa xe đang sửa lốp xe đạp trên vỉa hè.\n(B) Ô tô đang đỗ bên trong bãi đậu xe ngầm.\n(C) Người đi bộ đang chờ ở vạch qua đường dưới trời mưa.\n(D) Một người đàn ông đang đạp xe dọc theo con đường thành phố.",
+    "explanation": "Phương án (D) mô tả đúng người đàn ông đang chạy xe đạp trên đường phố cạnh những chiếc xe hơi. Các phương án (A), (B), (C) đều sai bối cảnh.",
+    "vocab": [
+      ["sidewalk", "n", "vỉa hè"],
+      ["pedestrian", "n", "người đi bộ"],
+      ["crosswalk", "n", "vạch qua đường"],
+      ["along", "prep", "dọc theo"]
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "imageType": "conference_room",
+    "imageCaption": "Một phòng họp trống với chiếc bàn dài hình chữ nhật, các ghế văn phòng màu đen và những ô cửa sổ lớn.",
+    "imageUrl": "listening/images/lv2-test-02/part1/q5.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Black chairs are placed around a long conference table.",
+      "Several employees are giving a presentation near a screen.",
+      "Window blinds are completely closed across the wall.",
+      "Laptops have been opened at every seat in the room."
+    ],
+    "correct": "A",
+    "translation": "(A) Những chiếc ghế màu đen được đặt quanh một chiếc bàn họp dài.\n(B) Một vài nhân viên đang thuyết trình gần màn hình.\n(C) Rèm cửa sổ được kéo kín hoàn toàn dọc bức tường.\n(D) Máy tính xách tay đã được mở sẵn tại mọi chỗ ngồi trong phòng.",
+    "explanation": "Phương án (A) mô tả đúng căn phòng họp trống với bàn chữ nhật dài và các ghế đen xếp xung quanh. Phòng họp không có người nên (B) sai; cửa sổ lớn để mở sáng và bàn trống nên (C), (D) sai.",
+    "vocab": [
+      ["conference table", "n", "bàn phòng họp"],
+      ["place", "v", "đặt, sắp xếp"],
+      ["presentation", "n", "bài thuyết trình"],
+      ["blind", "n", "rèm cửa sổ"]
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "imageType": "construction_site",
+    "imageCaption": "Một công nhân xây dựng đội mũ bảo hộ đang đứng gần giàn giáo và các bức tường bê tông tại công trường.",
+    "imageUrl": "listening/images/lv2-test-02/part1/q6.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Workers are painting the outside of a wooden house.",
+      "A construction worker in a hard hat is standing near scaffolding.",
+      "Heavy machinery is being loaded onto a delivery truck.",
+      "A brick wall is being demolished with a large hammer."
+    ],
+    "correct": "B",
+    "translation": "(A) Các công nhân đang sơn bên ngoài một ngôi nhà gỗ.\n(B) Một công nhân xây dựng đội mũ bảo hộ đang đứng gần giàn giáo.\n(C) Máy móc hạng nặng đang được chất lên xe tải giao hàng.\n(D) Một bức tường gạch đang bị phá dỡ bằng búa lớn.",
+    "explanation": "Phương án (B) mô tả chính xác người công nhân đội mũ bảo hộ đứng cạnh giàn giáo và tường bê tông tại công trường. Các phương án (A), (C), (D) không đúng với hình ảnh.",
+    "vocab": [
+      ["hard hat", "n", "mũ bảo hộ lao động"],
+      ["scaffolding", "n", "giàn giáo"],
+      ["concrete", "n/adj", "bê tông"],
+      ["demolish", "v", "phá dỡ"]
+    ]
+  }
+]

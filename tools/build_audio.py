@@ -112,14 +112,14 @@ def segments_for_part2(q):
     script = str(q.get("audioScript") or "")
     first = script.split("\n")[0]
     question = clean_text(re.sub(r"^Question\s*:\s*", "", first, flags=re.I))
-    return [("narrator", f"Question {q['id']}."), ("man", question)] + option_segments(q)
+    return [("narrator", f"Number {q['id']}."), ("man", question)] + option_segments(q)
 
 
 def group_intro_segments(q, group_questions, talk_voice):
     segs = [("narrator", q_number_range(q.get("passageTitle", "")))]
     segs.append((talk_voice, clean_text(q.get("audioScript"))))
     for gq in group_questions:
-        segs.append(("narrator", f"Question {gq['id']}. {clean_text(gq.get('questionText'))}"))
+        segs.append(("narrator", f"Number {gq['id']}. {clean_text(gq.get('questionText'))}"))
     return segs
 
 
@@ -197,7 +197,7 @@ async def build_test(test_no, listening_only=False):
                     voice_key = speaker if speaker in ("man", "man2", "woman", "woman2") else "man"
                     segs.append((voice_key, clean_text(text)))
                 for gq in group_qs:
-                    segs.append(("narrator", f"Question {gq['id']}. {clean_text(gq.get('questionText'))}"))
+                    segs.append(("narrator", f"Number {gq['id']}. {clean_text(gq.get('questionText'))}"))
             else:
                 talk_key = "talk_a" if (len(seen) - 1) % 2 == 0 else "talk_b"
                 segs = group_intro_segments(q, group_qs, talk_key)

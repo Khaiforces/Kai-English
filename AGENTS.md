@@ -23,7 +23,7 @@
    - Tạo **6 ảnh minh hoạ Part 1** chuẩn `960×720` grayscale JPEG tại `listening/images/lv{level}-test-{NN}/part1/q1..6.jpg` và gắn `imageUrl`/`imageType`/`imageCaption` vào `p1.json` (Part 2–4 giữ rỗng `imageUrl: ""`, `imageType: ""`).
    - **Chỉ hiển thị file ảnh ở mục `Chọn ABCD`**; tuyệt đối **không hiển thị ảnh ở mục `Nghe chép`** (`dictation`).
    - Tạo câu hỏi và đầy đủ bộ **178 file audio MP3 neural TTS/đề** tại `listening/audio/lv{level}-test-{NN}/` (gồm 54 file trọn câu/nhóm + 124 file câu lẻ cho chế độ Nghe chép chính tả) bằng `node tools/build_listening_test.js <level> <test>` và `python tools/build_level_listening_audio.py <level> <test>`.
-   - **Giọng Narrator & lời dẫn chuẩn ETS 2026 (cố định cho cả 4 Part):** Bắt buộc dùng duy nhất giọng `en-US-ChristopherNeural` (`rate="-8%"`, `pitch="-3Hz"`) cho mọi lời dẫn (`narrator`) và chữ cái đáp án:
+   - **Giọng Narrator & lời dẫn chuẩn ETS 2026 (cố định cho cả 4 Part — áp dụng cho cả Luyện nghe & Đề Thi thử):** Bắt buộc dùng duy nhất giọng `en-US-ChristopherNeural` (`rate="-8%"`, `pitch="-3Hz"`) cho mọi lời dẫn (`narrator`) và chữ cái đáp án:
      - **Part 1:** `"Number {qnum}."` (`0.5s`) → `"Look at the picture marked number {qnum} in your test book."` (`0.85s`) → `"A."`/`"B."`/`"C."`/`"D."` (`0.3s`), giọng nhân vật nữ đọc câu mô tả (`0.7s`).
      - **Part 2:** `"Number {qnum}."` (`0.5s`) → giọng nam đọc câu hỏi (`0.7s`) → `"A."`/`"B."`/`"C."` (`0.3s`), giọng nữ đọc phản hồi (`0.7s`).
      - **Part 3 & Part 4:** `"Questions ... refer to the following ..."` (`0.7s`) → nội dung hội thoại/bài nói → từng câu hỏi `"Number {qn}. <question>"` (`0.85s`).

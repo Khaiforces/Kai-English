@@ -285,3 +285,17 @@ node --check app.js
   - Part 3 (13 nhóm) & Part 4 (10 nhóm) ở chế độ Chọn ABCD gom đúng **3 câu/đoạn** dùng chung 1 audio (có nút Phát/Tạm dừng + Nghe lại từ đầu, không bị ngắt audio khi chọn đáp án), hiển thị sẵn toàn bộ nội dung câu hỏi và 4 phương án A–D (bỏ nút loa thừa cạnh phương án), kèm bảng biểu `passageHtml` (nếu có) và hộp Transcript chung cho cả đoạn.
   - Part 1 & Part 2 giữ nguyên giao diện từng câu như cũ. Cache-buster `app.js?v=20261122c` trong `index.html`.
 - Bổ sung thanh trình phát audio dạng khung tối + sóng âm cố định dưới đáy (đồng bộ với chế độ Nghe chép: đếm lượt nghe, phát/tạm dừng, chuyển bài, tốc độ 1x/0.75x, tự lặp) cho cả 4 Part ở chế độ Chọn ABCD.
+
+## Thêm 4 đề Luyện nghe Level 2 - Test 02..05 (10/12/2026)
+- Soạn mới **400 câu** trình độ Level 2 (`400–550`, A2–B1) tại `content/listening/level-2/test-02..05/p1..p4.json` (mỗi đề 100 câu: Part 1 = 6, Part 2 = 25, Part 3 = 39 [13×3], Part 4 = 30 [10×3]).
+- Tải & chuẩn hoá **24 ảnh thật Part 1** (Wikimedia Commons) sang `960×720` grayscale JPEG tại `listening/images/lv2-test-02..05/part1/q1..6.jpg` (chỉ Part 1 có `imageUrl`; Part 2–4 giữ rỗng).
+- Biên dịch bằng `node tools/build_listening_test.js 2 2 3 4 5` → `listening/level-2/test-02.js` .. `test-05.js` (`node --check` OK).
+- Sinh trọn bộ **712 file MP3** neural TTS (`178` file/đề: `124` single + `54` full/group, giọng Narrator chuẩn `en-US-ChristopherNeural`) qua `python tools/build_level_listening_audio.py 2 2..5` tại `listening/audio/lv2-test-02..05/`.
+- Gắn vào `index.html` sau `listening/level-2/test-01.js`. Kiểm toán Node `vm`: tổng **18 đề / 1.800 câu** Luyện nghe, 4 đề mới đạt `missingAudio=0`, `p1ImgOk=6/6`, `restEmpty=true`, `explMis=0`, `0` trùng lặp trong Level 2 (`test-01..05`) và `0` trùng với 3 đề thi thử.
+
+## Nâng Level 2 - Test 01 lên đúng band 400–550 (11/12/2026)
+- Đo lại 5 đề Level 2: Part 2 (10 từ/mục) và Part 3 (73 từ/nhóm) của Test 01 đã ngang 4 đề còn lại; chỉ **Part 4 ngắn hơn** (73 vs 78–85 từ/bài) → chỉ sửa phần lệch.
+- `content/listening/level-2/test-01/p4.json`: nối thêm 1 câu kết (~9 từ) cho cả 10 bài nói → 82 từ/bài; không đổi đáp án.
+- Đổi 6 câu hỏi từ "hỏi chi tiết" sang "suy luận": Q37 (mục đích xin tên/SĐT), Q52 (Sarah sẽ làm gì với tablet cũ), Q66 (suy ra về công ty), Q73 (khách >10 món phải làm gì), Q85 (vì sao nhắc cửa hàng lưu niệm), Q91 (suy ra về trả sách sau giờ đóng cửa). Cập nhật `translation` + `explanation` tương ứng.
+- Sinh lại 13 MP3 bị ảnh hưởng (`p3-g02/g07/g12`, `p4-g01..g10`); 165 file còn lại giữ nguyên (vẫn đủ 178 file/đề).
+- `tools/build_listening_test.js`: URL audio của mọi đề giờ mang `?v=<md5 8 ký tự>` băm từ chính phần chữ được đọc (`questionScript`/`audioScript`/`audioVoiceText`/`questionText`/`options` + `AUDIO_PROFILE`). File MP3 để `immutable` 1 năm nên đổi text là URL tự đổi, không cần tăng số tay; sửa `translation`/`explanation` không làm đổi URL. Đổi giọng/tốc độ trong `build_audio.py` thì tăng `AUDIO_PROFILE`.

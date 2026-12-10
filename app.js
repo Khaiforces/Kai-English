@@ -207,6 +207,9 @@ const app = {
             } else {
                 this.saveVocabHistoryState("lessons");
             }
+        } else if (rawHash === "exam-room" || rawHash === "exam-result") {
+            window.history.replaceState(null, "", "#mock-tests");
+            this.navigate("mock-tests", false);
         } else if (validViews.includes(rawHash)) {
             this.navigate(rawHash, false);
         } else {
@@ -990,8 +993,16 @@ const app = {
         }
 
         this.state.currentView = view;
-        if (updateHash && view !== "exam-room" && view !== "exam-result") {
-            window.location.hash = view;
+        if (updateHash) {
+            if (view === "exam-room") {
+                const curHash = window.location.hash.replace("#", "").split("?")[0];
+                const method = (curHash === "exam-room" || curHash === "exam-result") ? "replaceState" : "pushState";
+                window.history[method]({ dauenglishExam: true }, "", "#exam-room");
+            } else if (view === "exam-result") {
+                window.history.replaceState({ dauenglishExam: false }, "", "#exam-result");
+            } else {
+                window.location.hash = view;
+            }
         }
         if (view === "vocabulary" && updateHash) {
             this.saveVocabHistoryState("lessons");
@@ -1323,7 +1334,7 @@ const app = {
                         </div>
 
                         <div class="relative z-10 flex items-center justify-between text-xs text-blue-100/90 pt-4 border-t border-white/15">
-                            <span>kaienglish.com</span>
+                            <span>witkivo.com</span>
                             <span><i class="fa-solid fa-lock mr-1"></i>Supabase &amp; Google OAuth</span>
                         </div>
                     </div>

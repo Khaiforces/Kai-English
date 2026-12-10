@@ -1,0 +1,603 @@
+[
+  {
+    "id": 71,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention Greenleaf Pharmacy customers. Starting this Monday, our store will stay open until nine P.M. on weekdays to make it easier for you to pick up prescriptions after work. In addition, our licensed pharmacists are offering seasonal flu shots every Tuesday and Thursday afternoon without an appointment. Please bring your photo ID and health insurance card when you arrive. If you have questions about your current medications, feel free to speak with a pharmacist at Counter Two. Thank you for choosing Greenleaf Pharmacy.",
+    "questionText": "What change is Greenleaf Pharmacy making starting Monday?",
+    "options": [
+      "It is opening a second branch.",
+      "It is extending weekday hours.",
+      "It is lowering prescription prices.",
+      "It is starting home delivery."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Hiệu thuốc Greenleaf sẽ thực hiện thay đổi gì từ thứ Hai?\n(A) Mở chi nhánh thứ hai.\n(B) Kéo dài giờ mở cửa các ngày trong tuần.\n(C) Giảm giá thuốc kê đơn.\n(D) Bắt đầu giao hàng tận nhà.",
+    "explanation": "Thông báo nêu rõ từ thứ Hai, cửa hàng sẽ mở cửa đến 9 giờ tối vào các ngày trong tuần ('stay open until nine P.M. on weekdays').",
+    "vocab": [
+      ["licensed", "adj", "được cấp phép hành nghề"],
+      ["flu shot", "n", "mũi tiêm phòng cúm"],
+      ["medication", "n", "thuốc điều trị"]
+    ]
+  },
+  {
+    "id": 72,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention Greenleaf Pharmacy customers. Starting this Monday, our store will stay open until nine P.M. on weekdays to make it easier for you to pick up prescriptions after work. In addition, our licensed pharmacists are offering seasonal flu shots every Tuesday and Thursday afternoon without an appointment. Please bring your photo ID and health insurance card when you arrive. If you have questions about your current medications, feel free to speak with a pharmacist at Counter Two. Thank you for choosing Greenleaf Pharmacy.",
+    "questionText": "When are seasonal flu shots available without an appointment?",
+    "options": [
+      "Monday mornings",
+      "Tuesday and Thursday afternoons",
+      "Friday evenings",
+      "Saturday mornings"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Khi nào có thể tiêm phòng cúm theo mùa mà không cần đặt hẹn?\n(A) Sáng thứ Hai\n(B) Chiều thứ Ba và thứ Năm\n(C) Tối thứ Sáu\n(D) Sáng thứ Bảy",
+    "explanation": "Thông báo nói các dược sĩ tiêm phòng cúm vào mỗi chiều thứ Ba và thứ Năm ('every Tuesday and Thursday afternoon').",
+    "vocab": [
+      ["appointment", "n", "lịch hẹn"],
+      ["seasonal", "adj", "theo mùa"]
+    ]
+  },
+  {
+    "id": 73,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention Greenleaf Pharmacy customers. Starting this Monday, our store will stay open until nine P.M. on weekdays to make it easier for you to pick up prescriptions after work. In addition, our licensed pharmacists are offering seasonal flu shots every Tuesday and Thursday afternoon without an appointment. Please bring your photo ID and health insurance card when you arrive. If you have questions about your current medications, feel free to speak with a pharmacist at Counter Two. Thank you for choosing Greenleaf Pharmacy.",
+    "questionText": "What should customers bring with them for the service?",
+    "options": [
+      "A doctor's referral letter",
+      "Empty medicine bottles",
+      "A photo ID and insurance card",
+      "A printed coupon"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Khách hàng nên mang theo gì khi đến sử dụng dịch vụ?\n(A) Giấy giới thiệu của bác sĩ\n(B) Vỏ chai thuốc rỗng\n(C) Thẻ căn cước có ảnh và thẻ bảo hiểm y tế\n(D) Phiếu giảm giá đã in",
+    "explanation": "Người thông báo dặn: 'Please bring your photo ID and health insurance card when you arrive'.",
+    "vocab": [
+      ["photo ID", "n", "giấy tờ tùy thân có ảnh"],
+      ["health insurance", "n", "bảo hiểm y tế"]
+    ]
+  },
+  {
+    "id": 74,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following message:",
+    "audioScript": "Hello Ms. Dawson, this is Carlos from the front desk at the Crestwood Hotel. I'm calling to confirm your company's training workshop this Wednesday in the Oak Ballroom. Our staff will arrange thirty chairs in a U-shape and set up a coffee station near the back door by eight A.M. Please note that our main lobby carpet is being replaced this week, so your guests should use the east garden entrance instead. Let me know if you need any extra microphones or extension cords.",
+    "questionText": "Who is the speaker?",
+    "options": [
+      "A catering chef",
+      "A hotel front desk staff member",
+      "A carpet installer",
+      "A workshop instructor"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người nói là ai?\n(A) Đầu bếp tiệc\n(B) Nhân viên lễ tân khách sạn\n(C) Thợ lắp đặt thảm\n(D) Giảng viên buổi tập huấn",
+    "explanation": "Người nói tự giới thiệu: 'this is Carlos from the front desk at the Crestwood Hotel' (tôi là Carlos từ quầy lễ tân khách sạn Crestwood).",
+    "vocab": [
+      ["ballroom", "n", "phòng tiệc lớn, hội trường"],
+      ["arrange", "v", "sắp xếp"]
+    ]
+  },
+  {
+    "id": 75,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following message:",
+    "audioScript": "Hello Ms. Dawson, this is Carlos from the front desk at the Crestwood Hotel. I'm calling to confirm your company's training workshop this Wednesday in the Oak Ballroom. Our staff will arrange thirty chairs in a U-shape and set up a coffee station near the back door by eight A.M. Please note that our main lobby carpet is being replaced this week, so your guests should use the east garden entrance instead. Let me know if you need any extra microphones or extension cords.",
+    "questionText": "Why should guests use the east garden entrance?",
+    "options": [
+      "The main lobby carpet is being replaced.",
+      "Parking is free near the garden.",
+      "The front doors are locked until nine.",
+      "A wedding is taking place in the lobby."
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Tại sao khách nên đi cổng vườn phía đông?\n(A) Thảm ở sảnh chính đang được thay mới.\n(B) Bãi đỗ xe gần khu vườn được miễn phí.\n(C) Cửa chính khóa đến chín giờ.\n(D) Một đám cưới đang diễn ra ở sảnh.",
+    "explanation": "Carlos lưu ý: 'our main lobby carpet is being replaced this week, so your guests should use the east garden entrance instead'.",
+    "vocab": [
+      ["replace", "v", "thay thế"],
+      ["entrance", "n", "lối vào"]
+    ]
+  },
+  {
+    "id": 76,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following message:",
+    "audioScript": "Hello Ms. Dawson, this is Carlos from the front desk at the Crestwood Hotel. I'm calling to confirm your company's training workshop this Wednesday in the Oak Ballroom. Our staff will arrange thirty chairs in a U-shape and set up a coffee station near the back door by eight A.M. Please note that our main lobby carpet is being replaced this week, so your guests should use the east garden entrance instead. Let me know if you need any extra microphones or extension cords.",
+    "questionText": "What does Carlos offer to provide if needed?",
+    "options": [
+      "Name badges and folders",
+      "Lunch boxes for thirty people",
+      "Microphones and extension cords",
+      "Extra parking passes"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Carlos đề nghị cung cấp thêm gì nếu cần?\n(A) Thẻ tên và bìa hồ sơ\n(B) Hộp cơm trưa cho ba mươi người\n(C) Micro và dây nối dài\n(D) Vé đỗ xe bổ sung",
+    "explanation": "Cuối tin nhắn, Carlos nói: 'Let me know if you need any extra microphones or extension cords'.",
+    "vocab": [
+      ["extension cord", "n", "dây điện nối dài"],
+      ["confirm", "v", "xác nhận"]
+    ]
+  },
+  {
+    "id": 77,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following advertisement:",
+    "audioScript": "Start your morning right at Sunny Crust Bakery on Maple Avenue! Every day at six-thirty A.M., we pull warm butter croissants, blueberry muffins, and fresh sourdough loaves straight from our stone ovens. Looking for breakfast treats for an office meeting? Order one of our morning pastry boxes before four P.M. the day before, and receive a free pot of freshly brewed coffee. Stop by our counter or order online at sunnycrustbakery.com for convenient curbside pickup.",
+    "questionText": "What is being advertised?",
+    "options": [
+      "A coffee machine store",
+      "A neighborhood bakery",
+      "An organic grocery market",
+      "A cooking class studio"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Nội dung quảng cáo nói về điều gì?\n(A) Một cửa hàng máy pha cà phê\n(B) Một tiệm bánh khu phố\n(C) Một cửa hàng thực phẩm hữu cơ\n(D) Một lớp học nấu ăn",
+    "explanation": "Đoạn quảng cáo giới thiệu Sunny Crust Bakery trên đại lộ Maple với bánh sừng bò, muffin và bánh mì men tự nhiên.",
+    "vocab": [
+      ["sourdough", "n", "bánh mì men chua tự nhiên"],
+      ["brew", "v", "pha (cà phê, trà)"]
+    ]
+  },
+  {
+    "id": 78,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following advertisement:",
+    "audioScript": "Start your morning right at Sunny Crust Bakery on Maple Avenue! Every day at six-thirty A.M., we pull warm butter croissants, blueberry muffins, and fresh sourdough loaves straight from our stone ovens. Looking for breakfast treats for an office meeting? Order one of our morning pastry boxes before four P.M. the day before, and receive a free pot of freshly brewed coffee. Stop by our counter or order online at sunnycrustbakery.com for convenient curbside pickup.",
+    "questionText": "How can customers get a free pot of coffee?",
+    "options": [
+      "By arriving before 6:30 A.M.",
+      "By buying three loaves of bread",
+      "By ordering a pastry box in advance",
+      "By signing up for a newsletter"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Làm thế nào khách hàng có thể nhận được một bình cà phê miễn phí?\n(A) Đến trước 6 giờ 30 sáng\n(B) Mua ba ổ bánh mì\n(C) Đặt hộp bánh ngọt trước hôm giao hàng\n(D) Đăng ký nhận bản tin",
+    "explanation": "Quảng cáo cho biết: 'Order one of our morning pastry boxes before four P.M. the day before, and receive a free pot of freshly brewed coffee' (đặt trước 4 giờ chiều ngày hôm trước).",
+    "vocab": [
+      ["pastry", "n", "bánh ngọt"],
+      ["curbside pickup", "n", "nhận hàng ngay bên lề đường"]
+    ]
+  },
+  {
+    "id": 79,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following advertisement:",
+    "audioScript": "Start your morning right at Sunny Crust Bakery on Maple Avenue! Every day at six-thirty A.M., we pull warm butter croissants, blueberry muffins, and fresh sourdough loaves straight from our stone ovens. Looking for breakfast treats for an office meeting? Order one of our morning pastry boxes before four P.M. the day before, and receive a free pot of freshly brewed coffee. Stop by our counter or order online at sunnycrustbakery.com for convenient curbside pickup.",
+    "questionText": "What pickup option is mentioned in the advertisement?",
+    "options": [
+      "Curbside pickup",
+      "Hotel lobby drop-off",
+      "Drive-through window",
+      "Station locker pickup"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Hình thức nhận hàng nào được nhắc tới trong quảng cáo?\n(A) Nhận hàng tại lề đường\n(B) Giao tại sảnh khách sạn\n(C) Cửa sổ mua hàng trên ô tô\n(D) Tủ nhận đồ tại nhà ga",
+    "explanation": "Câu cuối cùng đề cập đặt hàng trực tuyến để nhận hàng tiện lợi ngay lề đường ('convenient curbside pickup').",
+    "vocab": [
+      ["convenient", "adj", "tiện lợi"],
+      ["loaf", "n", "ổ bánh mì"]
+    ]
+  },
+  {
+    "id": 80,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour:",
+    "audioScript": "Welcome aboard the Harbor Explorer! My name is Captain Miller, and I'll be guiding your ninety-minute tour around Silver Bay today. Before we leave the wooden dock, please remain seated while the boat pulls away from the pier. Life jackets are stored underneath every bench. During our trip, we'll pass the historic shipyard, the red lighthouse, and the floating market. Cold drinks and snacks are available at the lower cabin counter, so please enjoy the breeze and take plenty of photos!",
+    "questionText": "Who is speaking?",
+    "options": [
+      "A ferry ticket clerk",
+      "A boat tour captain",
+      "A harbor safety inspector",
+      "A lighthouse caretaker"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Ai đang nói?\n(A) Nhân viên bán vé phà\n(B) Thuyền trưởng tàu du lịch\n(C) Thanh tra an toàn bến cảng\n(D) Người trông coi ngọn hải đăng",
+    "explanation": "Người nói tự xưng là 'Captain Miller' và dẫn dắt chuyến tham quan 90 phút quanh vịnh Silver.",
+    "vocab": [
+      ["aboard", "adv", "trên tàu/thuyền"],
+      ["life jacket", "n", "áo phao"]
+    ]
+  },
+  {
+    "id": 81,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour:",
+    "audioScript": "Welcome aboard the Harbor Explorer! My name is Captain Miller, and I'll be guiding your ninety-minute tour around Silver Bay today. Before we leave the wooden dock, please remain seated while the boat pulls away from the pier. Life jackets are stored underneath every bench. During our trip, we'll pass the historic shipyard, the red lighthouse, and the floating market. Cold drinks and snacks are available at the lower cabin counter, so please enjoy the breeze and take plenty of photos!",
+    "questionText": "What are passengers asked to do as the boat leaves the dock?",
+    "options": [
+      "Put on their life jackets",
+      "Stay in their seats",
+      "Move to the lower cabin",
+      "Show their boarding passes"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Hành khách được yêu cầu làm gì khi tàu rời bến?\n(A) Mặc áo phao vào\n(B) Ngồi yên tại chỗ\n(C) Di chuyển xuống khoang dưới\n(D) Xuất trình thẻ lên tàu",
+    "explanation": "Thuyền trưởng yêu cầu: 'please remain seated while the boat pulls away from the pier' (vui lòng ngồi yên tại chỗ khi tàu rời cầu cảng).",
+    "vocab": [
+      ["remain seated", "phr", "ngồi yên tại chỗ"],
+      ["shipyard", "n", "xưởng đóng tàu"]
+    ]
+  },
+  {
+    "id": 82,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour:",
+    "audioScript": "Welcome aboard the Harbor Explorer! My name is Captain Miller, and I'll be guiding your ninety-minute tour around Silver Bay today. Before we leave the wooden dock, please remain seated while the boat pulls away from the pier. Life jackets are stored underneath every bench. During our trip, we'll pass the historic shipyard, the red lighthouse, and the floating market. Cold drinks and snacks are available at the lower cabin counter, so please enjoy the breeze and take plenty of photos!",
+    "questionText": "Where can passengers buy refreshments?",
+    "options": [
+      "At the pier ticket booth",
+      "On the upper sun deck",
+      "At the lower cabin counter",
+      "At the floating market"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Hành khách có thể mua đồ ăn nhẹ và nước uống ở đâu?\n(A) Tại quầy vé trên bến\n(B) Trên boong tắm nắng tầng trên\n(C) Tại quầy ở khoang dưới\n(D) Tại chợ nổi",
+    "explanation": "Đồ uống lạnh và đồ ăn nhẹ được bán tại quầy ở khoang dưới ('at the lower cabin counter').",
+    "vocab": [
+      ["cabin", "n", "khoang tàu"],
+      ["breeze", "n", "làn gió nhẹ"]
+    ]
+  },
+  {
+    "id": 83,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following talk:",
+    "audioScript": "Good morning, everyone. Before we begin our weekly staff meeting, I want to share a quick update about our office equipment. Lately, we've had several paper jams in the main hallway copier because heavy cardstock was loaded into Tray One. Starting today, please place thick paper only in the side feeder, which is designed for heavier sheets. Also, a technician will service all four floor printers tomorrow afternoon between one and three. Please print urgent documents in the morning.",
+    "questionText": "What caused the recent problems with the hallway copier?",
+    "options": [
+      "An outdated software driver",
+      "Heavy paper placed in the wrong tray",
+      "Low toner levels",
+      "Overheating from long print jobs"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Nguyên nhân gây ra sự cố gần đây ở máy photocopy hành lang là gì?\n(A) Trình điều khiển phần mềm lỗi thời\n(B) Đặt giấy dày vào nhầm khay\n(C) Mức mực in thấp\n(D) Máy quá nóng do in nhiều",
+    "explanation": "Người nói giải thích tình trạng kẹt giấy xảy ra vì giấy bìa dày đã được cho vào Khay số 1 ('heavy cardstock was loaded into Tray One').",
+    "vocab": [
+      ["paper jam", "n", "tình trạng kẹt giấy"],
+      ["cardstock", "n", "giấy bìa cứng"]
+    ]
+  },
+  {
+    "id": 84,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following talk:",
+    "audioScript": "Good morning, everyone. Before we begin our weekly staff meeting, I want to share a quick update about our office equipment. Lately, we've had several paper jams in the main hallway copier because heavy cardstock was loaded into Tray One. Starting today, please place thick paper only in the side feeder, which is designed for heavier sheets. Also, a technician will service all four floor printers tomorrow afternoon between one and three. Please print urgent documents in the morning.",
+    "questionText": "Where should employees load thick paper from now on?",
+    "options": [
+      "Into Tray One",
+      "Into the bottom drawer",
+      "Into the side feeder",
+      "Into the mailroom printer"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Từ nay nhân viên nên nạp giấy dày vào đâu?\n(A) Vào Khay số 1\n(B) Vào ngăn kéo dưới cùng\n(C) Vào khay nạp giấy bên hông\n(D) Vào máy in ở phòng thư tín",
+    "explanation": "Người nói hướng dẫn: 'please place thick paper only in the side feeder' (chỉ đặt giấy dày vào khay nạp bên hông).",
+    "vocab": [
+      ["side feeder", "n", "khay nạp giấy bên hông"],
+      ["service", "v", "bảo dưỡng, sửa chữa"]
+    ]
+  },
+  {
+    "id": 85,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following talk:",
+    "audioScript": "Good morning, everyone. Before we begin our weekly staff meeting, I want to share a quick update about our office equipment. Lately, we've had several paper jams in the main hallway copier because heavy cardstock was loaded into Tray One. Starting today, please place thick paper only in the side feeder, which is designed for heavier sheets. Also, a technician will service all four floor printers tomorrow afternoon between one and three. Please print urgent documents in the morning.",
+    "questionText": "What are employees advised to do tomorrow morning?",
+    "options": [
+      "Clean their desks",
+      "Print urgent documents",
+      "Order new paper supplies",
+      "Work from home"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Nhân viên được khuyên làm gì vào sáng mai?\n(A) Dọn dẹp bàn làm việc\n(B) In các tài liệu khẩn cấp\n(C) Đặt mua giấy in mới\n(D) Làm việc từ xa ở nhà",
+    "explanation": "Vì kỹ thuật viên bảo trì cả 4 máy in từ 1 đến 3 giờ chiều mai, nhân viên được khuyên hãy in tài liệu gấp vào buổi sáng ('Please print urgent documents in the morning').",
+    "vocab": [
+      ["urgent", "adj", "khẩn cấp, gấp"],
+      ["equipment", "n", "thiết bị"]
+    ]
+  },
+  {
+    "id": 86,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following introduction:",
+    "audioScript": "Good afternoon, and thank you for attending today's hospitality seminar. Our guest speaker is Elena Morales, who has managed luxury hotels across Europe and Asia for over fifteen years. Under her leadership, the Harbor Grand Hotel recently won two regional awards for outstanding customer service and lobby design. Today, Ms. Morales will share practical tips on welcoming international guests and handling front-desk complaints calmly. After her thirty-minute talk, there will be time for questions. Please join me in welcoming Elena Morales.",
+    "questionText": "Who is Elena Morales?",
+    "options": [
+      "An interior designer",
+      "A travel magazine editor",
+      "An experienced hotel manager",
+      "A customer service trainer"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Elena Morales là ai?\n(A) Một nhà thiết kế nội thất\n(B) Một biên tập viên tạp chí du lịch\n(C) Một quản lý khách sạn giàu kinh nghiệm\n(D) Một giảng viên chăm sóc khách hàng",
+    "explanation": "Lời giới thiệu nêu cô ấy đã quản lý các khách sạn cao cấp ở châu Âu và châu Á hơn 15 năm ('managed luxury hotels across Europe and Asia for over fifteen years').",
+    "vocab": [
+      ["hospitality", "n", "ngành khách sạn - du lịch"],
+      ["outstanding", "adj", "xuất sắc, nổi bật"]
+    ]
+  },
+  {
+    "id": 87,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following introduction:",
+    "audioScript": "Good afternoon, and thank you for attending today's hospitality seminar. Our guest speaker is Elena Morales, who has managed luxury hotels across Europe and Asia for over fifteen years. Under her leadership, the Harbor Grand Hotel recently won two regional awards for outstanding customer service and lobby design. Today, Ms. Morales will share practical tips on welcoming international guests and handling front-desk complaints calmly. After her thirty-minute talk, there will be time for questions. Please join me in welcoming Elena Morales.",
+    "questionText": "What did the Harbor Grand Hotel recently win awards for?",
+    "options": [
+      "Its rooftop restaurant",
+      "Its eco-friendly energy use",
+      "Customer service and lobby design",
+      "Conference room technology"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Khách sạn Harbor Grand gần đây đã giành giải thưởng về lĩnh vực gì?\n(A) Nhà hàng trên sân thượng\n(B) Việc sử dụng năng lượng thân thiện môi trường\n(C) Dịch vụ khách hàng và thiết kế sảnh\n(D) Công nghệ phòng hội nghị",
+    "explanation": "Khách sạn vừa đoạt hai giải thưởng cấp khu vực về dịch vụ khách hàng xuất sắc và thiết kế sảnh ('outstanding customer service and lobby design').",
+    "vocab": [
+      ["regional", "adj", "thuộc khu vực"],
+      ["complaint", "n", "lời phàn nàn, khiếu nại"]
+    ]
+  },
+  {
+    "id": 88,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following introduction:",
+    "audioScript": "Good afternoon, and thank you for attending today's hospitality seminar. Our guest speaker is Elena Morales, who has managed luxury hotels across Europe and Asia for over fifteen years. Under her leadership, the Harbor Grand Hotel recently won two regional awards for outstanding customer service and lobby design. Today, Ms. Morales will share practical tips on welcoming international guests and handling front-desk complaints calmly. After her thirty-minute talk, there will be time for questions. Please join me in welcoming Elena Morales.",
+    "questionText": "What will happen after Ms. Morales finishes her talk?",
+    "options": [
+      "Lunch will be served in the hallway.",
+      "Audience members can ask questions.",
+      "Certificates will be handed out.",
+      "A tour of the hotel will begin."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Điều gì sẽ diễn ra sau khi bà Morales kết thúc bài nói chuyện?\n(A) Bữa trưa sẽ được phục vụ ở hành lang.\n(B) Khán giả có thể đặt câu hỏi.\n(C) Chứng chỉ sẽ được phát.\n(D) Một chuyến tham quan khách sạn sẽ bắt đầu.",
+    "explanation": "Người dẫn chương trình nói: 'After her thirty-minute talk, there will be time for questions' (Sau bài nói 30 phút sẽ có thời gian đặt câu hỏi).",
+    "vocab": [
+      ["seminar", "n", "hội thảo"],
+      ["practical", "adj", "thực tế, thiết thực"]
+    ]
+  },
+  {
+    "id": 89,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following message:",
+    "audioScript": "Hi Mr. Benson, this is Jenny from Metro Office Repair returning your call. We finished fixing the paper shredder you dropped off on Monday. Our technician found a jammed metal paper clip inside the blades and replaced the worn power switch. Since the repair was covered under your service plan, there is no charge today. Our shop on Pine Street is open until five-thirty P.M. Monday through Friday. Please bring your repair claim ticket when you come to pick it up.",
+    "questionText": "Why is Jenny calling Mr. Benson?",
+    "options": [
+      "To confirm a delivery address",
+      "To give a price quote for a repair",
+      "To report that his equipment is ready",
+      "To reschedule an office visit"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao Jenny gọi cho ông Benson?\n(A) Để xác nhận địa chỉ giao hàng\n(B) Để báo giá sửa chữa\n(C) Để thông báo thiết bị của ông đã sửa xong\n(D) Để dời lịch ghé văn phòng",
+    "explanation": "Jenny nói họ đã sửa xong chiếc máy hủy giấy mà ông gửi hôm thứ Hai ('finished fixing the paper shredder') và mời ông đến lấy.",
+    "vocab": [
+      ["paper shredder", "n", "máy hủy giấy"],
+      ["paper clip", "n", "kẹp giấy"]
+    ]
+  },
+  {
+    "id": 90,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following message:",
+    "audioScript": "Hi Mr. Benson, this is Jenny from Metro Office Repair returning your call. We finished fixing the paper shredder you dropped off on Monday. Our technician found a jammed metal paper clip inside the blades and replaced the worn power switch. Since the repair was covered under your service plan, there is no charge today. Our shop on Pine Street is open until five-thirty P.M. Monday through Friday. Please bring your repair claim ticket when you come to pick it up.",
+    "questionText": "How much does Mr. Benson need to pay?",
+    "options": [
+      "Nothing",
+      "Fifteen dollars",
+      "Thirty-five dollars",
+      "Fifty dollars"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Ông Benson cần phải trả bao nhiêu tiền?\n(A) Không mất đồng nào\n(B) Mười lăm đô la\n(C) Ba mươi lăm đô la\n(D) Năm mươi đô la",
+    "explanation": "Jenny cho biết việc sửa chữa nằm trong gói dịch vụ nên hôm nay không thu phí ('there is no charge today').",
+    "vocab": [
+      ["power switch", "n", "công tắc nguồn"],
+      ["service plan", "n", "gói bảo hành/dịch vụ"]
+    ]
+  },
+  {
+    "id": 91,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following message:",
+    "audioScript": "Hi Mr. Benson, this is Jenny from Metro Office Repair returning your call. We finished fixing the paper shredder you dropped off on Monday. Our technician found a jammed metal paper clip inside the blades and replaced the worn power switch. Since the repair was covered under your service plan, there is no charge today. Our shop on Pine Street is open until five-thirty P.M. Monday through Friday. Please bring your repair claim ticket when you come to pick it up.",
+    "questionText": "What should Mr. Benson bring to the shop?",
+    "options": [
+      "His company ID badge",
+      "A spare power cord",
+      "His repair claim ticket",
+      "The original purchase receipt"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Ông Benson nên mang theo gì khi đến cửa hàng?\n(A) Thẻ nhân viên công ty\n(B) Dây nguồn dự phòng\n(C) Phiếu hẹn lấy đồ sửa chữa\n(D) Hóa đơn mua hàng gốc",
+    "explanation": "Cuối lời nhắn Jenny nhắc: 'Please bring your repair claim ticket when you come to pick it up'.",
+    "vocab": [
+      ["blade", "n", "lưỡi dao (máy cắt/hủy)"],
+      ["claim ticket", "n", "phiếu nhận lại đồ"]
+    ]
+  },
+  {
+    "id": 92,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following advertisement:",
+    "audioScript": "Brighten up your home this weekend with Petal & Stem Flower Shop! Join us this Saturday at ten A.M. for a beginner flower-arranging class right inside our greenhouse. All materials are included in the forty-dollar fee, such as seasonal tulips, eucalyptus leaves, ribbon, and a ceramic vase to take home. No prior experience is needed, and fresh iced tea will be served. Space is limited to twelve participants, so reserve your spot today by calling 555-0184 or visiting our store near Central Park.",
+    "questionText": "What event is being advertised?",
+    "options": [
+      "A garden furniture sale",
+      "A flower-arranging class",
+      "A community park cleanup",
+      "A wedding photography show"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Sự kiện nào đang được quảng cáo?\n(A) Đợt giảm giá đồ nội thất sân vườn\n(B) Một lớp học cắm hoa\n(C) Buổi dọn dẹp công viên cộng đồng\n(D) Triển lãm ảnh cưới",
+    "explanation": "Cửa hàng hoa Petal & Stem mời tham gia lớp học cắm hoa cho người mới bắt đầu vào sáng thứ Bảy ('beginner flower-arranging class').",
+    "vocab": [
+      ["greenhouse", "n", "nhà kính trồng cây"],
+      ["ceramic", "adj", "bằng gốm sứ"]
+    ]
+  },
+  {
+    "id": 93,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following advertisement:",
+    "audioScript": "Brighten up your home this weekend with Petal & Stem Flower Shop! Join us this Saturday at ten A.M. for a beginner flower-arranging class right inside our greenhouse. All materials are included in the forty-dollar fee, such as seasonal tulips, eucalyptus leaves, ribbon, and a ceramic vase to take home. No prior experience is needed, and fresh iced tea will be served. Space is limited to twelve participants, so reserve your spot today by calling 555-0184 or visiting our store near Central Park.",
+    "questionText": "What is included in the forty-dollar registration fee?",
+    "options": [
+      "A gardening book",
+      "Flowers, supplies, and a vase",
+      "Lunch and coffee",
+      "Free home delivery"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Mức phí đăng ký bốn mươi đô la bao gồm những gì?\n(A) Một cuốn sách làm vườn\n(B) Hoa, phụ kiện và một bình hoa\n(C) Bữa trưa và cà phê\n(D) Giao hàng tận nhà miễn phí",
+    "explanation": "Phí 40 đô la đã bao gồm toàn bộ vật liệu: hoa tulip theo mùa, lá khuynh diệp, ruy-băng và một bình gốm mang về ('seasonal tulips, eucalyptus leaves, ribbon, and a ceramic vase').",
+    "vocab": [
+      ["participant", "n", "người tham gia"],
+      ["prior", "adj", "trước đây"]
+    ]
+  },
+  {
+    "id": 94,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following advertisement:",
+    "audioScript": "Brighten up your home this weekend with Petal & Stem Flower Shop! Join us this Saturday at ten A.M. for a beginner flower-arranging class right inside our greenhouse. All materials are included in the forty-dollar fee, such as seasonal tulips, eucalyptus leaves, ribbon, and a ceramic vase to take home. No prior experience is needed, and fresh iced tea will be served. Space is limited to twelve participants, so reserve your spot today by calling 555-0184 or visiting our store near Central Park.",
+    "questionText": "Why should interested people sign up soon?",
+    "options": [
+      "The class fee will increase next week.",
+      "Only twelve seats are available.",
+      "The store closes for renovations soon.",
+      "The flowers are imported once a month."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao người quan tâm nên đăng ký sớm?\n(A) Học phí sẽ tăng vào tuần tới.\n(B) Chỉ có tối đa mười hai chỗ.\n(C) Cửa hàng sắp đóng cửa sửa chữa.\n(D) Hoa chỉ được nhập khẩu mỗi tháng một lần.",
+    "explanation": "Quảng cáo nhấn mạnh số lượng có hạn 12 người tham gia ('Space is limited to twelve participants').",
+    "vocab": [
+      ["reserve", "v", "đặt chỗ trước"],
+      ["limited", "adj", "giới hạn, có hạn"]
+    ]
+  },
+  {
+    "id": 95,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following announcement:",
+    "audioScript": "Attention ferry passengers waiting at West Harbor Terminal. Due to high tide, the ten-thirty departure to Pine Island has been delayed by twenty minutes and will now leave at ten-fifty. Boarding will begin at Gate Four instead of Gate Two. If you have already checked large luggage or bicycles, our crew will move them to the new gate automatically. While you wait, feel free to visit the terminal cafe for complimentary coffee or tea by showing your ferry ticket at the register.",
+    "questionText": "What caused the ferry delay?",
+    "options": [
+      "Engine repairs",
+      "Heavy fog",
+      "High tide",
+      "Crew shortage"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Điều gì gây ra sự chậm trễ của chuyến phà?\n(A) Sửa chữa động cơ\n(B) Sương mù dày đặc\n(C) Thủy triều dâng cao\n(D) Thiếu thủy thủ đoàn",
+    "explanation": "Thông báo nói rõ nguyên nhân là do thủy triều cao ('Due to high tide').",
+    "vocab": [
+      ["high tide", "n", "thủy triều cao"],
+      ["delay", "v", "làm chậm trễ, hoãn lại"]
+    ]
+  },
+  {
+    "id": 96,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following announcement:",
+    "audioScript": "Attention ferry passengers waiting at West Harbor Terminal. Due to high tide, the ten-thirty departure to Pine Island has been delayed by twenty minutes and will now leave at ten-fifty. Boarding will begin at Gate Four instead of Gate Two. If you have already checked large luggage or bicycles, our crew will move them to the new gate automatically. While you wait, feel free to visit the terminal cafe for complimentary coffee or tea by showing your ferry ticket at the register.",
+    "questionText": "Where should passengers go to board the ferry?",
+    "options": [
+      "Gate One",
+      "Gate Two",
+      "Gate Three",
+      "Gate Four"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Hành khách nên đi đâu để lên phà?\n(A) Cổng số 1\n(B) Cổng số 2\n(C) Cổng số 3\n(D) Cổng số 4",
+    "explanation": "Việc lên tàu sẽ bắt đầu tại Cổng số 4 thay cho Cổng số 2 ('Boarding will begin at Gate Four instead of Gate Two').",
+    "vocab": [
+      ["terminal", "n", "nhà ga bến tàu"],
+      ["automatically", "adv", "một cách tự động"]
+    ]
+  },
+  {
+    "id": 97,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following announcement:",
+    "audioScript": "Attention ferry passengers waiting at West Harbor Terminal. Due to high tide, the ten-thirty departure to Pine Island has been delayed by twenty minutes and will now leave at ten-fifty. Boarding will begin at Gate Four instead of Gate Two. If you have already checked large luggage or bicycles, our crew will move them to the new gate automatically. While you wait, feel free to visit the terminal cafe for complimentary coffee or tea by showing your ferry ticket at the register.",
+    "questionText": "How can passengers get a free drink at the cafe?",
+    "options": [
+      "By giving their luggage tag",
+      "By presenting their ferry ticket",
+      "By completing a short survey",
+      "By paying with a mobile app"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Hành khách có thể nhận đồ uống miễn phí tại quán cà phê bằng cách nào?\n(A) Đưa thẻ hành lý\n(B) Xuất trình vé phà\n(C) Hoàn thành một khảo sát ngắn\n(D) Thanh toán qua ứng dụng di động",
+    "explanation": "Khách chỉ cần xuất trình vé phà tại quầy thu ngân ('by showing your ferry ticket at the register') để nhận trà hoặc cà phê miễn phí ('complimentary').",
+    "vocab": [
+      ["complimentary", "adj", "miễn phí (tặng kèm)"],
+      ["register", "n", "quầy thu ngân"]
+    ]
+  },
+  {
+    "id": 98,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following talk:",
+    "audioScript": "Welcome to our medical research laboratory, everyone! I'm Dr. Lin, your lab supervisor for this summer internship. Before you touch any equipment, remember that white lab coats, safety glasses, and closed-toe shoes are required inside Room 302 at all times. When using the digital microscopes, please clean the glass lenses gently with lens tissue only—never use regular paper towels. Also, label every sample tube clearly with today's date and your initials. Now let's walk over to the storage cabinets.",
+    "questionText": "Who is most likely listening to this talk?",
+    "options": [
+      "Hospital patients",
+      "Equipment repair technicians",
+      "Summer laboratory interns",
+      "Pharmacy sales representatives"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Ai có khả năng đang nghe bài nói này nhất?\n(A) Bệnh nhân bệnh viện\n(B) Kỹ thuật viên sửa chữa thiết bị\n(C) Thực tập sinh phòng thí nghiệm mùa hè\n(D) Đại diện bán hàng dược phẩm",
+    "explanation": "Tiến sĩ Lin chào mừng mọi người đến phòng thí nghiệm nghiên cứu y học và tự giới thiệu là người hướng dẫn cho kỳ thực tập mùa hè ('summer internship').",
+    "vocab": [
+      ["supervisor", "n", "người giám sát, hướng dẫn"],
+      ["internship", "n", "kỳ thực tập"]
+    ]
+  },
+  {
+    "id": 99,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following talk:",
+    "audioScript": "Welcome to our medical research laboratory, everyone! I'm Dr. Lin, your lab supervisor for this summer internship. Before you touch any equipment, remember that white lab coats, safety glasses, and closed-toe shoes are required inside Room 302 at all times. When using the digital microscopes, please clean the glass lenses gently with lens tissue only—never use regular paper towels. Also, label every sample tube clearly with today's date and your initials. Now let's walk over to the storage cabinets.",
+    "questionText": "What should listeners use to clean the microscope lenses?",
+    "options": [
+      "Regular paper towels",
+      "Special lens tissue",
+      "Warm soapy water",
+      "Cotton lab coats"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người nghe nên dùng gì để lau thấu kính kính hiển vi?\n(A) Khăn giấy thông thường\n(B) Giấy lau kính chuyên dụng\n(C) Nước xà phòng ấm\n(D) Áo blouse cotton",
+    "explanation": "Tiến sĩ Lin dặn chỉ lau thấu kính nhẹ nhàng bằng giấy lau kính chuyên dụng ('lens tissue only'), tuyệt đối không dùng khăn giấy thường.",
+    "vocab": [
+      ["lens", "n", "thấu kính"],
+      ["closed-toe shoes", "n", "giày bít mũi"]
+    ]
+  },
+  {
+    "id": 100,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following talk:",
+    "audioScript": "Welcome to our medical research laboratory, everyone! I'm Dr. Lin, your lab supervisor for this summer internship. Before you touch any equipment, remember that white lab coats, safety glasses, and closed-toe shoes are required inside Room 302 at all times. When using the digital microscopes, please clean the glass lenses gently with lens tissue only—never use regular paper towels. Also, label every sample tube clearly with today's date and your initials. Now let's walk over to the storage cabinets.",
+    "questionText": "What information must be written on each sample tube?",
+    "options": [
+      "The room number and patient age",
+      "The date and the intern's initials",
+      "The storage temperature",
+      "The supervisor's phone number"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Thông tin nào phải được ghi trên mỗi ống mẫu?\n(A) Số phòng và tuổi bệnh nhân\n(B) Ngày tháng và chữ viết tắt tên thực tập sinh\n(C) Nhiệt độ bảo quản\n(D) Số điện thoại của người giám sát",
+    "explanation": "Người nói yêu cầu: 'label every sample tube clearly with today's date and your initials' (dán nhãn rõ ràng ngày hôm nay và chữ cái đầu tên bạn).",
+    "vocab": [
+      ["sample tube", "n", "ống đựng mẫu"],
+      ["initials", "n", "các chữ cái viết tắt tên"]
+    ]
+  }
+]

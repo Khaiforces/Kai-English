@@ -1,0 +1,847 @@
+[
+  {
+    "id": 71,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention Greenleaf Market shoppers! Thank you for shopping with us this afternoon. For the next two hours, all organic apples and bananas in the produce section are twenty-five percent off. In addition, our bakery has just pulled fresh loaves of garlic bread out of the oven, located near aisle two. Finally, please remember that customers who bring their own reusable cloth bags receive a fifty-cent credit at checkout. Ask any cashier if you need help finding an item.",
+    "questionText": "Where is this announcement being made?",
+    "options": [
+      "At a grocery store",
+      "At a coffee shop",
+      "At a train station",
+      "At a hotel lobby"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Thông báo này được phát ở đâu?\n(A) Tại một cửa hàng tạp hóa / siêu thị\n(B) Tại một quán cà phê\n(C) Tại một ga tàu\n(D) Tại sảnh khách sạn",
+    "explanation": "Thông báo chào khách hàng của Greenleaf Market và nhắc tới khu rau củ ('produce section'), quầy bánh ('bakery') và quầy thu ngân ('cashier').",
+    "vocab": [
+      [
+        "produce section",
+        "n",
+        "khu bán rau củ quả tươi"
+      ],
+      [
+        "reusable",
+        "adj",
+        "có thể tái sử dụng"
+      ],
+      [
+        "cashier",
+        "n",
+        "nhân viên thu ngân"
+      ]
+    ]
+  },
+  {
+    "id": 72,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention Greenleaf Market shoppers! Thank you for shopping with us this afternoon. For the next two hours, all organic apples and bananas in the produce section are twenty-five percent off. In addition, our bakery has just pulled fresh loaves of garlic bread out of the oven, located near aisle two. Finally, please remember that customers who bring their own reusable cloth bags receive a fifty-cent credit at checkout. Ask any cashier if you need help finding an item.",
+    "questionText": "What is currently discounted by twenty-five percent?",
+    "options": [
+      "Garlic bread",
+      "Cloth shopping bags",
+      "Bottled drinks in aisle two",
+      "Organic apples and bananas"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Mặt hàng nào hiện đang được giảm giá hai mươi lăm phần trăm?\n(A) Bánh mì bơ tỏi\n(B) Túi mua sắm bằng vải\n(C) Đồ uống đóng chai ở lối đi số hai\n(D) Táo và chuối hữu cơ",
+    "explanation": "Thông báo nêu rõ: 'all organic apples and bananas in the produce section are twenty-five percent off.'",
+    "vocab": [
+      [
+        "aisle",
+        "n",
+        "lối đi giữa các kệ hàng"
+      ],
+      [
+        "credit",
+        "n",
+        "khoản trừ tiền/tích lũy"
+      ]
+    ]
+  },
+  {
+    "id": 73,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention Greenleaf Market shoppers! Thank you for shopping with us this afternoon. For the next two hours, all organic apples and bananas in the produce section are twenty-five percent off. In addition, our bakery has just pulled fresh loaves of garlic bread out of the oven, located near aisle two. Finally, please remember that customers who bring their own reusable cloth bags receive a fifty-cent credit at checkout. Ask any cashier if you need help finding an item.",
+    "questionText": "How can shoppers get a fifty-cent credit?",
+    "options": [
+      "By paying with cash",
+      "By bringing their own cloth bags",
+      "By buying two loaves of bread",
+      "By joining the store mailing list"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người mua hàng có thể nhận khoản giảm năm mươi xu bằng cách nào?\n(A) Thanh toán bằng tiền mặt\n(B) Tự mang túi vải của mình\n(C) Mua hai ổ bánh mì\n(D) Đăng ký danh sách gửi thư của cửa hàng",
+    "explanation": "Thông báo nhắc: 'customers who bring their own reusable cloth bags receive a fifty-cent credit at checkout.'",
+    "vocab": [
+      [
+        "checkout",
+        "n",
+        "quầy thanh toán"
+      ],
+      [
+        "item",
+        "n",
+        "mặt hàng, món đồ"
+      ]
+    ]
+  },
+  {
+    "id": 74,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following message:",
+    "audioScript": "Hello, Ms. Tanaka. This is Claire calling from the reservation desk at Seaside Inn. I am calling to confirm your three-night stay starting this Friday, May twelfth. We noticed your note requesting an early check-in at noon, and we are happy to arrange that for you at no extra charge. Please note that our indoor swimming pool is closed for tile repairs until Sunday morning, though the fitness center remains open. Call us at 555-0148 if you have questions.",
+    "questionText": "Why is Claire calling Ms. Tanaka?",
+    "options": [
+      "To cancel a hotel reservation",
+      "To ask for a new credit card number",
+      "To offer a discount on dinner",
+      "To confirm an upcoming hotel stay"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Tại sao Claire gọi điện cho cô Tanaka?\n(A) Để hủy đặt phòng khách sạn\n(B) Để hỏi số thẻ tín dụng mới\n(C) Để đề nghị giảm giá bữa tối\n(D) Để xác nhận kỳ nghỉ sắp tới tại khách sạn",
+    "explanation": "Claire nói: 'I am calling to confirm your three-night stay starting this Friday' (Tôi gọi để xác nhận kỳ nghỉ ba đêm bắt đầu từ thứ Sáu này).",
+    "vocab": [
+      [
+        "reservation desk",
+        "n",
+        "quầy đặt phòng"
+      ],
+      [
+        "at no extra charge",
+        "phr",
+        "không tính thêm phí"
+      ]
+    ]
+  },
+  {
+    "id": 75,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following message:",
+    "audioScript": "Hello, Ms. Tanaka. This is Claire calling from the reservation desk at Seaside Inn. I am calling to confirm your three-night stay starting this Friday, May twelfth. We noticed your note requesting an early check-in at noon, and we are happy to arrange that for you at no extra charge. Please note that our indoor swimming pool is closed for tile repairs until Sunday morning, though the fitness center remains open. Call us at 555-0148 if you have questions.",
+    "questionText": "What did Ms. Tanaka request?",
+    "options": [
+      "An ocean-view balcony",
+      "An extra pillow",
+      "An early check-in",
+      "An airport pickup"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Cô Tanaka đã yêu cầu điều gì?\n(A) Ban công hướng biển\n(B) Một chiếc gối phụ\n(C) Nhận phòng sớm\n(D) Xe đón sân bay",
+    "explanation": "Claire nhắc đến ghi chú của khách: 'We noticed your note requesting an early check-in at noon' (Chúng tôi thấy ghi chú yêu cầu nhận phòng sớm vào buổi trưa).",
+    "vocab": [
+      [
+        "confirm",
+        "v",
+        "xác nhận"
+      ],
+      [
+        "arrange",
+        "v",
+        "thu xếp, sắp xếp"
+      ]
+    ]
+  },
+  {
+    "id": 76,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following message:",
+    "audioScript": "Hello, Ms. Tanaka. This is Claire calling from the reservation desk at Seaside Inn. I am calling to confirm your three-night stay starting this Friday, May twelfth. We noticed your note requesting an early check-in at noon, and we are happy to arrange that for you at no extra charge. Please note that our indoor swimming pool is closed for tile repairs until Sunday morning, though the fitness center remains open. Call us at 555-0148 if you have questions.",
+    "questionText": "Which hotel facility is temporarily closed?",
+    "options": [
+      "The fitness center",
+      "The main restaurant",
+      "The parking garage",
+      "The indoor swimming pool"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Tiện ích nào của khách sạn đang tạm thời đóng cửa?\n(A) Phòng tập thể dục\n(B) Nhà hàng chính\n(C) Nhà để xe\n(D) Hồ bơi trong nhà",
+    "explanation": "Tin nhắn thông báo: 'our indoor swimming pool is closed for tile repairs until Sunday morning'.",
+    "vocab": [
+      [
+        "facility",
+        "n",
+        "cơ sở vật chất, tiện ích"
+      ],
+      [
+        "fitness center",
+        "n",
+        "phòng tập thể dục"
+      ]
+    ]
+  },
+  {
+    "id": 77,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following advertisement:",
+    "audioScript": "Need a cozy spot to start your morning or catch up on emails? Visit Bean & Leaf Café on Maple Street, right next to the public library. This month, we are introducing our caramel oat latte alongside warm almond croissants baked fresh every morning. Between seven and nine a.m., order any large coffee and get a pastry for half price. With fast wireless internet and plenty of power outlets, Bean & Leaf Café is your neighborhood office away from home.",
+    "questionText": "What is being advertised?",
+    "options": [
+      "A neighborhood café",
+      "A bakery supply store",
+      "A public library",
+      "A shared office building"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Đoạn quảng cáo đang giới thiệu về nơi nào?\n(A) Một quán cà phê khu dân cư\n(B) Một cửa hàng nguyên liệu làm bánh\n(C) Một thư viện công cộng\n(D) Một tòa nhà văn phòng chia sẻ",
+    "explanation": "Quảng cáo mời khách ghé thăm 'Bean & Leaf Café on Maple Street'.",
+    "vocab": [
+      [
+        "cozy",
+        "adj",
+        "ấm cúng, thoải mái"
+      ],
+      [
+        "power outlet",
+        "n",
+        "ổ cắm điện"
+      ]
+    ]
+  },
+  {
+    "id": 78,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following advertisement:",
+    "audioScript": "Need a cozy spot to start your morning or catch up on emails? Visit Bean & Leaf Café on Maple Street, right next to the public library. This month, we are introducing our caramel oat latte alongside warm almond croissants baked fresh every morning. Between seven and nine a.m., order any large coffee and get a pastry for half price. With fast wireless internet and plenty of power outlets, Bean & Leaf Café is your neighborhood office away from home.",
+    "questionText": "How can customers get a half-price pastry?",
+    "options": [
+      "By visiting after five p.m.",
+      "By ordering a large coffee between seven and nine a.m.",
+      "By showing a public library card",
+      "By bringing their own coffee cup"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Khách hàng làm thế nào để mua bánh ngọt với giá nửa tiền?\n(A) Ghé quán sau 5 giờ chiều\n(B) Gọi một ly cà phê cỡ lớn trong khoảng 7 đến 9 giờ sáng\n(C) Xuất trình thẻ thư viện công cộng\n(D) Mang theo cốc cà phê cá nhân",
+    "explanation": "Quảng cáo nói: 'Between seven and nine a.m., order any large coffee and get a pastry for half price.'",
+    "vocab": [
+      [
+        "pastry",
+        "n",
+        "bánh ngọt nướng"
+      ],
+      [
+        "half price",
+        "n/phr",
+        "nửa giá, giảm 50%"
+      ]
+    ]
+  },
+  {
+    "id": 79,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following advertisement:",
+    "audioScript": "Need a cozy spot to start your morning or catch up on emails? Visit Bean & Leaf Café on Maple Street, right next to the public library. This month, we are introducing our caramel oat latte alongside warm almond croissants baked fresh every morning. Between seven and nine a.m., order any large coffee and get a pastry for half price. With fast wireless internet and plenty of power outlets, Bean & Leaf Café is your neighborhood office away from home.",
+    "questionText": "What feature makes the café good for working?",
+    "options": [
+      "Private meeting rooms",
+      "Free parking spaces",
+      "Fast Wi-Fi and power outlets",
+      "Twenty-four-hour service"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Đặc điểm nào giúp quán cà phê phù hợp để làm việc?\n(A) Các phòng họp riêng\n(B) Chỗ đỗ xe miễn phí\n(C) Wi-Fi nhanh và nhiều ổ cắm điện\n(D) Phục vụ 24 giờ",
+    "explanation": "Câu cuối nêu rõ: 'With fast wireless internet and plenty of power outlets...'",
+    "vocab": [
+      [
+        "catch up on",
+        "phr",
+        "xử lý bù, theo kịp (công việc, e-mail)"
+      ],
+      [
+        "wireless internet",
+        "n",
+        "mạng không dây (Wi-Fi)"
+      ]
+    ]
+  },
+  {
+    "id": 80,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following talk:",
+    "audioScript": "Good morning, everyone. Before we begin work on the Riverfront Office construction site today, let's review a few safety rules. First, hard hats, safety glasses, and steel-toed boots must be worn at all times inside Zone B, where the concrete walls are going up. Second, the crane will lift heavy steel beams between nine and eleven o'clock, so keep that walkway completely clear. Finally, if you spot any loose cables or wet floors, report them immediately to your team leader.",
+    "questionText": "Who is most likely listening to this talk?",
+    "options": [
+      "Hotel guests",
+      "Office receptionists",
+      "Delivery drivers",
+      "Construction workers"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Ai có khả năng cao nhất đang nghe bài nói này?\n(A) Khách lưu trú khách sạn\n(B) Nhân viên lễ tân văn phòng\n(C) Tài xế giao hàng\n(D) Công nhân xây dựng",
+    "explanation": "Người nói nhắc tới 'construction site', 'hard hats, safety glasses, and steel-toed boots', nên người nghe là công nhân xây dựng.",
+    "vocab": [
+      [
+        "steel-toed boot",
+        "n",
+        "giày bảo hộ mũi thép"
+      ],
+      [
+        "crane",
+        "n",
+        "cần cẩu"
+      ]
+    ]
+  },
+  {
+    "id": 81,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following talk:",
+    "audioScript": "Good morning, everyone. Before we begin work on the Riverfront Office construction site today, let's review a few safety rules. First, hard hats, safety glasses, and steel-toed boots must be worn at all times inside Zone B, where the concrete walls are going up. Second, the crane will lift heavy steel beams between nine and eleven o'clock, so keep that walkway completely clear. Finally, if you spot any loose cables or wet floors, report them immediately to your team leader.",
+    "questionText": "What will happen between nine and eleven o'clock?",
+    "options": [
+      "A safety inspection will take place.",
+      "The crane will lift steel beams.",
+      "Cement trucks will arrive at the gate.",
+      "Workers will take a morning break."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Chuyện gì sẽ diễn ra trong khoảng từ chín giờ đến mười một giờ?\n(A) Một cuộc kiểm tra an toàn sẽ diễn ra.\n(B) Cần cẩu sẽ nâng các dầm thép.\n(C) Xe trộn bê tông sẽ đến cổng.\n(D) Công nhân sẽ nghỉ giải lao buổi sáng.",
+    "explanation": "Diễn giả thông báo: 'the crane will lift heavy steel beams between nine and eleven o'clock'.",
+    "vocab": [
+      [
+        "steel beam",
+        "n",
+        "dầm thép"
+      ],
+      [
+        "walkway",
+        "n",
+        "lối đi bộ"
+      ]
+    ]
+  },
+  {
+    "id": 82,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following talk:",
+    "audioScript": "Good morning, everyone. Before we begin work on the Riverfront Office construction site today, let's review a few safety rules. First, hard hats, safety glasses, and steel-toed boots must be worn at all times inside Zone B, where the concrete walls are going up. Second, the crane will lift heavy steel beams between nine and eleven o'clock, so keep that walkway completely clear. Finally, if you spot any loose cables or wet floors, report them immediately to your team leader.",
+    "questionText": "What should workers do if they see loose cables?",
+    "options": [
+      "Move them to Zone B",
+      "Cover them with tape",
+      "Inform their team leader",
+      "Turn off the power switch"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Công nhân nên làm gì nếu thấy dây cáp lỏng lẻo?\n(A) Di chuyển chúng sang Khu B\n(B) Dán băng keo che lại\n(C) Báo ngay cho đội trưởng\n(D) Tắt công tắc nguồn điện",
+    "explanation": "Câu cuối hướng dẫn: 'if you spot any loose cables or wet floors, report them immediately to your team leader.' ('report' = 'inform').",
+    "vocab": [
+      [
+        "spot",
+        "v",
+        "phát hiện, nhìn thấy"
+      ],
+      [
+        "loose",
+        "adj",
+        "lỏng lẻo, bị bung"
+      ]
+    ]
+  },
+  {
+    "id": 83,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following message:",
+    "audioScript": "Hi Sarah, this is Mark from IT Support returning your call about the laser printer on the second floor. I inspected it after hours and found that the imaging drum is worn out, which is why dark lines appear on every page. I ordered a replacement part, and it will arrive tomorrow morning around ten. In the meantime, please keep that unit turned off and ask your team to use the color printer on the third floor instead.",
+    "questionText": "Who is leaving the message?",
+    "options": [
+      "An IT support technician",
+      "A parcel courier",
+      "A floor manager",
+      "An office supplier"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Ai là người để lại lời nhắn này?\n(A) Một kỹ thuật viên hỗ trợ IT\n(B) Một nhân viên giao bưu kiện\n(C) Một quản lý tầng\n(D) Một nhà cung cấp văn phòng phẩm",
+    "explanation": "Người gọi tự giới thiệu: 'this is Mark from IT Support' (Tôi là Mark bên bộ phận hỗ trợ IT).",
+    "vocab": [
+      [
+        "after hours",
+        "phr",
+        "ngoài giờ làm việc"
+      ],
+      [
+        "worn out",
+        "adj",
+        "bị mòn, hỏng do sử dụng lâu"
+      ]
+    ]
+  },
+  {
+    "id": 84,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following message:",
+    "audioScript": "Hi Sarah, this is Mark from IT Support returning your call about the laser printer on the second floor. I inspected it after hours and found that the imaging drum is worn out, which is why dark lines appear on every page. I ordered a replacement part, and it will arrive tomorrow morning around ten. In the meantime, please keep that unit turned off and ask your team to use the color printer on the third floor instead.",
+    "questionText": "What problem was happening with the printer?",
+    "options": [
+      "Paper kept getting stuck inside.",
+      "It could not connect to Wi-Fi.",
+      "Dark lines showed up on printed pages.",
+      "The ink spilled onto the desk."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Sự cố gì đã xảy ra với chiếc máy in?\n(A) Giấy liên tục bị kẹt bên trong.\n(B) Máy không thể kết nối Wi-Fi.\n(C) Các vệt đen xuất hiện trên các trang in.\n(D) Mực bị tràn ra mặt bàn.",
+    "explanation": "Mark giải thích trống từ bị mòn khiến 'dark lines appear on every page' (các đường sọc đen xuất hiện trên mọi trang in).",
+    "vocab": [
+      [
+        "imaging drum",
+        "n",
+        "trống hình/trống mực máy in"
+      ],
+      [
+        "replacement part",
+        "n",
+        "linh kiện thay thế"
+      ]
+    ]
+  },
+  {
+    "id": 85,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following message:",
+    "audioScript": "Hi Sarah, this is Mark from IT Support returning your call about the laser printer on the second floor. I inspected it after hours and found that the imaging drum is worn out, which is why dark lines appear on every page. I ordered a replacement part, and it will arrive tomorrow morning around ten. In the meantime, please keep that unit turned off and ask your team to use the color printer on the third floor instead.",
+    "questionText": "What are employees asked to do in the meantime?",
+    "options": [
+      "Order a new printer",
+      "Pick up parts tomorrow at ten",
+      "Restart the second-floor printer",
+      "Use a printer on the third floor"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Nhân viên được yêu cầu làm gì trong lúc chờ đợi?\n(A) Đặt mua một chiếc máy in mới\n(B) Nhận linh kiện vào 10 giờ ngày mai\n(C) Khởi động lại máy in tầng hai\n(D) Dùng máy in ở tầng ba",
+    "explanation": "Mark dặn: 'ask your team to use the color printer on the third floor instead.'",
+    "vocab": [
+      [
+        "in the meantime",
+        "phr",
+        "trong thời gian chờ đợi"
+      ],
+      [
+        "turn off",
+        "phr",
+        "tắt nguồn"
+      ]
+    ]
+  },
+  {
+    "id": 86,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following announcement:",
+    "audioScript": "May I have your attention, please? This Saturday from eight a.m. to four p.m., our facilities team will clean and service the building's air conditioning ducts on all floors. During this maintenance window, the cooling system will be shut off, and power outlets in the east wing will be unavailable. If you plan to come into the office this weekend, please use the west-wing workstations and carry your security badge to unlock the side doors.",
+    "questionText": "What maintenance will take place on Saturday?",
+    "options": [
+      "Air conditioning servicing",
+      "Elevator testing",
+      "Window washing",
+      "Carpet replacement"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Công việc bảo trì nào sẽ diễn ra vào thứ Bảy?\n(A) Bảo dưỡng hệ thống điều hòa không khí\n(B) Kiểm tra thang máy\n(C) Lau cửa kính\n(D) Thay thảm trải sàn",
+    "explanation": "Thông báo nói đội cơ sở vật chất sẽ vệ sinh và bảo dưỡng đường ống điều hòa ('clean and service the building's air conditioning ducts').",
+    "vocab": [
+      [
+        "duct",
+        "n",
+        "ống dẫn (khí, điều hòa)"
+      ],
+      [
+        "maintenance window",
+        "n",
+        "khung giờ bảo trì"
+      ]
+    ]
+  },
+  {
+    "id": 87,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following announcement:",
+    "audioScript": "May I have your attention, please? This Saturday from eight a.m. to four p.m., our facilities team will clean and service the building's air conditioning ducts on all floors. During this maintenance window, the cooling system will be shut off, and power outlets in the east wing will be unavailable. If you plan to come into the office this weekend, please use the west-wing workstations and carry your security badge to unlock the side doors.",
+    "questionText": "What will be unavailable in the east wing?",
+    "options": [
+      "Internet access",
+      "Power outlets",
+      "Restroom water",
+      "Conference rooms"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Thứ gì sẽ không sử dụng được ở khu cánh đông?\n(A) Truy cập Internet\n(B) Các ổ cắm điện\n(C) Nước trong nhà vệ sinh\n(D) Các phòng họp",
+    "explanation": "Thông báo nêu: 'power outlets in the east wing will be unavailable' (các ổ cắm điện ở khu phía đông sẽ tạm ngừng hoạt động).",
+    "vocab": [
+      [
+        "east wing",
+        "n",
+        "khu vực cánh đông (của tòa nhà)"
+      ],
+      [
+        "workstation",
+        "n",
+        "bàn/vị trí làm việc"
+      ]
+    ]
+  },
+  {
+    "id": 88,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following announcement:",
+    "audioScript": "May I have your attention, please? This Saturday from eight a.m. to four p.m., our facilities team will clean and service the building's air conditioning ducts on all floors. During this maintenance window, the cooling system will be shut off, and power outlets in the east wing will be unavailable. If you plan to come into the office this weekend, please use the west-wing workstations and carry your security badge to unlock the side doors.",
+    "questionText": "What should employees bring if they work on Saturday?",
+    "options": [
+      "A portable fan",
+      "A spare laptop",
+      "Their security badge",
+      "A written permission slip"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Nhân viên nên mang theo gì nếu làm việc vào thứ Bảy?\n(A) Một chiếc quạt cầm tay\n(B) Một máy tính xách tay dự phòng\n(C) Thẻ an ninh của họ\n(D) Giấy phép bằng văn bản",
+    "explanation": "Nhân viên được nhắc: 'carry your security badge to unlock the side doors' (mang theo thẻ ra vào để mở các cửa bên).",
+    "vocab": [
+      [
+        "security badge",
+        "n",
+        "thẻ nhân viên / thẻ an ninh"
+      ],
+      [
+        "unavailable",
+        "adj",
+        "không khả dụng, tạm ngưng"
+      ]
+    ]
+  },
+  {
+    "id": 89,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following tour:",
+    "audioScript": "Welcome aboard our Saturday Coastal Discovery Tour! My name is Kevin, and I'll be your guide today. Our bus will follow the ocean highway south for forty minutes until we reach Redcliff Lighthouse, where we'll stop for twenty-five minutes so you can take photos. Afterward, we'll continue to Harbor Market for lunch. Don't forget to use the yellow lunch voucher in your welcome folder for a free seafood soup or vegetarian wrap. Please stay seated while the bus is moving.",
+    "questionText": "How long is the first bus ride to Redcliff Lighthouse?",
+    "options": [
+      "Twenty minutes",
+      "Twenty-five minutes",
+      "Forty minutes",
+      "One hour"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Chặng xe buýt đầu tiên đến Ngọn hải đăng Redcliff kéo dài bao lâu?\n(A) Hai mươi phút\n(B) Hai mươi lăm phút\n(C) Bốn mươi phút\n(D) Một giờ",
+    "explanation": "Hướng dẫn viên Kevin nói: 'Our bus will follow the ocean highway south for forty minutes until we reach Redcliff Lighthouse'. (25 phút là thời gian dừng chụp ảnh).",
+    "vocab": [
+      [
+        "lighthouse",
+        "n",
+        "ngọn hải đăng"
+      ],
+      [
+        "welcome aboard",
+        "phr",
+        "chào mừng lên xe/tàu"
+      ]
+    ]
+  },
+  {
+    "id": 90,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following tour:",
+    "audioScript": "Welcome aboard our Saturday Coastal Discovery Tour! My name is Kevin, and I'll be your guide today. Our bus will follow the ocean highway south for forty minutes until we reach Redcliff Lighthouse, where we'll stop for twenty-five minutes so you can take photos. Afterward, we'll continue to Harbor Market for lunch. Don't forget to use the yellow lunch voucher in your welcome folder for a free seafood soup or vegetarian wrap. Please stay seated while the bus is moving.",
+    "questionText": "What will the group do at Harbor Market?",
+    "options": [
+      "Board a ferry",
+      "Buy souvenirs at a discount",
+      "Take lighthouse photos",
+      "Have lunch"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Nhóm du khách sẽ làm gì tại Harbor Market?\n(A) Lên phà\n(B) Mua đồ lưu niệm giảm giá\n(C) Chụp ảnh ngọn hải đăng\n(D) Ăn trưa",
+    "explanation": "Kevin nói: 'Afterward, we'll continue to Harbor Market for lunch.'",
+    "vocab": [
+      [
+        "voucher",
+        "n",
+        "phiếu đổi đồ/giảm giá"
+      ],
+      [
+        "vegetarian",
+        "adj",
+        "chay, dành cho người ăn chay"
+      ]
+    ]
+  },
+  {
+    "id": 91,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following tour:",
+    "audioScript": "Welcome aboard our Saturday Coastal Discovery Tour! My name is Kevin, and I'll be your guide today. Our bus will follow the ocean highway south for forty minutes until we reach Redcliff Lighthouse, where we'll stop for twenty-five minutes so you can take photos. Afterward, we'll continue to Harbor Market for lunch. Don't forget to use the yellow lunch voucher in your welcome folder for a free seafood soup or vegetarian wrap. Please stay seated while the bus is moving.",
+    "questionText": "What is included in the welcome folder?",
+    "options": [
+      "A yellow lunch voucher",
+      "A coastal hiking map",
+      "A bus seat ticket",
+      "A discount card for drinks"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Bên trong tập tài liệu chào mừng có gì?\n(A) Một phiếu ăn trưa màu vàng\n(B) Một bản đồ đi bộ ven biển\n(C) Một vé chỗ ngồi xe buýt\n(D) Một thẻ giảm giá đồ uống",
+    "explanation": "Kevin nhắc: 'Don't forget to use the yellow lunch voucher in your welcome folder'.",
+    "vocab": [
+      [
+        "folder",
+        "n",
+        "bìa đựng tài liệu"
+      ],
+      [
+        "wrap",
+        "n",
+        "bánh cuộn (thịt/rau)"
+      ]
+    ]
+  },
+  {
+    "id": 92,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following message:",
+    "audioScript": "Hello, this is SwiftBox Courier calling for Mr. Owen Hayes regarding package number 7791. Our driver attempted to deliver your parcel at two-thirty this afternoon, but no one was home to sign for it. Your box has been safely returned to our Downtown Pickup Center at 410 Cedar Avenue. You may collect it between eight a.m. and seven p.m., Monday through Saturday. Please bring a valid photo ID and your tracking number when picking it up.",
+    "questionText": "Why was the parcel not delivered?",
+    "options": [
+      "The address label was unreadable.",
+      "The box was damaged during transit.",
+      "Nobody was available to sign for it.",
+      "The street was closed for construction."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao bưu kiện không được giao thành công?\n(A) Nhãn địa chỉ không đọc được.\n(B) Thùng hàng bị hư hại khi vận chuyển.\n(C) Không có ai ở nhà để ký nhận.\n(D) Con đường bị đóng để thi công.",
+    "explanation": "Tin nhắn thông báo: 'no one was home to sign for it' (không có ai ở nhà để ký nhận hàng).",
+    "vocab": [
+      [
+        "attempt",
+        "v",
+        "thử, cố gắng thực hiện"
+      ],
+      [
+        "collect",
+        "v",
+        "đến lấy, nhận lại"
+      ]
+    ]
+  },
+  {
+    "id": 93,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following message:",
+    "audioScript": "Hello, this is SwiftBox Courier calling for Mr. Owen Hayes regarding package number 7791. Our driver attempted to deliver your parcel at two-thirty this afternoon, but no one was home to sign for it. Your box has been safely returned to our Downtown Pickup Center at 410 Cedar Avenue. You may collect it between eight a.m. and seven p.m., Monday through Saturday. Please bring a valid photo ID and your tracking number when picking it up.",
+    "questionText": "When is the Downtown Pickup Center open?",
+    "options": [
+      "Monday through Saturday from eight to seven",
+      "Monday through Friday until five p.m.",
+      "Seven days a week",
+      "Weekends only"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Trung tâm nhận hàng Downtown mở cửa khi nào?\n(A) Thứ Hai đến thứ Bảy từ 8 giờ sáng đến 7 giờ tối\n(B) Thứ Hai đến thứ Sáu cho tới 5 giờ chiều\n(C) Bảy ngày một tuần\n(D) Chỉ vào cuối tuần",
+    "explanation": "Tin nhắn nêu rõ giờ mở cửa: 'between eight a.m. and seven p.m., Monday through Saturday.'",
+    "vocab": [
+      [
+        "pickup center",
+        "n",
+        "điểm/trung tâm nhận hàng"
+      ],
+      [
+        "valid",
+        "adj",
+        "còn hiệu lực, hợp lệ"
+      ]
+    ]
+  },
+  {
+    "id": 94,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following message:",
+    "audioScript": "Hello, this is SwiftBox Courier calling for Mr. Owen Hayes regarding package number 7791. Our driver attempted to deliver your parcel at two-thirty this afternoon, but no one was home to sign for it. Your box has been safely returned to our Downtown Pickup Center at 410 Cedar Avenue. You may collect it between eight a.m. and seven p.m., Monday through Saturday. Please bring a valid photo ID and your tracking number when picking it up.",
+    "questionText": "What must Mr. Hayes bring to pick up his box?",
+    "options": [
+      "A photo ID and tracking number",
+      "A delivery fee in cash",
+      "A signed receipt from the sender",
+      "An original purchase invoice"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Ông Hayes phải mang theo gì khi đến nhận thùng hàng?\n(A) Giấy tờ tùy thân có ảnh và mã vận đơn\n(B) Tiền mặt trả phí giao hàng\n(C) Biên lai có chữ ký từ người gửi\n(D) Hóa đơn mua hàng bản gốc",
+    "explanation": "Câu cuối dặn: 'Please bring a valid photo ID and your tracking number when picking it up.'",
+    "vocab": [
+      [
+        "photo ID",
+        "n",
+        "giấy tờ tùy thân có ảnh"
+      ],
+      [
+        "regarding",
+        "prep",
+        "liên quan đến"
+      ]
+    ]
+  },
+  {
+    "id": 95,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following introduction:",
+    "audioScript": "Good afternoon, staff. It's my pleasure to introduce our guest speaker today, Ms. Rachel Brooks. Before joining our hotel group as Regional Director, Ms. Brooks managed two busy mountain resorts in Colorado for twelve years. Today she will walk us through our new mobile check-in system, which lets guests unlock their rooms using their smartphones. This change should cut wait times at the front desk in half. There will be a ten-minute question-and-answer session right after her talk.",
+    "questionText": "Who is Ms. Rachel Brooks?",
+    "options": [
+      "A software developer",
+      "A travel journalist",
+      "The new Regional Director",
+      "A hotel guest"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Cô Rachel Brooks là ai?\n(A) Một nhà phát triển phần mềm\n(B) Một nhà báo du lịch\n(C) Giám đốc khu vực mới\n(D) Một khách lưu trú tại khách sạn",
+    "explanation": "Người giới thiệu nói về chức vụ hiện tại của cô: 'Before joining our hotel group as Regional Director...'",
+    "vocab": [
+      [
+        "regional director",
+        "n",
+        "giám đốc khu vực"
+      ],
+      [
+        "resort",
+        "n",
+        "khu nghỉ dưỡng"
+      ]
+    ]
+  },
+  {
+    "id": 96,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following introduction:",
+    "audioScript": "Good afternoon, staff. It's my pleasure to introduce our guest speaker today, Ms. Rachel Brooks. Before joining our hotel group as Regional Director, Ms. Brooks managed two busy mountain resorts in Colorado for twelve years. Today she will walk us through our new mobile check-in system, which lets guests unlock their rooms using their smartphones. This change should cut wait times at the front desk in half. There will be a ten-minute question-and-answer session right after her talk.",
+    "questionText": "What is the main topic of Ms. Brooks's talk?",
+    "options": [
+      "Winter resort marketing",
+      "Staff vacation policies",
+      "Room cleaning standards",
+      "A mobile check-in system"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Chủ đề chính trong bài nói của cô Brooks là gì?\n(A) Tiếp thị khu nghỉ dưỡng mùa đông\n(B) Chính sách nghỉ phép của nhân viên\n(C) Tiêu chuẩn dọn dẹp phòng\n(D) Hệ thống nhận phòng qua điện thoại di động",
+    "explanation": "Người giới thiệu nói: 'Today she will walk us through our new mobile check-in system' (Hôm nay cô ấy sẽ hướng dẫn chúng ta về hệ thống nhận phòng di động mới).",
+    "vocab": [
+      [
+        "walk someone through",
+        "phr",
+        "hướng dẫn chi tiết từng bước"
+      ],
+      [
+        "cut in half",
+        "phr",
+        "giảm một nửa"
+      ]
+    ]
+  },
+  {
+    "id": 97,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following introduction:",
+    "audioScript": "Good afternoon, staff. It's my pleasure to introduce our guest speaker today, Ms. Rachel Brooks. Before joining our hotel group as Regional Director, Ms. Brooks managed two busy mountain resorts in Colorado for twelve years. Today she will walk us through our new mobile check-in system, which lets guests unlock their rooms using their smartphones. This change should cut wait times at the front desk in half. There will be a ten-minute question-and-answer session right after her talk.",
+    "questionText": "What will happen immediately after the talk?",
+    "options": [
+      "A coffee break",
+      "A hotel tour",
+      "A short lunch buffet",
+      "A question-and-answer session"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Điều gì sẽ diễn ra ngay sau bài nói?\n(A) Giờ nghỉ uống cà phê\n(B) Một chuyến tham quan khách sạn\n(C) Tiệc trưa tự chọn ngắn\n(D) Phần hỏi đáp (Q&A)",
+    "explanation": "Câu cuối thông báo: 'There will be a ten-minute question-and-answer session right after her talk.'",
+    "vocab": [
+      [
+        "unlock",
+        "v",
+        "mở khóa"
+      ],
+      [
+        "session",
+        "n",
+        "phiên, buổi (hỏi đáp, họp)"
+      ]
+    ]
+  },
+  {
+    "id": 98,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following advertisement:",
+    "audioScript": "Ready for a relaxing weekend away from the city? Book a two-night stay at Pine Ridge Cabins, just ninety minutes north by car. Every wooden cabin includes a fireplace, a private deck, and a coffee maker stocked with local roast beans. Guests who reserve this month also receive a complimentary hot breakfast and a guided morning hike along Whispering Creek. Check-out is extended until two p.m. on Sundays so you never have to rush. Visit pineridgecabins.com today.",
+    "questionText": "How long does it take to drive to Pine Ridge Cabins from the city?",
+    "options": [
+      "Thirty minutes",
+      "Sixty minutes",
+      "Ninety minutes",
+      "Two hours"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Lái xe từ thành phố tới Pine Ridge Cabins mất bao lâu?\n(A) Ba mươi phút\n(B) Sáu mươi phút\n(C) Chín mươi phút\n(D) Hai tiếng",
+    "explanation": "Quảng cáo nói: 'just ninety minutes north by car' (chỉ mất 90 phút lái xe về phía bắc).",
+    "vocab": [
+      [
+        "cabin",
+        "n",
+        "nhà gỗ nghỉ dưỡng"
+      ],
+      [
+        "fireplace",
+        "n",
+        "lò sưởi"
+      ]
+    ]
+  },
+  {
+    "id": 99,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following advertisement:",
+    "audioScript": "Ready for a relaxing weekend away from the city? Book a two-night stay at Pine Ridge Cabins, just ninety minutes north by car. Every wooden cabin includes a fireplace, a private deck, and a coffee maker stocked with local roast beans. Guests who reserve this month also receive a complimentary hot breakfast and a guided morning hike along Whispering Creek. Check-out is extended until two p.m. on Sundays so you never have to rush. Visit pineridgecabins.com today.",
+    "questionText": "What bonus do guests receive if they book this month?",
+    "options": [
+      "Free breakfast and a guided hike",
+      "A free third night",
+      "Complimentary bicycle rentals",
+      "Dinner at a downtown restaurant"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Khách đặt phòng trong tháng này được nhận thêm ưu đãi gì?\n(A) Bữa sáng miễn phí và chuyến đi bộ đường rừng có hướng dẫn\n(B) Miễn phí đêm thứ ba\n(C) Thuê xe đạp miễn phí\n(D) Bữa tối tại nhà hàng trung tâm",
+    "explanation": "Quảng cáo nêu: 'Guests who reserve this month also receive a complimentary hot breakfast and a guided morning hike'.",
+    "vocab": [
+      [
+        "complimentary",
+        "adj",
+        "miễn phí, tặng kèm"
+      ],
+      [
+        "guided hike",
+        "n",
+        "chuyến đi bộ đường rừng có người hướng dẫn"
+      ]
+    ]
+  },
+  {
+    "id": 100,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following advertisement:",
+    "audioScript": "Ready for a relaxing weekend away from the city? Book a two-night stay at Pine Ridge Cabins, just ninety minutes north by car. Every wooden cabin includes a fireplace, a private deck, and a coffee maker stocked with local roast beans. Guests who reserve this month also receive a complimentary hot breakfast and a guided morning hike along Whispering Creek. Check-out is extended until two p.m. on Sundays so you never have to rush. Visit pineridgecabins.com today.",
+    "questionText": "What is special about Sunday check-out?",
+    "options": [
+      "It is available online only.",
+      "Bags are carried to your car.",
+      "It is extended until two p.m.",
+      "Guests get a free coffee bag."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Giờ trả phòng vào Chủ nhật có điểm gì đặc biệt?\n(A) Chỉ thực hiện được trực tuyến.\n(B) Hành lý được mang ra tận xe.\n(C) Được gia hạn đến 2 giờ chiều.\n(D) Khách được tặng một túi cà phê miễn phí.",
+    "explanation": "Quảng cáo thông báo: 'Check-out is extended until two p.m. on Sundays so you never have to rush.'",
+    "vocab": [
+      [
+        "extend",
+        "v",
+        "kéo dài, gia hạn"
+      ],
+      [
+        "rush",
+        "v",
+        "vội vã, gấp gáp"
+      ]
+    ]
+  }
+]

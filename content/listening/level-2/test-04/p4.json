@@ -1,0 +1,602 @@
+[
+  {
+    "id": 71,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention, passengers waiting at Central Station. The 2:30 express train to Riverside has been delayed by twenty minutes due to signal repairs along the northern line. In addition, the train will now depart from Platform 5 instead of Platform 2. Please check the digital display boards above the main hall for live updates. Passengers holding first-class tickets are welcome to wait in the Maple Lounge, where complimentary coffee and bottled water are available. Thank you for your patience and safe travels.",
+    "questionText": "Why is the train to Riverside delayed?",
+    "options": [
+      "Because of heavy snow",
+      "Because of signal repairs",
+      "Because of a crew shortage",
+      "Because of a power outage"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao chuyến tàu đi Riverside bị trễ?\n(A) Vì tuyết rơi dày\n(B) Vì sửa chữa tín hiệu\n(C) Vì thiếu nhân viên\n(D) Vì mất điện",
+    "explanation": "Thông báo nêu rõ chuyến tàu bị trễ 20 phút 'due to signal repairs along the northern line' (do sửa chữa tín hiệu dọc tuyến phía bắc). Đáp án là (B).",
+    "vocab": [
+      ["signal repair", "n", "sửa chữa tín hiệu"],
+      ["complimentary", "adj", "miễn phí"]
+    ]
+  },
+  {
+    "id": 72,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention, passengers waiting at Central Station. The 2:30 express train to Riverside has been delayed by twenty minutes due to signal repairs along the northern line. In addition, the train will now depart from Platform 5 instead of Platform 2. Please check the digital display boards above the main hall for live updates. Passengers holding first-class tickets are welcome to wait in the Maple Lounge, where complimentary coffee and bottled water are available. Thank you for your patience and safe travels.",
+    "questionText": "What has changed about the train's departure?",
+    "options": [
+      "The final destination",
+      "The ticket price",
+      "The boarding platform",
+      "The train number"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Điều gì đã thay đổi về chuyến khởi hành của tàu?\n(A) Điểm đến cuối cùng\n(B) Giá vé\n(C) Sân ga lên tàu\n(D) Số hiệu tàu",
+    "explanation": "Người thông báo nói: 'the train will now depart from Platform 5 instead of Platform 2' (tàu giờ sẽ khởi hành từ sân ga 5 thay vì sân ga 2). Đáp án là (C).",
+    "vocab": [
+      ["platform", "n", "sân ga"],
+      ["digital display board", "n", "bảng hiển thị điện tử"]
+    ]
+  },
+  {
+    "id": 73,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention, passengers waiting at Central Station. The 2:30 express train to Riverside has been delayed by twenty minutes due to signal repairs along the northern line. In addition, the train will now depart from Platform 5 instead of Platform 2. Please check the digital display boards above the main hall for live updates. Passengers holding first-class tickets are welcome to wait in the Maple Lounge, where complimentary coffee and bottled water are available. Thank you for your patience and safe travels.",
+    "questionText": "Who is invited to wait in the Maple Lounge?",
+    "options": [
+      "Train station employees",
+      "Passengers with large bags",
+      "Families with young children",
+      "First-class ticket holders"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Ai được mời vào đợi trong phòng chờ Maple Lounge?\n(A) Nhân viên nhà ga\n(B) Hành khách mang hành lý lớn\n(C) Các gia đình có trẻ nhỏ\n(D) Người có vé hạng nhất",
+    "explanation": "Thông báo nói: 'Passengers holding first-class tickets are welcome to wait in the Maple Lounge'. Đáp án đúng là (D).",
+    "vocab": [
+      ["first-class ticket", "n", "vé hạng nhất"],
+      ["patience", "n", "sự kiên nhẫn"]
+    ]
+  },
+  {
+    "id": 74,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following advertisement:",
+    "audioScript": "Are you looking for your next great read? Come celebrate the grand reopening of Page Turner Bookstore on King Street this Saturday! From nine a.m. to eight p.m., customers will receive twenty-five percent off all hardcover novels, children's books, and travel guides. Our newly expanded café corner will also serve free iced tea to everyone who spends thirty dollars or more. Plus, local children's author Emma Brooks will read stories aloud starting at two o'clock. Visit Page Turner Bookstore this weekend and discover something wonderful!",
+    "questionText": "What is being advertised?",
+    "options": [
+      "A library book fair",
+      "A bookstore's grand reopening",
+      "A new coffee shop chain",
+      "A city travel agency"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Điều gì đang được quảng cáo?\n(A) Một hội chợ sách thư viện\n(B) Lễ khai trương lại của một hiệu sách\n(C) Một chuỗi quán cà phê mới\n(D) Một công ty du lịch thành phố",
+    "explanation": "Đoạn quảng cáo mời khách đến chung vui: 'celebrate the grand reopening of Page Turner Bookstore on King Street this Saturday!'. Đáp án là (B).",
+    "vocab": [
+      ["grand reopening", "n", "lễ khai trương trở lại"],
+      ["hardcover novel", "n", "tiểu thuyết bìa cứng"]
+    ]
+  },
+  {
+    "id": 75,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following advertisement:",
+    "audioScript": "Are you looking for your next great read? Come celebrate the grand reopening of Page Turner Bookstore on King Street this Saturday! From nine a.m. to eight p.m., customers will receive twenty-five percent off all hardcover novels, children's books, and travel guides. Our newly expanded café corner will also serve free iced tea to everyone who spends thirty dollars or more. Plus, local children's author Emma Brooks will read stories aloud starting at two o'clock. Visit Page Turner Bookstore this weekend and discover something wonderful!",
+    "questionText": "How can customers get free iced tea?",
+    "options": [
+      "By bringing an old book",
+      "By arriving before nine a.m.",
+      "By spending at least thirty dollars",
+      "By joining the book club"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Làm thế nào khách hàng có thể nhận trà đá miễn phí?\n(A) Mang theo một cuốn sách cũ\n(B) Đến trước chín giờ sáng\n(C) Chi tiêu ít nhất ba mươi đô la\n(D) Tham gia câu lạc bộ sách",
+    "explanation": "Quảng cáo nói góc cà phê mới mở rộng sẽ phục vụ trà đá miễn phí cho 'everyone who spends thirty dollars or more' (chi từ 30 đô la trở lên). Đáp án là (C).",
+    "vocab": [
+      ["expand", "v", "mở rộng"],
+      ["iced tea", "n", "trà đá"]
+    ]
+  },
+  {
+    "id": 76,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following advertisement:",
+    "audioScript": "Are you looking for your next great read? Come celebrate the grand reopening of Page Turner Bookstore on King Street this Saturday! From nine a.m. to eight p.m., customers will receive twenty-five percent off all hardcover novels, children's books, and travel guides. Our newly expanded café corner will also serve free iced tea to everyone who spends thirty dollars or more. Plus, local children's author Emma Brooks will read stories aloud starting at two o'clock. Visit Page Turner Bookstore this weekend and discover something wonderful!",
+    "questionText": "What will happen at two o'clock?",
+    "options": [
+      "A discount sale will end.",
+      "An author will read stories.",
+      "A raffle winner will be announced.",
+      "A travel seminar will begin."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Chuyện gì sẽ diễn ra lúc hai giờ?\n(A) Đợt giảm giá sẽ kết thúc.\n(B) Một tác giả sẽ đọc truyện.\n(C) Người trúng thưởng bốc thăm sẽ được công bố.\n(D) Một hội thảo du lịch sẽ bắt đầu.",
+    "explanation": "Đoạn quảng cáo nói: 'local children's author Emma Brooks will read stories aloud starting at two o'clock.' Đáp án là (B).",
+    "vocab": [
+      ["read aloud", "phr", "đọc to lên"],
+      ["local author", "n", "tác giả địa phương"]
+    ]
+  },
+  {
+    "id": 77,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following message:",
+    "audioScript": "Hello, this is a reminder call from Crestview Dental Clinic for Mr. Robert Chen. You have a routine dental checkup scheduled with Dr. Hannah Morgan this Friday, May 15, at 10:30 in the morning. Since this is your first visit to our new downtown office, please arrive fifteen minutes early to complete a short patient information form. Remember to bring your photo ID and current dental insurance card. If you need to reschedule, please call us back at 555-0194 at least twenty-four hours in advance.",
+    "questionText": "What is the purpose of the telephone message?",
+    "options": [
+      "To cancel a dental appointment",
+      "To remind a patient of an appointment",
+      "To report test results",
+      "To offer a clinic job"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Mục đích của tin nhắn điện thoại là gì?\n(A) Để hủy một lịch hẹn nha khoa\n(B) Để nhắc bệnh nhân về một lịch hẹn\n(C) Để thông báo kết quả xét nghiệm\n(D) Để mời nhận việc tại phòng khám",
+    "explanation": "Người gọi mở đầu: 'this is a reminder call from Crestview Dental Clinic for Mr. Robert Chen' và nhắc lịch khám vào thứ Sáu lúc 10:30 sáng. Đáp án là (B).",
+    "vocab": [
+      ["reminder call", "n", "cuộc gọi nhắc lịch"],
+      ["routine checkup", "n", "khám định kỳ"]
+    ]
+  },
+  {
+    "id": 78,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following message:",
+    "audioScript": "Hello, this is a reminder call from Crestview Dental Clinic for Mr. Robert Chen. You have a routine dental checkup scheduled with Dr. Hannah Morgan this Friday, May 15, at 10:30 in the morning. Since this is your first visit to our new downtown office, please arrive fifteen minutes early to complete a short patient information form. Remember to bring your photo ID and current dental insurance card. If you need to reschedule, please call us back at 555-0194 at least twenty-four hours in advance.",
+    "questionText": "Why is Mr. Chen asked to arrive fifteen minutes early?",
+    "options": [
+      "To meet a new doctor",
+      "To find street parking",
+      "To fill out an information form",
+      "To take an X-ray picture"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao ông Chen được yêu cầu đến sớm mười lăm phút?\n(A) Để gặp bác sĩ mới\n(B) Để tìm chỗ đỗ xe trên phố\n(C) Để điền vào biểu mẫu thông tin\n(D) Để chụp X-quang",
+    "explanation": "Lời nhắn nói: 'please arrive fifteen minutes early to complete a short patient information form' ('complete' đồng nghĩa với 'fill out'). Đáp án là (C).",
+    "vocab": [
+      ["patient information form", "n", "biểu mẫu thông tin bệnh nhân"],
+      ["in advance", "phr", "trước (thời hạn)"]
+    ]
+  },
+  {
+    "id": 79,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following message:",
+    "audioScript": "Hello, this is a reminder call from Crestview Dental Clinic for Mr. Robert Chen. You have a routine dental checkup scheduled with Dr. Hannah Morgan this Friday, May 15, at 10:30 in the morning. Since this is your first visit to our new downtown office, please arrive fifteen minutes early to complete a short patient information form. Remember to bring your photo ID and current dental insurance card. If you need to reschedule, please call us back at 555-0194 at least twenty-four hours in advance.",
+    "questionText": "What should Mr. Chen do if he needs to change his appointment?",
+    "options": [
+      "Send an email to Dr. Morgan",
+      "Visit the clinic website",
+      "Call at least 24 hours ahead",
+      "Pay a small cancellation fee"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Ông Chen nên làm gì nếu cần thay đổi lịch hẹn?\n(A) Gửi email cho bác sĩ Morgan\n(B) Truy cập trang web phòng khám\n(C) Gọi điện trước ít nhất 24 giờ\n(D) Trả một khoản phí hủy lịch nhỏ",
+    "explanation": "Câu cuối dặn: 'If you need to reschedule, please call us back at 555-0194 at least twenty-four hours in advance.' Đáp án là (C).",
+    "vocab": [
+      ["photo ID", "n", "giấy tờ tùy thân có ảnh"],
+      ["reschedule", "v", "đổi lịch hẹn"]
+    ]
+  },
+  {
+    "id": 80,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following introduction:",
+    "audioScript": "Good morning, everyone, and welcome to the final session of our Annual Small Business Conference. Before we begin, please silence your mobile phones so we can avoid interruptions. Today, I am thrilled to introduce our keynote speaker, Dr. Michael Torres, who has advised over two hundred retail companies on digital marketing strategies. He recently published a popular book on customer loyalty and online sales. Following his forty-minute talk, there will be a short question-and-answer period. Please join me in warmly welcoming Dr. Torres to the stage.",
+    "questionText": "What are listeners asked to do before the session begins?",
+    "options": [
+      "Move to the front seats",
+      "Turn off or silence their phones",
+      "Pick up a printed handout",
+      "Sign an attendance sheet"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người nghe được yêu cầu làm gì trước khi phiên họp bắt đầu?\n(A) Chuyển lên các hàng ghế đầu\n(B) Tắt hoặc để im lặng điện thoại\n(C) Lấy tài liệu phát tay bản in\n(D) Ký tên vào danh sách tham dự",
+    "explanation": "Người giới thiệu nói: 'Before we begin, please silence your mobile phones so we can avoid interruptions.' Đáp án là (B).",
+    "vocab": [
+      ["interruption", "n", "sự gián đoạn"],
+      ["digital marketing", "n", "tiếp thị kỹ thuật số"]
+    ]
+  },
+  {
+    "id": 81,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following introduction:",
+    "audioScript": "Good morning, everyone, and welcome to the final session of our Annual Small Business Conference. Before we begin, please silence your mobile phones so we can avoid interruptions. Today, I am thrilled to introduce our keynote speaker, Dr. Michael Torres, who has advised over two hundred retail companies on digital marketing strategies. He recently published a popular book on customer loyalty and online sales. Following his forty-minute talk, there will be a short question-and-answer period. Please join me in warmly welcoming Dr. Torres to the stage.",
+    "questionText": "Who is Dr. Michael Torres?",
+    "options": [
+      "A conference organizer",
+      "A retail store manager",
+      "A marketing advisor and author",
+      "A university professor"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tiến sĩ Michael Torres là ai?\n(A) Một người tổ chức hội nghị\n(B) Một quản lý cửa hàng bán lẻ\n(C) Một cố vấn tiếp thị và tác giả sách\n(D) Một giáo sư đại học",
+    "explanation": "Ông ấy đã tư vấn cho hơn 200 công ty bán lẻ về chiến lược tiếp thị kỹ thuật số ('advised over two hundred retail companies on digital marketing strategies') và gần đây xuất bản một cuốn sách nổi tiếng ('published a popular book'). Đáp án là (C).",
+    "vocab": [
+      ["advise", "v", "tư vấn, cố vấn"],
+      ["retail company", "n", "công ty bán lẻ"]
+    ]
+  },
+  {
+    "id": 82,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following introduction:",
+    "audioScript": "Good morning, everyone, and welcome to the final session of our Annual Small Business Conference. Before we begin, please silence your mobile phones so we can avoid interruptions. Today, I am thrilled to introduce our keynote speaker, Dr. Michael Torres, who has advised over two hundred retail companies on digital marketing strategies. He recently published a popular book on customer loyalty and online sales. Following his forty-minute talk, there will be a short question-and-answer period. Please join me in warmly welcoming Dr. Torres to the stage.",
+    "questionText": "What will take place after the forty-minute talk?",
+    "options": [
+      "A book signing",
+      "A coffee break",
+      "A question-and-answer period",
+      "A closing dinner"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Điều gì sẽ diễn ra sau bài nói chuyện dài bốn mươi phút?\n(A) Một buổi ký tặng sách\n(B) Giờ nghỉ giải lao uống cà phê\n(C) Phần hỏi đáp\n(D) Bữa tối bế mạc",
+    "explanation": "Người nói cho biết: 'Following his forty-minute talk, there will be a short question-and-answer period.' Đáp án là (C).",
+    "vocab": [
+      ["keynote speaker", "n", "diễn giả chính"],
+      ["question-and-answer period", "n", "phần hỏi đáp"]
+    ]
+  },
+  {
+    "id": 83,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following talk:",
+    "audioScript": "Good morning, team. Before we open the loading docks at seven o'clock, I want to review our updated delivery truck safety rules. Starting today, all drivers must turn off their engines completely before warehouse staff begin unloading pallets. Also, please wear your high-visibility vests at all times whenever you walk near Bay 1 through Bay 4. Yesterday, a forklift nearly backed into a misplaced stack of empty crates, so keep every walkway clear. Check the clipboard by the exit door for your assigned morning truck.",
+    "questionText": "Who is the speaker addressing?",
+    "options": [
+      "Bus passengers",
+      "Warehouse workers and drivers",
+      "Store cashiers",
+      "Road construction engineers"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người nói đang nói chuyện với ai?\n(A) Hành khách đi xe buýt\n(B) Công nhân nhà kho và tài xế\n(C) Nhân viên thu ngân cửa hàng\n(D) Kỹ sư thi công đường bộ",
+    "explanation": "Bài nói đề cập đến 'loading docks', 'drivers', 'warehouse staff', 'unloading pallets', 'forklift', nên người nghe là công nhân kho và tài xế (B).",
+    "vocab": [
+      ["engine", "n", "động cơ"],
+      ["forklift", "n", "xe nâng hàng"]
+    ]
+  },
+  {
+    "id": 84,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following talk:",
+    "audioScript": "Good morning, team. Before we open the loading docks at seven o'clock, I want to review our updated delivery truck safety rules. Starting today, all drivers must turn off their engines completely before warehouse staff begin unloading pallets. Also, please wear your high-visibility vests at all times whenever you walk near Bay 1 through Bay 4. Yesterday, a forklift nearly backed into a misplaced stack of empty crates, so keep every walkway clear. Check the clipboard by the exit door for your assigned morning truck.",
+    "questionText": "What new rule applies to all drivers starting today?",
+    "options": [
+      "They must park outside the gate.",
+      "They must turn off their engines before unloading.",
+      "They must clean their trucks each evening.",
+      "They must deliver goods before seven o'clock."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Quy định mới nào áp dụng cho tất cả tài xế kể từ hôm nay?\n(A) Họ phải đỗ xe bên ngoài cổng.\n(B) Họ phải tắt động cơ trước khi dỡ hàng.\n(C) Họ phải rửa xe tải mỗi tối.\n(D) Họ phải giao hàng trước bảy giờ.",
+    "explanation": "Người nói nhấn mạnh: 'Starting today, all drivers must turn off their engines completely before warehouse staff begin unloading pallets.' Đáp án là (B).",
+    "vocab": [
+      ["high-visibility vest", "n", "áo phản quang bảo hộ"],
+      ["crate", "n", "thùng thưa, sọt gỗ/nhựa"]
+    ]
+  },
+  {
+    "id": 85,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following talk:",
+    "audioScript": "Good morning, team. Before we open the loading docks at seven o'clock, I want to review our updated delivery truck safety rules. Starting today, all drivers must turn off their engines completely before warehouse staff begin unloading pallets. Also, please wear your high-visibility vests at all times whenever you walk near Bay 1 through Bay 4. Yesterday, a forklift nearly backed into a misplaced stack of empty crates, so keep every walkway clear. Check the clipboard by the exit door for your assigned morning truck.",
+    "questionText": "Where can staff find their morning truck assignments?",
+    "options": [
+      "On a clipboard by the exit door",
+      "Inside the break room",
+      "At Bay 4",
+      "On the company website"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Nhân viên có thể xem phân công xe tải buổi sáng ở đâu?\n(A) Trên bảng kẹp giấy cạnh cửa thoát hiểm\n(B) Bên trong phòng nghỉ\n(C) Tại cửa số 4\n(D) Trên trang web công ty",
+    "explanation": "Câu cuối cùng nói: 'Check the clipboard by the exit door for your assigned morning truck.' Đáp án là (A).",
+    "vocab": [
+      ["clipboard", "n", "bảng kẹp tài liệu"],
+      ["assigned", "adj", "được phân công"]
+    ]
+  },
+  {
+    "id": 86,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following announcement:",
+    "audioScript": "Attention, shoppers at Harbor Clothing Store. The time is now 8:45, and our store will be closing in fifteen minutes at nine o'clock sharp. If you are still browsing, please bring your final selections to the front cash registers on the first floor. Fitting rooms will close in five minutes, so please return any unwanted garments to the staff outside the booths. Remember that our summer clearance sale continues tomorrow starting at ten a.m. Thank you for shopping with us, and have a pleasant evening!",
+    "questionText": "What time does the store close?",
+    "options": [
+      "At 8:45 P.M.",
+      "At 8:50 P.M.",
+      "At 9:00 P.M.",
+      "At 10:00 P.M."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Cửa hàng đóng cửa lúc mấy giờ?\n(A) 8:45 tối\n(B) 8:50 tối\n(C) 9:00 tối\n(D) 10:00 tối",
+    "explanation": "Thông báo nói: 'our store will be closing in fifteen minutes at nine o'clock sharp.' (đúng 9 giờ tối). Đáp án đúng là (C).",
+    "vocab": [
+      ["browse", "v", "xem qua, dạo xem hàng"],
+      ["cash register", "n", "quầy thu ngân"]
+    ]
+  },
+  {
+    "id": 87,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following announcement:",
+    "audioScript": "Attention, shoppers at Harbor Clothing Store. The time is now 8:45, and our store will be closing in fifteen minutes at nine o'clock sharp. If you are still browsing, please bring your final selections to the front cash registers on the first floor. Fitting rooms will close in five minutes, so please return any unwanted garments to the staff outside the booths. Remember that our summer clearance sale continues tomorrow starting at ten a.m. Thank you for shopping with us, and have a pleasant evening!",
+    "questionText": "What are customers told to do with unwanted clothes?",
+    "options": [
+      "Leave them inside the fitting rooms",
+      "Hang them back on the racks",
+      "Hand them to staff outside the booths",
+      "Bring them to the cash registers"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Khách hàng được dặn làm gì với quần áo không muốn mua?\n(A) Để lại bên trong phòng thử đồ\n(B) Treo lại lên giá đồ\n(C) Đưa cho nhân viên bên ngoài các buồng thử\n(D) Mang đến quầy thu ngân",
+    "explanation": "Thông báo hướng dẫn: 'please return any unwanted garments to the staff outside the booths.' ('garments' = quần áo). Đáp án là (C).",
+    "vocab": [
+      ["fitting room", "n", "phòng thử đồ"],
+      ["garment", "n", "trang phục, quần áo"]
+    ]
+  },
+  {
+    "id": 88,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following announcement:",
+    "audioScript": "Attention, shoppers at Harbor Clothing Store. The time is now 8:45, and our store will be closing in fifteen minutes at nine o'clock sharp. If you are still browsing, please bring your final selections to the front cash registers on the first floor. Fitting rooms will close in five minutes, so please return any unwanted garments to the staff outside the booths. Remember that our summer clearance sale continues tomorrow starting at ten a.m. Thank you for shopping with us, and have a pleasant evening!",
+    "questionText": "What will begin at ten a.m. tomorrow?",
+    "options": [
+      "A store renovation",
+      "A summer clearance sale",
+      "A fashion show",
+      "A special members' event"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Điều gì sẽ bắt đầu lúc mười giờ sáng mai?\n(A) Việc sửa sang cửa hàng\n(B) Đợt xả hàng giảm giá mùa hè\n(C) Một buổi trình diễn thời trang\n(D) Một sự kiện đặc biệt cho thành viên",
+    "explanation": "Người nói nhắc: 'our summer clearance sale continues tomorrow starting at ten a.m.' Đáp án là (B).",
+    "vocab": [
+      ["clearance sale", "n", "đợt bán giảm giá xả hàng"],
+      ["selection", "n", "món đồ đã chọn"]
+    ]
+  },
+  {
+    "id": 89,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following talk:",
+    "audioScript": "Welcome to the Customer Service Excellence Seminar! I'm Lisa Park, the training coordinator for today's program. Inside your welcome folder, you'll find today's schedule, a notepad, and the Wi-Fi password for the conference center. Our morning session will focus on handling difficult phone calls politely, followed by a complimentary buffet lunch in the dining hall at noon. In the afternoon, we'll break into small groups for role-play exercises. Before leaving at four, please fill out the short feedback survey at the back of your folder.",
+    "questionText": "What is inside the welcome folder?",
+    "options": [
+      "A company badge and lunch ticket",
+      "A schedule, notepad, and Wi-Fi password",
+      "A textbook and training certificate",
+      "A city map and bus pass"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Trong tập hồ sơ chào mừng có những gì?\n(A) Thẻ công ty và phiếu ăn trưa\n(B) Lịch trình, sổ tay ghi chép và mật khẩu Wi-Fi\n(C) Sách giáo trình và chứng chỉ đào tạo\n(D) Bản đồ thành phố và vé xe buýt",
+    "explanation": "Diễn giả liệt kê: 'Inside your welcome folder, you'll find today's schedule, a notepad, and the Wi-Fi password for the conference center.' Đáp án đúng là (B).",
+    "vocab": [
+      ["coordinator", "n", "điều phối viên"],
+      ["notepad", "n", "sổ tay ghi chép"]
+    ]
+  },
+  {
+    "id": 90,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following talk:",
+    "audioScript": "Welcome to the Customer Service Excellence Seminar! I'm Lisa Park, the training coordinator for today's program. Inside your welcome folder, you'll find today's schedule, a notepad, and the Wi-Fi password for the conference center. Our morning session will focus on handling difficult phone calls politely, followed by a complimentary buffet lunch in the dining hall at noon. In the afternoon, we'll break into small groups for role-play exercises. Before leaving at four, please fill out the short feedback survey at the back of your folder.",
+    "questionText": "What will participants do during the afternoon session?",
+    "options": [
+      "Listen to a keynote speech",
+      "Take a written test",
+      "Practice role-play exercises in groups",
+      "Tour the company call center"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người tham dự sẽ làm gì trong phiên buổi chiều?\n(A) Nghe bài phát biểu chính\n(B) Làm bài kiểm tra viết\n(C) Thực hành bài tập đóng vai theo nhóm\n(D) Tham quan tổng đài công ty",
+    "explanation": "Người nói cho biết: 'In the afternoon, we'll break into small groups for role-play exercises.' Đáp án là (C).",
+    "vocab": [
+      ["role-play exercise", "n", "bài tập đóng vai tình huống"],
+      ["handle", "v", "xử lý, giải quyết"]
+    ]
+  },
+  {
+    "id": 91,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following talk:",
+    "audioScript": "Welcome to the Customer Service Excellence Seminar! I'm Lisa Park, the training coordinator for today's program. Inside your welcome folder, you'll find today's schedule, a notepad, and the Wi-Fi password for the conference center. Our morning session will focus on handling difficult phone calls politely, followed by a complimentary buffet lunch in the dining hall at noon. In the afternoon, we'll break into small groups for role-play exercises. Before leaving at four, please fill out the short feedback survey at the back of your folder.",
+    "questionText": "What are attendees asked to complete before leaving?",
+    "options": [
+      "A registration form",
+      "A feedback survey",
+      "An expense report",
+      "A contact list"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người tham dự được yêu cầu hoàn thành gì trước khi ra về?\n(A) Mẫu đăng ký\n(B) Khảo sát phản hồi\n(C) Báo cáo chi phí\n(D) Danh sách liên hệ",
+    "explanation": "Câu cuối cùng nói: 'Before leaving at four, please fill out the short feedback survey at the back of your folder.' Đáp án là (B).",
+    "vocab": [
+      ["feedback survey", "n", "bảng khảo sát phản hồi"],
+      ["buffet lunch", "n", "bữa trưa tự chọn"]
+    ]
+  },
+  {
+    "id": 92,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following message:",
+    "audioScript": "Thank you for calling Westside Family Medical Clinic. Our office is currently closed for the lunch hour and will reopen at 1:30 p.m. If you are experiencing a medical emergency, please hang up and dial 911 immediately. For routine appointments or prescription refills, please stay on the line to leave your full name, date of birth, and phone number. Please note that our walk-in flu shot clinic is open every Wednesday afternoon from two to five, with no prior appointment needed. Thank you for calling.",
+    "questionText": "Why is the medical clinic currently closed?",
+    "options": [
+      "It is a public holiday.",
+      "It is closed for lunch.",
+      "Staff are attending a seminar.",
+      "The building is under repair."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao phòng khám y tế hiện đang đóng cửa?\n(A) Hôm nay là ngày lễ.\n(B) Đóng cửa nghỉ trưa.\n(C) Nhân viên đang dự hội thảo.\n(D) Tòa nhà đang sửa chữa.",
+    "explanation": "Tin nhắn ghi âm thông báo: 'Our office is currently closed for the lunch hour and will reopen at 1:30 p.m.' Đáp án là (B).",
+    "vocab": [
+      ["prescription refill", "n", "cấp lại đơn thuốc"],
+      ["hang up", "phr", "gác máy (điện thoại)"]
+    ]
+  },
+  {
+    "id": 93,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following message:",
+    "audioScript": "Thank you for calling Westside Family Medical Clinic. Our office is currently closed for the lunch hour and will reopen at 1:30 p.m. If you are experiencing a medical emergency, please hang up and dial 911 immediately. For routine appointments or prescription refills, please stay on the line to leave your full name, date of birth, and phone number. Please note that our walk-in flu shot clinic is open every Wednesday afternoon from two to five, with no prior appointment needed. Thank you for calling.",
+    "questionText": "What information should callers leave for a prescription refill?",
+    "options": [
+      "Their home address and doctor's name",
+      "Their insurance number and email",
+      "Their name, birth date, and phone number",
+      "Their pharmacy name and credit card"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người gọi cần để lại thông tin gì để xin cấp lại đơn thuốc?\n(A) Địa chỉ nhà và tên bác sĩ\n(B) Số bảo hiểm và email\n(C) Tên, ngày sinh và số điện thoại\n(D) Tên hiệu thuốc và thẻ tín dụng",
+    "explanation": "Lời nhắn hướng dẫn: 'leave your full name, date of birth, and phone number.' Đáp án đúng là (C).",
+    "vocab": [
+      ["emergency", "n", "trường hợp khẩn cấp"],
+      ["stay on the line", "phr", "giữ máy, chờ trên đường dây"]
+    ]
+  },
+  {
+    "id": 94,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following message:",
+    "audioScript": "Thank you for calling Westside Family Medical Clinic. Our office is currently closed for the lunch hour and will reopen at 1:30 p.m. If you are experiencing a medical emergency, please hang up and dial 911 immediately. For routine appointments or prescription refills, please stay on the line to leave your full name, date of birth, and phone number. Please note that our walk-in flu shot clinic is open every Wednesday afternoon from two to five, with no prior appointment needed. Thank you for calling.",
+    "questionText": "What is true about the flu shot clinic?",
+    "options": [
+      "It operates only on Saturday mornings.",
+      "It requires an appointment in advance.",
+      "It is open on Wednesday afternoons without an appointment.",
+      "It is located at a separate pharmacy."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Điều gì đúng về phòng tiêm vắc-xin cúm?\n(A) Chỉ hoạt động vào các sáng thứ Bảy.\n(B) Yêu cầu đặt lịch hẹn trước.\n(C) Mở cửa vào các chiều thứ Tư mà không cần hẹn trước.\n(D) Nằm tại một hiệu thuốc riêng biệt.",
+    "explanation": "Tin nhắn nói: 'our walk-in flu shot clinic is open every Wednesday afternoon from two to five, with no prior appointment needed.' Đáp án là (C).",
+    "vocab": [
+      ["walk-in", "adj", "không cần đặt hẹn trước"],
+      ["flu shot", "n", "mũi tiêm phòng cúm"]
+    ]
+  },
+  {
+    "id": 95,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following tour:",
+    "audioScript": "Welcome aboard the Riverside City Shuttle Tour! My name is Carlos, and I'll be your guide for the next ninety minutes. Our bus makes six main stops, including the Central Train Station, the Botanical Gardens, and the Old Market Square. Feel free to hop off at any stop to explore, as another shuttle arrives every twenty minutes until six p.m. For your safety, please remain seated while the bus is moving and keep all bags out of the center aisle. Let's begin at our first landmark ahead.",
+    "questionText": "How long does the full shuttle tour take?",
+    "options": [
+      "Twenty minutes",
+      "Sixty minutes",
+      "Ninety minutes",
+      "Two hours"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Toàn bộ chuyến xe tham quan kéo dài bao lâu?\n(A) Hai mươi phút\n(B) Sáu mươi phút\n(C) Chín mươi phút\n(D) Hai tiếng",
+    "explanation": "Hướng dẫn viên nói: 'I'll be your guide for the next ninety minutes.' Đáp án đúng là (C).",
+    "vocab": [
+      ["hop off", "phr", "xuống xe nhanh"],
+      ["landmark", "n", "địa danh nổi tiếng"]
+    ]
+  },
+  {
+    "id": 96,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following tour:",
+    "audioScript": "Welcome aboard the Riverside City Shuttle Tour! My name is Carlos, and I'll be your guide for the next ninety minutes. Our bus makes six main stops, including the Central Train Station, the Botanical Gardens, and the Old Market Square. Feel free to hop off at any stop to explore, as another shuttle arrives every twenty minutes until six p.m. For your safety, please remain seated while the bus is moving and keep all bags out of the center aisle. Let's begin at our first landmark ahead.",
+    "questionText": "Why can passengers get off the bus at any stop?",
+    "options": [
+      "They can walk quickly between stops.",
+      "Another shuttle comes every twenty minutes.",
+      "A tour guide meets them at each stop.",
+      "Tickets include a free taxi ride back."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao hành khách có thể xuống xe ở bất kỳ trạm dừng nào?\n(A) Họ có thể đi bộ nhanh giữa các trạm.\n(B) Có một xe trung chuyển khác đến mỗi hai mươi phút.\n(C) Có hướng dẫn viên đón họ ở mỗi trạm.\n(D) Vé đã bao gồm một chuyến taxi miễn phí quay về.",
+    "explanation": "Hướng dẫn viên giải thích: 'Feel free to hop off at any stop to explore, as another shuttle arrives every twenty minutes until six p.m.' Đáp án là (B).",
+    "vocab": [
+      ["botanical gardens", "n", "vườn bách thảo"],
+      ["center aisle", "n", "lối đi ở giữa (trên xe)"]
+    ]
+  },
+  {
+    "id": 97,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following tour:",
+    "audioScript": "Welcome aboard the Riverside City Shuttle Tour! My name is Carlos, and I'll be your guide for the next ninety minutes. Our bus makes six main stops, including the Central Train Station, the Botanical Gardens, and the Old Market Square. Feel free to hop off at any stop to explore, as another shuttle arrives every twenty minutes until six p.m. For your safety, please remain seated while the bus is moving and keep all bags out of the center aisle. Let's begin at our first landmark ahead.",
+    "questionText": "What safety rule does the guide mention?",
+    "options": [
+      "Do not take photographs on the bus.",
+      "Wear seat belts only on highways.",
+      "Stay seated and keep bags out of the aisle.",
+      "Store heavy luggage on the roof rack."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Hướng dẫn viên nhắc đến quy tắc an toàn nào?\n(A) Không chụp ảnh trên xe buýt.\n(B) Chỉ thắt dây an toàn trên đường cao tốc.\n(C) Ngồi yên tại chỗ và không để túi xách ở lối đi.\n(D) Để hành lý nặng trên giá nóc xe.",
+    "explanation": "Người nói dặn: 'For your safety, please remain seated while the bus is moving and keep all bags out of the center aisle.' Đáp án là (C).",
+    "vocab": [
+      ["remain seated", "phr", "giữ nguyên vị trí ngồi"],
+      ["explore", "v", "khám phá"]
+    ]
+  },
+  {
+    "id": 98,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following message:",
+    "audioScript": "Hello, this is an automated message from SwiftPack Express Delivery. Earlier today at 1:15 p.m., our driver attempted to deliver parcel number 4829 to your apartment building, but nobody was available to sign for it. Because the package requires a signature, we have placed it safely inside the smart pickup locker at the Maple Street supermarket. You can collect your parcel anytime before Friday by entering the six-digit pickup code sent to your email. If you prefer home redelivery, visit our website before midnight tonight.",
+    "questionText": "Why was the parcel not left at the apartment building?",
+    "options": [
+      "The apartment address was wrong.",
+      "The building gate was locked.",
+      "Nobody was there to sign for it.",
+      "The parcel was too large for the mailbox."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao bưu kiện không được để lại tại tòa nhà chung cư?\n(A) Địa chỉ căn hộ bị sai.\n(B) Cổng tòa nhà bị khóa.\n(C) Không có ai ở đó để ký nhận.\n(D) Bưu kiện quá lớn so với hòm thư.",
+    "explanation": "Tin nhắn nói: 'nobody was available to sign for it. Because the package requires a signature...' Đáp án đúng là (C).",
+    "vocab": [
+      ["parcel", "n", "bưu kiện, gói hàng"],
+      ["signature", "n", "chữ ký"]
+    ]
+  },
+  {
+    "id": 99,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following message:",
+    "audioScript": "Hello, this is an automated message from SwiftPack Express Delivery. Earlier today at 1:15 p.m., our driver attempted to deliver parcel number 4829 to your apartment building, but nobody was available to sign for it. Because the package requires a signature, we have placed it safely inside the smart pickup locker at the Maple Street supermarket. You can collect your parcel anytime before Friday by entering the six-digit pickup code sent to your email. If you prefer home redelivery, visit our website before midnight tonight.",
+    "questionText": "Where is the package currently stored?",
+    "options": [
+      "At the SwiftPack main warehouse",
+      "At the apartment reception desk",
+      "In a locker at a supermarket",
+      "Inside a delivery truck"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Gói hàng hiện đang được cất giữ ở đâu?\n(A) Tại nhà kho chính của SwiftPack\n(B) Tại quầy lễ tân chung cư\n(C) Trong tủ nhận hàng tại một siêu thị\n(D) Bên trong xe tải giao hàng",
+    "explanation": "Tin nhắn thông báo: 'we have placed it safely inside the smart pickup locker at the Maple Street supermarket.' Đáp án là (C).",
+    "vocab": [
+      ["pickup locker", "n", "tủ nhận hàng thông minh"],
+      ["collect", "v", "đến lấy, nhận (hàng)"]
+    ]
+  },
+  {
+    "id": 100,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following message:",
+    "audioScript": "Hello, this is an automated message from SwiftPack Express Delivery. Earlier today at 1:15 p.m., our driver attempted to deliver parcel number 4829 to your apartment building, but nobody was available to sign for it. Because the package requires a signature, we have placed it safely inside the smart pickup locker at the Maple Street supermarket. You can collect your parcel anytime before Friday by entering the six-digit pickup code sent to your email. If you prefer home redelivery, visit our website before midnight tonight.",
+    "questionText": "What should the listener do to request home redelivery?",
+    "options": [
+      "Reply to the email before Friday",
+      "Call the delivery driver directly",
+      "Visit the supermarket customer desk",
+      "Visit the company website before midnight"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Người nghe nên làm gì để yêu cầu giao lại tận nhà?\n(A) Trả lời email trước thứ Sáu\n(B) Gọi trực tiếp cho tài xế giao hàng\n(C) Đến quầy dịch vụ khách hàng của siêu thị\n(D) Truy cập trang web của công ty trước nửa đêm",
+    "explanation": "Câu cuối cho biết: 'If you prefer home redelivery, visit our website before midnight tonight.' Đáp án đúng là (D).",
+    "vocab": [
+      ["redelivery", "n", "việc giao hàng lại"],
+      ["midnight", "n", "nửa đêm (12 giờ đêm)"]
+    ]
+  }
+]

@@ -1,0 +1,139 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "imageType": "commercial_kitchen",
+    "imageCaption": "Một số đầu bếp đội mũ lưới trùm tóc và đeo tạp dề đang cùng nhau chuẩn bị đồ ăn tại các bàn bếp trong bếp thương mại.",
+    "imageUrl": "listening/images/lv2-test-03/part1/q1.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Waiters are serving meals to guests at a dining table.",
+      "Cooks are preparing food together at kitchen counters.",
+      "A chef is cleaning a refrigerator door alone.",
+      "Customers are lining up in front of a bakery window."
+    ],
+    "correct": "B",
+    "translation": "(A) Các nhân viên phục vụ đang bưng món ăn cho khách tại bàn ăn.\n(B) Các đầu bếp đang cùng nhau chuẩn bị thức ăn tại quầy bếp.\n(C) Một đầu bếp đang lau cửa tủ lạnh một mình.\n(D) Khách hàng đang xếp hàng trước cửa sổ tiệm bánh.",
+    "explanation": "Phương án (B) mô tả đúng cảnh một nhóm đầu bếp đeo tạp dề và lưới trùm tóc đang cùng chuẩn bị thức ăn tại các quầy bếp. (A), (C), (D) nói về phục vụ bàn, lau tủ lạnh hay xếp hàng trước tiệm bánh đều không khớp với ảnh.",
+    "vocab": [
+      ["cook", "n", "đầu bếp"],
+      ["prepare", "v", "chuẩn bị"],
+      ["counter", "n", "quầy, bàn bếp"],
+      ["apron", "n", "tạp dề"]
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "imageType": "library_bookshelf",
+    "imageCaption": "Một người đang đứng trước các giá sách và cầm cuốn sách mở trên tay để đọc.",
+    "imageUrl": "listening/images/lv2-test-03/part1/q2.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A librarian is packing books into cardboard boxes.",
+      "Several students are sleeping at a wooden table.",
+      "A person is carrying a heavy ladder across a hall.",
+      "Someone is reading an open book near bookshelves."
+    ],
+    "correct": "D",
+    "translation": "(A) Một thủ thư đang đóng gói sách vào các thùng các-tông.\n(B) Vài sinh viên đang ngủ tại một chiếc bàn gỗ.\n(C) Một người đang vác chiếc thang nặng đi ngang qua sảnh.\n(D) Có người đang đọc một cuốn sách mở gần các giá sách.",
+    "explanation": "Phương án (D) phản ánh chính xác hình ảnh một người đang đứng trước các kệ sách và đọc cuốn sách mở trên tay. Các phương án (A), (B), (C) mô tả việc đóng gói sách, ngủ ở bàn hay vác thang đều sai.",
+    "vocab": [
+      ["bookshelf", "n", "giá sách, kệ sách"],
+      ["open book", "n", "cuốn sách đang mở"],
+      ["cardboard box", "n", "thùng các-tông"]
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "imageType": "front_porch",
+    "imageCaption": "Một ngôi nhà một tầng có hiên trước có mái che, lan can màu trắng và các bụi cây xanh dưới tán cây.",
+    "imageUrl": "listening/images/lv2-test-03/part1/q3.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Green bushes grow in front of a building with a white railing.",
+      "Workers are painting the roof of a tall apartment tower.",
+      "Bicycles are parked inside a covered garage.",
+      "A stone bridge crosses over a narrow city street."
+    ],
+    "correct": "A",
+    "translation": "(A) Các bụi cây xanh mọc phía trước một tòa nhà có lan can trắng.\n(B) Công nhân đang sơn mái của một tòa chung cư cao tầng.\n(C) Những chiếc xe đạp được đỗ bên trong nhà để xe có mái che.\n(D) Một cây cầu đá bắc qua con phố hẹp trong thành phố.",
+    "explanation": "Phương án (A) mô tả đúng cảnh ngôi nhà một tầng với hàng hiên mái che, lan can trắng và bụi cây xanh phía trước dưới bóng cây. Các phương án còn lại nói về sơn mái nhà cao tầng, xe đạp trong ga-ra hay cầu đá đều không đúng.",
+    "vocab": [
+      ["bush", "n", "bụi cây"],
+      ["railing", "n", "lan can, tay vịn"],
+      ["porch", "n", "hiên nhà"],
+      ["building", "n", "tòa nhà"]
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "imageType": "travelers_luggage_cart",
+    "imageCaption": "Một nhóm hành khách đang đứng ngoài trời bên cạnh xe đẩy hành lý gần một mái che.",
+    "imageUrl": "listening/images/lv2-test-03/part1/q4.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Passengers are boarding a train on an underground platform.",
+      "A driver is loading suitcases into the trunk of a taxi.",
+      "A group of travelers is standing next to a luggage cart.",
+      "Security officers are checking passports at a glass counter."
+    ],
+    "correct": "C",
+    "translation": "(A) Hành khách đang lên tàu tại một sân ga ngầm.\n(B) Một tài xế đang xếp vali vào cốp xe taxi.\n(C) Một nhóm du khách đang đứng cạnh một xe đẩy hành lý.\n(D) Nhân viên an ninh đang kiểm tra hộ chiếu tại quầy kính.",
+    "explanation": "Phương án (C) mô tả đúng cảnh một nhóm du khách đứng ngoài trời bên cạnh xe đẩy hành lý gần mái che. Các phương án (A), (B), (D) nhắc đến ga ngầm, cốp taxi hay quầy kiểm tra hộ chiếu đều không có trong hình.",
+    "vocab": [
+      ["traveler", "n", "du khách, người đi xa"],
+      ["luggage cart", "n", "xe đẩy hành lý"],
+      ["canopy", "n", "mái che"],
+      ["suitcase", "n", "vali"]
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "imageType": "outdoor_parking_lot",
+    "imageCaption": "Một bãi đỗ xe ngoài trời rộng lớn với nhiều xe hơi đỗ, các cột đèn cao và các tòa nhà ở phía xa.",
+    "imageUrl": "listening/images/lv2-test-03/part1/q5.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Mechanics are repairing a car inside a dark workshop.",
+      "Vehicles are parked in an open lot with tall light poles.",
+      "Pedestrians are crossing a busy intersection in the rain.",
+      "Delivery trucks are lined up along a narrow wooden dock."
+    ],
+    "correct": "B",
+    "translation": "(A) Thợ máy đang sửa xe hơi bên trong một xưởng tối.\n(B) Các phương tiện được đỗ trong bãi đất trống có cột đèn cao.\n(C) Người đi bộ đang băng qua ngã tư đông đúc dưới trời mưa.\n(D) Xe tải giao hàng xếp hàng dọc theo bến gỗ hẹp.",
+    "explanation": "Phương án (B) khớp chính xác với ảnh bãi đỗ xe ngoài trời rộng có nhiều ô tô đỗ và các cột đèn cao. (A), (C), (D) nói về xưởng sửa xe, ngã tư trời mưa và bến gỗ không đúng với khung cảnh.",
+    "vocab": [
+      ["vehicle", "n", "phương tiện giao thông"],
+      ["parking lot", "n", "bãi đỗ xe"],
+      ["light pole", "n", "cột đèn"],
+      ["background", "n", "phía sau, hậu cảnh"]
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "imageType": "pond_reeds",
+    "imageCaption": "Những cây sậy xanh cao mọc dưới làn nước nông ở mép một cái ao.",
+    "imageUrl": "listening/images/lv2-test-03/part1/q6.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Tall green plants are growing along the edge of a pond.",
+      "People are rowing wooden boats across a wide river.",
+      "Snow covers the branches of pine trees on a mountain.",
+      "Swimmers are diving from a platform into a pool."
+    ],
+    "correct": "A",
+    "translation": "(A) Những cây xanh cao đang mọc dọc theo mép ao.\n(B) Mọi người đang chèo thuyền gỗ qua một con sông rộng.\n(C) Tuyết phủ kín cành thông trên một ngọn núi.\n(D) Người bơi đang nhảy từ bục xuống hồ bơi.",
+    "explanation": "Phương án (A) mô tả đúng các cây sậy xanh cao mọc trong nước nông ở ven ao. (B), (C), (D) nói về chèo thuyền, tuyết trên núi và nhảy xuống hồ bơi đều hoàn toàn sai lệch.",
+    "vocab": [
+      ["reed", "n", "cây sậy"],
+      ["shallow", "adj", "nông, cạn"],
+      ["edge", "n", "mép, rìa"],
+      ["pond", "n", "cái ao"]
+    ]
+  }
+]

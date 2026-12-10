@@ -6,6 +6,14 @@
   },
   "routes": [
     {
+      "pattern": "witkivo.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.witkivo.com",
+      "custom_domain": true
+    },
+    {
       "pattern": "kaienglish.com",
       "custom_domain": true
     },

@@ -1,0 +1,140 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "imageType": "bookstore_shelves_counter",
+    "imageCaption": "Bên trong một hiệu sách có các kệ cao chất đầy sách và một quầy dịch vụ ở phía trước.",
+    "imageUrl": "listening/images/lv2-test-04/part1/q1.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Shoppers are lining up outside the store entrance.",
+      "Tall shelves inside a bookstore are filled with books.",
+      "A clerk is sweeping the floor near a window.",
+      "Some magazines are stacked on the pavement."
+    ],
+    "correct": "B",
+    "translation": "(A) Khách mua sắm đang xếp hàng bên ngoài lối vào cửa hàng.\n(B) Các kệ cao bên trong một hiệu sách được xếp đầy sách.\n(C) Một nhân viên đang quét sàn gần cửa sổ.\n(D) Một vài cuốn tạp chí được xếp chồng trên vỉa hè.",
+    "explanation": "Phương án (B) mô tả chính xác khung cảnh trong ảnh: các kệ sách cao bên trong hiệu sách chứa rất nhiều sách cùng quầy dịch vụ. Các phương án (A), (C), (D) nói về việc xếp hàng bên ngoài, quét sàn hay xếp tạp chí trên vỉa hè đều không có trong ảnh.",
+    "vocab": [
+      ["shelf", "n", "kệ, giá sách"],
+      ["be filled with", "phr", "chứa đầy, xếp đầy"],
+      ["service counter", "n", "quầy dịch vụ"],
+      ["pavement", "n", "vỉa hè"]
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "imageType": "conference_podium_speaker",
+    "imageCaption": "Một người phụ nữ đang nói vào micro tại bục phát biểu có đặt máy tính xách tay, phía sau là màn hình chiếu lớn.",
+    "imageUrl": "listening/images/lv2-test-04/part1/q2.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A woman is speaking into a microphone at a podium.",
+      "Several people are carrying chairs onto a stage.",
+      "A technician is unplugging a projection screen.",
+      "Audience members are clapping in front of a desk."
+    ],
+    "correct": "A",
+    "translation": "(A) Một người phụ nữ đang nói vào micro tại bục phát biểu.\n(B) Vài người đang khiêng ghế lên sân khấu.\n(C) Một kỹ thuật viên đang rút phích cắm màn hình chiếu.\n(D) Khán giả đang vỗ tay phía trước một chiếc bàn.",
+    "explanation": "Phương án (A) mô tả đúng hình ảnh người phụ nữ đang đứng tại bục phát biểu (podium) có laptop và màn hình chiếu lớn phía sau để nói vào micro. Các phương án (B), (C), (D) không phù hợp với nội dung bức ảnh.",
+    "vocab": [
+      ["podium", "n", "bục phát biểu"],
+      ["microphone", "n", "micro"],
+      ["projection screen", "n", "màn hình chiếu"],
+      ["unplug", "v", "rút phích cắm"]
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "imageType": "patio_umbrellas_palm_trees",
+    "imageCaption": "Những bộ bàn ghế sân hiên ngoài trời trống khách được che mát bởi các chiếc ô lớn gần hàng cây cọ.",
+    "imageUrl": "listening/images/lv2-test-04/part1/q3.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Waiters are serving lunch to guests under the trees.",
+      "Patio chairs are being folded and placed inside a truck.",
+      "Large umbrellas have been closed because of the wind.",
+      "Outdoor tables and chairs are arranged under large umbrellas."
+    ],
+    "correct": "D",
+    "translation": "(A) Nhân viên phục vụ đang mang bữa trưa cho khách dưới tán cây.\n(B) Ghế sân hiên đang được gấp lại và đặt vào xe tải.\n(C) Những chiếc ô lớn đã được đóng lại vì gió.\n(D) Bàn ghế ngoài trời được sắp xếp dưới những chiếc ô lớn.",
+    "explanation": "Phương án (D) mô tả đúng cảnh khu sân hiên ngoài trời trống người với các bàn ghế đặt dưới những chiếc ô che nắng lớn gần cây cọ. Không có nhân viên phục vụ, xe tải hay ô bị đóng lại như trong (A), (B), (C).",
+    "vocab": [
+      ["patio", "n", "sân hiên ngoài trời"],
+      ["arrange", "v", "sắp xếp, bố trí"],
+      ["shade", "v", "che bóng mát"],
+      ["palm tree", "n", "cây cọ"]
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "imageType": "delivery_trucks_loading_dock",
+    "imageCaption": "Một số xe tải giao hàng màu trắng đỗ cạnh nhau tại các cửa bốc dỡ hàng của một nhà kho.",
+    "imageUrl": "listening/images/lv2-test-04/part1/q4.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Workers are painting lines on a highway.",
+      "A driver is washing the windshield of a bus.",
+      "White delivery trucks are parked side by side at loading docks.",
+      "Wooden crates are blocking the entrance to a garage."
+    ],
+    "correct": "C",
+    "translation": "(A) Công nhân đang sơn vạch kẻ trên đường cao tốc.\n(B) Một tài xế đang rửa kính chắn gió của xe buýt.\n(C) Các xe tải giao hàng màu trắng đang đỗ cạnh nhau tại bến bốc hàng.\n(D) Những thùng gỗ đang chắn lối vào nhà xe.",
+    "explanation": "Phương án (C) mô tả chính xác hình ảnh nhiều xe tải giao hàng màu trắng đỗ sát nhau tại khu vực bốc dỡ hàng (loading docks) của nhà kho. Các phương án (A), (B), (D) đều sai ngữ cảnh.",
+    "vocab": [
+      ["delivery truck", "n", "xe tải giao hàng"],
+      ["side by side", "phr", "cạnh nhau, sát nhau"],
+      ["loading dock", "n", "bến/cửa bốc dỡ hàng"],
+      ["warehouse", "n", "nhà kho"]
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "imageType": "carved_book_bench",
+    "imageCaption": "Một chiếc ghế dài điêu khắc có hình dáng như chồng sách đặt trên lối đi lát gạch ngoài trời.",
+    "imageUrl": "listening/images/lv2-test-04/part1/q5.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A bench shaped like stacked books sits on an outdoor walkway.",
+      "A student is reading a novel on a wooden chair.",
+      "Some hardcover books have been dropped on the grass.",
+      "A gardener is repairing a stone fence along a path."
+    ],
+    "correct": "A",
+    "translation": "(A) Một chiếc ghế dài có hình dáng như những cuốn sách xếp chồng đặt trên lối đi ngoài trời.\n(B) Một sinh viên đang đọc tiểu thuyết trên chiếc ghế gỗ.\n(C) Vài cuốn sách bìa cứng bị rơi trên bãi cỏ.\n(D) Một người làm vườn đang sửa hàng rào đá dọc lối đi.",
+    "explanation": "Phương án (A) khớp hoàn toàn với bức ảnh chiếc ghế dài được chạm khắc giống hình chồng sách đặt trên lối đi lát gạch ngoài trời. Trong ảnh không có sinh viên, sách rơi trên cỏ hay người làm vườn.",
+    "vocab": [
+      ["carved", "adj", "được chạm khắc, điêu khắc"],
+      ["stacked", "adj", "được xếp chồng lên nhau"],
+      ["walkway", "n", "lối đi bộ"],
+      ["paved", "adj", "được lát gạch/đá"]
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "imageType": "empty_train_platform",
+    "imageCaption": "Một sân ga tàu hỏa trống người nằm cạnh đường ray và hệ thống dây điện phía trên.",
+    "imageUrl": "listening/images/lv2-test-04/part1/q6.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Passengers are boarding a train through open doors.",
+      "A train station platform next to the tracks is empty.",
+      "A conductor is checking tickets near a staircase.",
+      "Suitcases are lined up along a busy waiting room."
+    ],
+    "correct": "B",
+    "translation": "(A) Hành khách đang lên tàu qua những cánh cửa mở.\n(B) Một sân ga tàu hỏa bên cạnh đường ray đang trống không.\n(C) Một nhân viên soát vé đang kiểm tra vé gần cầu thang.\n(D) Vali được xếp thành hàng dọc theo phòng chờ đông đúc.",
+    "explanation": "Phương án (B) mô tả đúng sân ga trống người nằm bên cạnh đường ray và dây điện phía trên. Các phương án (A), (C), (D) đều nhắc đến hành khách, nhân viên soát vé và vali không có trong ảnh.",
+    "vocab": [
+      ["platform", "n", "sân ga"],
+      ["railway tracks", "n", "đường ray tàu hỏa"],
+      ["overhead power lines", "n", "dây điện phía trên"],
+      ["board", "v", "lên (tàu, xe, máy bay)"]
+    ]
+  }
+]

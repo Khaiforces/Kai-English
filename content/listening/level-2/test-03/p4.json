@@ -1,0 +1,603 @@
+[
+  {
+    "id": 71,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention, passengers waiting for SkyBridge Flight 218 to Seattle. Due to an unexpected mechanical inspection, our departure has been moved from ten fifteen to eleven o'clock. In addition, the boarding gate has changed from Gate A4 to Gate A9, which is located at the end of this hall. Please have your boarding pass and photo identification ready before lining up. Families with small children will be invited to board first, followed by Zone One passengers. Thank you for your patience.",
+    "questionText": "Why is Flight 218 delayed?",
+    "options": [
+      "Bad weather in Seattle",
+      "A mechanical inspection",
+      "A missing luggage cart",
+      "Late airport bus service"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao chuyến bay 218 bị hoãn?\n(A) Thời tiết xấu ở Seattle\n(B) Một cuộc kiểm tra kỹ thuật/máy móc\n(C) Thiếu xe đẩy hành lý\n(D) Dịch vụ xe buýt sân bay đến muộn",
+    "explanation": "Thông báo nêu rõ do một đợt kiểm tra kỹ thuật ngoài dự kiến ('unexpected mechanical inspection'), giờ khởi hành bị dời từ 10:15 sang 11:00, khớp với (B).",
+    "vocab": [
+      ["mechanical", "adj", "thuộc về máy móc, kỹ thuật"],
+      ["inspection", "n", "sự kiểm tra"],
+      ["departure", "n", "sự khởi hành"]
+    ]
+  },
+  {
+    "id": 72,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention, passengers waiting for SkyBridge Flight 218 to Seattle. Due to an unexpected mechanical inspection, our departure has been moved from ten fifteen to eleven o'clock. In addition, the boarding gate has changed from Gate A4 to Gate A9, which is located at the end of this hall. Please have your boarding pass and photo identification ready before lining up. Families with small children will be invited to board first, followed by Zone One passengers. Thank you for your patience.",
+    "questionText": "Where will passengers board the plane?",
+    "options": [
+      "At Gate A4",
+      "At Gate A9",
+      "At Gate B1",
+      "At Gate C8"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Hành khách sẽ lên máy bay ở cửa nào?\n(A) Ở cửa A4\n(B) Ở cửa A9\n(C) Ở cửa B1\n(D) Ở cửa C8",
+    "explanation": "Thông báo cho biết cửa lên máy bay đã đổi từ Gate A4 sang Gate A9 ('changed from Gate A4 to Gate A9'), đúng với (B).",
+    "vocab": [
+      ["line up", "phr", "xếp hàng"],
+      ["identification", "n", "giấy tờ tùy thân"]
+    ]
+  },
+  {
+    "id": 73,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention, passengers waiting for SkyBridge Flight 218 to Seattle. Due to an unexpected mechanical inspection, our departure has been moved from ten fifteen to eleven o'clock. In addition, the boarding gate has changed from Gate A4 to Gate A9, which is located at the end of this hall. Please have your boarding pass and photo identification ready before lining up. Families with small children will be invited to board first, followed by Zone One passengers. Thank you for your patience.",
+    "questionText": "Who will board the plane first?",
+    "options": [
+      "Business-class travelers",
+      "Zone One passengers",
+      "Families with young children",
+      "Passengers needing wheelchairs"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Ai sẽ được lên máy bay đầu tiên?\n(A) Hành khách hạng thương gia\n(B) Hành khách Nhóm Một\n(C) Các gia đình có trẻ nhỏ\n(D) Hành khách cần xe lăn",
+    "explanation": "Người nói thông báo các gia đình có trẻ nhỏ sẽ được mời lên máy bay trước tiên ('Families with small children will be invited to board first'), khớp với (C).",
+    "vocab": [
+      ["board", "v", "lên tàu/máy bay"],
+      ["patience", "n", "sự kiên nhẫn"]
+    ]
+  },
+  {
+    "id": 74,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following message:",
+    "audioScript": "Thank you for calling Harbor Bistro, located near Central Park. Our kitchen is open Tuesday through Sunday from eleven A.M. to nine thirty P.M. We are closed every Monday for staff training and deep cleaning. This weekend, our chef is serving fresh grilled trout with lemon butter sauce as a special dinner dish. If you are planning to bring a group of six or more people, please press two to speak with a host and reserve a table at least one day in advance.",
+    "questionText": "Why is the restaurant closed on Mondays?",
+    "options": [
+      "For equipment repairs",
+      "For staff training and cleaning",
+      "Because food markets are closed",
+      "Because the chef is away"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao nhà hàng đóng cửa vào các ngày thứ Hai?\n(A) Để sửa chữa thiết bị\n(B) Để đào tạo nhân viên và dọn dẹp\n(C) Vì các chợ thực phẩm đóng cửa\n(D) Vì đầu bếp đi vắng",
+    "explanation": "Tin nhắn ghi âm giải thích nhà hàng đóng cửa mỗi thứ Hai để đào tạo nhân viên và tổng vệ sinh ('for staff training and deep cleaning'), khớp với (B).",
+    "vocab": [
+      ["training", "n", "sự đào tạo"],
+      ["deep cleaning", "n", "tổng vệ sinh"]
+    ]
+  },
+  {
+    "id": 75,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following message:",
+    "audioScript": "Thank you for calling Harbor Bistro, located near Central Park. Our kitchen is open Tuesday through Sunday from eleven A.M. to nine thirty P.M. We are closed every Monday for staff training and deep cleaning. This weekend, our chef is serving fresh grilled trout with lemon butter sauce as a special dinner dish. If you are planning to bring a group of six or more people, please press two to speak with a host and reserve a table at least one day in advance.",
+    "questionText": "What is the special dinner dish this weekend?",
+    "options": [
+      "Baked chicken with herbs",
+      "Seafood pasta",
+      "Grilled trout with lemon butter sauce",
+      "Vegetable soup and fresh bread"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Món ăn tối đặc biệt vào cuối tuần này là gì?\n(A) Gà nướng thảo mộc\n(B) Mì Ý hải sản\n(C) Cá hồi nướng sốt bơ chanh\n(D) Súp rau củ và bánh mì tươi",
+    "explanation": "Lời nhắn giới thiệu cuối tuần này đầu bếp phục vụ món cá hồi nướng tươi kèm sốt bơ chanh ('fresh grilled trout with lemon butter sauce'), đúng với (C).",
+    "vocab": [
+      ["grilled", "adj", "nướng"],
+      ["trout", "n", "cá hồi (suối/nước ngọt)"]
+    ]
+  },
+  {
+    "id": 76,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following message:",
+    "audioScript": "Thank you for calling Harbor Bistro, located near Central Park. Our kitchen is open Tuesday through Sunday from eleven A.M. to nine thirty P.M. We are closed every Monday for staff training and deep cleaning. This weekend, our chef is serving fresh grilled trout with lemon butter sauce as a special dinner dish. If you are planning to bring a group of six or more people, please press two to speak with a host and reserve a table at least one day in advance.",
+    "questionText": "What should callers do if they are in a group of six or more?",
+    "options": [
+      "Arrive thirty minutes early",
+      "Order food on the website",
+      "Press two to reserve a table",
+      "Pay a group deposit online"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người gọi nên làm gì nếu đi theo nhóm từ sáu người trở lên?\n(A) Đến sớm ba mươi phút\n(B) Đặt món trên trang web\n(C) Nhấn phím hai để đặt bàn\n(D) Đặt cọc nhóm trực tuyến",
+    "explanation": "Tin nhắn hướng dẫn nếu đi nhóm từ 6 người trở lên, hãy nhấn phím 2 để nói chuyện với nhân viên tiếp đón và đặt bàn trước ít nhất một ngày ('press two to speak with a host and reserve a table'), khớp với (C).",
+    "vocab": [
+      ["host", "n", "nhân viên tiếp đón khách (nhà hàng)"],
+      ["in advance", "phr", "trước (về thời gian)"]
+    ]
+  },
+  {
+    "id": 77,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following talk:",
+    "audioScript": "Good morning, volunteers, and welcome to the Greenview Park Youth Soccer Day. Before the first match begins at nine o'clock, I want to review a few important tasks. If you haven't picked up your blue volunteer shirt yet, please stop by the main pavilion behind Field One. Team captains will check in at the south entrance starting at eight thirty. Also, remember to hand out free fruit and bottled water to players at the snack table near the parking lot.",
+    "questionText": "Who is the speaker addressing?",
+    "options": [
+      "Soccer team coaches",
+      "Event volunteers",
+      "Park maintenance workers",
+      "Parents of players"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người nói đang phát biểu với ai?\n(A) Huấn luyện viên các đội bóng\n(B) Các tình nguyện viên sự kiện\n(C) Công nhân bảo trì công viên\n(D) Phụ huynh của các cầu thủ",
+    "explanation": "Người nói mở đầu bằng 'Good morning, volunteers' (Chào buổi sáng các tình nguyện viên), cho thấy đối tượng nghe là các tình nguyện viên (B).",
+    "vocab": [
+      ["volunteer", "n", "tình nguyện viên"],
+      ["pavilion", "n", "nhà chòi, sảnh lớn ngoài trời"]
+    ]
+  },
+  {
+    "id": 78,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following talk:",
+    "audioScript": "Good morning, volunteers, and welcome to the Greenview Park Youth Soccer Day. Before the first match begins at nine o'clock, I want to review a few important tasks. If you haven't picked up your blue volunteer shirt yet, please stop by the main pavilion behind Field One. Team captains will check in at the south entrance starting at eight thirty. Also, remember to hand out free fruit and bottled water to players at the snack table near the parking lot.",
+    "questionText": "Where can listeners pick up a blue shirt?",
+    "options": [
+      "At the south entrance",
+      "At the main pavilion",
+      "Near the parking lot",
+      "Inside the snack tent"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người nghe có thể nhận áo màu xanh dương ở đâu?\n(A) Ở cổng phía nam\n(B) Ở nhà chòi/sảnh chính\n(C) Gần bãi đỗ xe\n(D) Bên trong lều đồ ăn nhẹ",
+    "explanation": "Người nói dặn ai chưa nhận áo tình nguyện viên màu xanh thì ghé qua khu nhà chính phía sau Sân số 1 ('stop by the main pavilion behind Field One'), đúng với (B).",
+    "vocab": [
+      ["pick up", "phr", "nhận, lấy"],
+      ["captain", "n", "đội trưởng"]
+    ]
+  },
+  {
+    "id": 79,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following talk:",
+    "audioScript": "Good morning, volunteers, and welcome to the Greenview Park Youth Soccer Day. Before the first match begins at nine o'clock, I want to review a few important tasks. If you haven't picked up your blue volunteer shirt yet, please stop by the main pavilion behind Field One. Team captains will check in at the south entrance starting at eight thirty. Also, remember to hand out free fruit and bottled water to players at the snack table near the parking lot.",
+    "questionText": "What will be given to players at the snack table?",
+    "options": [
+      "Free water and fruit",
+      "Printed match schedules",
+      "Extra soccer balls",
+      "Blue team caps"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Cầu thủ sẽ được phát gì tại bàn đồ ăn nhẹ?\n(A) Nước uống và trái cây miễn phí\n(B) Lịch thi đấu bản in\n(C) Bóng đá dự phòng\n(D) Mũ đội màu xanh",
+    "explanation": "Người nói nhắc phát trái cây và nước đóng chai miễn phí cho các cầu thủ tại bàn đồ ăn nhẹ ('hand out free fruit and bottled water'), khớp với (A).",
+    "vocab": [
+      ["hand out", "phr", "phát ra"],
+      ["snack", "n", "đồ ăn nhẹ"]
+    ]
+  },
+  {
+    "id": 80,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following announcement:",
+    "audioScript": "Attention, library visitors. It is now eight forty-five P.M., and the Oakwood Public Library will close in fifteen minutes. Please bring any books or magazines you wish to borrow to the check-out desk on the first floor. Please note that all public computers and printers will turn off automatically at eight fifty-five. Also, don't forget to visit our used book sale in the basement tomorrow morning from nine to noon, where every paperback costs only one dollar.",
+    "questionText": "What time does the library close?",
+    "options": [
+      "At 8:45 P.M.",
+      "At 8:55 P.M.",
+      "At 9:00 P.M.",
+      "At 9:15 P.M."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Thư viện đóng cửa lúc mấy giờ?\n(A) 8:45 tối\n(B) 8:55 tối\n(C) 9:00 tối\n(D) 9:15 tối",
+    "explanation": "Thông báo nói bây giờ là 8:45 tối và thư viện sẽ đóng cửa sau 15 phút nữa ('will close in fifteen minutes'), tức là đúng 9:00 tối (C).",
+    "vocab": [
+      ["check-out desk", "n", "quầy làm thủ tục mượn sách"],
+      ["automatically", "adv", "một cách tự động"]
+    ]
+  },
+  {
+    "id": 81,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following announcement:",
+    "audioScript": "Attention, library visitors. It is now eight forty-five P.M., and the Oakwood Public Library will close in fifteen minutes. Please bring any books or magazines you wish to borrow to the check-out desk on the first floor. Please note that all public computers and printers will turn off automatically at eight fifty-five. Also, don't forget to visit our used book sale in the basement tomorrow morning from nine to noon, where every paperback costs only one dollar.",
+    "questionText": "What will happen at 8:55 P.M.?",
+    "options": [
+      "The front doors will be locked.",
+      "Computers and printers will shut down.",
+      "The book sale will begin.",
+      "Library staff will leave the building."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Điều gì sẽ xảy ra lúc 8:55 tối?\n(A) Cửa chính sẽ bị khóa.\n(B) Máy tính và máy in sẽ tự tắt.\n(C) Đợt bán sách sẽ bắt đầu.\n(D) Nhân viên thư viện sẽ rời tòa nhà.",
+    "explanation": "Thông báo lưu ý toàn bộ máy tính và máy in công cộng sẽ tự động tắt vào lúc 8:55 ('turn off automatically at eight fifty-five'), khớp với (B).",
+    "vocab": [
+      ["printer", "n", "máy in"],
+      ["public", "adj", "công cộng"]
+    ]
+  },
+  {
+    "id": 82,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following announcement:",
+    "audioScript": "Attention, library visitors. It is now eight forty-five P.M., and the Oakwood Public Library will close in fifteen minutes. Please bring any books or magazines you wish to borrow to the check-out desk on the first floor. Please note that all public computers and printers will turn off automatically at eight fifty-five. Also, don't forget to visit our used book sale in the basement tomorrow morning from nine to noon, where every paperback costs only one dollar.",
+    "questionText": "What is taking place in the basement tomorrow morning?",
+    "options": [
+      "A children's story hour",
+      "A computer training class",
+      "A used book sale",
+      "A meeting with a local author"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Sáng mai có hoạt động gì diễn ra ở tầng hầm?\n(A) Giờ kể chuyện cho trẻ em\n(B) Lớp học tin học\n(C) Đợt bán sách cũ\n(D) Buổi gặp gỡ tác giả địa phương",
+    "explanation": "Người nói nhắc khách ghé thăm đợt bán sách cũ ở tầng hầm vào sáng mai từ 9 giờ đến trưa ('used book sale in the basement tomorrow morning'), khớp với (C).",
+    "vocab": [
+      ["used book", "n", "sách cũ"],
+      ["paperback", "n", "sách bìa mềm"]
+    ]
+  },
+  {
+    "id": 83,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following message:",
+    "audioScript": "Hello, Ms. Davis. This is Brian Carter from the Human Resources office at BrightStar Logistics. Thank you for applying for our office receptionist position. We were very impressed with your resume and would like to invite you for an interview this Thursday, May fourteenth, at two P.M. When you arrive, please park in the visitor spaces near the front gate and ask the security guard for a guest badge. Please call me back at five-five-five, zero-one-four-eight to confirm your appointment.",
+    "questionText": "Why is Brian Carter calling Ms. Davis?",
+    "options": [
+      "To offer her a job immediately",
+      "To invite her to a job interview",
+      "To ask for her mailing address",
+      "To reschedule a staff meeting"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao Brian Carter gọi cho cô Davis?\n(A) Để mời cô ấy nhận việc ngay lập tức\n(B) Để mời cô ấy đi phỏng vấn xin việc\n(C) Để hỏi địa chỉ gửi thư của cô ấy\n(D) Để dời lịch họp nhân viên",
+    "explanation": "Brian Carter nói họ ấn tượng với hồ sơ của cô ấy và muốn mời cô đến phỏng vấn vào thứ Năm lúc 2 giờ chiều ('invite you for an interview'), đúng với (B).",
+    "vocab": [
+      ["Human Resources", "n", "phòng Nhân sự"],
+      ["impressed", "adj", "ấn tượng"]
+    ]
+  },
+  {
+    "id": 84,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following message:",
+    "audioScript": "Hello, Ms. Davis. This is Brian Carter from the Human Resources office at BrightStar Logistics. Thank you for applying for our office receptionist position. We were very impressed with your resume and would like to invite you for an interview this Thursday, May fourteenth, at two P.M. When you arrive, please park in the visitor spaces near the front gate and ask the security guard for a guest badge. Please call me back at five-five-five, zero-one-four-eight to confirm your appointment.",
+    "questionText": "What should Ms. Davis get from the security guard?",
+    "options": [
+      "A parking ticket",
+      "A company brochure",
+      "A guest badge",
+      "An application form"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Cô Davis nên lấy gì từ nhân viên bảo vệ?\n(A) Vé đỗ xe\n(B) Tờ giới thiệu công ty\n(C) Thẻ khách\n(D) Mẫu đơn xin việc",
+    "explanation": "Người gọi dặn khi tới nơi hãy hỏi nhân viên bảo vệ để nhận thẻ khách ('ask the security guard for a guest badge'), khớp với (C).",
+    "vocab": [
+      ["guest badge", "n", "thẻ dành cho khách"],
+      ["security guard", "n", "nhân viên bảo vệ"]
+    ]
+  },
+  {
+    "id": 85,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following message:",
+    "audioScript": "Hello, Ms. Davis. This is Brian Carter from the Human Resources office at BrightStar Logistics. Thank you for applying for our office receptionist position. We were very impressed with your resume and would like to invite you for an interview this Thursday, May fourteenth, at two P.M. When you arrive, please park in the visitor spaces near the front gate and ask the security guard for a guest badge. Please call me back at five-five-five, zero-one-four-eight to confirm your appointment.",
+    "questionText": "What is Ms. Davis asked to do after hearing the message?",
+    "options": [
+      "Send an updated resume",
+      "Call back to confirm the appointment",
+      "Email two references",
+      "Fill out an online survey"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Cô Davis được yêu cầu làm gì sau khi nghe tin nhắn?\n(A) Gửi bản sơ yếu lý lịch cập nhật\n(B) Gọi lại để xác nhận cuộc hẹn\n(C) Gửi email hai người giới thiệu\n(D) Điền khảo sát trực tuyến",
+    "explanation": "Cuối lời nhắn, anh Brian yêu cầu cô gọi lại số 555-0148 để xác nhận lịch hẹn ('call me back... to confirm your appointment'), khớp với (B).",
+    "vocab": [
+      ["confirm", "v", "xác nhận"],
+      ["appointment", "n", "cuộc hẹn"]
+    ]
+  },
+  {
+    "id": 86,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following talk:",
+    "audioScript": "Welcome to the orientation for our small warehouse storage team. Before you start moving boxes today, let's go over three safety rules. First, always store heavy cartons on the bottom shelves so nothing falls from above. Second, keep all walking paths clear of plastic wrap and wooden pallets. Finally, stay inside the yellow painted walkway whenever forklifts are moving through the main aisle. If you notice any damaged shelf or loose label, please report it to your shift supervisor immediately.",
+    "questionText": "Where are heavy cartons supposed to be placed?",
+    "options": [
+      "On the top racks",
+      "On the bottom shelves",
+      "Outside the main door",
+      "Inside the office hallway"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Các thùng hàng nặng phải được đặt ở đâu?\n(A) Trên các giá cao nhất\n(B) Trên các kệ dưới cùng\n(C) Bên ngoài cửa chính\n(D) Trong hành lang văn phòng",
+    "explanation": "Quy tắc an toàn đầu tiên nêu rõ luôn cất các thùng nặng ở các kệ dưới cùng để tránh rơi từ trên cao ('store heavy cartons on the bottom shelves'), khớp với (B).",
+    "vocab": [
+      ["orientation", "n", "buổi định hướng, hướng dẫn ban đầu"],
+      ["pallet", "n", "tấm kê hàng (bằng gỗ/nhựa)"]
+    ]
+  },
+  {
+    "id": 87,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following talk:",
+    "audioScript": "Welcome to the orientation for our small warehouse storage team. Before you start moving boxes today, let's go over three safety rules. First, always store heavy cartons on the bottom shelves so nothing falls from above. Second, keep all walking paths clear of plastic wrap and wooden pallets. Finally, stay inside the yellow painted walkway whenever forklifts are moving through the main aisle. If you notice any damaged shelf or loose label, please report it to your shift supervisor immediately.",
+    "questionText": "Why should workers stay inside the yellow painted walkway?",
+    "options": [
+      "To avoid wet paint on the floor",
+      "To stay safe when forklifts pass by",
+      "To keep boxes away from sunlight",
+      "To find the exit faster"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao nhân viên phải đi bên trong lối đi sơn màu vàng?\n(A) Để tránh sơn ướt trên sàn\n(B) Để giữ an toàn khi xe nâng đi qua\n(C) Để giữ các thùng hàng tránh ánh nắng\n(D) Để tìm lối ra nhanh hơn",
+    "explanation": "Người nói dặn nhân viên ở bên trong vạch đi bộ sơn vàng bất cứ khi nào xe nâng di chuyển qua lối đi chính ('whenever forklifts are moving through the main aisle'), nhằm đảm bảo an toàn (B).",
+    "vocab": [
+      ["walkway", "n", "lối đi bộ"],
+      ["plastic wrap", "n", "màng bọc nhựa"]
+    ]
+  },
+  {
+    "id": 88,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following talk:",
+    "audioScript": "Welcome to the orientation for our small warehouse storage team. Before you start moving boxes today, let's go over three safety rules. First, always store heavy cartons on the bottom shelves so nothing falls from above. Second, keep all walking paths clear of plastic wrap and wooden pallets. Finally, stay inside the yellow painted walkway whenever forklifts are moving through the main aisle. If you notice any damaged shelf or loose label, please report it to your shift supervisor immediately.",
+    "questionText": "What should listeners do if they see a damaged shelf?",
+    "options": [
+      "Repair it themselves",
+      "Move the shelf outside",
+      "Tell the shift supervisor",
+      "Write a note on the wall"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người nghe nên làm gì nếu thấy một chiếc kệ bị hỏng?\n(A) Tự sửa chữa nó\n(B) Chuyển chiếc kệ ra ngoài\n(C) Báo cho người giám sát ca\n(D) Viết ghi chú lên tường",
+    "explanation": "Cuối bài nói, người hướng dẫn dặn nếu thấy kệ hỏng hay nhãn dán bị bong thì phải báo ngay cho giám sát ca ('report it to your shift supervisor immediately'), khớp với (C).",
+    "vocab": [
+      ["loose", "adj", "lỏng lẻo, bị bong"],
+      ["supervisor", "n", "người giám sát"]
+    ]
+  },
+  {
+    "id": 89,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following announcement:",
+    "audioScript": "Good afternoon, building staff. This is a reminder from Facility Management about parking lot maintenance this weekend. From Friday at six P.M. until Sunday evening, the north parking lot will be closed so crews can repaint lane lines and repair broken lights. During that time, anyone driving to the office may park free of charge in the City Center Garage across the street. Please remember to display your company ID card on your dashboard when entering the garage.",
+    "questionText": "Why will the north parking lot be closed this weekend?",
+    "options": [
+      "A street festival is scheduled there.",
+      "Workers are painting lines and fixing lights.",
+      "A new security gate is being installed.",
+      "Heavy snow needs to be cleared."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao bãi đỗ xe phía bắc sẽ đóng cửa cuối tuần này?\n(A) Một lễ hội đường phố được lên lịch ở đó.\n(B) Công nhân đang kẻ lại vạch làn và sửa đèn.\n(C) Một cổng an ninh mới đang được lắp đặt.\n(D) Tuyết dày cần được dọn dẹp.",
+    "explanation": "Thông báo nêu rõ bãi đỗ xe phía bắc đóng cửa để đội thi công sơn lại vạch kẻ làn và sửa đèn hỏng ('repaint lane lines and repair broken lights'), khớp với (B).",
+    "vocab": [
+      ["maintenance", "n", "bảo trì, bảo dưỡng"],
+      ["lane line", "n", "vạch kẻ làn xe"]
+    ]
+  },
+  {
+    "id": 90,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following announcement:",
+    "audioScript": "Good afternoon, building staff. This is a reminder from Facility Management about parking lot maintenance this weekend. From Friday at six P.M. until Sunday evening, the north parking lot will be closed so crews can repaint lane lines and repair broken lights. During that time, anyone driving to the office may park free of charge in the City Center Garage across the street. Please remember to display your company ID card on your dashboard when entering the garage.",
+    "questionText": "Where can employees park for free during the maintenance?",
+    "options": [
+      "In the south visitor lot",
+      "Along the main avenue",
+      "In the City Center Garage",
+      "Behind the warehouse"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Nhân viên có thể đỗ xe miễn phí ở đâu trong thời gian bảo trì?\n(A) Ở bãi khách phía nam\n(B) Dọc theo đại lộ chính\n(C) Trong Nhà xe City Center\n(D) Phía sau nhà kho",
+    "explanation": "Người thông báo cho biết mọi người có thể đỗ miễn phí tại Nhà xe City Center ở bên kia đường ('park free of charge in the City Center Garage'), đúng với (C).",
+    "vocab": [
+      ["free of charge", "phr", "miễn phí"],
+      ["crew", "n", "đội, nhóm công nhân"]
+    ]
+  },
+  {
+    "id": 91,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following announcement:",
+    "audioScript": "Good afternoon, building staff. This is a reminder from Facility Management about parking lot maintenance this weekend. From Friday at six P.M. until Sunday evening, the north parking lot will be closed so crews can repaint lane lines and repair broken lights. During that time, anyone driving to the office may park free of charge in the City Center Garage across the street. Please remember to display your company ID card on your dashboard when entering the garage.",
+    "questionText": "What should employees show on their dashboard?",
+    "options": [
+      "A parking receipt",
+      "Their driver's license",
+      "A green sticker",
+      "Their company ID card"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Nhân viên cần đặt gì lên bảng táp-lô xe?\n(A) Biên lai đỗ xe\n(B) Bằng lái xe của họ\n(C) Một miếng dán màu xanh lá\n(D) Thẻ nhân viên công ty",
+    "explanation": "Cuối thông báo dặn nhân viên nhớ đặt thẻ nhân viên công ty trên bảng điều khiển trước xe khi vào nhà xe ('display your company ID card on your dashboard'), khớp với (D).",
+    "vocab": [
+      ["dashboard", "n", "bảng táp-lô (trước vô lăng ô tô)"],
+      ["display", "v", "đặt lộ ra, trình ra"]
+    ]
+  },
+  {
+    "id": 92,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following advertisement:",
+    "audioScript": "Looking for a quick and delicious lunch downtown? Visit Sunny Bowl Kitchen on Market Street! Every weekday between eleven and two, we offer a fresh noodle or rice bowl with a cold drink for just nine dollars and fifty cents. All our dishes are prepared daily using local vegetables and lean meats, with vegetarian options always available. Best of all, customers who spend fifteen dollars or more receive one hour of free parking behind our restaurant. Stop by today!",
+    "questionText": "What is being advertised?",
+    "options": [
+      "A grocery delivery app",
+      "A downtown restaurant",
+      "A cooking class",
+      "A farmers market"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Thứ gì đang được quảng cáo?\n(A) Một ứng dụng giao hàng tạp hóa\n(B) Một nhà hàng ở khu trung tâm\n(C) Một lớp học nấu ăn\n(D) Một khu chợ nông sản",
+    "explanation": "Quảng cáo giới thiệu Sunny Bowl Kitchen trên phố Market với thực đơn bữa trưa nhanh ngon và chỗ đỗ xe sau nhà hàng, tức là quảng cáo cho một nhà hàng ở trung tâm (B).",
+    "vocab": [
+      ["weekday", "n", "ngày trong tuần (thứ 2–6)"],
+      ["vegetarian", "adj", "chay, dành cho người ăn chay"]
+    ]
+  },
+  {
+    "id": 93,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following advertisement:",
+    "audioScript": "Looking for a quick and delicious lunch downtown? Visit Sunny Bowl Kitchen on Market Street! Every weekday between eleven and two, we offer a fresh noodle or rice bowl with a cold drink for just nine dollars and fifty cents. All our dishes are prepared daily using local vegetables and lean meats, with vegetarian options always available. Best of all, customers who spend fifteen dollars or more receive one hour of free parking behind our restaurant. Stop by today!",
+    "questionText": "How much does the weekday lunch special cost?",
+    "options": [
+      "$8.50",
+      "$9.50",
+      "$11.00",
+      "$15.00"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Suất ăn trưa đặc biệt ngày thường có giá bao nhiêu?\n(A) 8,50 đô la\n(B) 9,50 đô la\n(C) 11,00 đô la\n(D) 15,00 đô la",
+    "explanation": "Quảng cáo nói tô mì hoặc tô cơm kèm đồ uống lạnh giá chỉ 9 đô la 50 xu ('nine dollars and fifty cents'), tức là $9.50 (B).",
+    "vocab": [
+      ["lean meat", "n", "thịt nạc"],
+      ["local", "adj", "địa phương"]
+    ]
+  },
+  {
+    "id": 94,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following advertisement:",
+    "audioScript": "Looking for a quick and delicious lunch downtown? Visit Sunny Bowl Kitchen on Market Street! Every weekday between eleven and two, we offer a fresh noodle or rice bowl with a cold drink for just nine dollars and fifty cents. All our dishes are prepared daily using local vegetables and lean meats, with vegetarian options always available. Best of all, customers who spend fifteen dollars or more receive one hour of free parking behind our restaurant. Stop by today!",
+    "questionText": "How can customers get one hour of free parking?",
+    "options": [
+      "By ordering online",
+      "By coming before eleven A.M.",
+      "By spending at least fifteen dollars",
+      "By bringing a printed coupon"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Khách hàng làm thế nào để được đỗ xe miễn phí một giờ?\n(A) Bằng cách đặt hàng trực tuyến\n(B) Bằng cách đến trước 11 giờ sáng\n(C) Bằng cách chi tiêu ít nhất mười lăm đô la\n(D) Bằng cách mang theo phiếu giảm giá bản in",
+    "explanation": "Người nói cho biết khách hàng chi tiêu từ 15 đô la trở lên sẽ được tặng 1 giờ đỗ xe miễn phí phía sau nhà hàng ('spend fifteen dollars or more'), khớp với (C).",
+    "vocab": [
+      ["available", "adj", "có sẵn"],
+      ["spend", "v", "chi tiêu"]
+    ]
+  },
+  {
+    "id": 95,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following tour:",
+    "audioScript": "Welcome, everyone, to our tour of the newly renovated Maplewood City Library. Right here on the ground floor, you can see our bright children's corner and our self-service return machines. As we walk up to the second floor, you'll find our quiet reading room, which now has forty new study desks with power outlets. Beside the reading room is our free computer lab, open to all residents with a library card. At the end of the tour, enjoy complimentary coffee in the lobby.",
+    "questionText": "What is located on the ground floor?",
+    "options": [
+      "The quiet reading room",
+      "The free computer lab",
+      "The children's corner",
+      "The staff break room"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Khu vực nào nằm ở tầng trệt?\n(A) Phòng đọc yên tĩnh\n(B) Phòng máy tính miễn phí\n(C) Góc dành cho trẻ em\n(D) Phòng nghỉ của nhân viên",
+    "explanation": "Hướng dẫn viên chỉ ra ngay tại tầng trệt có góc thiếu nhi sáng sủa và máy trả sách tự động ('ground floor... bright children's corner'), khớp với (C).",
+    "vocab": [
+      ["renovate", "v", "cải tạo, nâng cấp"],
+      ["self-service", "adj", "tự phục vụ"]
+    ]
+  },
+  {
+    "id": 96,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following tour:",
+    "audioScript": "Welcome, everyone, to our tour of the newly renovated Maplewood City Library. Right here on the ground floor, you can see our bright children's corner and our self-service return machines. As we walk up to the second floor, you'll find our quiet reading room, which now has forty new study desks with power outlets. Beside the reading room is our free computer lab, open to all residents with a library card. At the end of the tour, enjoy complimentary coffee in the lobby.",
+    "questionText": "What is new in the quiet reading room?",
+    "options": [
+      "Forty study desks with power outlets",
+      "Large windows facing a park",
+      "Soundproof study booths",
+      "New sofa chairs for visitors"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Có gì mới trong phòng đọc yên tĩnh?\n(A) Bốn mươi bàn học có ổ cắm điện\n(B) Cửa sổ lớn hướng ra công viên\n(C) Các buồng học cách âm\n(D) Ghế sofa mới cho khách tham quan",
+    "explanation": "Bài giới thiệu nói phòng đọc yên tĩnh trên tầng hai hiện có 40 bàn học mới kèm ổ cắm điện ('forty new study desks with power outlets'), đúng với (A).",
+    "vocab": [
+      ["power outlet", "n", "ổ cắm điện"],
+      ["resident", "n", "cư dân"]
+    ]
+  },
+  {
+    "id": 97,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following tour:",
+    "audioScript": "Welcome, everyone, to our tour of the newly renovated Maplewood City Library. Right here on the ground floor, you can see our bright children's corner and our self-service return machines. As we walk up to the second floor, you'll find our quiet reading room, which now has forty new study desks with power outlets. Beside the reading room is our free computer lab, open to all residents with a library card. At the end of the tour, enjoy complimentary coffee in the lobby.",
+    "questionText": "What will visitors receive at the end of the tour?",
+    "options": [
+      "A free book bag",
+      "A city map",
+      "Free coffee",
+      "A library calendar"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Khách tham quan sẽ nhận được gì vào cuối chuyến tham quan?\n(A) Một túi đựng sách miễn phí\n(B) Một bản đồ thành phố\n(C) Cà phê miễn phí\n(D) Một cuốn lịch của thư viện",
+    "explanation": "Cuối bài tham quan, người dẫn đoàn mời khách thưởng thức cà phê miễn phí tại sảnh ('enjoy complimentary coffee in the lobby'), khớp với (C).",
+    "vocab": [
+      ["complimentary", "adj", "miễn phí (tặng kèm)"],
+      ["lobby", "n", "sảnh"]
+    ]
+  },
+  {
+    "id": 98,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following introduction:",
+    "audioScript": "Good morning, everyone, and thank you for attending the Downtown Hospitality Job Fair. Before our interview sessions begin, I am pleased to introduce our guest speaker, Chef Hannah Park. Over the past twelve years, Hannah has trained more than sixty young cooks and currently manages three popular family restaurants in the city. Today, she will talk about what kitchen managers look for during a job interview and how new workers can grow quickly in the food service industry. Please join me in welcoming Hannah Park.",
+    "questionText": "Where is this introduction taking place?",
+    "options": [
+      "At a cooking competition",
+      "At a hospitality job fair",
+      "At a restaurant opening party",
+      "At a hotel staff dinner"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Lời giới thiệu này đang diễn ra ở đâu?\n(A) Tại một cuộc thi nấu ăn\n(B) Tại một hội chợ việc làm ngành dịch vụ - nhà hàng khách sạn\n(C) Tại tiệc khai trương nhà hàng\n(D) Tại bữa tối nhân viên khách sạn",
+    "explanation": "Người dẫn chương trình cảm ơn mọi người đã tham dự Hội chợ Việc làm Ngành Nhà hàng - Khách sạn Khu trung tâm ('Downtown Hospitality Job Fair'), khớp với (B).",
+    "vocab": [
+      ["hospitality", "n", "ngành nhà hàng, khách sạn, dịch vụ"],
+      ["job fair", "n", "hội chợ việc làm"]
+    ]
+  },
+  {
+    "id": 99,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following introduction:",
+    "audioScript": "Good morning, everyone, and thank you for attending the Downtown Hospitality Job Fair. Before our interview sessions begin, I am pleased to introduce our guest speaker, Chef Hannah Park. Over the past twelve years, Hannah has trained more than sixty young cooks and currently manages three popular family restaurants in the city. Today, she will talk about what kitchen managers look for during a job interview and how new workers can grow quickly in the food service industry. Please join me in welcoming Hannah Park.",
+    "questionText": "What does Hannah Park currently do?",
+    "options": [
+      "She teaches at a high school.",
+      "She manages three family restaurants.",
+      "She writes restaurant reviews.",
+      "She designs kitchen equipment."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Hiện tại Hannah Park đang làm gì?\n(A) Cô ấy dạy học ở một trường trung học.\n(B) Cô ấy quản lý ba nhà hàng gia đình.\n(C) Cô ấy viết bài đánh giá nhà hàng.\n(D) Cô ấy thiết kế thiết bị nhà bếp.",
+    "explanation": "Lời giới thiệu cho biết Hannah hiện đang quản lý ba nhà hàng gia đình nổi tiếng trong thành phố ('currently manages three popular family restaurants'), đúng với (B).",
+    "vocab": [
+      ["guest speaker", "n", "diễn giả khách mời"],
+      ["train", "v", "đào tạo, huấn luyện"]
+    ]
+  },
+  {
+    "id": 100,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following introduction:",
+    "audioScript": "Good morning, everyone, and thank you for attending the Downtown Hospitality Job Fair. Before our interview sessions begin, I am pleased to introduce our guest speaker, Chef Hannah Park. Over the past twelve years, Hannah has trained more than sixty young cooks and currently manages three popular family restaurants in the city. Today, she will talk about what kitchen managers look for during a job interview and how new workers can grow quickly in the food service industry. Please join me in welcoming Hannah Park.",
+    "questionText": "What will Hannah Park talk about today?",
+    "options": [
+      "How to open a food truck",
+      "How to plan a restaurant menu",
+      "What kitchen managers seek in interviews",
+      "Why local farms are important"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Hôm nay Hannah Park sẽ nói về chủ đề gì?\n(A) Cách mở một xe bán đồ ăn\n(B) Cách lên thực đơn nhà hàng\n(C) Những gì quản lý bếp tìm kiếm trong buổi phỏng vấn\n(D) Tại sao các trang trại địa phương lại quan trọng",
+    "explanation": "Diễn giả sẽ chia sẻ về những điều quản lý bếp tìm kiếm trong buổi phỏng vấn xin việc và cách nhân viên mới phát triển nhanh trong ngành ('what kitchen managers look for during a job interview'), khớp với (C).",
+    "vocab": [
+      ["food service industry", "n", "ngành dịch vụ ăn uống"],
+      ["session", "n", "phiên, buổi"]
+    ]
+  }
+]

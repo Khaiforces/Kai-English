@@ -1,0 +1,136 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "imageType": "laboratory_microscope",
+    "imageCaption": "Một kỹ thuật viên phòng thí nghiệm mặc áo blouse trắng đang nhìn qua kính hiển vi để kiểm tra mẫu vật.",
+    "imageUrl": "listening/images/lv2-test-05/part1/q1.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A technician is looking through a microscope in a laboratory.",
+      "A doctor is handing a prescription to a patient.",
+      "Some glass bottles are being packed into a cardboard box.",
+      "A worker is wiping down a glass window with a cloth."
+    ],
+    "correct": "A",
+    "translation": "(A) Một kỹ thuật viên đang nhìn qua kính hiển vi trong phòng thí nghiệm.\n(B) Một bác sĩ đang đưa đơn thuốc cho bệnh nhân.\n(C) Một vài chai thủy tinh đang được đóng vào thùng các-tông.\n(D) Một nhân viên đang lau cửa sổ kính bằng khăn vải.",
+    "explanation": "Phương án (A) mô tả chính xác người kỹ thuật viên/nhà khoa học đang quan sát qua kính hiển vi trong phòng thí nghiệm. Các phương án (B), (C), (D) nói về đưa đơn thuốc, đóng gói chai lọ và lau kính không xuất hiện trong ảnh.",
+    "vocab": [
+      ["technician", "n", "kỹ thuật viên"],
+      ["microscope", "n", "kính hiển vi"],
+      ["laboratory", "n", "phòng thí nghiệm"],
+      ["prescription", "n", "đơn thuốc"]
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "imageType": "hotel_lobby_lounge",
+    "imageCaption": "Khu vực sảnh chờ khách sạn với những chiếc ghế sofa bọc đệm êm ái, một bàn trà nhỏ có nến đặt giữa và các đèn gắn tường.",
+    "imageUrl": "listening/images/lv2-test-05/part1/q2.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Guests are lining up to check in at the front desk.",
+      "Cushioned sofas are arranged around a small coffee table.",
+      "A bellhop is loading suitcases onto a luggage cart.",
+      "Waiters are clearing dishes from a long dining table."
+    ],
+    "correct": "B",
+    "translation": "(A) Khách đang xếp hàng làm thủ tục nhận phòng tại quầy lễ tân.\n(B) Những chiếc ghế sofa bọc đệm được sắp xếp quanh một bàn trà nhỏ.\n(C) Nhân viên khuân vác đang xếp vali lên xe đẩy hành lý.\n(D) Nhân viên phục vụ đang dọn đĩa khỏi một bàn ăn dài.",
+    "explanation": "Trong ảnh là không gian sảnh khách sạn yên tĩnh, không có người, với ghế sofa bọc đệm xếp quanh bàn trà có đặt nến và đèn tường. Phương án (B) mô tả đúng cảnh vật này.",
+    "vocab": [
+      ["cushioned", "adj", "có bọc đệm"],
+      ["lobby", "n", "sảnh chờ"],
+      ["arrange", "v", "sắp xếp, bố trí"]
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "imageType": "white_desk_laptop",
+    "imageCaption": "Góc nhìn từ trên xuống cho thấy bàn phím máy tính xách tay đang mở, một cốc cà phê và một chậu cây nhỏ đặt trên bàn làm việc màu trắng.",
+    "imageUrl": "listening/images/lv2-test-05/part1/q3.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Someone is typing on a laptop in a crowded cafe.",
+      "A desk lamp has been knocked over onto the floor.",
+      "An open laptop and a coffee mug sit on a white desk.",
+      "Several binders are stacked beside a desktop printer."
+    ],
+    "correct": "C",
+    "translation": "(A) Có người đang gõ máy tính xách tay trong một quán cà phê đông đúc.\n(B) Một chiếc đèn bàn đã bị làm đổ xuống sàn.\n(C) Một chiếc máy tính xách tay đang mở và một cốc cà phê đặt trên bàn trắng.\n(D) Nhiều bìa kẹp hồ sơ được xếp cạnh máy in để bàn.",
+    "explanation": "Ảnh chụp từ trên xuống bàn làm việc trắng gồm laptop đang mở, cốc cà phê và chậu cây nhỏ. Phương án (C) đúng với các đồ vật có trong ảnh; không có người gõ máy hay máy in.",
+    "vocab": [
+      ["mug", "n", "cốc, ca uống nước"],
+      ["potted plant", "n", "cây trồng trong chậu"],
+      ["stack", "v", "xếp chồng"]
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "imageType": "exterior_rope_workers",
+    "imageCaption": "Hai công nhân đeo dây đai bảo hộ đang treo mình trên dây thừng để vệ sinh hoặc sửa chữa bức tường bên ngoài tòa nhà.",
+    "imageUrl": "listening/images/lv2-test-05/part1/q4.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Two workers are suspended on ropes along an exterior wall.",
+      "Painters are setting up wooden ladders on a sidewalk.",
+      "Pedestrians are walking under a covered entrance.",
+      "A construction crane is lifting steel beams onto a roof."
+    ],
+    "correct": "A",
+    "translation": "(A) Hai công nhân đang được treo trên dây thừng dọc theo bức tường bên ngoài.\n(B) Thợ sơn đang dựng thang gỗ trên vỉa hè.\n(C) Người đi bộ đang đi dưới lối vào có mái che.\n(D) Cần cẩu xây dựng đang nâng dầm thép lên mái nhà.",
+    "explanation": "Hình ảnh cho thấy hai công nhân đang đu dây bảo hộ dọc mặt ngoài tòa nhà để vệ sinh/bảo trì, khớp hoàn toàn với phương án (A). Không có thang gỗ, người đi bộ hay cần cẩu.",
+    "vocab": [
+      ["suspend", "v", "treo lơ lửng"],
+      ["harness", "n", "dây đai bảo hộ"],
+      ["exterior", "adj", "bên ngoài, ngoại thất"]
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "imageType": "harbor_wooden_dock",
+    "imageCaption": "Một bến tàu bằng gỗ có lan can phản chiếu xuống mặt nước cảng phẳng lặng.",
+    "imageUrl": "listening/images/lv2-test-05/part1/q5.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Tourists are boarding a ferry in heavy rain.",
+      "Cargo containers are being unloaded at a busy port.",
+      "Fishermen are pulling nets onto a small boat.",
+      "A wooden dock with a railing is reflected in calm water."
+    ],
+    "correct": "D",
+    "translation": "(A) Du khách đang lên phà trong cơn mưa lớn.\n(B) Các container hàng hóa đang được dỡ xuống tại một cảng sầm uất.\n(C) Ngư dân đang kéo lưới lên một chiếc thuyền nhỏ.\n(D) Một bến tàu bằng gỗ có lan can phản chiếu trên mặt nước phẳng lặng.",
+    "explanation": "Ảnh chụp bến tàu gỗ yên tĩnh có lan can in bóng xuống mặt nước lặng của bến cảng. Phương án (D) miêu tả đúng bức ảnh; các đáp án (A), (B), (C) nhắc tới người, mưa và tàu hàng không có trong hình.",
+    "vocab": [
+      ["dock", "n", "bến tàu, cầu cảng"],
+      ["railing", "n", "lan can, tay vịn"],
+      ["reflect", "v", "phản chiếu"],
+      ["calm", "adj", "phẳng lặng, êm đềm"]
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "imageType": "market_egg_shelves",
+    "imageCaption": "Một khách hàng đang đứng cạnh các kệ trưng bày chất đầy hộp trứng và hàng hóa đóng gói trong cửa hàng thực phẩm.",
+    "imageUrl": "listening/images/lv2-test-05/part1/q6.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A cashier is scanning groceries at a checkout lane.",
+      "A shopper is standing next to shelves stocked with goods.",
+      "Fresh flowers are being placed in buckets near a door.",
+      "A baker is taking trays of bread out of an oven."
+    ],
+    "correct": "B",
+    "translation": "(A) Thu ngân đang quét mã hàng tạp hóa tại quầy thanh toán.\n(B) Một người mua sắm đang đứng cạnh các kệ chất đầy hàng hóa.\n(C) Hoa tươi đang được đặt vào xô gần cửa ra vào.\n(D) Thợ làm bánh đang lấy các khay bánh mì ra khỏi lò nướng.",
+    "explanation": "Trong ảnh có một người mua hàng đứng bên cạnh kệ trưng bày nhiều vỉ trứng và thực phẩm đóng gói. Phương án (B) đúng nhất; không có quầy thu ngân, hoa tươi hay lò nướng.",
+    "vocab": [
+      ["shopper", "n", "người mua sắm"],
+      ["stock", "v", "chất đầy, dự trữ hàng"],
+      ["carton", "n", "hộp bìa, vỉ đựng"]
+    ]
+  }
+]

@@ -3,7 +3,7 @@
     "id": 71,
     "part": 4,
     "passageTitle": "Questions 71-73 refer to the following announcement:",
-    "audioScript": "Attention, shoppers at FreshMart Supermarket. It is now eight thirty, and our store will close in thirty minutes. For the last half hour of the evening, all fresh bread and pastries in our bakery section are fifty percent off. Also, please remember that checkouts seven and eight are for customers with ten items or fewer. If you need help finding anything before closing, feel free to ask a staff member in a green vest.",
+    "audioScript": "Attention, shoppers at FreshMart Supermarket. It is now eight thirty, and our store will close in thirty minutes. For the last half hour of the evening, all fresh bread and pastries in our bakery section are fifty percent off. Also, please remember that checkouts seven and eight are for customers with ten items or fewer. If you need help finding anything before closing, feel free to ask a staff member in a green vest. Our cashiers can also help you bag your groceries.",
     "questionText": "Where is this announcement being made?",
     "options": [
       "At a shopping mall food court",
@@ -24,7 +24,7 @@
     "id": 72,
     "part": 4,
     "passageTitle": "Questions 71-73 refer to the following announcement:",
-    "audioScript": "Attention, shoppers at FreshMart Supermarket. It is now eight thirty, and our store will close in thirty minutes. For the last half hour of the evening, all fresh bread and pastries in our bakery section are fifty percent off. Also, please remember that checkouts seven and eight are for customers with ten items or fewer. If you need help finding anything before closing, feel free to ask a staff member in a green vest.",
+    "audioScript": "Attention, shoppers at FreshMart Supermarket. It is now eight thirty, and our store will close in thirty minutes. For the last half hour of the evening, all fresh bread and pastries in our bakery section are fifty percent off. Also, please remember that checkouts seven and eight are for customers with ten items or fewer. If you need help finding anything before closing, feel free to ask a staff member in a green vest. Our cashiers can also help you bag your groceries.",
     "questionText": "What time does FreshMart Supermarket close?",
     "options": [
       "At 8:00 P.M.",
@@ -45,17 +45,17 @@
     "id": 73,
     "part": 4,
     "passageTitle": "Questions 71-73 refer to the following announcement:",
-    "audioScript": "Attention, shoppers at FreshMart Supermarket. It is now eight thirty, and our store will close in thirty minutes. For the last half hour of the evening, all fresh bread and pastries in our bakery section are fifty percent off. Also, please remember that checkouts seven and eight are for customers with ten items or fewer. If you need help finding anything before closing, feel free to ask a staff member in a green vest.",
-    "questionText": "Who can use checkouts seven and eight?",
+    "audioScript": "Attention, shoppers at FreshMart Supermarket. It is now eight thirty, and our store will close in thirty minutes. For the last half hour of the evening, all fresh bread and pastries in our bakery section are fifty percent off. Also, please remember that checkouts seven and eight are for customers with ten items or fewer. If you need help finding anything before closing, feel free to ask a staff member in a green vest. Our cashiers can also help you bag your groceries.",
+    "questionText": "What must shoppers with more than ten items do?",
     "options": [
-      "Customers paying only with cash",
-      "Customers buying only bakery items",
-      "Customers with ten or fewer items",
-      "Supermarket employees after their shift"
+      "Use a different checkout lane",
+      "Pay with cash only",
+      "Leave the store before closing",
+      "Ask a staff member for a basket"
     ],
-    "correct": "C",
-    "translation": "Câu hỏi: Ai có thể sử dụng quầy thanh toán số bảy và số tám?\n(A) Khách hàng chỉ thanh toán bằng tiền mặt\n(B) Khách hàng chỉ mua các món bánh\n(C) Khách hàng có từ mười món hàng trở xuống\n(D) Nhân viên siêu thị sau ca làm việc",
-    "explanation": "Thông báo nêu rõ quầy thanh toán số 7 và 8 dành cho khách mua 10 món trở xuống ('with ten items or fewer'), khớp với (C).",
+    "correct": "A",
+    "translation": "Câu hỏi: Khách mua hơn mười món phải làm gì?\n(A) Dùng một quầy thu ngân khác\n(B) Chỉ trả bằng tiền mặt\n(C) Rời cửa hàng trước giờ đóng cửa\n(D) Xin nhân viên một chiếc giỏ",
+    "explanation": "Thông báo nói quầy 7 và 8 chỉ dành cho khách có từ mười món trở xuống, nên khách mua nhiều hơn phải dùng quầy khác — (A) đúng. Ba phương án còn lại không được nhắc đến.",
     "vocab": [
       ["item", "n", "món hàng"],
       ["fewer", "adj", "ít hơn (đếm được)"],
@@ -66,7 +66,7 @@
     "id": 74,
     "part": 4,
     "passageTitle": "Questions 74-76 refer to the following voicemail message:",
-    "audioScript": "Hello, Mr. Rivera. This is Sam calling from Westside Auto Repair. We finished inspecting your blue sedan and changed the engine oil and air filter as you requested. Your front tires still have plenty of tread, so you do not need to replace them yet. Your total bill is one hundred twenty dollars. You can pick up your car anytime before six o'clock tonight, or tomorrow after eight in the morning.",
+    "audioScript": "Hello, Mr. Rivera. This is Sam calling from Westside Auto Repair. We finished inspecting your blue sedan and changed the engine oil and air filter as you requested. Your front tires still have plenty of tread, so you do not need to replace them yet. Your total bill is one hundred twenty dollars. You can pick up your car anytime before six o'clock tonight, or tomorrow after eight in the morning. Please call us back if you have any questions.",
     "questionText": "Who is Sam?",
     "options": [
       "A car rental agent",
@@ -87,7 +87,7 @@
     "id": 75,
     "part": 4,
     "passageTitle": "Questions 74-76 refer to the following voicemail message:",
-    "audioScript": "Hello, Mr. Rivera. This is Sam calling from Westside Auto Repair. We finished inspecting your blue sedan and changed the engine oil and air filter as you requested. Your front tires still have plenty of tread, so you do not need to replace them yet. Your total bill is one hundred twenty dollars. You can pick up your car anytime before six o'clock tonight, or tomorrow after eight in the morning.",
+    "audioScript": "Hello, Mr. Rivera. This is Sam calling from Westside Auto Repair. We finished inspecting your blue sedan and changed the engine oil and air filter as you requested. Your front tires still have plenty of tread, so you do not need to replace them yet. Your total bill is one hundred twenty dollars. You can pick up your car anytime before six o'clock tonight, or tomorrow after eight in the morning. Please call us back if you have any questions.",
     "questionText": "What did the shop NOT need to replace?",
     "options": [
       "The engine oil",
@@ -108,7 +108,7 @@
     "id": 76,
     "part": 4,
     "passageTitle": "Questions 74-76 refer to the following voicemail message:",
-    "audioScript": "Hello, Mr. Rivera. This is Sam calling from Westside Auto Repair. We finished inspecting your blue sedan and changed the engine oil and air filter as you requested. Your front tires still have plenty of tread, so you do not need to replace them yet. Your total bill is one hundred twenty dollars. You can pick up your car anytime before six o'clock tonight, or tomorrow after eight in the morning.",
+    "audioScript": "Hello, Mr. Rivera. This is Sam calling from Westside Auto Repair. We finished inspecting your blue sedan and changed the engine oil and air filter as you requested. Your front tires still have plenty of tread, so you do not need to replace them yet. Your total bill is one hundred twenty dollars. You can pick up your car anytime before six o'clock tonight, or tomorrow after eight in the morning. Please call us back if you have any questions.",
     "questionText": "When can Mr. Rivera pick up his car tonight?",
     "options": [
       "Before 5:00 P.M.",
@@ -129,7 +129,7 @@
     "id": 77,
     "part": 4,
     "passageTitle": "Questions 77-79 refer to the following advertisement:",
-    "audioScript": "Are you looking for stylish new glasses? Come visit BrightView Eyewear on Oak Street this weekend for our annual summer sale! Every pair of sunglasses and prescription frames is twenty-five percent off until Sunday evening. Plus, every customer who buys a frame this weekend receives a free eye exam and a hard carrying case. We are open from nine to seven both Saturday and Sunday, with free parking behind our shop.",
+    "audioScript": "Are you looking for stylish new glasses? Come visit BrightView Eyewear on Oak Street this weekend for our annual summer sale! Every pair of sunglasses and prescription frames is twenty-five percent off until Sunday evening. Plus, every customer who buys a frame this weekend receives a free eye exam and a hard carrying case. We are open from nine to seven both Saturday and Sunday, with free parking behind our shop. Our staff can help you choose the right frames.",
     "questionText": "What type of business is being advertised?",
     "options": [
       "A clothing boutique",
@@ -150,7 +150,7 @@
     "id": 78,
     "part": 4,
     "passageTitle": "Questions 77-79 refer to the following advertisement:",
-    "audioScript": "Are you looking for stylish new glasses? Come visit BrightView Eyewear on Oak Street this weekend for our annual summer sale! Every pair of sunglasses and prescription frames is twenty-five percent off until Sunday evening. Plus, every customer who buys a frame this weekend receives a free eye exam and a hard carrying case. We are open from nine to seven both Saturday and Sunday, with free parking behind our shop.",
+    "audioScript": "Are you looking for stylish new glasses? Come visit BrightView Eyewear on Oak Street this weekend for our annual summer sale! Every pair of sunglasses and prescription frames is twenty-five percent off until Sunday evening. Plus, every customer who buys a frame this weekend receives a free eye exam and a hard carrying case. We are open from nine to seven both Saturday and Sunday, with free parking behind our shop. Our staff can help you choose the right frames.",
     "questionText": "What discount is offered during the summer sale?",
     "options": [
       "15 percent off",
@@ -171,7 +171,7 @@
     "id": 79,
     "part": 4,
     "passageTitle": "Questions 77-79 refer to the following advertisement:",
-    "audioScript": "Are you looking for stylish new glasses? Come visit BrightView Eyewear on Oak Street this weekend for our annual summer sale! Every pair of sunglasses and prescription frames is twenty-five percent off until Sunday evening. Plus, every customer who buys a frame this weekend receives a free eye exam and a hard carrying case. We are open from nine to seven both Saturday and Sunday, with free parking behind our shop.",
+    "audioScript": "Are you looking for stylish new glasses? Come visit BrightView Eyewear on Oak Street this weekend for our annual summer sale! Every pair of sunglasses and prescription frames is twenty-five percent off until Sunday evening. Plus, every customer who buys a frame this weekend receives a free eye exam and a hard carrying case. We are open from nine to seven both Saturday and Sunday, with free parking behind our shop. Our staff can help you choose the right frames.",
     "questionText": "What bonus do customers get if they buy a frame this weekend?",
     "options": [
       "A free eye check and a case",
@@ -192,7 +192,7 @@
     "id": 80,
     "part": 4,
     "passageTitle": "Questions 80-82 refer to the following excerpt from a meeting:",
-    "audioScript": "Before we wrap up today's team meeting, I want to mention a change to our lunch break schedule starting next Monday. Right now, everyone takes lunch at twelve o'clock, which makes the office kitchen very crowded. From next week on, staff members may choose to take their one-hour lunch break anytime between eleven thirty and two o'clock. Just write your chosen time on the shared team calendar so everyone knows when you are away.",
+    "audioScript": "Before we wrap up today's team meeting, I want to mention a change to our lunch break schedule starting next Monday. Right now, everyone takes lunch at twelve o'clock, which makes the office kitchen very crowded. From next week on, staff members may choose to take their one-hour lunch break anytime between eleven thirty and two o'clock. Just write your chosen time on the shared team calendar so everyone knows when you are away. Ask your team leader if you need help choosing.",
     "questionText": "What is the speaker mainly talking about?",
     "options": [
       "Hiring new kitchen staff",
@@ -213,7 +213,7 @@
     "id": 81,
     "part": 4,
     "passageTitle": "Questions 80-82 refer to the following excerpt from a meeting:",
-    "audioScript": "Before we wrap up today's team meeting, I want to mention a change to our lunch break schedule starting next Monday. Right now, everyone takes lunch at twelve o'clock, which makes the office kitchen very crowded. From next week on, staff members may choose to take their one-hour lunch break anytime between eleven thirty and two o'clock. Just write your chosen time on the shared team calendar so everyone knows when you are away.",
+    "audioScript": "Before we wrap up today's team meeting, I want to mention a change to our lunch break schedule starting next Monday. Right now, everyone takes lunch at twelve o'clock, which makes the office kitchen very crowded. From next week on, staff members may choose to take their one-hour lunch break anytime between eleven thirty and two o'clock. Just write your chosen time on the shared team calendar so everyone knows when you are away. Ask your team leader if you need help choosing.",
     "questionText": "Why is the company making this change?",
     "options": [
       "Clients often call at twelve o'clock.",
@@ -234,7 +234,7 @@
     "id": 82,
     "part": 4,
     "passageTitle": "Questions 80-82 refer to the following excerpt from a meeting:",
-    "audioScript": "Before we wrap up today's team meeting, I want to mention a change to our lunch break schedule starting next Monday. Right now, everyone takes lunch at twelve o'clock, which makes the office kitchen very crowded. From next week on, staff members may choose to take their one-hour lunch break anytime between eleven thirty and two o'clock. Just write your chosen time on the shared team calendar so everyone knows when you are away.",
+    "audioScript": "Before we wrap up today's team meeting, I want to mention a change to our lunch break schedule starting next Monday. Right now, everyone takes lunch at twelve o'clock, which makes the office kitchen very crowded. From next week on, staff members may choose to take their one-hour lunch break anytime between eleven thirty and two o'clock. Just write your chosen time on the shared team calendar so everyone knows when you are away. Ask your team leader if you need help choosing.",
     "questionText": "What are employees asked to do?",
     "options": [
       "Bring lunch from home twice a week",
@@ -255,7 +255,7 @@
     "id": 83,
     "part": 4,
     "passageTitle": "Questions 83-85 refer to the following talk:",
-    "audioScript": "Welcome everyone to Greenfield Botanical Gardens. My name is Hannah, and I'll be your guide for this morning's walking tour. Over the next forty-five minutes, we will visit the rose garden, the tropical greenhouse, and the lily pond. Please stay on the paved paths so we do not step on young plants. Feel free to take photos along the way. At the end of the tour, we'll stop by the gift shop where you can buy cold drinks and garden seeds.",
+    "audioScript": "Welcome everyone to Greenfield Botanical Gardens. My name is Hannah, and I'll be your guide for this morning's walking tour. Over the next forty-five minutes, we will visit the rose garden, the tropical greenhouse, and the lily pond. Please stay on the paved paths so we do not step on young plants. Feel free to take photos along the way. At the end of the tour, we'll stop by the gift shop where you can buy cold drinks and garden seeds. Feel free to ask our staff about the plants.",
     "questionText": "Who is speaking?",
     "options": [
       "A park gardener",
@@ -276,7 +276,7 @@
     "id": 84,
     "part": 4,
     "passageTitle": "Questions 83-85 refer to the following talk:",
-    "audioScript": "Welcome everyone to Greenfield Botanical Gardens. My name is Hannah, and I'll be your guide for this morning's walking tour. Over the next forty-five minutes, we will visit the rose garden, the tropical greenhouse, and the lily pond. Please stay on the paved paths so we do not step on young plants. Feel free to take photos along the way. At the end of the tour, we'll stop by the gift shop where you can buy cold drinks and garden seeds.",
+    "audioScript": "Welcome everyone to Greenfield Botanical Gardens. My name is Hannah, and I'll be your guide for this morning's walking tour. Over the next forty-five minutes, we will visit the rose garden, the tropical greenhouse, and the lily pond. Please stay on the paved paths so we do not step on young plants. Feel free to take photos along the way. At the end of the tour, we'll stop by the gift shop where you can buy cold drinks and garden seeds. Feel free to ask our staff about the plants.",
     "questionText": "What are visitors asked to do during the tour?",
     "options": [
       "Avoid taking pictures indoors",
@@ -297,17 +297,17 @@
     "id": 85,
     "part": 4,
     "passageTitle": "Questions 83-85 refer to the following talk:",
-    "audioScript": "Welcome everyone to Greenfield Botanical Gardens. My name is Hannah, and I'll be your guide for this morning's walking tour. Over the next forty-five minutes, we will visit the rose garden, the tropical greenhouse, and the lily pond. Please stay on the paved paths so we do not step on young plants. Feel free to take photos along the way. At the end of the tour, we'll stop by the gift shop where you can buy cold drinks and garden seeds.",
-    "questionText": "What will the group do at the end of the tour?",
+    "audioScript": "Welcome everyone to Greenfield Botanical Gardens. My name is Hannah, and I'll be your guide for this morning's walking tour. Over the next forty-five minutes, we will visit the rose garden, the tropical greenhouse, and the lily pond. Please stay on the paved paths so we do not step on young plants. Feel free to take photos along the way. At the end of the tour, we'll stop by the gift shop where you can buy cold drinks and garden seeds. Feel free to ask our staff about the plants.",
+    "questionText": "Why does the guide mention the gift shop?",
     "options": [
-      "Watch a short nature video",
-      "Have lunch by the pond",
-      "Visit the gift shop",
-      "Plant flowers in pots"
+      "To explain where the tour will end",
+      "To ask visitors to buy her a drink",
+      "To warn that the shop is closing soon",
+      "To suggest a different tour route"
     ],
-    "correct": "C",
-    "translation": "Câu hỏi: Cả nhóm sẽ làm gì vào cuối chuyến tham quan?\n(A) Xem một đoạn phim ngắn về thiên nhiên\n(B) Ăn trưa bên hồ nước\n(C) Ghé qua cửa hàng quà tặng\n(D) Trồng hoa vào chậu",
-    "explanation": "Cuối bài nói, Hannah cho biết cả đoàn sẽ ghé cửa hàng lưu niệm ('stop by the gift shop') để mua đồ uống lạnh và hạt giống, khớp với (C).",
+    "correct": "A",
+    "translation": "Câu hỏi: Vì sao hướng dẫn viên nhắc đến cửa hàng lưu niệm?\n(A) Để cho biết tour sẽ kết thúc ở đâu\n(B) Để nhờ khách mua đồ uống cho bà ấy\n(C) Để cảnh báo cửa hàng sắp đóng cửa\n(D) Để gợi ý một lộ trình tham quan khác",
+    "explanation": "Hướng dẫn viên nói \"At the end of the tour, we'll stop by the gift shop\" — bà nhắc cửa hàng lưu niệm để cho biết tour sẽ kết thúc tại đó, nên (A) đúng. (B), (C) và (D) không có trong lời nói.",
     "vocab": [
       ["gift shop", "n", "cửa hàng quà tặng, lưu niệm"],
       ["seed", "n", "hạt giống"],
@@ -318,7 +318,7 @@
     "id": 86,
     "part": 4,
     "passageTitle": "Questions 86-88 refer to the following radio broadcast:",
-    "audioScript": "Good morning, listeners, here is your seven o'clock traffic and weather update. Skies are clear right now, with mild temperatures around eighteen degrees, though light rain is expected later this afternoon. On the roads, one eastbound lane on the Riverview Bridge is closed for roadwork until ten o'clock. Drivers heading downtown are advised to take the Central Tunnel instead to avoid long delays.",
+    "audioScript": "Good morning, listeners, here is your seven o'clock traffic and weather update. Skies are clear right now, with mild temperatures around eighteen degrees, though light rain is expected later this afternoon. On the roads, one eastbound lane on the Riverview Bridge is closed for roadwork until ten o'clock. Drivers heading downtown are advised to take the Central Tunnel instead to avoid long delays. We will bring another update after the morning news.",
     "questionText": "What will the weather be like later in the afternoon?",
     "options": [
       "Strong winds",
@@ -339,7 +339,7 @@
     "id": 87,
     "part": 4,
     "passageTitle": "Questions 86-88 refer to the following radio broadcast:",
-    "audioScript": "Good morning, listeners, here is your seven o'clock traffic and weather update. Skies are clear right now, with mild temperatures around eighteen degrees, though light rain is expected later this afternoon. On the roads, one eastbound lane on the Riverview Bridge is closed for roadwork until ten o'clock. Drivers heading downtown are advised to take the Central Tunnel instead to avoid long delays.",
+    "audioScript": "Good morning, listeners, here is your seven o'clock traffic and weather update. Skies are clear right now, with mild temperatures around eighteen degrees, though light rain is expected later this afternoon. On the roads, one eastbound lane on the Riverview Bridge is closed for roadwork until ten o'clock. Drivers heading downtown are advised to take the Central Tunnel instead to avoid long delays. We will bring another update after the morning news.",
     "questionText": "Why is a lane on the Riverview Bridge closed?",
     "options": [
       "Because of a traffic accident",
@@ -360,7 +360,7 @@
     "id": 88,
     "part": 4,
     "passageTitle": "Questions 86-88 refer to the following radio broadcast:",
-    "audioScript": "Good morning, listeners, here is your seven o'clock traffic and weather update. Skies are clear right now, with mild temperatures around eighteen degrees, though light rain is expected later this afternoon. On the roads, one eastbound lane on the Riverview Bridge is closed for roadwork until ten o'clock. Drivers heading downtown are advised to take the Central Tunnel instead to avoid long delays.",
+    "audioScript": "Good morning, listeners, here is your seven o'clock traffic and weather update. Skies are clear right now, with mild temperatures around eighteen degrees, though light rain is expected later this afternoon. On the roads, one eastbound lane on the Riverview Bridge is closed for roadwork until ten o'clock. Drivers heading downtown are advised to take the Central Tunnel instead to avoid long delays. We will bring another update after the morning news.",
     "questionText": "What are drivers going downtown advised to do?",
     "options": [
       "Use the Central Tunnel",
@@ -381,7 +381,7 @@
     "id": 89,
     "part": 4,
     "passageTitle": "Questions 89-91 refer to the following telephone message:",
-    "audioScript": "Thank you for calling the Maplewood Public Library. Our building is currently open Monday through Saturday from nine in the morning until seven in the evening, and closed on Sundays. Please note that our new book drop box is located beside the side parking lot, so you can return books even after we close. To renew a borrowed book, press one on your keypad. To speak with a librarian, please hold the line.",
+    "audioScript": "Thank you for calling the Maplewood Public Library. Our building is currently open Monday through Saturday from nine in the morning until seven in the evening, and closed on Sundays. Please note that our new book drop box is located beside the side parking lot, so you can return books even after we close. To renew a borrowed book, press one on your keypad. To speak with a librarian, please hold the line. Our staff can also help you find books.",
     "questionText": "When is the Maplewood Public Library closed?",
     "options": [
       "On Mondays",
@@ -402,7 +402,7 @@
     "id": 90,
     "part": 4,
     "passageTitle": "Questions 89-91 refer to the following telephone message:",
-    "audioScript": "Thank you for calling the Maplewood Public Library. Our building is currently open Monday through Saturday from nine in the morning until seven in the evening, and closed on Sundays. Please note that our new book drop box is located beside the side parking lot, so you can return books even after we close. To renew a borrowed book, press one on your keypad. To speak with a librarian, please hold the line.",
+    "audioScript": "Thank you for calling the Maplewood Public Library. Our building is currently open Monday through Saturday from nine in the morning until seven in the evening, and closed on Sundays. Please note that our new book drop box is located beside the side parking lot, so you can return books even after we close. To renew a borrowed book, press one on your keypad. To speak with a librarian, please hold the line. Our staff can also help you find books.",
     "questionText": "Where is the new book drop box located?",
     "options": [
       "Inside the front lobby",
@@ -423,17 +423,17 @@
     "id": 91,
     "part": 4,
     "passageTitle": "Questions 89-91 refer to the following telephone message:",
-    "audioScript": "Thank you for calling the Maplewood Public Library. Our building is currently open Monday through Saturday from nine in the morning until seven in the evening, and closed on Sundays. Please note that our new book drop box is located beside the side parking lot, so you can return books even after we close. To renew a borrowed book, press one on your keypad. To speak with a librarian, please hold the line.",
-    "questionText": "What should callers do to renew a borrowed book?",
+    "audioScript": "Thank you for calling the Maplewood Public Library. Our building is currently open Monday through Saturday from nine in the morning until seven in the evening, and closed on Sundays. Please note that our new book drop box is located beside the side parking lot, so you can return books even after we close. To renew a borrowed book, press one on your keypad. To speak with a librarian, please hold the line. Our staff can also help you find books.",
+    "questionText": "What can be inferred about returning books after closing time?",
     "options": [
-      "Hold the line for a staff member",
-      "Press one on the keypad",
-      "Visit the library website",
-      "Leave a voicemail message"
+      "It is possible at the new drop box",
+      "It is not allowed on Sundays",
+      "It requires speaking to a librarian",
+      "It costs a small fee"
     ],
-    "correct": "B",
-    "translation": "Câu hỏi: Người gọi nên làm gì để gia hạn sách đã mượn?\n(A) Giữ máy chờ nhân viên\n(B) Nhấn phím một trên bàn phím điện thoại\n(C) Truy cập trang web thư viện\n(D) Để lại tin nhắn thoại",
-    "explanation": "Tin nhắn hướng dẫn 'To renew a borrowed book, press one on your keypad' (Để gia hạn sách mượn, nhấn phím một), khớp với (B).",
+    "correct": "A",
+    "translation": "Câu hỏi: Có thể suy ra điều gì về việc trả sách sau giờ đóng cửa?\n(A) Có thể trả tại hộp trả sách mới\n(B) Không được phép vào Chủ nhật\n(C) Phải nói chuyện với thủ thư\n(D) Phải trả một khoản phí nhỏ",
+    "explanation": "Thông báo nói hộp trả sách mới nằm cạnh bãi đỗ xe phía bên, \"so you can return books even after we close\" — tức là vẫn trả được sách sau giờ đóng cửa, nên (A) đúng. (B), (C) và (D) không được nhắc đến.",
     "vocab": [
       ["renew", "v", "gia hạn"],
       ["borrow", "v", "mượn"],
@@ -444,7 +444,7 @@
     "id": 92,
     "part": 4,
     "passageTitle": "Questions 92-94 refer to the following introduction:",
-    "audioScript": "Good afternoon, everyone, and thank you for coming to today's Small Business Seminar. Our guest speaker is Maya Patel, founder of Patel Online Marketing. Maya has helped over two hundred local shops build simple websites and attract new customers through social media. Today, she will share practical tips on low-cost advertising for small teams. After her forty-minute talk, there will be fifteen minutes for questions, so please write down anything you'd like to ask.",
+    "audioScript": "Good afternoon, everyone, and thank you for coming to today's Small Business Seminar. Our guest speaker is Maya Patel, founder of Patel Online Marketing. Maya has helped over two hundred local shops build simple websites and attract new customers through social media. Today, she will share practical tips on low-cost advertising for small teams. After her forty-minute talk, there will be fifteen minutes for questions, so please write down anything you'd like to ask. We welcome many local business owners here today.",
     "questionText": "Who is Maya Patel?",
     "options": [
       "The director of a local museum",
@@ -465,7 +465,7 @@
     "id": 93,
     "part": 4,
     "passageTitle": "Questions 92-94 refer to the following introduction:",
-    "audioScript": "Good afternoon, everyone, and thank you for coming to today's Small Business Seminar. Our guest speaker is Maya Patel, founder of Patel Online Marketing. Maya has helped over two hundred local shops build simple websites and attract new customers through social media. Today, she will share practical tips on low-cost advertising for small teams. After her forty-minute talk, there will be fifteen minutes for questions, so please write down anything you'd like to ask.",
+    "audioScript": "Good afternoon, everyone, and thank you for coming to today's Small Business Seminar. Our guest speaker is Maya Patel, founder of Patel Online Marketing. Maya has helped over two hundred local shops build simple websites and attract new customers through social media. Today, she will share practical tips on low-cost advertising for small teams. After her forty-minute talk, there will be fifteen minutes for questions, so please write down anything you'd like to ask. We welcome many local business owners here today.",
     "questionText": "What will Maya Patel talk about today?",
     "options": [
       "Hiring part-time employees",
@@ -486,7 +486,7 @@
     "id": 94,
     "part": 4,
     "passageTitle": "Questions 92-94 refer to the following introduction:",
-    "audioScript": "Good afternoon, everyone, and thank you for coming to today's Small Business Seminar. Our guest speaker is Maya Patel, founder of Patel Online Marketing. Maya has helped over two hundred local shops build simple websites and attract new customers through social media. Today, she will share practical tips on low-cost advertising for small teams. After her forty-minute talk, there will be fifteen minutes for questions, so please write down anything you'd like to ask.",
+    "audioScript": "Good afternoon, everyone, and thank you for coming to today's Small Business Seminar. Our guest speaker is Maya Patel, founder of Patel Online Marketing. Maya has helped over two hundred local shops build simple websites and attract new customers through social media. Today, she will share practical tips on low-cost advertising for small teams. After her forty-minute talk, there will be fifteen minutes for questions, so please write down anything you'd like to ask. We welcome many local business owners here today.",
     "questionText": "What will happen after the forty-minute talk?",
     "options": [
       "Coffee will be served in the hall.",
@@ -507,7 +507,7 @@
     "id": 95,
     "part": 4,
     "passageTitle": "Questions 95-97 refer to the following announcement:",
-    "audioScript": "May I have your attention, please? The City History Museum will be closing in fifteen minutes at five o'clock. Please make your way to the main exit on the first floor, and remember to pick up any coats or bags you left at the coat check desk. We also invite you to return tomorrow for the opening of our special photography exhibition, featuring fifty classic black-and-white pictures of our city from the nineteen fifties.",
+    "audioScript": "May I have your attention, please? The City History Museum will be closing in fifteen minutes at five o'clock. Please make your way to the main exit on the first floor, and remember to pick up any coats or bags you left at the coat check desk. We also invite you to return tomorrow for the opening of our special photography exhibition, featuring fifty classic black-and-white pictures of our city from the nineteen fifties. Our front desk staff can answer your questions.",
     "questionText": "Where are the listeners?",
     "options": [
       "At a train station",
@@ -528,7 +528,7 @@
     "id": 96,
     "part": 4,
     "passageTitle": "Questions 95-97 refer to the following announcement:",
-    "audioScript": "May I have your attention, please? The City History Museum will be closing in fifteen minutes at five o'clock. Please make your way to the main exit on the first floor, and remember to pick up any coats or bags you left at the coat check desk. We also invite you to return tomorrow for the opening of our special photography exhibition, featuring fifty classic black-and-white pictures of our city from the nineteen fifties.",
+    "audioScript": "May I have your attention, please? The City History Museum will be closing in fifteen minutes at five o'clock. Please make your way to the main exit on the first floor, and remember to pick up any coats or bags you left at the coat check desk. We also invite you to return tomorrow for the opening of our special photography exhibition, featuring fifty classic black-and-white pictures of our city from the nineteen fifties. Our front desk staff can answer your questions.",
     "questionText": "What are visitors reminded to collect before leaving?",
     "options": [
       "Their printed entry tickets",
@@ -549,7 +549,7 @@
     "id": 97,
     "part": 4,
     "passageTitle": "Questions 95-97 refer to the following announcement:",
-    "audioScript": "May I have your attention, please? The City History Museum will be closing in fifteen minutes at five o'clock. Please make your way to the main exit on the first floor, and remember to pick up any coats or bags you left at the coat check desk. We also invite you to return tomorrow for the opening of our special photography exhibition, featuring fifty classic black-and-white pictures of our city from the nineteen fifties.",
+    "audioScript": "May I have your attention, please? The City History Museum will be closing in fifteen minutes at five o'clock. Please make your way to the main exit on the first floor, and remember to pick up any coats or bags you left at the coat check desk. We also invite you to return tomorrow for the opening of our special photography exhibition, featuring fifty classic black-and-white pictures of our city from the nineteen fifties. Our front desk staff can answer your questions.",
     "questionText": "What special event begins tomorrow?",
     "options": [
       "A children's art workshop",
@@ -570,7 +570,7 @@
     "id": 98,
     "part": 4,
     "passageTitle": "Questions 98-100 refer to the following recorded message:",
-    "audioScript": "Thank you for calling Summit Office Tower. All guests visiting our building for business meetings must check in at the main reception desk in the lobby to receive a temporary visitor badge. Please bring a valid photo ID with you. If you are driving, visitor parking is available on levels two and three of the underground garage. Remember to bring your parking ticket inside so our receptionist can stamp it for free parking.",
+    "audioScript": "Thank you for calling Summit Office Tower. All guests visiting our building for business meetings must check in at the main reception desk in the lobby to receive a temporary visitor badge. Please bring a valid photo ID with you. If you are driving, visitor parking is available on levels two and three of the underground garage. Remember to bring your parking ticket inside so our receptionist can stamp it for free parking. Please keep your visitor badge visible at all times.",
     "questionText": "What must all guests do upon arriving at the building?",
     "options": [
       "Sign in at the reception desk",
@@ -591,7 +591,7 @@
     "id": 99,
     "part": 4,
     "passageTitle": "Questions 98-100 refer to the following recorded message:",
-    "audioScript": "Thank you for calling Summit Office Tower. All guests visiting our building for business meetings must check in at the main reception desk in the lobby to receive a temporary visitor badge. Please bring a valid photo ID with you. If you are driving, visitor parking is available on levels two and three of the underground garage. Remember to bring your parking ticket inside so our receptionist can stamp it for free parking.",
+    "audioScript": "Thank you for calling Summit Office Tower. All guests visiting our building for business meetings must check in at the main reception desk in the lobby to receive a temporary visitor badge. Please bring a valid photo ID with you. If you are driving, visitor parking is available on levels two and three of the underground garage. Remember to bring your parking ticket inside so our receptionist can stamp it for free parking. Please keep your visitor badge visible at all times.",
     "questionText": "Where should visitors park their cars?",
     "options": [
       "Along the street in front of the tower",
@@ -612,7 +612,7 @@
     "id": 100,
     "part": 4,
     "passageTitle": "Questions 98-100 refer to the following recorded message:",
-    "audioScript": "Thank you for calling Summit Office Tower. All guests visiting our building for business meetings must check in at the main reception desk in the lobby to receive a temporary visitor badge. Please bring a valid photo ID with you. If you are driving, visitor parking is available on levels two and three of the underground garage. Remember to bring your parking ticket inside so our receptionist can stamp it for free parking.",
+    "audioScript": "Thank you for calling Summit Office Tower. All guests visiting our building for business meetings must check in at the main reception desk in the lobby to receive a temporary visitor badge. Please bring a valid photo ID with you. If you are driving, visitor parking is available on levels two and three of the underground garage. Remember to bring your parking ticket inside so our receptionist can stamp it for free parking. Please keep your visitor badge visible at all times.",
     "questionText": "How can guests get free parking?",
     "options": [
       "By booking a room online early",

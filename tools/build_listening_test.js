@@ -80,7 +80,9 @@ function buildTest(levelNum, testNum) {
   const testId = `listening-lv${lv}-test-${num}`;
   const testCode = `Test ${tPad2}`;
   const testTitle = `Đề Luyện nghe Level ${lv} (${LEVEL_RANGES[lv]}) - Test ${tPad2}`;
+  // URL audio mang ?v=<hash nội dung>: file MP3 để immutable 1 năm, nên đổi text là phải đổi URL
   const audioBase = `listening/audio/lv${lv}-test-${tPad2}`;
+  const AUDIO_PROFILE = 'neural-v1'; // tăng khi đổi giọng/tốc độ trong build_audio.py mà text không đổi
 
   const readJson = name => {
     const file = path.join(contentDir, name);
@@ -108,6 +110,13 @@ function buildTest(levelNum, testNum) {
   for (let i = 0; i < 100; i++) {
     if (Number(rawAll[i].id) !== i + 1) fail(`Thiếu hoặc lệch câu số ${i + 1} (gặp id=${rawAll[i].id})`);
   }
+
+  // Chỉ băm phần chữ được đọc thành tiếng, để sửa giải thích tiếng Việt không làm đổi URL audio
+  const audioSig = rawAll.map(q => [
+    q.questionScript || '', q.audioScript || '', q.audioVoiceText || '', q.questionText || '',
+    (q.options || []).map(o => (typeof o === 'string' ? o : o.text)).join('|')
+  ].join('~')).join('\n') + AUDIO_PROFILE;
+  const audioQs = `?v=${require('crypto').createHash('md5').update(audioSig).digest('hex').slice(0, 8)}`;
 
   const exercises = rawAll.map(q => {
     const idNum = Number(q.id);
@@ -189,11 +198,11 @@ function buildTest(levelNum, testNum) {
         : 0;
 
     const mainAudioUrl = part === 1 || part === 2
-      ? `${audioBase}/p${part}-q${pad3(idNum)}.mp3`
-      : `${audioBase}/p${part}-g${pad2(groupIndex)}.mp3`;
+      ? `${audioBase}/p${part}-q${pad3(idNum)}.mp3${audioQs}`
+      : `${audioBase}/p${part}-g${pad2(groupIndex)}.mp3${audioQs}`;
 
     const p2Fields = part === 2 ? {
-      questionAudioUrl: `${audioBase}/p2-q${pad3(idNum)}-q.mp3`,
+      questionAudioUrl: `${audioBase}/p2-q${pad3(idNum)}-q.mp3${audioQs}`,
       questionOnlyAudio: p2QuestionScript,
       questionScript: p2QuestionScript,
       questionVi: cleanQuestionVi(q.questionVi || translation.split(/\r?\n/)[0] || ''),
@@ -233,7 +242,7 @@ function buildTest(levelNum, testNum) {
         text: o.text,
         correct: o.key === targetKey,
         ...(part === 1 || part === 2 ? {
-          audioUrl: `${audioBase}/p${part}-q${pad3(idNum)}-${o.key.toLowerCase()}.mp3`,
+          audioUrl: `${audioBase}/p${part}-q${pad3(idNum)}-${o.key.toLowerCase()}.mp3${audioQs}`,
           keyVocab: parentVocab.slice(0, 3)
         } : {})
       }))

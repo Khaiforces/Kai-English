@@ -144,21 +144,112 @@ Object.assign(app, {
         return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
     },
 
-    formatPart6PassageHtml(passageHtml, activeBlankNumber) {
+    formatPart6PassageHtml(passageHtml, activeBlankNumber, userAnswers = {}) {
         if (!passageHtml) return "";
         const activeNum = Number(activeBlankNumber);
         const baseCls = "inline-flex items-baseline gap-1.5 px-2 py-0.5 mx-1 font-bold rounded border whitespace-nowrap";
         return String(passageHtml).replace(
             /<strong>\[(\d+)\](?:\s*_*)?<\/strong>(?:\s*_*)?/g,
             (_, numStr) => {
-                const isActive = Number(numStr) === activeNum;
+                const qNum = Number(numStr);
+                const isActive = qNum === activeNum;
+                const isAnswered = Boolean(userAnswers[qNum]);
                 const stateCls = isActive
                     ? "bg-amber-200 text-neutral-950 border-neutral-900 ring-2 ring-amber-400 shadow-sm"
-                    : "bg-slate-100 text-slate-800 border-slate-300";
+                    : isAnswered
+                        ? "bg-emerald-50 text-emerald-900 border-emerald-400"
+                        : "bg-slate-100 text-slate-800 border-slate-300";
                 const lineCls = isActive ? "tracking-widest text-neutral-950" : "tracking-widest text-slate-500";
                 return `<span class="${baseCls} ${stateCls}">[${numStr}] <span class="${lineCls}">_______</span></span>`;
             }
         );
+    },
+
+    // Gom nhóm câu hỏi theo màn hình chuẩn thi thật ETS / IIG:
+    // Part 1, 2, 5: 1 câu/màn hình; Part 3, 4: 3 câu/nhóm; Part 6: 4 câu/đoạn; Part 7: 2-5 câu/bộ văn bản
+    getExamScreenGroup(exam, index) {
+        const qs = exam.questions || [];
+        const safeIdx = Math.max(0, Math.min(index, qs.length - 1));
+        const cur = qs[safeIdx];
+        if (!cur) return { startIndex: 0, endIndex: 0, items: [] };
+
+        if (cur.part === 1 || cur.part === 2 || cur.part === 5) {
+            return { startIndex: safeIdx, endIndex: safeIdx, items: [cur] };
+        }
+
+        const getGroupKey = (q) => {
+            if (q.part === 3 || q.part === 4) {
+                return `P${q.part}|${q.audioGroup || q.audioUrl || q.passageTitle || q.id}`;
+            }
+            return `P${q.part}|${q.passageTitle || q.passageHtml || q.id}`;
+        };
+
+        const targetKey = getGroupKey(cur);
+        let start = safeIdx;
+        while (start > 0 && qs[start - 1].part === cur.part && getGroupKey(qs[start - 1]) === targetKey) {
+            start--;
+        }
+        let end = safeIdx;
+        while (end < qs.length - 1 && qs[end + 1].part === cur.part && getGroupKey(qs[end + 1]) === targetKey) {
+            end++;
+        }
+        return { startIndex: start, endIndex: end, items: qs.slice(start, end + 1) };
+    },
+
+    renderExamQuestionBlock(q, exam, isBlindEtsMode, compact = false) {
+        const selectedKey = exam.userAnswers[q.id];
+        const isFlagged = Boolean(exam.flaggedQuestions[q.id]);
+        const displayedQuestionText = isBlindEtsMode
+            ? (q.part === 1
+                ? "Look at the picture and listen to the four statements. Choose the best description."
+                : "Listen to the question or statement and choose the best response.")
+            : q.questionText;
+
+        const optionsHtml = (q.options || []).map(opt => {
+            const isSelected = selectedKey === opt.key;
+            const btnStyle = isSelected
+                ? "border-brand-600 bg-brand-50/90 ring-2 ring-brand-500/25 text-brand-950"
+                : "border-slate-200 bg-white hover:border-brand-300 hover:bg-slate-50 text-slate-800";
+            const circleStyle = isSelected
+                ? "bg-brand-600 text-white border-brand-600"
+                : "bg-slate-100 text-slate-700 border-slate-300";
+            const optionLabel = isBlindEtsMode ? `(${opt.key})` : this.escapeHtml(opt.text);
+
+            return `
+                <button
+                    type="button"
+                    data-exam-q="${q.id}"
+                    data-exam-opt="${opt.key}"
+                    onclick="app.selectExamOption(${q.id}, '${opt.key}')"
+                    class="w-full ${compact ? 'px-3.5 py-2.5' : 'p-3.5 sm:p-4'} rounded-xl border-2 ${btnStyle} text-left transition flex items-center gap-3 group"
+                >
+                    <span data-opt-circle class="w-7 h-7 sm:w-8 sm:h-8 rounded-full border ${circleStyle} font-extrabold text-xs sm:text-sm flex items-center justify-center shrink-0 transition">
+                        ${opt.key}
+                    </span>
+                    <span class="${compact ? 'text-xs sm:text-sm' : 'text-sm sm:text-base'} font-semibold leading-snug">${optionLabel}</span>
+                </button>
+            `;
+        }).join("");
+
+        return `
+            <div class="${compact ? 'p-4 rounded-xl border border-slate-200 bg-slate-50/50' : ''}">
+                <div class="flex items-center justify-between gap-2 mb-2.5">
+                    <span class="inline-flex items-center gap-1.5 text-xs font-extrabold text-neutral-900 bg-slate-200/80 px-2.5 py-1 rounded-md">
+                        Question ${q.id}
+                    </span>
+                    <button
+                        type="button"
+                        data-exam-flag="${q.id}"
+                        onclick="app.toggleFlagQuestion(${q.id})"
+                        class="px-2.5 py-1 rounded-lg border text-[11px] font-bold transition ${isFlagged ? 'bg-amber-100 border-amber-300 text-amber-800' : 'bg-white border-slate-200 text-slate-500 hover:text-slate-800'}"
+                    >
+                        <i class="fa-solid fa-flag mr-1 ${isFlagged ? 'text-amber-500' : ''}"></i>${isFlagged ? 'Đã gắn cờ' : 'Gắn cờ'}
+                    </button>
+                </div>
+                <p class="${compact ? 'text-sm' : 'text-base sm:text-lg'} font-bold text-slate-900 mb-3 leading-snug">${this.escapeHtml(displayedQuestionText)}</p>
+                <div class="${compact ? 'space-y-2' : 'space-y-2.5'}">${optionsHtml}</div>
+            </div>
+        `;
     },
 
     renderExamRoom(container) {
@@ -173,145 +264,175 @@ Object.assign(app, {
             exam.ets2020AudioCurrentTime = previousEtsAudio.currentTime;
             exam.ets2020AudioWasPlaying = !previousEtsAudio.paused && !previousEtsAudio.ended;
         }
-        const q = exam.questions[exam.currentIndex];
-        const answeredCount = Object.keys(exam.userAnswers).length;
-        const totalQ = exam.questions.length;
 
-        // Hướng dẫn chuẩn đề thi ETS cho từng Part (Part 1 - Part 7)
+        const group = this.getExamScreenGroup(exam, exam.currentIndex);
+        const q = group.items[0];
+        const totalQ = exam.questions.length;
+        const answeredCount = Object.keys(exam.userAnswers).length;
+        const isListening = q.part <= 4;
+        const isSplitReading = q.part === 6 || q.part === 7;
+        const isGroupListening = (q.part === 3 || q.part === 4) && group.items.length > 1;
+        const isBlindEtsMode = (q.part === 1 || q.part === 2) && !exam.showPart12Text;
+
+        const qRangeLabel = group.items.length > 1
+            ? `Questions ${group.items[0].id}–${group.items[group.items.length - 1].id}`
+            : `Question ${q.id}`;
+
         const etsDirectionsMap = {
-            1: "<strong>PART 1 — Directions:</strong> For each question in this part, you will hear four statements about a picture in your test book. When you hear the statements, you must select the one statement that best describes what you see in the picture.",
-            2: "<strong>PART 2 — Directions:</strong> You will hear a question or statement and three responses spoken in English. They will not be printed in your test book and will be spoken only one time. Select the best response to the question or statement.",
-            3: "<strong>PART 3 — Directions:</strong> You will hear some conversations between two or more people. You will be asked to answer three questions about what the speakers say in each conversation. Select the best response to each question.",
-            4: "<strong>PART 4 — Directions:</strong> You will hear some talks given by a single speaker. You will be asked to answer three questions about what the speaker says in each talk. Select the best response to each question.",
-            5: "<strong>PART 5 — Directions:</strong> A word or phrase is missing in each of the sentences below. Four answer choices are given below each sentence. Select the best answer to complete the sentence.",
-            6: "<strong>PART 6 — Directions:</strong> Read the texts that follow. A word, phrase, or sentence is missing in parts of each text. Four answer choices for each question are given below the text. Select the best answer to complete the text.",
-            7: "<strong>PART 7 — Directions:</strong> In this part you will read a selection of texts, such as magazine and newspaper articles, e-mails, and instant messages. Each text or set of texts is followed by several questions. Select the best answer for each question."
+            1: "<strong>PART 1 — Directions:</strong> For each question in this part, you will hear four statements about a picture in your test book. Select the one statement that best describes what you see in the picture.",
+            2: "<strong>PART 2 — Directions:</strong> You will hear a question or statement and three responses spoken in English. They will not be printed in your test book. Select the best response.",
+            3: "<strong>PART 3 — Directions:</strong> You will hear some conversations between two or more people. You will be asked to answer three questions about what the speakers say in each conversation.",
+            4: "<strong>PART 4 — Directions:</strong> You will hear some talks given by a single speaker. You will be asked to answer three questions about what the speaker says in each talk.",
+            5: "<strong>PART 5 — Directions:</strong> A word or phrase is missing in each of the sentences below. Select the best answer to complete the sentence.",
+            6: "<strong>PART 6 — Directions:</strong> Read the texts that follow. A word, phrase, or sentence is missing in parts of each text. Select the best answer to complete the text.",
+            7: "<strong>PART 7 — Directions:</strong> In this part you will read a selection of texts, such as e-mails, notices, and articles. Select the best answer for each question."
         };
         const etsDirectionsHtml = etsDirectionsMap[q.part]
-            ? `<div class="mb-4 border-2 border-neutral-800 bg-neutral-50 px-3.5 py-2.5 text-xs leading-relaxed text-neutral-800 font-serif">${etsDirectionsMap[q.part]}</div>`
+            ? `<div id="exam-directions-box" class="${exam.showDirections ? '' : 'hidden'} mb-4 border-2 border-neutral-800 bg-neutral-50 px-4 py-3 rounded-lg text-xs leading-relaxed text-neutral-800 font-serif">${etsDirectionsMap[q.part]}</div>`
             : "";
 
-        // Minh họa hình ảnh trực quan cho câu hỏi Part 1 (chuẩn cấu trúc đề giấy ETS trắng đen)
-        let visualIllustrationHtml = "";
-        if (q.part === 1 && q.type !== "ets2020-listening") {
-            const fallbackUrl = `assets/images/test-01/part1/q${((q.id - 1) % 6) + 1}.jpg`;
-            const imgSrc = this.escapeHtml(q.imageUrl || fallbackUrl);
-            visualIllustrationHtml = `
-                <figure class="my-5 mx-auto max-w-2xl border-2 border-neutral-800 bg-white p-3 sm:p-4 shadow-sm">
-                    <div class="border border-neutral-400 bg-neutral-100 overflow-hidden">
-                        <img src="${imgSrc}" alt="Question ${q.id} photograph" class="block w-full max-h-[440px] object-contain mx-auto grayscale contrast-105" loading="lazy">
-                    </div>
-                </figure>
-            `;
-        }
-        // Thanh điều khiển Audio cho các Part Listening (Part 1 - 4)
+        // Audio player (chỉ hiện ở Listening Part 1–4)
         let audioPlayerHtml = "";
         if (q.type === "ets2020-listening") {
             audioPlayerHtml = `
-                <div class="bg-indigo-950 text-white p-4 rounded-xl mb-5 shadow-md">
-                    <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <div class="bg-slate-900 text-white p-4 rounded-xl mb-4 shadow-sm border border-slate-800">
+                    <div class="mb-2.5 flex flex-wrap items-center justify-between gap-2">
                         <div>
-                            <p class="font-extrabold">Audio gốc ETS TOEIC 2020</p>
-                            <p class="mt-1 text-xs text-indigo-200">Bài nghe đầy đủ của Test ${String(exam.testId.split("-").pop()).padStart(2, "0")} • câu hỏi ${q.id}</p>
+                            <p class="font-extrabold text-sm">Audio gốc ETS TOEIC 2020</p>
+                            <p class="text-xs text-slate-300">Test ${String(exam.testId.split("-").pop()).padStart(2, "0")} • ${qRangeLabel}</p>
                         </div>
-                        <a href="${this.escapeHtml(q.transcriptUrl)}" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-white/20 px-3 py-2 text-xs font-bold text-amber-300 hover:bg-white/10">
-                            <i class="fa-regular fa-file-pdf mr-1"></i>Mở transcript scan
+                        <a href="${this.escapeHtml(q.transcriptUrl)}" target="_blank" rel="noopener noreferrer" class="rounded-lg border border-white/20 px-3 py-1.5 text-xs font-bold text-amber-300 hover:bg-white/10">
+                            <i class="fa-regular fa-file-pdf mr-1"></i>Transcript PDF
                         </a>
                     </div>
-                    <audio id="exam-ets2020-audio" controls preload="metadata" class="w-full" src="${this.escapeHtml(q.audioUrl)}">
-                        Trình duyệt của bạn không hỗ trợ phát audio.
-                    </audio>
-                    <p class="mt-2 text-xs text-indigo-200">Audio là toàn bộ Part Listening, không phải clip riêng của câu này. Transcript PDF là bản scan.</p>
+                    <audio id="exam-ets2020-audio" controls preload="metadata" class="w-full" src="${this.escapeHtml(q.audioUrl)}"></audio>
                 </div>
             `;
         } else if (q.type === "listening") {
             const audioSrc = q.audioUrl ? this.escapeHtml(q.audioUrl) : "";
             audioPlayerHtml = `
-                <div class="bg-indigo-950 text-white p-4 rounded-xl mb-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-md">
-                    <div class="flex-1 min-w-0">
-                        ${audioSrc ? `
-                            <p class="mb-2 text-xs font-extrabold uppercase tracking-wider text-amber-300">Audio câu ${q.id}</p>
-                            <audio id="exam-audio-${q.id}" controls preload="metadata" class="w-full" src="${audioSrc}">
-                                Trình duyệt của bạn không hỗ trợ phát audio.
-                            </audio>
-                        ` : `
-                            <div class="flex items-center gap-3">
-                                <button onclick="app.speakText('${this.escapeJsString(q.audioVoiceText)}')" class="px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-xs sm:text-sm flex items-center gap-2 transition shrink-0">
-                                    <i class="fa-solid fa-volume-high"></i> Phát Audio Câu Này
-                                </button>
-                                <button onclick="app.stopSpeech()" class="px-3 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition">
-                                    <i class="fa-solid fa-stop"></i> Dừng
-                                </button>
-                                <div class="hidden sm:flex items-end gap-1 h-5 ml-2">
-                                    <span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span><span class="wave-bar"></span>
+                <div class="bg-slate-900 text-white p-3.5 sm:p-4 rounded-xl mb-4 shadow-sm border border-slate-800">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+                        <div class="flex-1 min-w-0">
+                            ${audioSrc ? `
+                                <div class="flex items-center justify-between mb-1.5">
+                                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber-300">
+                                        <i class="fa-solid fa-headphones mr-1"></i>Audio • ${qRangeLabel}
+                                    </span>
                                 </div>
-                            </div>
-                        `}
-                    </div>
-                    <div class="flex flex-wrap items-center gap-3 shrink-0">
-                        ${(q.part === 1 || q.part === 2) ? `
-                            <button onclick="app.toggleBlindListening()" class="text-xs px-2.5 py-1.5 rounded-lg border border-amber-300/40 text-amber-200 hover:bg-white/10 font-semibold transition">
-                                <i class="fa-regular ${exam.showPart12Text ? 'fa-eye-slash' : 'fa-eye'} mr-1"></i> ${exam.showPart12Text ? 'Ẩn lời đáp án (Chuẩn ETS)' : 'Hiện lời đáp án (Hỗ trợ)'}
+                                <audio id="exam-audio-${q.id}" controls preload="metadata" class="w-full h-9" src="${audioSrc}"></audio>
+                            ` : `
+                                <div class="flex items-center gap-2.5">
+                                    <button type="button" onclick="app.speakText('${this.escapeJsString(q.audioVoiceText)}')" class="px-4 py-2 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-xs flex items-center gap-2 transition">
+                                        <i class="fa-solid fa-volume-high"></i> Phát Audio
+                                    </button>
+                                    <button type="button" onclick="app.stopSpeech()" class="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition">
+                                        <i class="fa-solid fa-stop"></i> Dừng
+                                    </button>
+                                </div>
+                            `}
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2 shrink-0">
+                            ${(q.part === 1 || q.part === 2) ? `
+                                <button type="button" onclick="app.toggleBlindListening()" class="text-xs px-2.5 py-1.5 rounded-lg border border-amber-300/40 text-amber-200 hover:bg-white/10 font-semibold transition">
+                                    <i class="fa-regular ${exam.showPart12Text ? 'fa-eye-slash' : 'fa-eye'} mr-1"></i>${exam.showPart12Text ? 'Ẩn chữ (Chuẩn ETS)' : 'Hiện chữ đáp án'}
+                                </button>
+                            ` : ""}
+                            <button type="button" onclick="document.getElementById('exam-audio-script').classList.toggle('hidden')" class="text-xs px-2.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-amber-300 font-semibold transition">
+                                <i class="fa-regular fa-file-lines mr-1"></i>Script
                             </button>
-                        ` : ""}
-                        <button onclick="document.getElementById('exam-audio-script').classList.toggle('hidden')" class="text-xs text-amber-300 hover:underline font-semibold shrink-0">
-                            <i class="fa-regular fa-file-lines mr-1"></i> Hiện/Ẩn Transcript
-                        </button>
+                        </div>
+                    </div>
+                    <div id="exam-audio-script" class="hidden mt-3 bg-slate-800/90 border border-slate-700 rounded-lg p-3 text-xs sm:text-sm text-slate-200 whitespace-pre-line">
+                        <strong class="text-amber-300 block mb-1">Audio Script:</strong>${this.escapeHtml(q.audioScript || "")}
                     </div>
                 </div>
-                <div id="exam-audio-script" class="hidden bg-amber-50 border border-amber-200 rounded-xl p-3.5 text-xs sm:text-sm text-slate-700 whitespace-pre-line mb-4">
-                    <strong class="text-amber-900 block mb-1">Audio Script (Bản gỡ băng):</strong>${q.audioScript}
-                </div>
             `;
         }
 
-        // Đoạn văn cho Part 6, Part 7 hoặc bảng biểu đồ họa Part 3, 4
-        let passageHtml = "";
-        if (q.passageTitle || q.passageHtml) {
-            let renderedPassageBody = q.passageHtml || "";
-            if (q.part === 6 && renderedPassageBody) {
-                renderedPassageBody = this.formatPart6PassageHtml(renderedPassageBody, q.id);
+        // Bảng biểu / Đoạn văn
+        let passageBodyHtml = q.passageHtml || "";
+        if (q.part === 6 && passageBodyHtml) {
+            passageBodyHtml = this.formatPart6PassageHtml(passageBodyHtml, exam.questions[exam.currentIndex]?.id || q.id, exam.userAnswers);
+        }
+        const hasPassage = Boolean(q.passageTitle || passageBodyHtml);
+        const passageBlockHtml = hasPassage ? `
+            <div class="bg-white border border-slate-200 rounded-xl p-4 sm:p-5 shadow-sm">
+                ${q.passageTitle ? `<p class="text-xs font-extrabold uppercase tracking-wider text-neutral-900 pb-2.5 mb-3 border-b border-slate-200">${this.escapeHtml(q.passageTitle)}</p>` : ""}
+                <div class="text-sm leading-relaxed text-slate-800 space-y-3">${passageBodyHtml}</div>
+            </div>
+        ` : "";
+
+        // Ảnh Part 1
+        let part1ImageHtml = "";
+        if (q.part === 1 && q.type !== "ets2020-listening") {
+            const fallbackUrl = `assets/images/test-01/part1/q${((q.id - 1) % 6) + 1}.jpg`;
+            const imgSrc = this.escapeHtml(q.imageUrl || fallbackUrl);
+            part1ImageHtml = `
+                <figure class="border-2 border-neutral-800 bg-white p-2.5 shadow-sm rounded-lg">
+                    <div class="border border-neutral-300 bg-neutral-100 overflow-hidden">
+                        <img src="${imgSrc}" alt="Question ${q.id} photograph" class="block w-full max-h-[420px] object-contain mx-auto grayscale contrast-105" loading="lazy">
+                    </div>
+                </figure>
+            `;
+        }
+
+        // Khu vực làm bài theo đúng layout từng Part chuẩn IIG/ETS
+        let workspaceHtml = "";
+        if (q.part === 1) {
+            workspaceHtml = `
+                ${audioPlayerHtml}
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                    <div class="lg:col-span-6">${part1ImageHtml}</div>
+                    <div class="lg:col-span-6">${this.renderExamQuestionBlock(q, exam, isBlindEtsMode, false)}</div>
+                </div>
+            `;
+        } else if (isGroupListening) {
+            const questionsListHtml = group.items.map(item => this.renderExamQuestionBlock(item, exam, false, true)).join("");
+            if (hasPassage && q.passageHtml) {
+                workspaceHtml = `
+                    ${audioPlayerHtml}
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                        <div class="lg:col-span-6 lg:max-h-[68vh] lg:overflow-y-auto pr-1">${passageBlockHtml}</div>
+                        <div class="lg:col-span-6 space-y-4 lg:max-h-[68vh] lg:overflow-y-auto pr-1">${questionsListHtml}</div>
+                    </div>
+                `;
+            } else {
+                workspaceHtml = `
+                    ${audioPlayerHtml}
+                    ${q.passageTitle ? `<p class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-slate-700 mb-3">${this.escapeHtml(q.passageTitle)}</p>` : ""}
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 items-start">${questionsListHtml}</div>
+                `;
             }
-            passageHtml = `
-                <div class="mb-4">
-                    ${q.passageTitle ? `<p class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-neutral-900 mb-2">${q.passageTitle}</p>` : ""}
-                    ${renderedPassageBody}
+        } else if (isSplitReading) {
+            const questionsListHtml = group.items.map(item => this.renderExamQuestionBlock(item, exam, false, true)).join("");
+            workspaceHtml = `
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+                    <div class="lg:col-span-6 lg:max-h-[70vh] lg:overflow-y-auto pr-1">${passageBlockHtml}</div>
+                    <div class="lg:col-span-6 space-y-4 lg:max-h-[70vh] lg:overflow-y-auto pr-1">${questionsListHtml}</div>
+                </div>
+            `;
+        } else {
+            // Part 2 hoặc Part 5
+            workspaceHtml = `
+                <div class="max-w-3xl mx-auto">
+                    ${audioPlayerHtml}
+                    ${this.renderExamQuestionBlock(q, exam, isBlindEtsMode, false)}
                 </div>
             `;
         }
 
-        // Chế độ ẩn chữ Part 1 & Part 2 giống hệt cuốn đề giấy ETS (trừ khi người học bật hỗ trợ)
-        const isBlindEtsMode = (q.part === 1 || q.part === 2) && !exam.showPart12Text;
-        const displayedQuestionText = isBlindEtsMode
-            ? (q.part === 1
-                ? `Question ${q.id}: Look at the picture and listen to the four statements. Choose the statement that best describes the picture.`
-                : `Question ${q.id}: Mark your answer on your answer sheet.`)
-            : q.questionText;
-
-        // Các lựa chọn A, B, C, D
-        const selectedKey = exam.userAnswers[q.id];
-        const optionsHtml = q.options.map(opt => {
-            const isSelected = selectedKey === opt.key;
-            const btnStyle = isSelected
-                ? "border-brand-600 bg-brand-50/80 ring-2 ring-brand-500/30 text-brand-950"
-                : "border-slate-200 bg-white hover:border-brand-300 hover:bg-slate-50 text-slate-800";
-            const circleStyle = isSelected
-                ? "bg-brand-600 text-white border-brand-600"
-                : "bg-slate-100 text-slate-700 border-slate-300";
-
-            const optionLabel = isBlindEtsMode ? `(${opt.key})` : opt.text;
-
+        // Thanh chuyển nhanh Part 1 - Part 7
+        const partPillsHtml = [1, 2, 3, 4, 5, 6, 7].map(p => {
+            const active = q.part === p;
             return `
-                <button onclick="app.selectExamOption(${q.id}, '${opt.key}')" class="w-full p-4 rounded-xl border-2 ${btnStyle} text-left transition flex items-center gap-3.5 group">
-                    <span class="w-8 h-8 rounded-full border ${circleStyle} font-extrabold text-sm flex items-center justify-center shrink-0 transition">
-                        ${opt.key}
-                    </span>
-                    <span class="text-sm sm:text-base font-semibold">${optionLabel}</span>
+                <button type="button" onclick="app.jumpToPart(${p})" class="px-2.5 py-1 rounded-lg text-xs font-extrabold transition ${active ? 'bg-neutral-900 text-white shadow-sm' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">
+                    P${p}
                 </button>
             `;
         }).join("");
 
-        // Bảng Palette 200 câu hỏi bên phải chia theo từng Part chuẩn phiếu trả lời ETS
+        // Bảng Phiếu trả lời 200 câu (Drawer gọn khi bấm mở)
         const partGroups = [
             { part: 1, title: "Part 1: Photographs (1–6)" },
             { part: 2, title: "Part 2: Question-Response (7–31)" },
@@ -321,126 +442,113 @@ Object.assign(app, {
             { part: 6, title: "Part 6: Text Completion (131–146)" },
             { part: 7, title: "Part 7: Reading Comprehension (147–200)" }
         ];
-        const paletteHtml = partGroups.map(group => {
+        const paletteHtml = partGroups.map(pg => {
             const itemsWithIdx = exam.questions
                 .map((item, idx) => ({ item, idx }))
-                .filter(entry => entry.item.part === group.part);
+                .filter(entry => entry.item.part === pg.part);
             if (!itemsWithIdx.length) return "";
             const buttons = itemsWithIdx.map(({ item, idx }) => {
-                const isCurrent = idx === exam.currentIndex;
+                const isInCurrentGroup = idx >= group.startIndex && idx <= group.endIndex;
                 const isAnswered = Boolean(exam.userAnswers[item.id]);
                 const isFlagged = Boolean(exam.flaggedQuestions[item.id]);
-
                 let cls = "bg-slate-100 text-slate-700 border-slate-200";
                 if (isAnswered) cls = "bg-emerald-600 text-white border-emerald-600";
-                if (isCurrent) cls += " ring-2 ring-offset-1 ring-brand-600 font-extrabold";
+                if (isInCurrentGroup) cls += " ring-2 ring-offset-1 ring-brand-600 font-extrabold";
 
                 return `
-                    <button onclick="app.jumpToQuestion(${idx})" class="relative h-8 rounded-md border ${cls} text-[11px] font-bold flex items-center justify-center transition hover:scale-105">
+                    <button type="button" data-palette-q="${item.id}" onclick="app.jumpToQuestion(${idx}); app.toggleExamPalette(false);" class="relative h-8 rounded-md border ${cls} text-[11px] font-bold flex items-center justify-center transition hover:scale-105">
                         ${item.id}
-                        ${isFlagged ? `<span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-amber-400 border border-white"></span>` : ""}
+                        ${isFlagged ? `<span data-palette-flag="${item.id}" class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-amber-400 border border-white"></span>` : `<span data-palette-flag="${item.id}" class="hidden absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-amber-400 border border-white"></span>`}
                     </button>
                 `;
             }).join("");
             return `
                 <div class="mb-3 last:mb-0">
-                    <p class="text-[11px] font-extrabold uppercase tracking-wider text-slate-500 mb-1.5">${group.title}</p>
-                    <div class="grid grid-cols-6 gap-1.5">${buttons}</div>
+                    <p class="text-[11px] font-extrabold uppercase tracking-wider text-slate-500 mb-1.5">${pg.title}</p>
+                    <div class="grid grid-cols-8 sm:grid-cols-10 gap-1.5">${buttons}</div>
                 </div>
             `;
         }).join("");
 
-        container.innerHTML = `
-            <div id="exam-room-focus-target" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-                <!-- Thanh trạng thái Phòng Thi -->
-                <div class="bg-white rounded-2xl border border-slate-200 p-4 mb-6 shadow-sm flex flex-wrap items-center justify-between gap-4">
-                    <div>
-                        <span class="text-xs font-bold text-brand-600 uppercase">Phòng thi mô phỏng IIG / ETS (200 Câu Chuẩn Cấu Trúc Mới)</span>
-                        <h2 class="text-base sm:text-lg font-extrabold text-slate-900">${exam.title}</h2>
-                    </div>
+        const isLastScreen = group.endIndex >= totalQ - 1;
 
-                    <div class="flex items-center gap-3 sm:gap-5">
-                        <div class="flex items-center gap-2 bg-slate-100 px-3.5 py-2 rounded-xl">
-                            <i class="fa-regular fa-clock text-rose-600 font-bold"></i>
-                            <span class="text-xs text-slate-500">Thời gian còn lại:</span>
-                            <span id="exam-timer-display" class="font-mono font-extrabold text-base text-slate-900">${this.formatSeconds(exam.remainingSeconds)}</span>
+        container.innerHTML = `
+            <div id="exam-room-focus-target" class="max-w-[1360px] mx-auto px-3 sm:px-6 py-4 sm:py-6">
+                <!-- Top Bar Chuẩn IIG / ETS -->
+                <div class="bg-white rounded-2xl border border-slate-200 px-4 py-3 mb-4 shadow-sm space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex items-center gap-3 min-w-0">
+                            <button type="button" onclick="app.exitExamRoom()" class="px-3 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-xs font-bold text-slate-700 shrink-0 transition">
+                                &larr; Thoát
+                            </button>
+                            <div class="min-w-0">
+                                <div class="flex items-center gap-2 flex-wrap">
+                                    <span class="px-2 py-0.5 rounded bg-${isListening ? 'indigo' : 'amber'}-100 text-${isListening ? 'indigo' : 'amber'}-800 text-[10px] font-extrabold uppercase tracking-wider">
+                                        ${isListening ? 'Section 1: Listening' : 'Section 2: Reading'}
+                                    </span>
+                                    <span class="text-xs font-bold text-slate-500">${qRangeLabel} / ${totalQ}</span>
+                                </div>
+                                <h2 class="text-sm sm:text-base font-extrabold text-slate-900 truncate">${this.escapeHtml(exam.title)}</h2>
+                            </div>
                         </div>
 
-                        <button onclick="app.submitExam(false)" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm shadow-md shadow-emerald-600/20 transition flex items-center gap-2">
-                            <i class="fa-solid fa-paper-plane"></i> Nộp bài & Chấm điểm (${answeredCount}/${totalQ})
-                        </button>
+                        <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+                            <button type="button" onclick="app.toggleExamDirections()" class="px-3 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-xs font-bold text-slate-700 transition">
+                                <i class="fa-solid fa-circle-info text-brand-600 mr-1"></i>Directions
+                            </button>
+                            <button type="button" onclick="app.toggleExamPalette()" class="px-3 py-1.5 rounded-lg border border-slate-200 hover:bg-slate-100 text-xs font-bold text-slate-800 transition flex items-center gap-1.5">
+                                <i class="fa-solid fa-table-cells text-brand-600"></i>
+                                <span>Phiếu trả lời (<span id="exam-answered-count">${answeredCount}</span>/${totalQ})</span>
+                            </button>
+                            <div class="flex items-center gap-1.5 bg-slate-100 px-3 py-1.5 rounded-lg border border-slate-200">
+                                <i class="fa-regular fa-clock text-rose-600 text-xs"></i>
+                                <span id="exam-timer-display" class="font-mono font-extrabold text-sm text-slate-900">${this.formatSeconds(exam.remainingSeconds)}</span>
+                            </div>
+                            <button type="button" onclick="app.submitExam(false)" class="px-4 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm shadow-sm transition flex items-center gap-1.5">
+                                <i class="fa-solid fa-paper-plane"></i> Nộp bài
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100">
+                        <span class="text-xs font-bold text-slate-700">${this.escapeHtml(q.partName)}</span>
+                        <div class="flex items-center gap-1 overflow-x-auto">${partPillsHtml}</div>
                     </div>
                 </div>
 
-                <!-- Khu vực làm bài chính -->
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-                    <!-- Cột Câu hỏi (8 cols) -->
-                    <div class="lg:col-span-8 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-100">
-                                <div class="flex items-center gap-2">
-                                    <span class="px-3 py-1 rounded-lg bg-neutral-900 text-white font-extrabold text-xs">Question ${q.id} / ${totalQ}</span>
-                                    <span class="text-xs sm:text-sm font-bold text-slate-700">${q.partName}</span>
-                                </div>
-                                <button onclick="app.toggleFlagQuestion(${q.id})" class="px-3 py-1.5 rounded-lg border ${exam.flaggedQuestions[q.id] ? 'bg-amber-100 border-amber-300 text-amber-800' : 'bg-slate-50 border-slate-200 text-slate-600'} text-xs font-bold transition">
-                                    <i class="fa-solid fa-flag mr-1 ${exam.flaggedQuestions[q.id] ? 'text-amber-500' : ''}"></i> Đặt cờ xem lại
-                                </button>
-                            </div>
-
-                            ${etsDirectionsHtml}
-                            ${audioPlayerHtml}
-                            ${visualIllustrationHtml}
-                            ${passageHtml}
-
-                            <h3 class="text-base sm:text-lg font-extrabold text-slate-900 mb-4">${displayedQuestionText}</h3>
-
-                            <div class="space-y-3">
-                                ${optionsHtml}
-                            </div>
-                        </div>
-
-                        <!-- Điều hướng Câu trước / Câu tiếp -->
-                        <div class="flex items-center justify-between pt-6 mt-8 border-t border-slate-100">
-                            <button onclick="app.prevQuestion()" ${exam.currentIndex === 0 ? "disabled" : ""} class="px-4 py-2.5 rounded-xl border border-slate-200 font-bold text-xs sm:text-sm text-slate-700 hover:bg-slate-100 disabled:opacity-40 transition">
-                                &larr; Câu trước
-                            </button>
-                            <span class="text-xs text-slate-400">Mẹo: Bạn có thể nộp bài bất cứ lúc nào để xem giải thích chi tiết</span>
-                            ${exam.currentIndex < totalQ - 1
-                                ? `<button onclick="app.nextQuestion()" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs sm:text-sm transition">
-                                    Câu tiếp theo &rarr;
-                                   </button>`
-                                : `<button onclick="app.submitExam(false)" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm transition">
-                                    Hoàn thành & Chấm điểm <i class="fa-solid fa-check ml-1"></i>
-                                   </button>`
-                            }
+                <!-- Drawer Phiếu trả lời 200 câu -->
+                <div id="exam-palette-drawer" class="${exam.showPalette ? '' : 'hidden'} bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 mb-4 shadow-md">
+                    <div class="flex items-center justify-between mb-3 pb-2 border-b border-slate-100">
+                        <h4 class="font-extrabold text-sm text-slate-900">Phiếu trả lời nhanh (Part 1 – Part 7)</h4>
+                        <div class="flex items-center gap-4 text-[11px] text-slate-500">
+                            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-emerald-600 inline-block"></span> Đã chọn</span>
+                            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-slate-200 inline-block"></span> Chưa làm</span>
+                            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-amber-400 inline-block"></span> Gắn cờ</span>
+                            <button type="button" onclick="app.toggleExamPalette(false)" class="text-slate-400 hover:text-slate-700 font-bold text-xs ml-2">Đóng ✕</button>
                         </div>
                     </div>
+                    <div class="max-h-[340px] overflow-y-auto pr-1">${paletteHtml}</div>
+                </div>
 
-                    <!-- Cột Bảng câu hỏi (Question Palette - 4 cols) -->
-                    <div class="lg:col-span-4 space-y-4">
-                        <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm">
-                            <h4 class="font-extrabold text-sm text-slate-900 mb-3 flex items-center justify-between">
-                                <span>Phiếu trả lời (Part 1 – Part 7)</span>
-                                <span class="text-xs font-semibold text-emerald-600">Đã làm: ${answeredCount}/${totalQ}</span>
-                            </h4>
-                            <div class="max-h-[460px] overflow-y-auto pr-1 mb-4">
-                                ${paletteHtml}
-                            </div>
-                            <div class="flex items-center justify-between text-[11px] text-slate-500 pt-3 border-t border-slate-100">
-                                <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-emerald-600 inline-block"></span> Đã chọn</span>
-                                <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-slate-200 inline-block"></span> Chưa làm</span>
-                                <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-full bg-amber-400 inline-block"></span> Đặt cờ</span>
-                            </div>
-                        </div>
+                <!-- Khu vực làm bài chính (Full Width chuẩn IIG) -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-6 shadow-sm">
+                    ${etsDirectionsHtml}
+                    ${workspaceHtml}
 
-                        <div class="bg-indigo-50 rounded-2xl border border-indigo-100 p-5 text-xs text-indigo-950 space-y-2">
-                            <div class="font-extrabold text-sm flex items-center gap-1.5 text-indigo-900">
-                                <i class="fa-solid fa-circle-info text-brand-600"></i> Cấu trúc Đề Thi Chuẩn ETS
-                            </div>
-                            <p>• <strong>Part 1 &amp; Part 2:</strong> Ẩn nội dung câu hỏi/đáp án trên đề giống hệt cuốn đề giấy ETS thật (bạn có thể bấm nút <em>"Hiện lời đáp án"</em> nếu muốn luyện tập).</p>
-                            <p>• <strong>Part 3 &amp; Part 4:</strong> Tích hợp bảng biểu đồ họa (Visual Graphic) ở các nhóm câu cuối.</p>
-                            <p>• <strong>Part 6 &amp; Part 7:</strong> Có câu điền nguyên câu vào đoạn văn (Sentence Insertion) và bộ 3 văn bản liên kết (Triple Passages Q186–200).</p>
-                        </div>
+                    <!-- Thanh điều hướng dưới đáy -->
+                    <div class="flex items-center justify-between pt-5 mt-6 border-t border-slate-100">
+                        <button type="button" onclick="app.prevQuestion()" ${group.startIndex === 0 ? "disabled" : ""} class="px-4 py-2.5 rounded-xl border border-slate-200 font-bold text-xs sm:text-sm text-slate-700 hover:bg-slate-100 disabled:opacity-40 transition">
+                            &larr; Phần trước
+                        </button>
+                        <span class="hidden sm:inline text-xs text-slate-400">${qRangeLabel} • Nhấn Nộp bài bất cứ lúc nào để chấm điểm &amp; xem giải thích</span>
+                        ${!isLastScreen
+                            ? `<button type="button" onclick="app.nextQuestion()" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs sm:text-sm transition">
+                                Tiếp theo &rarr;
+                               </button>`
+                            : `<button type="button" onclick="app.submitExam(false)" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs sm:text-sm transition">
+                                Hoàn thành &amp; Chấm điểm <i class="fa-solid fa-check ml-1"></i>
+                               </button>`
+                        }
                     </div>
                 </div>
             </div>
@@ -466,10 +574,68 @@ Object.assign(app, {
         }
     },
 
-    selectExamOption(questionId, key) {
+    exitExamRoom() {
+        const curHash = window.location.hash.replace("#", "").split("?")[0];
+        if (curHash === "exam-room" && window.history.length > 1) {
+            window.history.back();
+        } else {
+            this.navigate("mock-tests");
+        }
+    },
+
+    toggleExamPalette(forceState) {
         if (!this.state.activeExam) return;
-        this.state.activeExam.userAnswers[questionId] = key;
-        this.renderExamRoom(document.getElementById("app-main"));
+        this.state.activeExam.showPalette = typeof forceState === "boolean" ? forceState : !this.state.activeExam.showPalette;
+        const drawer = document.getElementById("exam-palette-drawer");
+        if (drawer) drawer.classList.toggle("hidden", !this.state.activeExam.showPalette);
+    },
+
+    toggleExamDirections() {
+        if (!this.state.activeExam) return;
+        this.state.activeExam.showDirections = !this.state.activeExam.showDirections;
+        const box = document.getElementById("exam-directions-box");
+        if (box) box.classList.toggle("hidden", !this.state.activeExam.showDirections);
+    },
+
+    jumpToPart(partNum) {
+        if (!this.state.activeExam) return;
+        const idx = this.state.activeExam.questions.findIndex(q => q.part === partNum);
+        if (idx >= 0) this.jumpToQuestion(idx);
+    },
+
+    selectExamOption(questionId, key) {
+        const exam = this.state.activeExam;
+        if (!exam) return;
+        exam.userAnswers[questionId] = key;
+
+        // Cập nhật UI tại chỗ để không ngắt audio đang phát
+        document.querySelectorAll(`button[data-exam-q="${questionId}"]`).forEach(btn => {
+            const isSelected = btn.getAttribute("data-exam-opt") === key;
+            const circle = btn.querySelector("[data-opt-circle]");
+            btn.classList.toggle("border-brand-600", isSelected);
+            btn.classList.toggle("bg-brand-50/90", isSelected);
+            btn.classList.toggle("ring-2", isSelected);
+            btn.classList.toggle("ring-brand-500/25", isSelected);
+            btn.classList.toggle("text-brand-950", isSelected);
+            btn.classList.toggle("border-slate-200", !isSelected);
+            btn.classList.toggle("bg-white", !isSelected);
+            btn.classList.toggle("text-slate-800", !isSelected);
+            if (circle) {
+                circle.classList.toggle("bg-brand-600", isSelected);
+                circle.classList.toggle("text-white", isSelected);
+                circle.classList.toggle("border-brand-600", isSelected);
+                circle.classList.toggle("bg-slate-100", !isSelected);
+                circle.classList.toggle("text-slate-700", !isSelected);
+                circle.classList.toggle("border-slate-300", !isSelected);
+            }
+        });
+        const countEl = document.getElementById("exam-answered-count");
+        if (countEl) countEl.textContent = String(Object.keys(exam.userAnswers).length);
+        const palBtn = document.querySelector(`button[data-palette-q="${questionId}"]`);
+        if (palBtn) {
+            palBtn.classList.remove("bg-slate-100", "text-slate-700", "border-slate-200");
+            palBtn.classList.add("bg-emerald-600", "text-white", "border-emerald-600");
+        }
     },
 
     toggleBlindListening() {
@@ -479,9 +645,18 @@ Object.assign(app, {
     },
 
     toggleFlagQuestion(questionId) {
-        if (!this.state.activeExam) return;
-        this.state.activeExam.flaggedQuestions[questionId] = !this.state.activeExam.flaggedQuestions[questionId];
-        this.renderExamRoom(document.getElementById("app-main"));
+        const exam = this.state.activeExam;
+        if (!exam) return;
+        const flagged = !exam.flaggedQuestions[questionId];
+        exam.flaggedQuestions[questionId] = flagged;
+
+        const btn = document.querySelector(`button[data-exam-flag="${questionId}"]`);
+        if (btn) {
+            btn.className = `px-2.5 py-1 rounded-lg border text-[11px] font-bold transition ${flagged ? 'bg-amber-100 border-amber-300 text-amber-800' : 'bg-white border-slate-200 text-slate-500 hover:text-slate-800'}`;
+            btn.innerHTML = `<i class="fa-solid fa-flag mr-1 ${flagged ? 'text-amber-500' : ''}"></i>${flagged ? 'Đã gắn cờ' : 'Gắn cờ'}`;
+        }
+        const dot = document.querySelector(`span[data-palette-flag="${questionId}"]`);
+        if (dot) dot.classList.toggle("hidden", !flagged);
     },
 
     jumpToQuestion(index) {
@@ -492,16 +667,20 @@ Object.assign(app, {
     },
 
     prevQuestion() {
-        if (!this.state.activeExam) return;
-        if (this.state.activeExam.currentIndex > 0) {
-            this.jumpToQuestion(this.state.activeExam.currentIndex - 1);
+        const exam = this.state.activeExam;
+        if (!exam) return;
+        const group = this.getExamScreenGroup(exam, exam.currentIndex);
+        if (group.startIndex > 0) {
+            this.jumpToQuestion(group.startIndex - 1);
         }
     },
 
     nextQuestion() {
-        if (!this.state.activeExam) return;
-        if (this.state.activeExam.currentIndex < this.state.activeExam.questions.length - 1) {
-            this.jumpToQuestion(this.state.activeExam.currentIndex + 1);
+        const exam = this.state.activeExam;
+        if (!exam) return;
+        const group = this.getExamScreenGroup(exam, exam.currentIndex);
+        if (group.endIndex < exam.questions.length - 1) {
+            this.jumpToQuestion(group.endIndex + 1);
         }
     },
 
