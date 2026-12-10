@@ -1012,6 +1012,7 @@ const app = {
         }
 
         this.highlightNav(view);
+        if (typeof window.gtag === "function") window.gtag("event", "page_view", { page_path: "/" + (view === "home" ? "" : view) });
 
         const main = document.getElementById("app-main");
         if (!main) return;
