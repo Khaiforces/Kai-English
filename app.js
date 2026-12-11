@@ -41,26 +41,10 @@ const app = {
         currentView: "home",
         isFocusMode: false,
         user: null, // { uid, name, email, photoURL, targetScore, isVip, provider, lastSyncedAt }
-        streak: 3,
-        savedWords: [
-            { word: "complimentary", pos: "adj", meaning: "miễn phí (= free of charge)" },
-            { word: "reimbursement", pos: "n", meaning: "sự hoàn tiền / bồi hoàn chi phí" }
-        ],
-        learnedVocabIds: ["w1", "w2", "w13"],
-        examHistory: [
-            {
-                id: "hist-sample-1",
-                testId: "ets-2026-test-1",
-                testTitle: "ETS TOEIC 2026 - Test 01 (Chuẩn Format Mới)",
-                date: "28/10/2026 20:15",
-                correctCount: 11,
-                totalQuestions: 15,
-                listeningScore: 375,
-                readingScore: 350,
-                totalScore: 725,
-                timeSpent: "18:42"
-            }
-        ],
+        streak: 0,
+        savedWords: [],
+        learnedVocabIds: [],
+        examHistory: [],
         // Trạng thái phòng thi hiện tại
         activeExam: null,
         // Trạng thái Luyện nghe Dictation
@@ -431,10 +415,10 @@ const app = {
             if (raw) {
                 const parsed = JSON.parse(raw);
                 this.state.user = parsed.user || null;
-                this.state.streak = parsed.streak || 3;
-                this.state.savedWords = parsed.savedWords || this.state.savedWords;
-                this.state.learnedVocabIds = parsed.learnedVocabIds || this.state.learnedVocabIds;
-                this.state.examHistory = parsed.examHistory || this.state.examHistory;
+                this.state.streak = parsed.streak ?? 0;
+                this.state.savedWords = Array.isArray(parsed.savedWords) ? parsed.savedWords : [];
+                this.state.learnedVocabIds = Array.isArray(parsed.learnedVocabIds) ? parsed.learnedVocabIds : [];
+                this.state.examHistory = Array.isArray(parsed.examHistory) ? parsed.examHistory.filter(h => h.id !== "hist-sample-1") : [];
                 this.state.grammarUserAnswers = parsed.grammarUserAnswers || this.state.grammarUserAnswers || {};
                 this.state.vocabQuizAnswers = parsed.vocabQuizAnswers || this.state.vocabQuizAnswers || {};
                 this.state.ets2020Answers = parsed.ets2020Answers || this.state.ets2020Answers || {};
@@ -552,6 +536,18 @@ const app = {
         }
     },
 
+    resetUserProgressState() {
+        this.state.streak = 0;
+        this.state.savedWords = [];
+        this.state.learnedVocabIds = [];
+        this.state.examHistory = [];
+        this.state.grammarUserAnswers = {};
+        this.state.vocabQuizAnswers = {};
+        this.state.ets2020Answers = {};
+        this.state.ets2020TestNumber = 1;
+        this.state.ets2020SubmittedTestNumber = null;
+    },
+
     async loadFromCloudOrLocalForUser(googleUser) {
         const emailKey = googleUser.email.toLowerCase();
         const accounts = this.getAccountsMap();
@@ -616,20 +612,18 @@ const app = {
                 federatedIdentity,
                 linkedProviders: existingProviders
             };
-            this.state.streak = profile.streak ?? 1;
+            this.state.streak = profile.streak ?? 0;
             this.state.savedWords = Array.isArray(profile.savedWords) ? profile.savedWords : [];
             this.state.learnedVocabIds = Array.isArray(profile.learnedVocabIds) ? profile.learnedVocabIds : [];
-            this.state.examHistory = Array.isArray(profile.examHistory) ? profile.examHistory : [];
+            this.state.examHistory = Array.isArray(profile.examHistory) ? profile.examHistory.filter(h => h.id !== "hist-sample-1") : [];
+            this.state.grammarUserAnswers = profile.grammarUserAnswers || {};
             this.state.vocabQuizAnswers = profile.vocabQuizAnswers || {};
             this.state.ets2020Answers = profile.ets2020Answers || {};
             this.state.ets2020TestNumber = profile.ets2020TestNumber || 1;
             this.state.ets2020SubmittedTestNumber = profile.ets2020SubmittedTestNumber || null;
         } else {
-            // Tài khoản Google mới lần đầu đăng nhập -> Cấp phát tự động (Just-In-Time Provisioning) qua Federated Identity
-            this.state.vocabQuizAnswers = {};
-            this.state.ets2020Answers = {};
-            this.state.ets2020TestNumber = 1;
-            this.state.ets2020SubmittedTestNumber = null;
+            // Tài khoản Google mới lần đầu đăng nhập -> Reset sạch dữ liệu khách/mẫu trước đó
+            this.resetUserProgressState();
             this.state.user = {
                 uid: String(googleSub),
                 name: googleUser.name,
@@ -2504,14 +2498,11 @@ const app = {
             }
         }
         this.state.user = null;
+        this.resetUserProgressState();
         try {
-            const raw = localStorage.getItem(STORAGE_KEY);
-            if (raw) {
-                const parsed = JSON.parse(raw);
-                parsed.user = null;
-                localStorage.setItem(STORAGE_KEY, JSON.stringify(parsed));
-            }
+            localStorage.removeItem(STORAGE_KEY);
         } catch (e) {}
+        this.updateHeaderCounters();
         this.renderHeaderAuth();
         this.showToast("Đã đăng xuất tài khoản. Dữ liệu của bạn vẫn được bảo toàn khi đăng nhập lại!");
         this.navigate("home");
