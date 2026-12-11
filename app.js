@@ -1228,8 +1228,8 @@ const app = {
         ` : "";
 
         container.innerHTML = `
-            <div class="min-h-[86vh] bg-gradient-to-b from-brand-50/70 via-white to-slate-50 flex items-center justify-center px-4 sm:px-6 lg:px-8 py-10">
-                <div class="w-full max-w-5xl bg-white rounded-3xl shadow-xl shadow-slate-200/80 border border-slate-200/90 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+            <div class="animate-fade-page min-h-[86vh] bg-gradient-to-b from-brand-50/70 via-white to-slate-50 flex items-center justify-center px-4 sm:px-6 lg:px-8 py-10">
+                <div class="animate-login-card w-full max-w-5xl bg-white rounded-3xl shadow-xl shadow-slate-200/80 border border-slate-200/90 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
                     <!-- Cột Trái: Form Đăng nhập -->
                     <div class="lg:col-span-7 p-7 sm:p-10 lg:p-12 flex flex-col justify-center">
                         <div class="mx-auto w-full max-w-md">

@@ -165,6 +165,14 @@
             #focus-mode-toggle { padding: 0.75rem 0.55rem; }
             .focus-mode-target { min-height: calc(100vh - 1rem); margin: 0.5rem auto !important; }
         }
+        @keyframes fadePageIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes loginCardIn { from { opacity: 0; transform: translateY(18px) scale(0.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
+        .animate-fadeIn { animation: fadePageIn 0.25s ease-out both; }
+        .animate-fade-page { animation: fadePageIn 0.32s ease-out both; }
+        .animate-login-card { animation: loginCardIn 0.42s cubic-bezier(0.16, 1, 0.3, 1) both; }
+        @media (prefers-reduced-motion: reduce) {
+            .animate-fadeIn, .animate-fade-page, .animate-login-card { animation: none !important; }
+        }
     </style>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-600 selection:text-white min-h-screen flex flex-col">
