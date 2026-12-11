@@ -539,7 +539,7 @@ Object.assign(app, {
                             <i class="fa-solid fa-robot"></i>
                         </div>
                         <div>
-                            <span class="text-xs font-extrabold uppercase text-brand-700">Kết quả phân tích từ Kai Toeic AI</span>
+                            <span class="text-xs font-extrabold uppercase text-brand-700">Kết quả phân tích từ Witkivo AI</span>
                             <h4 class="text-lg font-extrabold text-slate-900">Đánh giá chi tiết bài viết của bạn</h4>
                         </div>
                     </div>
@@ -625,7 +625,7 @@ Object.assign(app, {
                     </div>
 
                     <div class="bg-amber-50 p-4 rounded-xl border border-amber-200 text-xs sm:text-sm space-y-1.5">
-                        <strong class="text-amber-950 block"><i class="fa-solid fa-lightbulb text-amber-500 mr-1"></i>Mẹo đạt điểm tối đa từ giảng viên Kai Toeic:</strong>
+                        <strong class="text-amber-950 block"><i class="fa-solid fa-lightbulb text-amber-500 mr-1"></i>Mẹo đạt điểm tối đa từ giảng viên Witkivo:</strong>
                         ${current.tips.map(t => `<p class="text-slate-700">• ${t}</p>`).join("")}
                         ${current.sampleAnswer ? `<p class="pt-2 mt-2 border-t border-amber-200 text-slate-800"><strong>Sample Answer:</strong> "${current.sampleAnswer}"</p>` : ""}
                     </div>

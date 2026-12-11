@@ -1,5 +1,5 @@
 /**
- * KAI TOEIC - BACKEND SERVER & GOOGLE OAUTH 2.0 AUTHORIZATION CODE FLOW (4 BƯỚC)
+ * WITKIVO - BACKEND SERVER & GOOGLE OAUTH 2.0 AUTHORIZATION CODE FLOW (4 BƯỚC)
  * Chạy server: node server.js (Mặc định cổng http://localhost:3000)
  *
  * Quy trình 4 bước chuẩn Google OAuth 2.0:
@@ -516,7 +516,7 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(PORT, () => {
     console.log("==================================================================");
-    console.log(`🚀 KAI TOEIC Server (Google OAuth 2.0 - 4 Bước) đang chạy tại:`);
+    console.log(`🚀 WITKIVO Server (Google OAuth 2.0 - 4 Bước) đang chạy tại:`);
     console.log(`👉 http://localhost:${PORT}`);
     console.log(`🔑 Callback URI cho Google Cloud Console:`);
     console.log(`   http://localhost:${PORT}/auth/google/callback`);

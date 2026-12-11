@@ -1,5 +1,5 @@
 /**
- * KAI TOEIC - Main Application Controller
+ * WITKIVO - Main Application Controller
  * Xử lý toàn bộ:
  * - Điều hướng SPA (Single Page Application)
  * - Quản lý tài khoản, VIP, Streak, Sổ tay từ vựng & Lịch sử điểm thi (LocalStorage)
@@ -11,16 +11,31 @@
  */
 
 const STORAGE_KEY = "DAU_TOEIC_STATE_V1";
-const ACCOUNTS_STORAGE_KEY = "KAI_TOEIC_GOOGLE_ACCOUNTS_V1";
-const FIREBASE_CONFIG_KEY = "KAI_TOEIC_FIREBASE_CONFIG_V1";
-const GOOGLE_CLIENT_ID_KEY = "KAI_TOEIC_GOOGLE_CLIENT_ID_V1";
+const ACCOUNTS_STORAGE_KEY = "WITKIVO_GOOGLE_ACCOUNTS_V1";
+const FIREBASE_CONFIG_KEY = "WITKIVO_FIREBASE_CONFIG_V1";
+const GOOGLE_CLIENT_ID_KEY = "WITKIVO_GOOGLE_CLIENT_ID_V1";
 const DEFAULT_GOOGLE_CLIENT_ID = "756384530238-adp8k715o68cc8orutaq7t518bo6fsl6.apps.googleusercontent.com";
 
 // Cấu hình Supabase Auth (URL + anon key)
-const SUPABASE_URL_KEY = "KAI_TOEIC_SUPABASE_URL_V1";
-const SUPABASE_ANON_KEY = "KAI_TOEIC_SUPABASE_ANON_KEY_V1";
+const SUPABASE_URL_KEY = "WITKIVO_SUPABASE_URL_V1";
+const SUPABASE_ANON_KEY = "WITKIVO_SUPABASE_ANON_KEY_V1";
 const DEFAULT_SUPABASE_URL = "https://hblaqxeltpulixmyakic.supabase.co";
 const DEFAULT_SUPABASE_ANON_KEY = "sb_publishable_y3mFpPnEBnxgKKudh6GgpQ_fwAvR_Yf";
+
+// Chuyển dữ liệu localStorage từ các key cũ sang key WITKIVO_ mới (chạy 1 lần, không mất dữ liệu)
+try {
+    [
+        ["KAI_TOEIC_GOOGLE_ACCOUNTS_V1", ACCOUNTS_STORAGE_KEY],
+        ["KAI_TOEIC_FIREBASE_CONFIG_V1", FIREBASE_CONFIG_KEY],
+        ["KAI_TOEIC_GOOGLE_CLIENT_ID_V1", GOOGLE_CLIENT_ID_KEY],
+        ["KAI_TOEIC_SUPABASE_URL_V1", SUPABASE_URL_KEY],
+        ["KAI_TOEIC_SUPABASE_ANON_KEY_V1", SUPABASE_ANON_KEY]
+    ].forEach(([oldK, newK]) => {
+        const oldVal = localStorage.getItem(oldK);
+        if (oldVal !== null && localStorage.getItem(newK) === null) localStorage.setItem(newK, oldVal);
+        if (oldVal !== null) localStorage.removeItem(oldK);
+    });
+} catch (_) {}
 
 const app = {
     firebaseApp: null,
@@ -365,7 +380,7 @@ const app = {
                     const meta = sbUser.user_metadata || {};
                     await this.loadFromCloudOrLocalForUser({
                         uid: sbUser.id,
-                        name: meta.full_name || meta.name || (sbUser.email ? sbUser.email.split("@")[0] : "Học viên Kai Toeic"),
+                        name: meta.full_name || meta.name || (sbUser.email ? sbUser.email.split("@")[0] : "Học viên Witkivo"),
                         email: sbUser.email,
                         photoURL: meta.avatar_url || meta.picture || "",
                         provider: "supabase-google"
@@ -1713,13 +1728,13 @@ const app = {
 
         // Nếu chưa có tài khoản nào được lưu, hiển thị sẵn 1 tài khoản Google mặc định để 1-click đăng nhập ngay
         const defaultAccounts = [
-            { email: "hocvien.kaitoeic@gmail.com", name: "Học viên Kai Toeic" }
+            { email: "hocvien.witkivo@gmail.com", name: "Học viên Witkivo" }
         ];
 
         const displayItems = emails.length > 0
             ? emails.map(k => ({
                 email: accountsMap[k].user?.email || k,
-                name: accountsMap[k].user?.name || "Học viên Kai Toeic",
+                name: accountsMap[k].user?.name || "Học viên Witkivo",
                 learned: (accountsMap[k].learnedVocabIds || []).length
             }))
             : defaultAccounts.map(d => ({ ...d, learned: this.state.learnedVocabIds.length }));
@@ -1929,7 +1944,7 @@ const app = {
                 </div>
             </section>
 
-            <!-- 6 TÍNH NĂNG CỐT LÕI CỦA KAI TOEIC -->
+            <!-- 6 TÍNH NĂNG CỐT LÕI CỦA WITKIVO -->
             <section class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-3xl mx-auto mb-12">
                     <span class="text-brand-600 font-extrabold text-xs uppercase tracking-widest">Hệ sinh thái học tập toàn diện</span>
@@ -2419,13 +2434,13 @@ const app = {
 
         // Đăng nhập nhanh tài khoản Google mẫu và lưu vào danh sách tài khoản
         await this.loadFromCloudOrLocalForUser({
-            name: nameInput?.value.trim() || "Học viên Kai Toeic",
-            email: "hocvien.kaitoeic@gmail.com",
+            name: nameInput?.value.trim() || "Học viên Witkivo",
+            email: "hocvien.witkivo@gmail.com",
             targetScore: 800,
             provider: "google-local"
         });
         this.closeAuthModal();
-        this.showToast("🎉 Đã đăng nhập với tài khoản hocvien.kaitoeic@gmail.com và lưu tự động toàn bộ tiến độ!");
+        this.showToast("🎉 Đã đăng nhập với tài khoản hocvien.witkivo@gmail.com và lưu tự động toàn bộ tiến độ!");
         this.navigate(this.state.currentView, false);
     },
 
@@ -2459,7 +2474,7 @@ const app = {
 
     async handleCustomLogin(e) {
         if (e && e.preventDefault) e.preventDefault();
-        const name = document.getElementById("auth-name")?.value.trim() || "Học viên Kai Toeic";
+        const name = document.getElementById("auth-name")?.value.trim() || "Học viên Witkivo";
         const email = document.getElementById("auth-email")?.value.trim() || "hocvien@gmail.com";
         const targetScore = document.getElementById("auth-target")?.value || "750";
 
@@ -2513,7 +2528,7 @@ const app = {
     // ================= SAO LƯU / KHÔI PHỤC FILE JSON & CẤU HÌNH FIREBASE =================
     exportUserDataJson() {
         const exportPayload = {
-            app: "Kai Toeic",
+            app: "Witkivo",
             exportedAt: new Date().toISOString(),
             currentAccount: {
                 user: this.state.user,
@@ -2534,7 +2549,7 @@ const app = {
         const a = document.createElement("a");
         const emailSlug = (this.state.user?.email || "student").split("@")[0];
         a.href = url;
-        a.download = `kai-toeic-backup-${emailSlug}.json`;
+        a.download = `witkivo-backup-${emailSlug}.json`;
         document.body.appendChild(a);
         a.click();
         a.remove();
