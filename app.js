@@ -475,12 +475,30 @@ const app = {
             console.warn("Không thể lưu LocalStorage:", e);
         }
 
-        // Đồng bộ lên Backend Server (users_db.json) và Cloud Firestore nếu có kết nối
+        // Đồng bộ lên Backend Server, Cloud Firestore và Supabase nếu có kết nối
         this.syncToBackendServer(toSave);
         this.syncToCloudFirestore(toSave);
+        this.syncToSupabase(toSave);
 
         this.updateHeaderCounters();
         this.renderHeaderAuth();
+    },
+
+    async syncToSupabase(payload) {
+        if (!this.supabaseClient || !this.state.user) return;
+        try {
+            const { data: sessData } = await this.supabaseClient.auth.getSession();
+            const sbUser = sessData?.session?.user;
+            if (!sbUser) return;
+            await this.supabaseClient.from("user_progress").upsert({
+                user_id: sbUser.id,
+                email: (sbUser.email || this.state.user.email || "").toLowerCase(),
+                data: payload,
+                updated_at: new Date().toISOString()
+            }, { onConflict: "user_id" });
+        } catch (err) {
+            console.warn("Không thể đồng bộ lên Supabase:", err);
+        }
     },
 
     // ================= KẾT NỐI FIREBASE AUTH & CLOUD FIRESTORE =================
@@ -547,7 +565,27 @@ const app = {
         const accounts = this.getAccountsMap();
         let profile = accounts[emailKey] || null;
 
-        // Ưu tiên 1: Thử tải dữ liệu từ Backend Server (users_db.json) nếu đang chạy server.js
+        // Ưu tiên 1: Thử tải dữ liệu từ Supabase (đồng bộ đa thiết bị cho mọi người dùng)
+        if (this.supabaseClient) {
+            try {
+                const { data: sessData } = await this.supabaseClient.auth.getSession();
+                const sbUid = sessData?.session?.user?.id;
+                if (sbUid) {
+                    const { data: row, error } = await this.supabaseClient
+                        .from("user_progress")
+                        .select("data")
+                        .eq("user_id", sbUid)
+                        .maybeSingle();
+                    if (!error && row && row.data) {
+                        profile = row.data;
+                    }
+                }
+            } catch (e) {
+                console.warn("Đọc Supabase thất bại, dùng bản lưu trên máy:", e);
+            }
+        }
+
+        // Ưu tiên 2: Thử tải dữ liệu từ Backend Server (users_db.json) nếu đang chạy server.js
         if (this.isBackendAvailable) {
             try {
                 const res = await fetch("/api/user/sync", {
