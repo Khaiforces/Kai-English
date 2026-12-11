@@ -1375,7 +1375,16 @@ const app = {
             return;
         }
 
-        // Ưu tiên 2: Dùng Google Client ID trực tiếp (Google Identity Services) -> hiện tên App "Kai English" thay vì supabase.co
+        // Ưu tiên 2: Nếu đã cấu hình Supabase -> gọi Supabase OAuth Redirect (lưu user vào Supabase Auth & ổn định trên mọi thiết bị)
+        if (!this.supabaseClient) {
+            this.initSupabaseIfConfigured();
+        }
+        if (this.supabaseClient && window.location.protocol !== "file:") {
+            await this.redirectViaSupabaseGoogleOAuth();
+            return;
+        }
+
+        // Ưu tiên 3: Dự phòng dùng Google Client ID trực tiếp (Google Identity Services) khi mở local file:// hoặc chưa có Supabase
         const clientId = localStorage.getItem(GOOGLE_CLIENT_ID_KEY) || DEFAULT_GOOGLE_CLIENT_ID;
         if (clientId) {
             // Nếu VS Code Live Server mở bằng 127.0.0.1, tự động chuyển sang localhost cùng cổng để Google OAuth không báo lỗi Origin
@@ -1388,12 +1397,6 @@ const app = {
                 this.triggerRealGoogleSignIn();
                 return;
             }
-        }
-
-        // Ưu tiên 3: Nếu đã cấu hình Supabase -> gọi Supabase OAuth Redirect
-        if (this.supabaseClient) {
-            await this.redirectViaSupabaseGoogleOAuth();
-            return;
         }
 
         // Ưu tiên 4: Mở trình xác thực Google OAuth 4 Bước (Hiển thị rõ từng bước: Redirect -> Cấp quyền -> Authorization Code -> Backend đổi Access Token)
