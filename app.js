@@ -490,12 +490,13 @@ const app = {
             const { data: sessData } = await this.supabaseClient.auth.getSession();
             const sbUser = sessData?.session?.user;
             if (!sbUser) return;
-            await this.supabaseClient.from("user_progress").upsert({
+            const { error } = await this.supabaseClient.from("user_progress").upsert({
                 user_id: sbUser.id,
                 email: (sbUser.email || this.state.user.email || "").toLowerCase(),
                 data: payload,
                 updated_at: new Date().toISOString()
             }, { onConflict: "user_id" });
+            if (error) console.error("[Supabase Sync Error]", error);
         } catch (err) {
             console.warn("Không thể đồng bộ lên Supabase:", err);
         }
@@ -577,7 +578,25 @@ const app = {
                         .eq("user_id", sbUid)
                         .maybeSingle();
                     if (!error && row && row.data) {
-                        profile = row.data;
+                        const cloud = row.data;
+                        const localEmpty = !profile || ((profile.savedWords || []).length === 0 && (profile.learnedVocabIds || []).length === 0 && (profile.examHistory || []).length === 0);
+                        const cloudEmpty = (cloud.savedWords || []).length === 0 && (cloud.learnedVocabIds || []).length === 0 && (cloud.examHistory || []).length === 0;
+                        if (localEmpty || !cloudEmpty) {
+                            // Nếu cả 2 đều có dữ liệu, giữ bản cloud nhưng hợp nhất thêm từ vựng/tiến độ chưa có ở local
+                            const mergedSaved = [...(cloud.savedWords || [])];
+                            for (const w of (profile?.savedWords || [])) {
+                                if (!mergedSaved.some(x => x.word?.toLowerCase() === w.word?.toLowerCase())) {
+                                    mergedSaved.push(w);
+                                }
+                            }
+                            const mergedLearned = Array.from(new Set([...(cloud.learnedVocabIds || []), ...(profile?.learnedVocabIds || [])]));
+                            profile = {
+                                ...cloud,
+                                savedWords: mergedSaved,
+                                learnedVocabIds: mergedLearned,
+                                streak: Math.max(cloud.streak || 0, profile?.streak || 0)
+                            };
+                        }
                     }
                 }
             } catch (e) {
@@ -672,6 +691,9 @@ const app = {
         this.saveState();
         this.renderHeaderAuth();
         this.updateHeaderCounters();
+        if (this.state.currentView === "dashboard") {
+            this.renderDashboard(document.getElementById("app-main"));
+        }
     },
 
     updateHeaderCounters() {
