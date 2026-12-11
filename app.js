@@ -580,17 +580,15 @@ const app = {
                         .select("data")
                         .eq("user_id", sbUid)
                         .maybeSingle();
-                    let loadedFromCloud = false;
                     if (!error && row && row.data) {
                         const cloud = row.data;
                         const cloudTs = Number(cloud.updatedAtMs || 0);
                         const localTs = Number(profile?.updatedAtMs || 0);
                         const localEmpty = !profile || ((profile.savedWords || []).length === 0 && (profile.learnedVocabIds || []).length === 0 && (profile.examHistory || []).length === 0);
                         const cloudEmpty = (cloud.savedWords || []).length === 0 && (cloud.learnedVocabIds || []).length === 0 && (cloud.examHistory || []).length === 0;
-                        // Ưu tiên bản cloud nếu cloud mới hơn/bằng hoặc local đang trống; tránh merge ngược từ đã xóa
-                        if (localEmpty || !cloudEmpty && cloudTs >= localTs) {
+                        // Ưu tiên bản cloud nếu cloud mới hơn/bằng (kể cả khi vừa xóa hết từ) hoặc local đang trống
+                        if ((cloudTs > 0 && cloudTs >= localTs) || (localEmpty && !cloudEmpty)) {
                             profile = cloud;
-                            loadedFromCloud = true;
                         }
                     }
                 }
