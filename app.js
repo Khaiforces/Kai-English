@@ -2389,7 +2389,7 @@ const app = {
                     <button type="button" onclick="this.closest('dialog').close()" aria-label="Đóng" class="absolute top-3.5 right-3.5 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-500 transition">
                         <i class="fa-solid fa-xmark"></i>
                     </button>
-                    <img src="assets/images/brand/avatar-512.png?v=20261211" alt="Witkivo" class="w-12 h-12 rounded-2xl mx-auto mb-3 shadow-sm" />
+                    <img src="assets/images/brand/icon.png?v=20261211" alt="Witkivo" class="w-12 h-12 rounded-2xl mx-auto mb-3 shadow-sm object-cover" />
                     <h3 class="text-lg font-extrabold text-slate-900">Đăng nhập để tiếp tục</h3>
                     <p id="require-auth-msg" class="text-xs sm:text-sm text-slate-500 mt-1.5 leading-relaxed"></p>
                     <button type="button" onclick="this.closest('dialog').close(); app.signInWithGoogleDauEnglish()" class="mt-5 w-full py-3 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-sm flex items-center justify-center gap-2.5 shadow-lg transition">
