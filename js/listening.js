@@ -202,12 +202,13 @@ Object.assign(app, {
                 }
                 const percent = Math.round((part.done / part.total) * 100);
                 return `
-                    <button type="button" onclick="app.selectListeningTestPart('${this.escapeJsString(row.id)}', ${part.partNumber})" class="group rounded-2xl border-2 border-slate-200 bg-white px-4 py-7 text-center transition hover:-translate-y-0.5 hover:border-brand-600 hover:bg-brand-50 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-600">
+                    <button type="button" onclick="app.selectListeningTestPart('${this.escapeJsString(row.id)}', ${part.partNumber})" class="group rounded-2xl border-2 border-slate-200 bg-white px-4 py-5 text-center transition hover:-translate-y-0.5 hover:border-brand-600 hover:bg-brand-50 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-600">
                         <span class="block text-sm font-extrabold text-slate-900 group-hover:text-brand-700">Part ${part.partNumber}</span>
                         <span class="mt-1 block text-xs font-bold text-slate-500">${part.done ? `${part.done}/${part.total} câu` : `${part.total} câu`}</span>
                         <span class="mx-auto mt-3 block h-1.5 w-16 overflow-hidden rounded-full bg-slate-100">
                             <span class="block h-full rounded-full bg-brand-600 transition-all" style="width:${percent}%"></span>
                         </span>
+                        <span class="mt-3 inline-flex items-center gap-1 rounded-lg bg-brand-50 px-3 py-1 text-xs font-extrabold text-brand-600 transition group-hover:bg-brand-600 group-hover:text-white">Làm ngay <i class="fa-solid fa-arrow-right text-[10px]" aria-hidden="true"></i></span>
                     </button>
                 `;
             }).join("");
