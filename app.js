@@ -442,7 +442,7 @@ const app = {
         }
     },
 
-    saveState() {
+    saveState(skipCloudSync = false) {
         const nowStr = new Date().toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" }) + " " + new Date().toLocaleDateString("vi-VN");
         if (this.state.user) {
             this.state.user.lastSyncedAt = nowStr;
@@ -459,7 +459,8 @@ const app = {
             ets2020Answers: this.state.ets2020Answers || {},
             ets2020TestNumber: this.state.ets2020TestNumber || 1,
             ets2020SubmittedTestNumber: this.state.ets2020SubmittedTestNumber || null,
-            updatedAt: nowStr
+            updatedAt: nowStr,
+            updatedAtMs: Date.now()
         };
 
         try {
@@ -476,9 +477,11 @@ const app = {
         }
 
         // Đồng bộ lên Backend Server, Cloud Firestore và Supabase nếu có kết nối
-        this.syncToBackendServer(toSave);
-        this.syncToCloudFirestore(toSave);
-        this.syncToSupabase(toSave);
+        if (!skipCloudSync) {
+            this.syncToBackendServer(toSave);
+            this.syncToCloudFirestore(toSave);
+            this.syncToSupabase(toSave);
+        }
 
         this.updateHeaderCounters();
         this.renderHeaderAuth();
@@ -577,25 +580,17 @@ const app = {
                         .select("data")
                         .eq("user_id", sbUid)
                         .maybeSingle();
+                    let loadedFromCloud = false;
                     if (!error && row && row.data) {
                         const cloud = row.data;
+                        const cloudTs = Number(cloud.updatedAtMs || 0);
+                        const localTs = Number(profile?.updatedAtMs || 0);
                         const localEmpty = !profile || ((profile.savedWords || []).length === 0 && (profile.learnedVocabIds || []).length === 0 && (profile.examHistory || []).length === 0);
                         const cloudEmpty = (cloud.savedWords || []).length === 0 && (cloud.learnedVocabIds || []).length === 0 && (cloud.examHistory || []).length === 0;
-                        if (localEmpty || !cloudEmpty) {
-                            // Nếu cả 2 đều có dữ liệu, giữ bản cloud nhưng hợp nhất thêm từ vựng/tiến độ chưa có ở local
-                            const mergedSaved = [...(cloud.savedWords || [])];
-                            for (const w of (profile?.savedWords || [])) {
-                                if (!mergedSaved.some(x => x.word?.toLowerCase() === w.word?.toLowerCase())) {
-                                    mergedSaved.push(w);
-                                }
-                            }
-                            const mergedLearned = Array.from(new Set([...(cloud.learnedVocabIds || []), ...(profile?.learnedVocabIds || [])]));
-                            profile = {
-                                ...cloud,
-                                savedWords: mergedSaved,
-                                learnedVocabIds: mergedLearned,
-                                streak: Math.max(cloud.streak || 0, profile?.streak || 0)
-                            };
+                        // Ưu tiên bản cloud nếu cloud mới hơn/bằng hoặc local đang trống; tránh merge ngược từ đã xóa
+                        if (localEmpty || !cloudEmpty && cloudTs >= localTs) {
+                            profile = cloud;
+                            loadedFromCloud = true;
                         }
                     }
                 }
