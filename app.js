@@ -2377,6 +2377,37 @@ const app = {
         }
     },
 
+    requireAuthToContinue(actionLabel = "tiếp tục làm bài") {
+        if (this.state.user) return true;
+        let dlg = document.getElementById("require-auth-dialog");
+        if (!dlg) {
+            dlg = document.createElement("dialog");
+            dlg.id = "require-auth-dialog";
+            dlg.className = "rounded-2xl p-0 max-w-sm w-[92vw] shadow-2xl border border-slate-200 backdrop:bg-slate-900/60 backdrop:backdrop-blur-sm";
+            dlg.innerHTML = `
+                <div class="p-6 text-center bg-white rounded-2xl relative">
+                    <button type="button" onclick="this.closest('dialog').close()" aria-label="Đóng" class="absolute top-3.5 right-3.5 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-500 transition">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                    <img src="assets/images/brand/avatar-512.png?v=20261211" alt="Witkivo" class="w-12 h-12 rounded-2xl mx-auto mb-3 shadow-sm" />
+                    <h3 class="text-lg font-extrabold text-slate-900">Đăng nhập để tiếp tục</h3>
+                    <p id="require-auth-msg" class="text-xs sm:text-sm text-slate-500 mt-1.5 leading-relaxed"></p>
+                    <button type="button" onclick="this.closest('dialog').close(); app.signInWithGoogleDauEnglish()" class="mt-5 w-full py-3 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-sm flex items-center justify-center gap-2.5 shadow-lg transition">
+                        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path fill="#EA4335" d="M12 5c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#34A853" d="M12 23c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-1.93-6.73-4.56H1.51v3.09C3.31 20.53 7.36 23 12 23z"/></svg>
+                        <span>Đăng nhập / Đăng ký với Google</span>
+                    </button>
+                    <button type="button" onclick="this.closest('dialog').close()" class="mt-2.5 w-full py-2 text-xs font-bold text-slate-400 hover:text-slate-600 transition">Để sau</button>
+                </div>
+            `;
+            dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+            document.body.appendChild(dlg);
+        }
+        const msg = dlg.querySelector("#require-auth-msg");
+        if (msg) msg.textContent = `Vui lòng đăng nhập bằng Google để ${actionLabel} và tự động lưu toàn bộ tiến độ học tập.`;
+        dlg.showModal();
+        return false;
+    },
+
     async loginWithGooglePopup() {
         // Nếu đã cấu hình Firebase Cloud -> Mở cửa sổ Google OAuth thật
         if (this.isCloudConnected && this.firebaseAuth && typeof firebase !== "undefined") {

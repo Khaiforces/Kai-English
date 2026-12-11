@@ -70,6 +70,7 @@ Object.assign(app, {
     },
 
     selectReadingTestPart(testId, partNumber, historyMode = "push") {
+        if (!this.requireAuthToContinue("tiếp tục luyện đọc")) return;
         const list = window.DAU_DATA.readingExercises || [];
         const part = `Part ${partNumber}`;
         const ids = list

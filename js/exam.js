@@ -86,6 +86,7 @@ Object.assign(app, {
 
     // ================= 3. PHÒNG THI ẢO TOEIC (EXAM ROOM) =================
     startExam(testId) {
+        if (!this.requireAuthToContinue("bắt đầu làm bài thi")) return;
         const allTests = window.DAU_DATA.mockTests || [];
         const baseTest = allTests.find(t => t.id === testId) || allTests[0];
         if (!baseTest) {

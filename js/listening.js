@@ -129,6 +129,7 @@ Object.assign(app, {
 
     // historyMode: "push" (mở bài mới) | "replace" (đổi Part trong cùng bài) | "none" (khôi phục từ history)
     selectListeningTestPart(testId, partNumber, historyMode = "push") {
+        if (!this.requireAuthToContinue("tiếp tục luyện nghe")) return;
         const list = window.DAU_DATA.listeningExercises || [];
         const part = `Part ${partNumber}`;
         const ids = list
