@@ -1,0 +1,632 @@
+[
+  {
+    "id": 71,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention, commuters. Please be advised that the Green Line subway service between Central Station and Oakwood Park will be suspended this Saturday and Sunday for track modernization. During this maintenance period, free express shuttle buses will depart every ten minutes from the main entrance of Central Station, stopping at all closed stations along the route. Because road traffic may be heavier than usual, we recommend allowing an extra twenty minutes for your trip. Regular train service will resume at five A.M. on Monday. Thank you for your patience as we work to improve your daily commute.",
+    "questionText": "What is the announcement mainly about?",
+    "options": [
+      "An increase in subway ticket prices",
+      "A temporary weekend suspension of train service",
+      "The opening of a new subway station",
+      "A change in weekday train departure times"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Thông báo chủ yếu nói về điều gì?\n(A) Việc tăng giá vé tàu điện ngầm\n(B) Việc tạm ngừng dịch vụ tàu điện vào cuối tuần\n(C) Việc khai trương một ga tàu điện ngầm mới\n(D) Việc thay đổi giờ khởi hành tàu ngày thường",
+    "explanation": "Thông báo nêu rõ tuyến tàu điện ngầm Green Line giữa Central Station và Oakwood Park sẽ tạm ngừng hoạt động vào thứ Bảy và Chủ nhật tuần này để hiện đại hóa đường ray.",
+    "vocab": [
+      ["commuter", "n", "người đi làm hằng ngày bằng phương tiện công cộng"],
+      ["suspend", "v", "tạm ngừng, đình chỉ"],
+      ["modernization", "n", "sự hiện đại hóa"]
+    ]
+  },
+  {
+    "id": 72,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention, commuters. Please be advised that the Green Line subway service between Central Station and Oakwood Park will be suspended this Saturday and Sunday for track modernization. During this maintenance period, free express shuttle buses will depart every ten minutes from the main entrance of Central Station, stopping at all closed stations along the route. Because road traffic may be heavier than usual, we recommend allowing an extra twenty minutes for your trip. Regular train service will resume at five A.M. on Monday. Thank you for your patience as we work to improve your daily commute.",
+    "questionText": "How can passengers travel between the closed stations this weekend?",
+    "options": [
+      "By taking a free shuttle bus",
+      "By transferring to the Blue Line train",
+      "By requesting a taxi voucher at the counter",
+      "By walking along a designated pedestrian path"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Hành khách có thể đi lại giữa các nhà ga bị đóng cửa vào cuối tuần này bằng cách nào?\n(A) Bằng cách đi xe buýt trung chuyển miễn phí\n(B) Bằng cách chuyển sang tuyến tàu Blue Line\n(C) Bằng cách xin phiếu đi taxi tại quầy\n(D) Bằng cách đi bộ theo lối dành riêng cho người đi bộ",
+    "explanation": "Thông báo cho biết trong thời gian bảo trì, xe buýt trung chuyển nhanh miễn phí ('free express shuttle buses') sẽ khởi hành cứ 10 phút một chuyến và dừng ở tất cả các ga đóng cửa.",
+    "vocab": [
+      ["express shuttle bus", "n", "xe buýt trung chuyển nhanh"],
+      ["along the route", "phr", "dọc theo tuyến đường"],
+      ["resume", "v", "hoạt động trở lại"]
+    ]
+  },
+  {
+    "id": 73,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention, commuters. Please be advised that the Green Line subway service between Central Station and Oakwood Park will be suspended this Saturday and Sunday for track modernization. During this maintenance period, free express shuttle buses will depart every ten minutes from the main entrance of Central Station, stopping at all closed stations along the route. Because road traffic may be heavier than usual, we recommend allowing an extra twenty minutes for your trip. Regular train service will resume at five A.M. on Monday. Thank you for your patience as we work to improve your daily commute.",
+    "questionText": "What are passengers advised to do?",
+    "options": [
+      "Purchase tickets online in advance",
+      "Check the station map before boarding",
+      "Plan for extra travel time",
+      "Use the side exit at Central Station"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Hành khách được khuyên làm gì?\n(A) Mua vé trực tuyến trước\n(B) Kiểm tra bản đồ nhà ga trước khi lên xe\n(C) Dự trù thêm thời gian di chuyển\n(D) Sử dụng lối ra phụ tại ga Central",
+    "explanation": "Vì giao thông đường bộ có thể đông hơn bình thường, thông báo khuyên hành khách nên dành thêm 20 phút cho chuyến đi ('allowing an extra twenty minutes for your trip').",
+    "vocab": [
+      ["allow extra time", "phr", "dự trù thêm thời gian"],
+      ["patience", "n", "sự kiên nhẫn"],
+      ["daily commute", "n", "chuyến đi làm hằng ngày"]
+    ]
+  },
+  {
+    "id": 74,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following telephone message:",
+    "audioScript": "Hello, Ms. Morales. This is Kevin calling from Miller Auto Service regarding your silver sedan. Our mechanics finished inspecting your brakes and replacing the worn front pads, and the car passed its safety test. However, we noticed that your rear tires are losing tread and should be replaced before winter. We can order a matching set today if you'd like us to take care of that before you pick up the vehicle. Our shop stays open until six-thirty this evening, so please call us back at 555-0148 when you get this message.",
+    "questionText": "Who is calling Ms. Morales?",
+    "options": [
+      "A car insurance agent",
+      "An auto repair shop employee",
+      "A vehicle salesperson",
+      "A parking garage attendant"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Ai đang gọi cho cô Morales?\n(A) Một nhân viên bảo hiểm ô tô\n(B) Một nhân viên tiệm sửa chữa ô tô\n(C) Một nhân viên bán xe\n(D) Một nhân viên trông giữ bãi đỗ xe",
+    "explanation": "Người gọi tự giới thiệu là Kevin từ Miller Auto Service, thông báo về việc kiểm tra phanh và thay má phanh trước cho chiếc xe sedan của cô Morales.",
+    "vocab": [
+      ["sedan", "n", "xe hơi bốn cửa (dòng sedan)"],
+      ["brake pad", "n", "má phanh"],
+      ["safety test", "n", "kiểm tra an toàn"]
+    ]
+  },
+  {
+    "id": 75,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following telephone message:",
+    "audioScript": "Hello, Ms. Morales. This is Kevin calling from Miller Auto Service regarding your silver sedan. Our mechanics finished inspecting your brakes and replacing the worn front pads, and the car passed its safety test. However, we noticed that your rear tires are losing tread and should be replaced before winter. We can order a matching set today if you'd like us to take care of that before you pick up the vehicle. Our shop stays open until six-thirty this evening, so please call us back at 555-0148 when you get this message.",
+    "questionText": "What issue did the mechanics discover during the inspection?",
+    "options": [
+      "The battery needs to be recharged.",
+      "The rear tires are wearing down.",
+      "The engine oil is leaking.",
+      "The headlights are misaligned."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Các thợ máy đã phát hiện vấn đề gì trong quá trình kiểm tra?\n(A) Ắc quy cần được sạc lại.\n(B) Các lốp sau đang bị mòn gai.\n(C) Dầu động cơ đang bị rò rỉ.\n(D) Đèn pha bị lệch.",
+    "explanation": "Kevin cho biết họ nhận thấy lốp sau của xe đang bị mòn rãnh/gai lốp ('your rear tires are losing tread') và nên thay trước mùa đông.",
+    "vocab": [
+      ["rear tire", "n", "lốp xe phía sau"],
+      ["tread", "n", "rãnh lốp, gai lốp"],
+      ["matching set", "n", "bộ đồng bộ"]
+    ]
+  },
+  {
+    "id": 76,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following telephone message:",
+    "audioScript": "Hello, Ms. Morales. This is Kevin calling from Miller Auto Service regarding your silver sedan. Our mechanics finished inspecting your brakes and replacing the worn front pads, and the car passed its safety test. However, we noticed that your rear tires are losing tread and should be replaced before winter. We can order a matching set today if you'd like us to take care of that before you pick up the vehicle. Our shop stays open until six-thirty this evening, so please call us back at 555-0148 when you get this message.",
+    "questionText": "Why does Kevin ask Ms. Morales to call back?",
+    "options": [
+      "To pay her repair bill by phone",
+      "To confirm whether to order new tires",
+      "To schedule a safety test for next week",
+      "To arrange a ride home from the shop"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao Kevin đề nghị cô Morales gọi lại?\n(A) Để thanh toán hóa đơn sửa chữa qua điện thoại\n(B) Để xác nhận xem có đặt mua lốp mới hay không\n(C) Để đặt lịch kiểm tra an toàn vào tuần tới\n(D) Để sắp xếp xe đưa về nhà từ tiệm sửa xe",
+    "explanation": "Kevin nói tiệm có thể đặt bộ lốp đồng bộ hôm nay nếu cô ấy muốn họ xử lý luôn trước khi đến lấy xe, nên hãy gọi lại.",
+    "vocab": [
+      ["pick up", "phr", "đến lấy, đón"],
+      ["worn", "adj", "bị mòn, sờn cũ"],
+      ["mechanic", "n", "thợ cơ khí, thợ sửa xe"]
+    ]
+  },
+  {
+    "id": 77,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following advertisement:",
+    "audioScript": "Tired of spending your Sunday afternoons in crowded grocery aisles? Try FreshHarvest Box, the weekly farm-to-door delivery service for busy households. Every Tuesday, we deliver a curated crate of seasonal organic vegetables, orchard fruits, and artisan bread straight from local growers in the valley. Unlike other meal services, FreshHarvest lets you swap up to four items each week through our mobile app at no extra charge. Sign up before the end of the month using promo code HARVEST20 to enjoy twenty percent off your first three deliveries. Visit freshharvestbox.com today!",
+    "questionText": "What kind of service is being advertised?",
+    "options": [
+      "A restaurant catering service",
+      "A weekly organic grocery delivery",
+      "A mobile app for tracking calories",
+      "A weekend farmers' market tour"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Loại hình dịch vụ nào đang được quảng cáo?\n(A) Dịch vụ nấu tiệc nhà hàng\n(B) Dịch vụ giao thực phẩm hữu cơ hàng tuần\n(C) Ứng dụng di động theo dõi lượng calo\n(D) Tour tham quan chợ nông sản cuối tuần",
+    "explanation": "Quảng cáo giới thiệu FreshHarvest Box là dịch vụ giao hàng tận nhà hàng tuần từ nông trại gồm rau hữu cơ theo mùa, trái cây và bánh mì thủ công.",
+    "vocab": [
+      ["grocery aisle", "n", "lối đi giữa các quầy hàng tạp hóa"],
+      ["curated", "adj", "được tuyển chọn kỹ lưỡng"],
+      ["organic", "adj", "hữu cơ"]
+    ]
+  },
+  {
+    "id": 78,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following advertisement:",
+    "audioScript": "Tired of spending your Sunday afternoons in crowded grocery aisles? Try FreshHarvest Box, the weekly farm-to-door delivery service for busy households. Every Tuesday, we deliver a curated crate of seasonal organic vegetables, orchard fruits, and artisan bread straight from local growers in the valley. Unlike other meal services, FreshHarvest lets you swap up to four items each week through our mobile app at no extra charge. Sign up before the end of the month using promo code HARVEST20 to enjoy twenty percent off your first three deliveries. Visit freshharvestbox.com today!",
+    "questionText": "What can customers do using the mobile app?",
+    "options": [
+      "Contact local farmers directly",
+      "Change up to four items per week",
+      "Choose a different delivery day",
+      "Earn points for free kitchen tools"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Khách hàng có thể làm gì bằng ứng dụng di động?\n(A) Liên hệ trực tiếp với nông dân địa phương\n(B) Đổi tối đa bốn món hàng mỗi tuần\n(C) Chọn một ngày giao hàng khác\n(D) Tích điểm đổi dụng cụ nhà bếp miễn phí",
+    "explanation": "Quảng cáo nêu rõ: 'FreshHarvest lets you swap up to four items each week through our mobile app at no extra charge' (cho phép đổi tối đa 4 món mỗi tuần miễn phí).",
+    "vocab": [
+      ["swap", "v", "đổi, tráo đổi"],
+      ["at no extra charge", "phr", "không tính thêm phí"],
+      ["household", "n", "hộ gia đình"]
+    ]
+  },
+  {
+    "id": 79,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following advertisement:",
+    "audioScript": "Tired of spending your Sunday afternoons in crowded grocery aisles? Try FreshHarvest Box, the weekly farm-to-door delivery service for busy households. Every Tuesday, we deliver a curated crate of seasonal organic vegetables, orchard fruits, and artisan bread straight from local growers in the valley. Unlike other meal services, FreshHarvest lets you swap up to four items each week through our mobile app at no extra charge. Sign up before the end of the month using promo code HARVEST20 to enjoy twenty percent off your first three deliveries. Visit freshharvestbox.com today!",
+    "questionText": "What is offered to customers who use the promo code HARVEST20?",
+    "options": [
+      "Free delivery for an entire year",
+      "A complimentary loaf of artisan bread",
+      "A discount on their first three orders",
+      "A reusable wooden storage crate"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Khách hàng sử dụng mã khuyến mãi HARVEST20 được ưu đãi gì?\n(A) Miễn phí giao hàng trong cả năm\n(B) Tặng kèm một ổ bánh mì thủ công\n(C) Giảm giá cho ba đơn hàng đầu tiên\n(D) Một thùng gỗ đựng đồ tái sử dụng",
+    "explanation": "Sử dụng mã HARVEST20 trước cuối tháng để được giảm 20% cho ba lần giao hàng đầu tiên ('twenty percent off your first three deliveries').",
+    "vocab": [
+      ["promo code", "n", "mã khuyến mãi"],
+      ["artisan", "adj", "thủ công, làm theo phương pháp truyền thống"],
+      ["orchard", "n", "vườn cây ăn quả"]
+    ]
+  },
+  {
+    "id": 80,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide talk:",
+    "audioScript": "Welcome everyone to the Harbor Maritime Museum. My name is Claire, and I'll be your guide for the next hour. Before we enter the main exhibition hall, please note that flash photography is strictly prohibited to protect our nineteenth-century maps and ship logs. Today we'll begin in the Compass Gallery, where you'll see navigation instruments recovered from historic merchant vessels. Afterward, we'll head upstairs to the deck replica of a 1920s cargo steamer. Restrooms and water fountains are located just behind the ticket desk, and our gift shop remains open until five-thirty.",
+    "questionText": "Where is this talk taking place?",
+    "options": [
+      "On a historic cargo ship",
+      "At a maritime museum",
+      "Inside a university library",
+      "At a coastal boatyard"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Bài nói chuyện này đang diễn ra ở đâu?\n(A) Trên một con tàu chở hàng lịch sử\n(B) Tại một bảo tàng hàng hải\n(C) Bên trong thư viện đại học\n(D) Tại một xưởng đóng tàu ven biển",
+    "explanation": "Hướng dẫn viên Claire chào mừng mọi người đến với 'Harbor Maritime Museum' (Bảo tàng Hàng hải Harbor).",
+    "vocab": [
+      ["maritime", "adj", "thuộc về hàng hải, biển cả"],
+      ["navigation instrument", "n", "dụng cụ hàng hải, định hướng"],
+      ["replica", "n", "bản sao, mô hình phục dựng"]
+    ]
+  },
+  {
+    "id": 81,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide talk:",
+    "audioScript": "Welcome everyone to the Harbor Maritime Museum. My name is Claire, and I'll be your guide for the next hour. Before we enter the main exhibition hall, please note that flash photography is strictly prohibited to protect our nineteenth-century maps and ship logs. Today we'll begin in the Compass Gallery, where you'll see navigation instruments recovered from historic merchant vessels. Afterward, we'll head upstairs to the deck replica of a 1920s cargo steamer. Restrooms and water fountains are located just behind the ticket desk, and our gift shop remains open until five-thirty.",
+    "questionText": "Why is flash photography not allowed?",
+    "options": [
+      "It distracts other museum visitors.",
+      "It could damage old maps and records.",
+      "The gallery lighting is already bright.",
+      "The museum sells official postcards instead."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao không được phép chụp ảnh có đèn flash?\n(A) Nó làm phiền những khách tham quan khác.\n(B) Nó có thể làm hỏng các bản đồ và sổ ghi chép cổ.\n(C) Ánh sáng trong phòng trưng bày đã đủ sáng rồi.\n(D) Bảo tàng bán bưu thiếp chính thức thay thế.",
+    "explanation": "Claire lưu ý chụp ảnh đèn flash bị nghiêm cấm để bảo vệ các bản đồ và nhật ký tàu từ thế kỷ 19 ('protect our nineteenth-century maps and ship logs').",
+    "vocab": [
+      ["strictly prohibited", "phr", "bị nghiêm cấm"],
+      ["ship log", "n", "nhật ký hành trình tàu"],
+      ["merchant vessel", "n", "tàu buôn"]
+    ]
+  },
+  {
+    "id": 82,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide talk:",
+    "audioScript": "Welcome everyone to the Harbor Maritime Museum. My name is Claire, and I'll be your guide for the next hour. Before we enter the main exhibition hall, please note that flash photography is strictly prohibited to protect our nineteenth-century maps and ship logs. Today we'll begin in the Compass Gallery, where you'll see navigation instruments recovered from historic merchant vessels. Afterward, we'll head upstairs to the deck replica of a 1920s cargo steamer. Restrooms and water fountains are located just behind the ticket desk, and our gift shop remains open until five-thirty.",
+    "questionText": "What will the group see first on the tour?",
+    "options": [
+      "The museum gift shop",
+      "A 1920s cargo steamer deck",
+      "Historic navigation tools",
+      "Restored nineteenth-century maps"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Nhóm sẽ xem gì đầu tiên trong chuyến tham quan?\n(A) Cửa hàng quà tặng của bảo tàng\n(B) Boong tàu chở hàng thập niên 1920\n(C) Các dụng cụ hàng hải lịch sử\n(D) Các bản đồ thế kỷ 19 đã phục chế",
+    "explanation": "Claire nói: 'Today we'll begin in the Compass Gallery, where you'll see navigation instruments recovered from historic merchant vessels.'",
+    "vocab": [
+      ["recover", "v", "thu hồi, tìm lại được"],
+      ["cargo steamer", "n", "tàu hơi nước chở hàng"],
+      ["water fountain", "n", "vòi nước uống công cộng"]
+    ]
+  },
+  {
+    "id": 83,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following talk:",
+    "audioScript": "Thanks everyone for joining this brief staff meeting. Starting next Monday, we're updating how department expenses are approved. Previously, any purchase under two hundred dollars only needed a supervisor's signature on a paper slip. Under our new digital system, all supply and travel requests—regardless of amount—must be entered into the Finance Portal before ordering. This change will help us track project budgets in real time and prevent duplicate orders. Please watch the five-minute tutorial video linked in today's memo before submitting your next request.",
+    "questionText": "What is the main topic of the meeting?",
+    "options": [
+      "A reduction in department travel budgets",
+      "A new procedure for approving expenses",
+      "The hiring of a new finance supervisor",
+      "Problems with duplicate supplier deliveries"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Chủ đề chính của cuộc họp là gì?\n(A) Việc cắt giảm ngân sách đi công tác của bộ phận\n(B) Một quy trình mới để phê duyệt chi phí\n(C) Việc tuyển dụng một giám sát viên tài chính mới\n(D) Các vấn đề giao hàng trùng lặp từ nhà cung cấp",
+    "explanation": "Người nói mở đầu: 'Starting next Monday, we're updating how department expenses are approved' (Từ thứ Hai tới, chúng ta sẽ cập nhật cách phê duyệt chi phí của bộ phận).",
+    "vocab": [
+      ["regardless of", "phr", "bất kể, không phân biệt"],
+      ["in real time", "phr", "theo thời gian thực"],
+      ["duplicate order", "n", "đơn hàng bị trùng lặp"]
+    ]
+  },
+  {
+    "id": 84,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following talk:",
+    "audioScript": "Thanks everyone for joining this brief staff meeting. Starting next Monday, we're updating how department expenses are approved. Previously, any purchase under two hundred dollars only needed a supervisor's signature on a paper slip. Under our new digital system, all supply and travel requests—regardless of amount—must be entered into the Finance Portal before ordering. This change will help us track project budgets in real time and prevent duplicate orders. Please watch the five-minute tutorial video linked in today's memo before submitting your next request.",
+    "questionText": "What is different about the new digital system?",
+    "options": [
+      "Paper slips are still required for large orders.",
+      "Every purchase request must be submitted online.",
+      "Supervisors no longer review travel expenses.",
+      "Requests under two hundred dollars are automatically approved."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Hệ thống kỹ thuật số mới có điểm gì khác biệt?\n(A) Phiếu giấy vẫn bắt buộc cho các đơn hàng lớn.\n(B) Mọi yêu cầu mua sắm đều phải được nộp trực tuyến.\n(C) Giám sát viên không còn xem xét chi phí đi lại.\n(D) Các yêu cầu dưới hai trăm đô la được duyệt tự động.",
+    "explanation": "Theo hệ thống mới, tất cả yêu cầu văn phòng phẩm và công tác—bất kể số tiền bao nhiêu—đều phải nhập vào Cổng Tài chính (Finance Portal) trước khi đặt hàng.",
+    "vocab": [
+      ["paper slip", "n", "phiếu giấy"],
+      ["portal", "n", "cổng thông tin điện tử"],
+      ["track", "v", "theo dõi"]
+    ]
+  },
+  {
+    "id": 85,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following talk:",
+    "audioScript": "Thanks everyone for joining this brief staff meeting. Starting next Monday, we're updating how department expenses are approved. Previously, any purchase under two hundred dollars only needed a supervisor's signature on a paper slip. Under our new digital system, all supply and travel requests—regardless of amount—must be entered into the Finance Portal before ordering. This change will help us track project budgets in real time and prevent duplicate orders. Please watch the five-minute tutorial video linked in today's memo before submitting your next request.",
+    "questionText": "What are employees asked to do before submitting their next request?",
+    "options": [
+      "Attend an in-person training session",
+      "Clear old files from their computer",
+      "Watch a short instructional video",
+      "Request login access from a supervisor"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Nhân viên được yêu cầu làm gì trước khi gửi yêu cầu tiếp theo?\n(A) Tham dự một buổi đào tạo trực tiếp\n(B) Xóa các tệp cũ khỏi máy tính\n(C) Xem một video hướng dẫn ngắn\n(D) Xin quyền đăng nhập từ giám sát viên",
+    "explanation": "Câu cuối yêu cầu nhân viên xem video hướng dẫn dài năm phút ('watch the five-minute tutorial video') được gắn liên kết trong bản ghi nhớ hôm nay.",
+    "vocab": [
+      ["tutorial video", "n", "video hướng dẫn"],
+      ["memo", "n", "bản ghi nhớ nội bộ"],
+      ["submit", "v", "nộp, gửi lên"]
+    ]
+  },
+  {
+    "id": 86,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following recorded message:",
+    "audioScript": "Thank you for calling Crestview Fitness Center. Our facility is open Monday through Friday from five-thirty A.M. to ten P.M., and on weekends from seven A.M. to eight P.M. Please note that the indoor lap pool will be closed for routine water filtration cleaning this Wednesday until noon. Group cycling and yoga classes continue as scheduled on the second floor. To reserve a spot in a class or schedule a complimentary session with a personal trainer, press one. For membership billing questions, press two, or stay on the line to speak with our front desk.",
+    "questionText": "Why will the indoor pool be closed on Wednesday morning?",
+    "options": [
+      "A swim competition is being held.",
+      "The water filtration system is being cleaned.",
+      "Lifeguard training is taking place.",
+      "Tiles around the pool are being repaired."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao hồ bơi trong nhà sẽ đóng cửa vào sáng thứ Tư?\n(A) Một cuộc thi bơi lội đang được tổ chức.\n(B) Hệ thống lọc nước đang được vệ sinh.\n(C) Buổi đào tạo nhân viên cứu hộ đang diễn ra.\n(D) Gạch quanh hồ bơi đang được sửa chữa.",
+    "explanation": "Tin nhắn ghi âm thông báo hồ bơi trong nhà sẽ đóng cửa để vệ sinh bộ lọc nước định kỳ ('for routine water filtration cleaning') vào thứ Tư đến trưa.",
+    "vocab": [
+      ["lap pool", "n", "hồ bơi tập luyện (bơi đường dài)"],
+      ["water filtration", "n", "hệ thống lọc nước"],
+      ["as scheduled", "phr", "đúng như lịch trình"]
+    ]
+  },
+  {
+    "id": 87,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following recorded message:",
+    "audioScript": "Thank you for calling Crestview Fitness Center. Our facility is open Monday through Friday from five-thirty A.M. to ten P.M., and on weekends from seven A.M. to eight P.M. Please note that the indoor lap pool will be closed for routine water filtration cleaning this Wednesday until noon. Group cycling and yoga classes continue as scheduled on the second floor. To reserve a spot in a class or schedule a complimentary session with a personal trainer, press one. For membership billing questions, press two, or stay on the line to speak with our front desk.",
+    "questionText": "What can callers do by pressing one?",
+    "options": [
+      "Check weekend operating hours",
+      "Ask about their monthly membership fee",
+      "Book a fitness class or trainer session",
+      "Report lost items at the front desk"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người gọi có thể làm gì khi nhấn phím một?\n(A) Kiểm tra giờ hoạt động cuối tuần\n(B) Hỏi về phí thành viên hàng tháng\n(C) Đặt chỗ lớp thể dục hoặc buổi tập với huấn luyện viên\n(D) Báo mất đồ tại quầy lễ tân",
+    "explanation": "Tin nhắn hướng dẫn: 'To reserve a spot in a class or schedule a complimentary session with a personal trainer, press one.'",
+    "vocab": [
+      ["reserve a spot", "phr", "giữ chỗ, đặt chỗ"],
+      ["personal trainer", "n", "huấn luyện viên cá nhân"],
+      ["stay on the line", "phr", "giữ máy chờ"]
+    ]
+  },
+  {
+    "id": 88,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following recorded message:",
+    "audioScript": "Thank you for calling Crestview Fitness Center. Our facility is open Monday through Friday from five-thirty A.M. to ten P.M., and on weekends from seven A.M. to eight P.M. Please note that the indoor lap pool will be closed for routine water filtration cleaning this Wednesday until noon. Group cycling and yoga classes continue as scheduled on the second floor. To reserve a spot in a class or schedule a complimentary session with a personal trainer, press one. For membership billing questions, press two, or stay on the line to speak with our front desk.",
+    "questionText": "What time does the fitness center open on Saturdays?",
+    "options": [
+      "5:30 A.M.",
+      "7:00 A.M.",
+      "8:00 A.M.",
+      "12:00 P.M."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Trung tâm thể hình mở cửa lúc mấy giờ vào các ngày thứ Bảy?\n(A) 5:30 sáng\n(B) 7:00 sáng\n(C) 8:00 sáng\n(D) 12:00 trưa",
+    "explanation": "Trung tâm mở cửa vào cuối tuần (thứ Bảy và Chủ nhật) từ bảy giờ sáng đến tám giờ tối ('on weekends from seven A.M. to eight P.M.').",
+    "vocab": [
+      ["facility", "n", "cơ sở vật chất, trung tâm"],
+      ["cycling", "n", "đạp xe (trong nhà)"],
+      ["billing", "n", "thanh toán hóa đơn"]
+    ]
+  },
+  {
+    "id": 89,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following introduction:",
+    "audioScript": "Good morning, and welcome to the Regional Clean Energy Forum. It's my pleasure to introduce our opening speaker, Dr. Hannah Cho. For the past twelve years, Dr. Cho has led research on grid-scale battery storage at Pacific Tech Institute. Her recent work helped three coastal towns transition from diesel generators to solar microgrids, cutting local energy costs by nearly thirty percent. Today she'll share practical lessons from those projects and discuss upcoming policy incentives. Please join me in welcoming Dr. Cho—and remember there will be a ten-minute question period following her remarks.",
+    "questionText": "Where does Dr. Hannah Cho currently conduct her research?",
+    "options": [
+      "At a municipal power plant",
+      "At Pacific Tech Institute",
+      "At a coastal engineering firm",
+      "At the Regional Energy Agency"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tiến sĩ Hannah Cho hiện tiến hành nghiên cứu ở đâu?\n(A) Tại một nhà máy điện thành phố\n(B) Tại Viện Công nghệ Pacific\n(C) Tại một công ty kỹ thuật ven biển\n(D) Tại Cơ quan Năng lượng Khu vực",
+    "explanation": "Người giới thiệu cho biết trong 12 năm qua, Tiến sĩ Cho đã dẫn dắt nghiên cứu về lưu trữ pin quy mô lưới điện tại Pacific Tech Institute.",
+    "vocab": [
+      ["grid-scale", "adj", "quy mô lưới điện"],
+      ["battery storage", "n", "lưu trữ pin/năng lượng"],
+      ["transition", "v", "chuyển đổi"]
+    ]
+  },
+  {
+    "id": 90,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following introduction:",
+    "audioScript": "Good morning, and welcome to the Regional Clean Energy Forum. It's my pleasure to introduce our opening speaker, Dr. Hannah Cho. For the past twelve years, Dr. Cho has led research on grid-scale battery storage at Pacific Tech Institute. Her recent work helped three coastal towns transition from diesel generators to solar microgrids, cutting local energy costs by nearly thirty percent. Today she'll share practical lessons from those projects and discuss upcoming policy incentives. Please join me in welcoming Dr. Cho—and remember there will be a ten-minute question period following her remarks.",
+    "questionText": "What did Dr. Cho's recent project help three coastal towns achieve?",
+    "options": [
+      "Increase electricity exports to nearby cities",
+      "Replace diesel generators with solar power",
+      "Build a new offshore wind farm",
+      "Train technicians at local high schools"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Dự án gần đây của Tiến sĩ Cho đã giúp ba thị trấn ven biển đạt được điều gì?\n(A) Tăng xuất khẩu điện sang các thành phố lân cận\n(B) Thay thế máy phát điện dầu diesel bằng năng lượng mặt trời\n(C) Xây dựng một trang trại điện gió ngoài khơi mới\n(D) Đào tạo kỹ thuật viên tại các trường trung học địa phương",
+    "explanation": "Công trình gần đây của bà đã giúp ba thị trấn ven biển chuyển đổi từ máy phát điện diesel sang lưới điện mặt trời nhỏ ('transition from diesel generators to solar microgrids').",
+    "vocab": [
+      ["generator", "n", "máy phát điện"],
+      ["microgrid", "n", "lưới điện cục bộ nhỏ"],
+      ["policy incentive", "n", "chính sách ưu đãi, khuyến khích"]
+    ]
+  },
+  {
+    "id": 91,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following introduction:",
+    "audioScript": "Good morning, and welcome to the Regional Clean Energy Forum. It's my pleasure to introduce our opening speaker, Dr. Hannah Cho. For the past twelve years, Dr. Cho has led research on grid-scale battery storage at Pacific Tech Institute. Her recent work helped three coastal towns transition from diesel generators to solar microgrids, cutting local energy costs by nearly thirty percent. Today she'll share practical lessons from those projects and discuss upcoming policy incentives. Please join me in welcoming Dr. Cho—and remember there will be a ten-minute question period following her remarks.",
+    "questionText": "What will happen immediately after Dr. Cho's presentation?",
+    "options": [
+      "A coffee break in the lobby",
+      "An award ceremony for project partners",
+      "A ten-minute question-and-answer session",
+      "A panel discussion with town mayors"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Điều gì sẽ diễn ra ngay sau bài thuyết trình của Tiến sĩ Cho?\n(A) Giờ nghỉ giải lao uống cà phê ở sảnh\n(B) Lễ trao giải cho các đối tác dự án\n(C) Phiên hỏi đáp kéo dài mười phút\n(D) Cuộc thảo luận nhóm với các thị trưởng",
+    "explanation": "Câu cuối cùng nhắc khán giả rằng sẽ có khoảng thời gian đặt câu hỏi kéo dài 10 phút sau bài phát biểu của bà ('a ten-minute question period following her remarks').",
+    "vocab": [
+      ["remarks", "n", "bài phát biểu, lời nhận xét"],
+      ["practical lesson", "n", "bài học thực tiễn"],
+      ["forum", "n", "diễn đàn"]
+    ]
+  },
+  {
+    "id": 92,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following announcement:",
+    "audioScript": "Good afternoon, Greenwood Market shoppers! We'd like to invite you to stop by our bakery counter in Aisle Four for a complimentary sample of our freshly baked sourdough and rosemary loaves. Also, for the next two hours only, all packaged organic teas and roasted coffee beans are twenty-five percent off their regular price. Looking for quick dinner ideas? Our prepared-foods section near the front registers has just put out hot roasted chicken and seasonal pasta salads. Thank you for shopping with us, and don't forget to scan your loyalty card at checkout.",
+    "questionText": "Where can shoppers get a free food sample?",
+    "options": [
+      "Near the front cash registers",
+      "At the bakery counter in Aisle Four",
+      "In the organic tea section",
+      "At the customer service desk"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Khách hàng có thể nhận mẫu đồ ăn thử miễn phí ở đâu?\n(A) Gần các quầy thu ngân phía trước\n(B) Tại quầy bánh mì ở Lối đi số Bốn\n(C) Ở khu vực trà hữu cơ\n(D) Tại quầy dịch vụ khách hàng",
+    "explanation": "Thông báo mời khách ghé qua quầy bánh mì ở Lối đi số Bốn ('bakery counter in Aisle Four') để dùng thử miễn phí bánh mì sourdough và bánh mì hương thảo.",
+    "vocab": [
+      ["aisle", "n", "lối đi giữa các kệ hàng"],
+      ["complimentary sample", "n", "mẫu dùng thử miễn phí"],
+      ["loyalty card", "n", "thẻ khách hàng thân thiết"]
+    ]
+  },
+  {
+    "id": 93,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following announcement:",
+    "audioScript": "Good afternoon, Greenwood Market shoppers! We'd like to invite you to stop by our bakery counter in Aisle Four for a complimentary sample of our freshly baked sourdough and rosemary loaves. Also, for the next two hours only, all packaged organic teas and roasted coffee beans are twenty-five percent off their regular price. Looking for quick dinner ideas? Our prepared-foods section near the front registers has just put out hot roasted chicken and seasonal pasta salads. Thank you for shopping with us, and don't forget to scan your loyalty card at checkout.",
+    "questionText": "What items are discounted for the next two hours?",
+    "options": [
+      "Freshly baked loaves of bread",
+      "Hot roasted chicken and pasta salads",
+      "Packaged teas and coffee beans",
+      "Seasonal fruits and vegetables"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Những mặt hàng nào được giảm giá trong hai giờ tới?\n(A) Các ổ bánh mì mới nướng\n(B) Gà quay nóng và salad nui\n(C) Trà đóng gói và hạt cà phê\n(D) Trái cây và rau củ theo mùa",
+    "explanation": "Trong hai giờ tới, tất cả trà hữu cơ đóng gói và hạt cà phê rang đều được giảm 25% so với giá thông thường.",
+    "vocab": [
+      ["roasted", "adj", "được rang (cà phê) / quay (gà)"],
+      ["prepared foods", "n", "thực phẩm chế biến sẵn"],
+      ["checkout", "n", "quầy thanh toán"]
+    ]
+  },
+  {
+    "id": 94,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following announcement:",
+    "audioScript": "Good afternoon, Greenwood Market shoppers! We'd like to invite you to stop by our bakery counter in Aisle Four for a complimentary sample of our freshly baked sourdough and rosemary loaves. Also, for the next two hours only, all packaged organic teas and roasted coffee beans are twenty-five percent off their regular price. Looking for quick dinner ideas? Our prepared-foods section near the front registers has just put out hot roasted chicken and seasonal pasta salads. Thank you for shopping with us, and don't forget to scan your loyalty card at checkout.",
+    "questionText": "What are customers reminded to do when paying?",
+    "options": [
+      "Use the express checkout lane",
+      "Bring their own reusable bags",
+      "Scan their loyalty card",
+      "Check their receipt for coupons"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Khách hàng được nhắc làm gì khi thanh toán?\n(A) Dùng làn thanh toán nhanh\n(B) Mang theo túi tái sử dụng của riêng mình\n(C) Quét thẻ khách hàng thân thiết\n(D) Kiểm tra hóa đơn để lấy phiếu giảm giá",
+    "explanation": "Cuối thông báo, nhân viên nhắc: 'don't forget to scan your loyalty card at checkout' (đừng quên quét thẻ thành viên khi thanh toán).",
+    "vocab": [
+      ["loaf", "n", "ổ bánh mì (số nhiều: loaves)"],
+      ["front register", "n", "máy tính tiền/quầy thu ngân phía trước"],
+      ["scan", "v", "quét (mã vạch, thẻ)"]
+    ]
+  },
+  {
+    "id": 95,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following news report:",
+    "audioScript": "In local business news, SunPeak Manufacturing announced today that it will invest forty million dollars to expand its solar panel assembly plant in Westfield. The expansion, scheduled to begin next spring, will add a second automated production line and create roughly one hundred twenty full-time engineering and technician jobs. According to company president Alan Ortiz, strong demand from commercial developers across the region prompted the decision. SunPeak plans to host a local job fair in early February to begin recruiting skilled workers for the new facility.",
+    "questionText": "What did SunPeak Manufacturing announce?",
+    "options": [
+      "The launch of a new residential solar app",
+      "An expansion of its Westfield factory",
+      "A merger with a regional energy company",
+      "The relocation of its corporate headquarters"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Công ty SunPeak Manufacturing đã thông báo điều gì?\n(A) Ra mắt ứng dụng năng lượng mặt trời dân dụng mới\n(B) Mở rộng nhà máy tại Westfield\n(C) Sáp nhập với một công ty năng lượng khu vực\n(D) Chuyển trụ sở chính của công ty",
+    "explanation": "Bản tin cho biết SunPeak Manufacturing thông báo sẽ đầu tư 40 triệu đô la để mở rộng nhà máy lắp ráp tấm pin mặt trời tại Westfield.",
+    "vocab": [
+      ["solar panel", "n", "tấm pin năng lượng mặt trời"],
+      ["assembly plant", "n", "nhà máy lắp ráp"],
+      ["automated", "adj", "tự động hóa"]
+    ]
+  },
+  {
+    "id": 96,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following news report:",
+    "audioScript": "In local business news, SunPeak Manufacturing announced today that it will invest forty million dollars to expand its solar panel assembly plant in Westfield. The expansion, scheduled to begin next spring, will add a second automated production line and create roughly one hundred twenty full-time engineering and technician jobs. According to company president Alan Ortiz, strong demand from commercial developers across the region prompted the decision. SunPeak plans to host a local job fair in early February to begin recruiting skilled workers for the new facility.",
+    "questionText": "According to Alan Ortiz, why is the company expanding?",
+    "options": [
+      "Regional commercial demand has grown.",
+      "Government tax credits are expiring soon.",
+      "Older production equipment needs replacement.",
+      "Shipping costs from overseas increased."
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Theo Alan Ortiz, tại sao công ty lại mở rộng?\n(A) Nhu cầu thương mại trong khu vực đã tăng mạnh.\n(B) Ưu đãi thuế của chính phủ sắp hết hạn.\n(C) Thiết bị sản xuất cũ cần được thay thế.\n(D) Chi phí vận chuyển từ nước ngoài tăng lên.",
+    "explanation": "Chủ tịch công ty Alan Ortiz cho biết nhu cầu mạnh mẽ từ các nhà phát triển bất động sản thương mại trong khu vực đã thúc đẩy quyết định này.",
+    "vocab": [
+      ["commercial developer", "n", "nhà phát triển dự án thương mại"],
+      ["prompt", "v", "thúc đẩy, dẫn đến"],
+      ["roughly", "adv", "xấp xỉ, khoảng"]
+    ]
+  },
+  {
+    "id": 97,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following news report:",
+    "audioScript": "In local business news, SunPeak Manufacturing announced today that it will invest forty million dollars to expand its solar panel assembly plant in Westfield. The expansion, scheduled to begin next spring, will add a second automated production line and create roughly one hundred twenty full-time engineering and technician jobs. According to company president Alan Ortiz, strong demand from commercial developers across the region prompted the decision. SunPeak plans to host a local job fair in early February to begin recruiting skilled workers for the new facility.",
+    "questionText": "What will SunPeak do in early February?",
+    "options": [
+      "Begin constructing the second production line",
+      "Hold a recruiting event for local workers",
+      "Release its annual financial report",
+      "Open the expanded plant to visitors"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: SunPeak sẽ làm gì vào đầu tháng Hai?\n(A) Bắt đầu xây dựng dây chuyền sản xuất thứ hai\n(B) Tổ chức sự kiện tuyển dụng cho lao động địa phương\n(C) Công bố báo cáo tài chính thường niên\n(D) Mở cửa nhà máy mở rộng cho khách tham quan",
+    "explanation": "Câu cuối nêu rõ: 'SunPeak plans to host a local job fair in early February to begin recruiting skilled workers for the new facility.'",
+    "vocab": [
+      ["job fair", "n", "ngày hội việc làm"],
+      ["recruit", "v", "tuyển dụng"],
+      ["skilled worker", "n", "lao động có tay nghề"]
+    ]
+  },
+  {
+    "id": 98,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following orientation talk:",
+    "audioScript": "Welcome to your first day at BioCore Labs. Before I show you to your workstations, let's review a few mandatory safety rules. First, lab coats, closed-toe shoes, and protective eyewear must be worn whenever you enter Testing Room B. Second, food and beverages are strictly forbidden inside all laboratory areas, though you may store lunches in the breakroom refrigerator across the hall. Finally, if a chemical container lacks a clear date label, do not open it—notify your lab supervisor immediately. Let's now sign the safety acknowledgment forms before picking up your security badges.",
+    "questionText": "Who is the speaker most likely addressing?",
+    "options": [
+      "Visiting university students",
+      "Newly hired laboratory employees",
+      "Building maintenance contractors",
+      "Health and safety inspectors"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người nói có khả năng cao nhất đang nói chuyện với ai?\n(A) Sinh viên đại học đến tham quan\n(B) Nhân viên phòng thí nghiệm mới được tuyển\n(C) Nhà thầu bảo trì tòa nhà\n(D) Thanh tra y tế và an toàn",
+    "explanation": "Người nói chào mừng họ đến với ngày làm việc đầu tiên tại BioCore Labs ('Welcome to your first day at BioCore Labs'), hướng dẫn quy định an toàn và cấp thẻ an ninh.",
+    "vocab": [
+      ["workstation", "n", "vị trí/bàn làm việc"],
+      ["mandatory", "adj", "bắt buộc"],
+      ["protective eyewear", "n", "kính bảo hộ"]
+    ]
+  },
+  {
+    "id": 99,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following orientation talk:",
+    "audioScript": "Welcome to your first day at BioCore Labs. Before I show you to your workstations, let's review a few mandatory safety rules. First, lab coats, closed-toe shoes, and protective eyewear must be worn whenever you enter Testing Room B. Second, food and beverages are strictly forbidden inside all laboratory areas, though you may store lunches in the breakroom refrigerator across the hall. Finally, if a chemical container lacks a clear date label, do not open it—notify your lab supervisor immediately. Let's now sign the safety acknowledgment forms before picking up your security badges.",
+    "questionText": "What should employees do if they find an unlabeled chemical container?",
+    "options": [
+      "Move it to Testing Room B",
+      "Write the current date on it",
+      "Leave it closed and inform a supervisor",
+      "Place it inside a designated disposal bin"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Nhân viên nên làm gì nếu thấy một bình chứa hóa chất không có nhãn?\n(A) Chuyển nó sang Phòng Thử nghiệm B\n(B) Viết ngày hiện tại lên đó\n(C) Không mở ra và báo cho giám sát viên\n(D) Bỏ vào thùng xử lý rác thải quy định",
+    "explanation": "Người nói dặn: 'if a chemical container lacks a clear date label, do not open it—notify your lab supervisor immediately' (không mở nó ra và báo ngay cho giám sát viên).",
+    "vocab": [
+      ["closed-toe shoes", "n", "giày bít mũi"],
+      ["chemical container", "n", "bình chứa hóa chất"],
+      ["acknowledgment form", "n", "biểu mẫu xác nhận đã nắm quy định"]
+    ]
+  },
+  {
+    "id": 100,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following orientation talk:",
+    "audioScript": "Welcome to your first day at BioCore Labs. Before I show you to your workstations, let's review a few mandatory safety rules. First, lab coats, closed-toe shoes, and protective eyewear must be worn whenever you enter Testing Room B. Second, food and beverages are strictly forbidden inside all laboratory areas, though you may store lunches in the breakroom refrigerator across the hall. Finally, if a chemical container lacks a clear date label, do not open it—notify your lab supervisor immediately. Let's now sign the safety acknowledgment forms before picking up your security badges.",
+    "questionText": "What will the listeners do next?",
+    "options": [
+      "Put on their lab coats and eyewear",
+      "Store their lunches in the breakroom",
+      "Sign a form and collect security badges",
+      "Tour Testing Room B with a supervisor"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người nghe sẽ làm gì tiếp theo?\n(A) Mặc áo blouse và đeo kính bảo hộ\n(B) Cất bữa trưa vào phòng nghỉ\n(C) Ký biểu mẫu và nhận thẻ an ninh\n(D) Tham quan Phòng Thử nghiệm B cùng giám sát viên",
+    "explanation": "Câu cuối cùng nói: 'Let's now sign the safety acknowledgment forms before picking up your security badges' (Bây giờ hãy ký mẫu xác nhận an toàn trước khi nhận thẻ an ninh).",
+    "vocab": [
+      ["security badge", "n", "thẻ an ninh, thẻ ra vào"],
+      ["forbidden", "adj", "bị cấm"],
+      ["breakroom", "n", "phòng nghỉ nhân viên"]
+    ]
+  }
+]

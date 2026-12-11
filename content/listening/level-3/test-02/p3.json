@@ -1,0 +1,821 @@
+[
+  {
+    "id": 32,
+    "part": 3,
+    "passageTitle": "Questions 32-34 refer to the following conversation:",
+    "audioScript": "Woman: Hi Mark, IT sent an email saying they will upgrade our accounting software tonight at eight. Have you backed up this month's spreadsheets yet?\nMan: Not yet. I'm still waiting for the branch managers to send over their final expense totals.\nWoman: They were supposed to submit those by three o'clock. Should I send them a quick reminder?\nMan: That would be great. Once I enter their numbers, I'll save a copy to the shared cloud drive before I leave.",
+    "questionText": "What is scheduled to happen tonight?",
+    "options": [
+      "A software update will be installed.",
+      "The office network will be shut down.",
+      "Branch managers will attend a training.",
+      "Old computers will be replaced."
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Điều gì được lên lịch diễn ra vào tối nay?\n(A) Một bản cập nhật phần mềm sẽ được cài đặt.\n(B) Mạng văn phòng sẽ bị tắt.\n(C) Các quản lý chi nhánh sẽ tham gia một buổi đào tạo.\n(D) Các máy tính cũ sẽ được thay thế.",
+    "explanation": "Người phụ nữ nói bộ phận IT thông báo sẽ 'upgrade our accounting software tonight at eight'. Cụm 'upgrade our accounting software' được diễn đạt lại (paraphrase) thành 'A software update will be installed'.",
+    "vocab": [
+      ["upgrade", "v", "nâng cấp"],
+      ["back up", "phr", "sao lưu (dữ liệu)"],
+      ["expense total", "n", "tổng chi phí"]
+    ]
+  },
+  {
+    "id": 33,
+    "part": 3,
+    "passageTitle": "Questions 32-34 refer to the following conversation:",
+    "audioScript": "Woman: Hi Mark, IT sent an email saying they will upgrade our accounting software tonight at eight. Have you backed up this month's spreadsheets yet?\nMan: Not yet. I'm still waiting for the branch managers to send over their final expense totals.\nWoman: They were supposed to submit those by three o'clock. Should I send them a quick reminder?\nMan: That would be great. Once I enter their numbers, I'll save a copy to the shared cloud drive before I leave.",
+    "questionText": "Why hasn't the man completed his task?",
+    "options": [
+      "He cannot access the shared drive.",
+      "He is waiting for data from colleagues.",
+      "His computer is running too slowly.",
+      "The deadline was moved to tomorrow."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao người đàn ông vẫn chưa hoàn thành nhiệm vụ của mình?\n(A) Anh ấy không thể truy cập vào ổ đĩa dùng chung.\n(B) Anh ấy đang chờ dữ liệu từ các đồng nghiệp.\n(C) Máy tính của anh ấy chạy quá chậm.\n(D) Hạn chót đã được dời sang ngày mai.",
+    "explanation": "Người đàn ông nói: 'I'm still waiting for the branch managers to send over their final expense totals'. Điều này tương ứng với việc anh ấy đang chờ dữ liệu từ đồng nghiệp ('waiting for data from colleagues').",
+    "vocab": [
+      ["send over", "phr", "gửi sang"],
+      ["reminder", "n", "lời nhắc nhở"],
+      ["cloud drive", "n", "ổ đĩa lưu trữ đám mây"]
+    ]
+  },
+  {
+    "id": 34,
+    "part": 3,
+    "passageTitle": "Questions 32-34 refer to the following conversation:",
+    "audioScript": "Woman: Hi Mark, IT sent an email saying they will upgrade our accounting software tonight at eight. Have you backed up this month's spreadsheets yet?\nMan: Not yet. I'm still waiting for the branch managers to send over their final expense totals.\nWoman: They were supposed to submit those by three o'clock. Should I send them a quick reminder?\nMan: That would be great. Once I enter their numbers, I'll save a copy to the shared cloud drive before I leave.",
+    "questionText": "What does the woman offer to do?",
+    "options": [
+      "Contact the IT help desk",
+      "Enter the numbers into the spreadsheet",
+      "Message the branch managers",
+      "Stay late to finish the backup"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người phụ nữ đề nghị làm gì?\n(A) Liên hệ bộ phận hỗ trợ IT\n(B) Nhập các con số vào bảng tính\n(C) Nhắn tin nhắc các quản lý chi nhánh\n(D) Ở lại muộn để hoàn thành việc sao lưu",
+    "explanation": "Khi biết các quản lý chi nhánh chưa nộp số liệu, người phụ nữ đề nghị: 'Should I send them a quick reminder?' — tương ứng với 'Message the branch managers'.",
+    "vocab": [
+      ["be supposed to", "phr", "được kỳ vọng, lẽ ra phải"],
+      ["enter", "v", "nhập (dữ liệu)"],
+      ["submit", "v", "nộp, gửi"]
+    ]
+  },
+  {
+    "id": 35,
+    "part": 3,
+    "passageTitle": "Questions 35-37 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, I checked into room 405 an hour ago, and it's right above the street. The traffic noise is quite loud, and I have an early presentation tomorrow.\nWoman: I'm very sorry about that, Mr. Rivera. Let me see what quiet rooms we have facing the courtyard.\nMan: Thank you. Also, my flight doesn't depart until six tomorrow evening. Is there any chance I could get a late checkout?\nWoman: We have room 612 available on the courtyard side, and as a loyalty member, you can stay until two o'clock at no extra charge.",
+    "questionText": "Why does the man speak to the hotel receptionist?",
+    "options": [
+      "To request a quieter room",
+      "To complain about a billing error",
+      "To ask for directions to the airport",
+      "To extend his stay by two nights"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Tại sao người đàn ông nói chuyện với nhân viên lễ tân khách sạn?\n(A) Để yêu cầu một căn phòng yên tĩnh hơn\n(B) Để phàn nàn về lỗi hóa đơn\n(C) Để hỏi đường ra sân bay\n(D) Để gia hạn kỳ nghỉ thêm hai đêm",
+    "explanation": "Người đàn ông phàn nàn phòng 405 ngay phía trên đường phố bị ồn tiếng xe cộ ('The traffic noise is quite loud'), và nhân viên lễ tân tìm cho anh một phòng yên tĩnh hướng ra sân trong ('quiet rooms we have facing the courtyard').",
+    "vocab": [
+      ["courtyard", "n", "sân trong"],
+      ["late checkout", "n", "trả phòng muộn"],
+      ["loyalty member", "n", "thành viên thân thiết"]
+    ]
+  },
+  {
+    "id": 36,
+    "part": 3,
+    "passageTitle": "Questions 35-37 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, I checked into room 405 an hour ago, and it's right above the street. The traffic noise is quite loud, and I have an early presentation tomorrow.\nWoman: I'm very sorry about that, Mr. Rivera. Let me see what quiet rooms we have facing the courtyard.\nMan: Thank you. Also, my flight doesn't depart until six tomorrow evening. Is there any chance I could get a late checkout?\nWoman: We have room 612 available on the courtyard side, and as a loyalty member, you can stay until two o'clock at no extra charge.",
+    "questionText": "What is the man's second request?",
+    "options": [
+      "A wake-up call in the morning",
+      "A shuttle ride to the terminal",
+      "A complimentary breakfast voucher",
+      "Permission to leave his room later"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Yêu cầu thứ hai của người đàn ông là gì?\n(A) Dịch vụ gọi báo thức vào buổi sáng\n(B) Chuyến xe trung chuyển ra nhà ga sân bay\n(C) Phiếu ăn sáng miễn phí\n(D) Xin phép trả phòng muộn hơn",
+    "explanation": "Người đàn ông hỏi thêm: 'Is there any chance I could get a late checkout?' Cụm 'late checkout' được paraphrase thành 'Permission to leave his room later'.",
+    "vocab": [
+      ["depart", "v", "khởi hành"],
+      ["available", "adj", "còn trống, sẵn có"],
+      ["at no extra charge", "phr", "không tính thêm phí"]
+    ]
+  },
+  {
+    "id": 37,
+    "part": 3,
+    "passageTitle": "Questions 35-37 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, I checked into room 405 an hour ago, and it's right above the street. The traffic noise is quite loud, and I have an early presentation tomorrow.\nWoman: I'm very sorry about that, Mr. Rivera. Let me see what quiet rooms we have facing the courtyard.\nMan: Thank you. Also, my flight doesn't depart until six tomorrow evening. Is there any chance I could get a late checkout?\nWoman: We have room 612 available on the courtyard side, and as a loyalty member, you can stay until two o'clock at no extra charge.",
+    "questionText": "Why is the extra fee waived for the man?",
+    "options": [
+      "His original room had a broken air conditioner.",
+      "He belongs to the hotel's rewards program.",
+      "He booked his stay through a corporate account.",
+      "He is checking out before noon."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao khoản phụ phí được miễn cho người đàn ông?\n(A) Phòng ban đầu của anh ấy bị hỏng điều hòa.\n(B) Anh ấy tham gia chương trình khách hàng thân thiết của khách sạn.\n(C) Anh ấy đặt phòng qua tài khoản công ty.\n(D) Anh ấy trả phòng trước buổi trưa.",
+    "explanation": "Lễ tân nói: 'as a loyalty member, you can stay until two o'clock at no extra charge'. 'Loyalty member' được diễn đạt lại thành 'belongs to the hotel's rewards program'.",
+    "vocab": [
+      ["waive", "v", "miễn (phí, yêu cầu)"],
+      ["rewards program", "n", "chương trình khách hàng thân thiết"],
+      ["traffic noise", "n", "tiếng ồn giao thông"]
+    ]
+  },
+  {
+    "id": 38,
+    "part": 3,
+    "passageTitle": "Questions 38-40 refer to the following conversation:",
+    "audioScript": "Woman: Good afternoon. I bought these wireless headphones here last Saturday, but the left earbud keeps disconnecting from my phone.\nMan: I'm sorry to hear that. Do you have your receipt and the original packaging with you?\nWoman: Yes, I brought both. I'd really like to exchange them for a new pair if you have the same model in stock.\nMan: Let me check our inventory. Yes, we have two left in black, so I can process an even exchange right away.",
+    "questionText": "What problem does the woman report?",
+    "options": [
+      "Her headphones were delivered late.",
+      "She was charged the wrong price.",
+      "One side of her headphones loses connection.",
+      "The charging cable is missing from the box."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người phụ nữ báo cáo vấn đề gì?\n(A) Tai nghe của cô ấy được giao muộn.\n(B) Cô ấy bị tính nhầm giá.\n(C) Một bên tai nghe bị mất kết nối.\n(D) Dây sạc bị thiếu trong hộp.",
+    "explanation": "Người phụ nữ nói: 'the left earbud keeps disconnecting from my phone'. 'The left earbud keeps disconnecting' được paraphrase thành 'One side of her headphones loses connection'.",
+    "vocab": [
+      ["wireless", "adj", "không dây"],
+      ["earbud", "n", "tai nghe nhét tai"],
+      ["even exchange", "n", "đổi ngang (cùng mẫu, không bù tiền)"]
+    ]
+  },
+  {
+    "id": 39,
+    "part": 3,
+    "passageTitle": "Questions 38-40 refer to the following conversation:",
+    "audioScript": "Woman: Good afternoon. I bought these wireless headphones here last Saturday, but the left earbud keeps disconnecting from my phone.\nMan: I'm sorry to hear that. Do you have your receipt and the original packaging with you?\nWoman: Yes, I brought both. I'd really like to exchange them for a new pair if you have the same model in stock.\nMan: Let me check our inventory. Yes, we have two left in black, so I can process an even exchange right away.",
+    "questionText": "What does the man ask the woman for?",
+    "options": [
+      "Her phone number and home address",
+      "Her proof of purchase and the box",
+      "The warranty registration card",
+      "A photo of the damaged item"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người đàn ông hỏi xin người phụ nữ thứ gì?\n(A) Số điện thoại và địa chỉ nhà\n(B) Hóa đơn mua hàng và vỏ hộp\n(C) Thẻ đăng ký bảo hành\n(D) Ảnh chụp sản phẩm bị hỏng",
+    "explanation": "Nhân viên cửa hàng hỏi: 'Do you have your receipt and the original packaging with you?' 'Receipt' tương ứng với 'proof of purchase' và 'original packaging' tương ứng với 'the box'.",
+    "vocab": [
+      ["original packaging", "n", "bao bì gốc"],
+      ["in stock", "phr", "còn hàng trong kho"],
+      ["inventory", "n", "hàng tồn kho"]
+    ]
+  },
+  {
+    "id": 40,
+    "part": 3,
+    "passageTitle": "Questions 38-40 refer to the following conversation:",
+    "audioScript": "Woman: Good afternoon. I bought these wireless headphones here last Saturday, but the left earbud keeps disconnecting from my phone.\nMan: I'm sorry to hear that. Do you have your receipt and the original packaging with you?\nWoman: Yes, I brought both. I'd really like to exchange them for a new pair if you have the same model in stock.\nMan: Let me check our inventory. Yes, we have two left in black, so I can process an even exchange right away.",
+    "questionText": "What will the man do next?",
+    "options": [
+      "Issue a full cash refund",
+      "Order a replacement from the warehouse",
+      "Send the headphones to a repair center",
+      "Replace the item with a new one"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Người đàn ông sẽ làm gì tiếp theo?\n(A) Hoàn tiền mặt toàn bộ\n(B) Đặt hàng thay thế từ kho tổng\n(C) Gửi tai nghe đến trung tâm sửa chữa\n(D) Đổi cho cô ấy một chiếc mới",
+    "explanation": "Người đàn ông kiểm tra kho thấy còn 2 chiếc màu đen và nói: 'so I can process an even exchange right away' — tức là đổi ngay một sản phẩm mới cùng loại.",
+    "vocab": [
+      ["process", "v", "xử lý (yêu cầu, giao dịch)"],
+      ["replacement", "n", "sản phẩm thay thế"],
+      ["proof of purchase", "n", "chứng từ mua hàng (hóa đơn)"]
+    ]
+  },
+  {
+    "id": 41,
+    "part": 3,
+    "passageTitle": "Questions 41-43 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, my boarding pass says flight 214 to Chicago departs from gate B12, but the screen here shows gate C4.\nWoman: Yes, there was a gate change about ten minutes ago because the incoming aircraft arrived late. Boarding will now begin at four fifteen from gate C4.\nMan: Got it. Will my checked suitcase automatically be transferred to the new gate?\nWoman: Absolutely. Our baggage team updates the routing as soon as a gate changes, so you don't need to do anything.",
+    "questionText": "Why was the flight moved to a different gate?",
+    "options": [
+      "The previous plane was delayed.",
+      "Gate B12 is undergoing maintenance.",
+      "A larger aircraft is being used.",
+      "Weather conditions worsened in Chicago."
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Tại sao chuyến bay lại được chuyển sang cổng khác?\n(A) Chiếc máy bay trước đó bị đến muộn.\n(B) Cổng B12 đang được bảo trì.\n(C) Một chiếc máy bay lớn hơn đang được sử dụng.\n(D) Thời tiết ở Chicago trở nên xấu hơn.",
+    "explanation": "Nhân viên giải thích việc đổi cổng là 'because the incoming aircraft arrived late'. 'Incoming aircraft arrived late' được paraphrase thành 'The previous plane was delayed'.",
+    "vocab": [
+      ["boarding pass", "n", "thẻ lên máy bay"],
+      ["incoming aircraft", "n", "máy bay đang bay đến"],
+      ["checked suitcase", "n", "vali ký gửi"]
+    ]
+  },
+  {
+    "id": 42,
+    "part": 3,
+    "passageTitle": "Questions 41-43 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, my boarding pass says flight 214 to Chicago departs from gate B12, but the screen here shows gate C4.\nWoman: Yes, there was a gate change about ten minutes ago because the incoming aircraft arrived late. Boarding will now begin at four fifteen from gate C4.\nMan: Got it. Will my checked suitcase automatically be transferred to the new gate?\nWoman: Absolutely. Our baggage team updates the routing as soon as a gate changes, so you don't need to do anything.",
+    "questionText": "What is the man concerned about?",
+    "options": [
+      "Missing his connecting flight",
+      "Having to pay an extra baggage fee",
+      "Whether his luggage will reach the right plane",
+      "Finding a seat near the front of the cabin"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người đàn ông lo lắng về điều gì?\n(A) Bị lỡ chuyến bay nối chuyến\n(B) Phải trả thêm phí hành lý\n(C) Liệu hành lý của anh ấy có đến đúng máy bay không\n(D) Tìm chỗ ngồi gần phía đầu khoang",
+    "explanation": "Người đàn ông hỏi: 'Will my checked suitcase automatically be transferred to the new gate?' — tức là anh ấy lo lắng không biết hành lý ký gửi có được chuyển tới đúng máy bay mới không.",
+    "vocab": [
+      ["transfer", "v", "chuyển tiếp"],
+      ["routing", "n", "lộ trình vận chuyển"],
+      ["gate change", "n", "thay đổi cổng khởi hành"]
+    ]
+  },
+  {
+    "id": 43,
+    "part": 3,
+    "passageTitle": "Questions 41-43 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, my boarding pass says flight 214 to Chicago departs from gate B12, but the screen here shows gate C4.\nWoman: Yes, there was a gate change about ten minutes ago because the incoming aircraft arrived late. Boarding will now begin at four fifteen from gate C4.\nMan: Got it. Will my checked suitcase automatically be transferred to the new gate?\nWoman: Absolutely. Our baggage team updates the routing as soon as a gate changes, so you don't need to do anything.",
+    "questionText": "What does the woman tell the man?",
+    "options": [
+      "He should pick up his bag at baggage claim.",
+      "No action is required on his part.",
+      "He needs to print a new boarding pass.",
+      "Boarding has already started at gate C4."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người phụ nữ nói gì với người đàn ông?\n(A) Anh ấy nên lấy túi tại khu nhận hành lý.\n(B) Anh ấy không cần phải làm gì cả.\n(C) Anh ấy cần in lại thẻ lên máy bay mới.\n(D) Việc lên máy bay đã bắt đầu ở cổng C4.",
+    "explanation": "Nhân viên khẳng định: 'so you don't need to do anything' — được diễn đạt lại thành 'No action is required on his part'.",
+    "vocab": [
+      ["baggage team", "n", "đội xử lý hành lý"],
+      ["require", "v", "yêu cầu"],
+      ["boarding", "n", "việc lên máy bay"]
+    ]
+  },
+  {
+    "id": 44,
+    "part": 3,
+    "passageTitle": "Questions 44-46 refer to the following conversation:",
+    "audioScript": "Woman: Have you had a chance to look over the resumes for the data analyst position?\nMan: Yes, I narrowed it down to three candidates with strong SQL experience. We're interviewing the first one, Ms. Patel, tomorrow morning at ten.\nWoman: Great. Should I book the small meeting room on the third floor for the interviews?\nMan: Actually, since both department heads will join us, let's reserve the main boardroom so everyone has enough space.",
+    "questionText": "What position are the speakers hiring for?",
+    "options": [
+      "Department head",
+      "Data analyst",
+      "Database administrator",
+      "Office coordinator"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Hai người nói đang tuyển dụng cho vị trí nào?\n(A) Trưởng phòng\n(B) Chuyên viên phân tích dữ liệu\n(C) Quản trị viên cơ sở dữ liệu\n(D) Điều phối viên văn phòng",
+    "explanation": "Người phụ nữ hỏi ngay câu đầu: 'look over the resumes for the data analyst position'. Đáp án đúng là 'Data analyst'.",
+    "vocab": [
+      ["resume", "n", "hồ sơ xin việc, CV"],
+      ["narrow down", "phr", "rút gọn danh sách"],
+      ["candidate", "n", "ứng viên"]
+    ]
+  },
+  {
+    "id": 45,
+    "part": 3,
+    "passageTitle": "Questions 44-46 refer to the following conversation:",
+    "audioScript": "Woman: Have you had a chance to look over the resumes for the data analyst position?\nMan: Yes, I narrowed it down to three candidates with strong SQL experience. We're interviewing the first one, Ms. Patel, tomorrow morning at ten.\nWoman: Great. Should I book the small meeting room on the third floor for the interviews?\nMan: Actually, since both department heads will join us, let's reserve the main boardroom so everyone has enough space.",
+    "questionText": "Why does the man suggest using the main boardroom?",
+    "options": [
+      "The third-floor room is being painted.",
+      "It has better video conferencing equipment.",
+      "More interviewers will be attending.",
+      "It is closer to the front reception."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao người đàn ông đề xuất dùng phòng họp lớn (boardroom)?\n(A) Phòng ở tầng ba đang được sơn.\n(B) Phòng đó có thiết bị họp trực tuyến tốt hơn.\n(C) Sẽ có nhiều người phỏng vấn tham dự hơn.\n(D) Phòng đó gần quầy lễ tân hơn.",
+    "explanation": "Người đàn ông giải thích: 'since both department heads will join us, let's reserve the main boardroom so everyone has enough space' — tức là có thêm hai trưởng phòng cùng tham gia phỏng vấn.",
+    "vocab": [
+      ["boardroom", "n", "phòng họp ban giám đốc / phòng họp lớn"],
+      ["reserve", "v", "đặt trước"],
+      ["department head", "n", "trưởng phòng"]
+    ]
+  },
+  {
+    "id": 46,
+    "part": 3,
+    "passageTitle": "Questions 44-46 refer to the following conversation:",
+    "audioScript": "Woman: Have you had a chance to look over the resumes for the data analyst position?\nMan: Yes, I narrowed it down to three candidates with strong SQL experience. We're interviewing the first one, Ms. Patel, tomorrow morning at ten.\nWoman: Great. Should I book the small meeting room on the third floor for the interviews?\nMan: Actually, since both department heads will join us, let's reserve the main boardroom so everyone has enough space.",
+    "questionText": "What is scheduled for ten o'clock tomorrow?",
+    "options": [
+      "A team budget meeting",
+      "A software training session",
+      "An interview with Ms. Patel",
+      "A review of new job postings"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Sự kiện nào được lên lịch lúc mười giờ sáng mai?\n(A) Cuộc họp ngân sách nhóm\n(B) Buổi đào tạo phần mềm\n(C) Buổi phỏng vấn với cô Patel\n(D) Buổi rà soát các tin tuyển dụng mới",
+    "explanation": "Người đàn ông nói rõ: 'We're interviewing the first one, Ms. Patel, tomorrow morning at ten'.",
+    "vocab": [
+      ["look over", "phr", "xem qua, đọc lướt"],
+      ["job posting", "n", "tin tuyển dụng"],
+      ["experience", "n", "kinh nghiệm"]
+    ]
+  },
+  {
+    "id": 47,
+    "part": 3,
+    "passageTitle": "Questions 47-49 refer to the following conversation:",
+    "audioScript": "Man: Good morning, I'm calling from Apex Media to finalize the lunch order for our company retreat next Friday.\nWoman: Certainly, Mr. Chen. You currently have forty boxed lunches scheduled. Did the headcount change?\nMan: No, it's still forty people, but six of our guests recently requested vegetarian meals instead of chicken.\nWoman: No problem at all. I'll swap six chicken boxes for our roasted vegetable wraps and send you an updated invoice this afternoon.",
+    "questionText": "Why is the man calling the restaurant?",
+    "options": [
+      "To cancel a catering reservation",
+      "To increase the number of guests",
+      "To modify part of a food order",
+      "To ask about delivery fees"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao người đàn ông gọi cho nhà hàng?\n(A) Để hủy đặt tiệc\n(B) Để tăng số lượng khách\n(C) Để điều chỉnh một phần đơn đặt đồ ăn\n(D) Để hỏi về phí giao hàng",
+    "explanation": "Số lượng khách vẫn là 40 người nhưng 6 người đổi sang suất ăn chay ('six of our guests recently requested vegetarian meals instead of chicken') — tức là điều chỉnh một phần đơn hàng ('modify part of a food order').",
+    "vocab": [
+      ["company retreat", "n", "chuyến nghỉ dưỡng/họp mặt công ty"],
+      ["headcount", "n", "số lượng người"],
+      ["vegetarian", "adj", "chay (không thịt)"]
+    ]
+  },
+  {
+    "id": 48,
+    "part": 3,
+    "passageTitle": "Questions 47-49 refer to the following conversation:",
+    "audioScript": "Man: Good morning, I'm calling from Apex Media to finalize the lunch order for our company retreat next Friday.\nWoman: Certainly, Mr. Chen. You currently have forty boxed lunches scheduled. Did the headcount change?\nMan: No, it's still forty people, but six of our guests recently requested vegetarian meals instead of chicken.\nWoman: No problem at all. I'll swap six chicken boxes for our roasted vegetable wraps and send you an updated invoice this afternoon.",
+    "questionText": "How many boxed lunches are being ordered in total?",
+    "options": [
+      "6",
+      "34",
+      "40",
+      "46"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tổng cộng có bao nhiêu hộp cơm trưa được đặt?\n(A) 6\n(B) 34\n(C) 40\n(D) 46",
+    "explanation": "Người đàn ông xác nhận: 'No, it's still forty people' — tổng số suất vẫn là 40, chỉ đổi 6 suất trong số đó sang đồ chay.",
+    "vocab": [
+      ["boxed lunch", "n", "cơm hộp ăn trưa"],
+      ["swap", "v", "đổi, thay thế"],
+      ["finalize", "v", "chốt lại, hoàn tất"]
+    ]
+  },
+  {
+    "id": 49,
+    "part": 3,
+    "passageTitle": "Questions 47-49 refer to the following conversation:",
+    "audioScript": "Man: Good morning, I'm calling from Apex Media to finalize the lunch order for our company retreat next Friday.\nWoman: Certainly, Mr. Chen. You currently have forty boxed lunches scheduled. Did the headcount change?\nMan: No, it's still forty people, but six of our guests recently requested vegetarian meals instead of chicken.\nWoman: No problem at all. I'll swap six chicken boxes for our roasted vegetable wraps and send you an updated invoice this afternoon.",
+    "questionText": "What will the woman send to the man later today?",
+    "options": [
+      "A revised bill",
+      "A full menu brochure",
+      "A list of food ingredients",
+      "A delivery tracking link"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Chiều nay người phụ nữ sẽ gửi gì cho người đàn ông?\n(A) Một hóa đơn đã cập nhật\n(B) Một tờ rơi thực đơn đầy đủ\n(C) Danh sách thành phần món ăn\n(D) Đường dẫn theo dõi giao hàng",
+    "explanation": "Người phụ nữ nói: 'send you an updated invoice this afternoon'. 'Updated invoice' được paraphrase thành 'A revised bill'.",
+    "vocab": [
+      ["invoice", "n", "hóa đơn"],
+      ["wrap", "n", "bánh cuộn"],
+      ["roasted", "adj", "nướng"]
+    ]
+  },
+  {
+    "id": 50,
+    "part": 3,
+    "passageTitle": "Questions 50-52 refer to the following conversation:",
+    "audioScript": "Woman: Have you heard any update on container 88 from our supplier in Osaka?\nMan: Yes, the shipping agent called an hour ago. The container passed customs inspection this morning, so it's finally being loaded onto a truck.\nWoman: That's a relief! Our assembly line was running low on those ceramic sensors.\nMan: It should reach our warehouse by nine tomorrow morning. I'll alert the receiving dock so they unload it first.",
+    "questionText": "What caused the delay of the shipment?",
+    "options": [
+      "A shortage of delivery trucks",
+      "A customs inspection process",
+      "A strike at the Osaka port",
+      "An error on the shipping label"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Điều gì đã gây ra sự chậm trễ của lô hàng?\n(A) Thiếu xe tải giao hàng\n(B) Quy trình kiểm tra hải quan\n(C) Cuộc đình công tại cảng Osaka\n(D) Lỗi trên nhãn vận chuyển",
+    "explanation": "Người đàn ông nói: 'The container passed customs inspection this morning, so it's finally being loaded onto a truck' — cho thấy trước đó lô hàng phải chờ thông qua kiểm tra hải quan.",
+    "vocab": [
+      ["customs inspection", "n", "kiểm tra hải quan"],
+      ["shipping agent", "n", "đại lý vận chuyển"],
+      ["assembly line", "n", "dây chuyền lắp ráp"]
+    ]
+  },
+  {
+    "id": 51,
+    "part": 3,
+    "passageTitle": "Questions 50-52 refer to the following conversation:",
+    "audioScript": "Woman: Have you heard any update on container 88 from our supplier in Osaka?\nMan: Yes, the shipping agent called an hour ago. The container passed customs inspection this morning, so it's finally being loaded onto a truck.\nWoman: That's a relief! Our assembly line was running low on those ceramic sensors.\nMan: It should reach our warehouse by nine tomorrow morning. I'll alert the receiving dock so they unload it first.",
+    "questionText": "Why is the woman relieved?",
+    "options": [
+      "The supplier offered a discount.",
+      "The warehouse has plenty of extra space.",
+      "Her factory's stock of parts was nearly depleted.",
+      "A client agreed to extend a deadline."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao người phụ nữ cảm thấy nhẹ nhõm?\n(A) Nhà cung cấp đã giảm giá.\n(B) Nhà kho có nhiều chỗ trống.\n(C) Lượng linh kiện dự trữ của nhà máy sắp cạn.\n(D) Khách hàng đồng ý gia hạn thời gian.",
+    "explanation": "Cô ấy nói: 'Our assembly line was running low on those ceramic sensors'. Cụm 'running low on' được paraphrase thành 'nearly depleted'.",
+    "vocab": [
+      ["run low on", "phr", "sắp hết, cạn kiệt"],
+      ["sensor", "n", "cảm biến"],
+      ["relief", "n", "sự nhẹ nhõm"]
+    ]
+  },
+  {
+    "id": 52,
+    "part": 3,
+    "passageTitle": "Questions 50-52 refer to the following conversation:",
+    "audioScript": "Woman: Have you heard any update on container 88 from our supplier in Osaka?\nMan: Yes, the shipping agent called an hour ago. The container passed customs inspection this morning, so it's finally being loaded onto a truck.\nWoman: That's a relief! Our assembly line was running low on those ceramic sensors.\nMan: It should reach our warehouse by nine tomorrow morning. I'll alert the receiving dock so they unload it first.",
+    "questionText": "What will the man do to prepare for the delivery?",
+    "options": [
+      "Notify the receiving staff",
+      "Hire temporary warehouse workers",
+      "Clear out space in the storage room",
+      "Email the supplier in Osaka"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Người đàn ông sẽ làm gì để chuẩn bị cho việc giao hàng?\n(A) Thông báo cho nhân viên khu vực tiếp nhận hàng\n(B) Thuê nhân viên kho thời vụ\n(C) Dọn trống không gian trong phòng chứa đồ\n(D) Gửi email cho nhà cung cấp ở Osaka",
+    "explanation": "Người đàn ông nói: 'I'll alert the receiving dock so they unload it first'. 'Alert the receiving dock' tương ứng với 'Notify the receiving staff'.",
+    "vocab": [
+      ["receiving dock", "n", "khu vực tiếp nhận và bốc dỡ hàng"],
+      ["unload", "v", "dỡ hàng xuống"],
+      ["alert", "v", "báo trước, thông báo"]
+    ]
+  },
+  {
+    "id": 53,
+    "part": 3,
+    "passageTitle": "Questions 53-55 refer to the following conversation:",
+    "audioScript": "Woman: Doors open for the tech summit in thirty minutes, and the registration table is still crowded near the main entrance.\nMan: Right, if guests line up there, they'll block the hallway. Let's move the check-in desk ten feet further into the lobby.\nWoman: Good idea. Also, did the sound engineer finish testing the wireless microphones in Hall A?\nMan: Almost. He's replacing a battery in one of the handheld mics, and then everything will be set.",
+    "questionText": "Where are the speakers most likely located?",
+    "options": [
+      "At an airport terminal",
+      "At a convention venue",
+      "In a university library",
+      "At a recording studio"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Hai người nói nhiều khả năng đang ở đâu?\n(A) Tại nhà ga sân bay\n(B) Tại địa điểm tổ chức hội nghị\n(C) Trong thư viện trường đại học\n(D) Tại một phòng thu âm",
+    "explanation": "Các chi tiết 'tech summit', 'registration table', 'check-in desk', 'Hall A', 'wireless microphones' cho thấy họ đang chuẩn bị cho một hội nghị tại trung tâm hội nghị ('convention venue').",
+    "vocab": [
+      ["summit", "n", "hội nghị thượng đỉnh"],
+      ["registration table", "n", "bàn đăng ký / làm thủ tục"],
+      ["venue", "n", "địa điểm tổ chức sự kiện"]
+    ]
+  },
+  {
+    "id": 54,
+    "part": 3,
+    "passageTitle": "Questions 53-55 refer to the following conversation:",
+    "audioScript": "Woman: Doors open for the tech summit in thirty minutes, and the registration table is still crowded near the main entrance.\nMan: Right, if guests line up there, they'll block the hallway. Let's move the check-in desk ten feet further into the lobby.\nWoman: Good idea. Also, did the sound engineer finish testing the wireless microphones in Hall A?\nMan: Almost. He's replacing a battery in one of the handheld mics, and then everything will be set.",
+    "questionText": "Why do the speakers decide to move the check-in desk?",
+    "options": [
+      "To be closer to an electrical outlet",
+      "To get better lighting for badges",
+      "To prevent congestion in the corridor",
+      "To keep guests away from noise"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao hai người quyết định di chuyển bàn check-in?\n(A) Để gần ổ cắm điện hơn\n(B) Để có ánh sáng tốt hơn cho việc phát thẻ\n(C) Để tránh ùn tắc ở hành lang\n(D) Để giữ khách tránh xa tiếng ồn",
+    "explanation": "Người đàn ông nói: 'if guests line up there, they'll block the hallway'. 'Block the hallway' được paraphrase thành 'congestion in the corridor'.",
+    "vocab": [
+      ["line up", "phr", "xếp hàng"],
+      ["block", "v", "chặn, gây tắc nghẽn"],
+      ["congestion", "n", "sự ùn tắc"]
+    ]
+  },
+  {
+    "id": 55,
+    "part": 3,
+    "passageTitle": "Questions 53-55 refer to the following conversation:",
+    "audioScript": "Woman: Doors open for the tech summit in thirty minutes, and the registration table is still crowded near the main entrance.\nMan: Right, if guests line up there, they'll block the hallway. Let's move the check-in desk ten feet further into the lobby.\nWoman: Good idea. Also, did the sound engineer finish testing the wireless microphones in Hall A?\nMan: Almost. He's replacing a battery in one of the handheld mics, and then everything will be set.",
+    "questionText": "What is the sound engineer currently doing?",
+    "options": [
+      "Installing a new speaker system",
+      "Changing a battery in a microphone",
+      "Adjusting the volume in Hall B",
+      "Packing up extra audio cables"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Kỹ sư âm thanh hiện đang làm gì?\n(A) Lắp đặt hệ thống loa mới\n(B) Thay pin trong một chiếc micro\n(C) Điều chỉnh âm lượng ở Hội trường B\n(D) Đóng gói dây cáp âm thanh thừa",
+    "explanation": "Người đàn ông nói: 'He's replacing a battery in one of the handheld mics'. 'Replacing a battery' tương ứng với 'Changing a battery'.",
+    "vocab": [
+      ["sound engineer", "n", "kỹ sư âm thanh"],
+      ["handheld", "adj", "cầm tay"],
+      ["be set", "phr", "sẵn sàng, xong xuôi"]
+    ]
+  },
+  {
+    "id": 56,
+    "part": 3,
+    "passageTitle": "Questions 56-58 refer to the following conversation:",
+    "audioScript": "Man: What did you think of the office space we toured on Elm Street this morning?\nWoman: The natural light was fantastic, and being two blocks from the subway station would be a huge plus for our staff.\nMan: True, though the monthly rent is slightly over our budget. Did the landlord mention if utilities are included?\nWoman: Yes, water and heating are covered, which helps offset the higher rent. Let's review the lease terms with finance before making an offer.",
+    "questionText": "What do the speakers like about the property on Elm Street?",
+    "options": [
+      "It has free underground parking.",
+      "It is close to public transportation.",
+      "It includes brand-new office furniture.",
+      "Its rent is lower than their current office."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Hai người thích điểm gì ở mặt bằng trên phố Elm?\n(A) Có bãi đỗ xe ngầm miễn phí.\n(B) Gần phương tiện giao thông công cộng.\n(C) Có sẵn nội thất văn phòng mới tinh.\n(D) Tiền thuê thấp hơn văn phòng hiện tại.",
+    "explanation": "Người phụ nữ khen 'being two blocks from the subway station would be a huge plus'. 'Close to the subway station' được paraphrase thành 'close to public transportation'.",
+    "vocab": [
+      ["tour", "v", "đi xem, tham quan"],
+      ["utilities", "n", "tiện ích (điện, nước, sưởi)"],
+      ["offset", "v", "bù đắp"]
+    ]
+  },
+  {
+    "id": 57,
+    "part": 3,
+    "passageTitle": "Questions 56-58 refer to the following conversation:",
+    "audioScript": "Man: What did you think of the office space we toured on Elm Street this morning?\nWoman: The natural light was fantastic, and being two blocks from the subway station would be a huge plus for our staff.\nMan: True, though the monthly rent is slightly over our budget. Did the landlord mention if utilities are included?\nWoman: Yes, water and heating are covered, which helps offset the higher rent. Let's review the lease terms with finance before making an offer.",
+    "questionText": "What concern does the man raise?",
+    "options": [
+      "The space may be too small for the team.",
+      "The commute might be difficult for clients.",
+      "The monthly cost exceeds their target.",
+      "The building needs major repairs."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người đàn ông nêu lên mối lo ngại gì?\n(A) Không gian có thể quá nhỏ cho cả đội.\n(B) Việc đi lại có thể khó khăn cho khách hàng.\n(C) Chi phí hàng tháng vượt quá mức dự kiến.\n(D) Tòa nhà cần sửa chữa lớn.",
+    "explanation": "Người đàn ông nói: 'the monthly rent is slightly over our budget'. 'Over our budget' tương ứng với 'exceeds their target'.",
+    "vocab": [
+      ["landlord", "n", "chủ nhà, bên cho thuê"],
+      ["budget", "n", "ngân sách"],
+      ["lease terms", "n", "các điều khoản hợp đồng thuê"]
+    ]
+  },
+  {
+    "id": 58,
+    "part": 3,
+    "passageTitle": "Questions 56-58 refer to the following conversation:",
+    "audioScript": "Man: What did you think of the office space we toured on Elm Street this morning?\nWoman: The natural light was fantastic, and being two blocks from the subway station would be a huge plus for our staff.\nMan: True, though the monthly rent is slightly over our budget. Did the landlord mention if utilities are included?\nWoman: Yes, water and heating are covered, which helps offset the higher rent. Let's review the lease terms with finance before making an offer.",
+    "questionText": "What will the speakers do before submitting an offer?",
+    "options": [
+      "Consult with the finance department",
+      "Measure the conference room",
+      "Tour two other buildings nearby",
+      "Ask the landlord to repaint the walls"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Hai người sẽ làm gì trước khi gửi đề nghị thuê?\n(A) Tham khảo ý kiến bộ phận tài chính\n(B) Đo đạc phòng họp\n(C) Đi xem hai tòa nhà khác gần đó\n(D) Yêu cầu chủ nhà sơn lại tường",
+    "explanation": "Người phụ nữ đề xuất: 'Let's review the lease terms with finance before making an offer'.",
+    "vocab": [
+      ["make an offer", "phr", "đưa ra đề nghị (thuê/mua)"],
+      ["cover", "v", "bao gồm, chi trả"],
+      ["a huge plus", "phr", "một điểm cộng lớn"]
+    ]
+  },
+  {
+    "id": 59,
+    "part": 3,
+    "passageTitle": "Questions 59-61 refer to the following conversation:",
+    "audioScript": "Woman: Did you see the notice from building management? Elevator number two will be out of service this Saturday for cable inspection.\nMan: Thanks for letting me know. I'm planning to come in on Saturday morning to move some heavy archive boxes to the basement.\nWoman: In that case, you'll have to use the freight elevator at the back of the building. The passenger elevator on the east side will still run, though.\nMan: Good to know. I'll ask security to unlock the freight elevator for me when I arrive.",
+    "questionText": "Why will elevator number two be unavailable on Saturday?",
+    "options": [
+      "The floor tiles are being replaced.",
+      "It is scheduled for a safety check.",
+      "A moving company reserved it all day.",
+      "Power will be shut off in the west wing."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao thang máy số hai không hoạt động vào thứ Bảy?\n(A) Gạch lát sàn đang được thay thế.\n(B) Nó được lên lịch kiểm tra an toàn.\n(C) Một công ty chuyển đồ đã đặt trọn cả ngày.\n(D) Điện sẽ bị cắt ở cánh tây.",
+    "explanation": "Người phụ nữ nói thang máy số 2 ngừng hoạt động vào thứ Bảy 'for cable inspection' — tức là kiểm tra dây cáp an toàn ('a safety check').",
+    "vocab": [
+      ["out of service", "phr", "ngừng hoạt động"],
+      ["freight elevator", "n", "thang máy chở hàng"],
+      ["archive box", "n", "thùng tài liệu lưu trữ"]
+    ]
+  },
+  {
+    "id": 60,
+    "part": 3,
+    "passageTitle": "Questions 59-61 refer to the following conversation:",
+    "audioScript": "Woman: Did you see the notice from building management? Elevator number two will be out of service this Saturday for cable inspection.\nMan: Thanks for letting me know. I'm planning to come in on Saturday morning to move some heavy archive boxes to the basement.\nWoman: In that case, you'll have to use the freight elevator at the back of the building. The passenger elevator on the east side will still run, though.\nMan: Good to know. I'll ask security to unlock the freight elevator for me when I arrive.",
+    "questionText": "Why is the man coming to the office on Saturday?",
+    "options": [
+      "To meet with a building inspector",
+      "To finish an urgent quarterly report",
+      "To transfer heavy storage boxes",
+      "To supervise the cleaning crew"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao người đàn ông đến văn phòng vào thứ Bảy?\n(A) Để gặp thanh tra tòa nhà\n(B) Để hoàn thành báo cáo quý khẩn cấp\n(C) Để chuyển các thùng lưu trữ nặng\n(D) Để giám sát đội vệ sinh",
+    "explanation": "Người đàn ông nói: 'I'm planning to come in on Saturday morning to move some heavy archive boxes to the basement'.",
+    "vocab": [
+      ["basement", "n", "tầng hầm"],
+      ["passenger elevator", "n", "thang máy chở người"],
+      ["notice", "n", "thông báo"]
+    ]
+  },
+  {
+    "id": 61,
+    "part": 3,
+    "passageTitle": "Questions 59-61 refer to the following conversation:",
+    "audioScript": "Woman: Did you see the notice from building management? Elevator number two will be out of service this Saturday for cable inspection.\nMan: Thanks for letting me know. I'm planning to come in on Saturday morning to move some heavy archive boxes to the basement.\nWoman: In that case, you'll have to use the freight elevator at the back of the building. The passenger elevator on the east side will still run, though.\nMan: Good to know. I'll ask security to unlock the freight elevator for me when I arrive.",
+    "questionText": "What will the man ask security to do?",
+    "options": [
+      "Open the freight elevator",
+      "Help him carry the boxes",
+      "Sign for a weekend delivery",
+      "Issue him a temporary keycard"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Người đàn ông sẽ nhờ bảo vệ làm gì?\n(A) Mở khóa thang máy chở hàng\n(B) Giúp anh ấy khuân các thùng hàng\n(C) Ký nhận một đơn giao hàng cuối tuần\n(D) Cấp cho anh ấy thẻ từ tạm thời",
+    "explanation": "Câu cuối người đàn ông nói: 'I'll ask security to unlock the freight elevator for me when I arrive'.",
+    "vocab": [
+      ["unlock", "v", "mở khóa"],
+      ["management", "n", "ban quản lý"],
+      ["run", "v", "hoạt động, vận hành"]
+    ]
+  },
+  {
+    "id": 62,
+    "part": 3,
+    "passageTitle": "Questions 62-64 refer to the following conversation:",
+    "audioScript": "Man: Hi, I'm calling about our company credit card statement. There are two identical charges of 240 dollars from Metro Office Supplies on May 12.\nWoman: Let me pull up your account, sir. Yes, I see two pending transactions for the exact same amount.\nMan: We only placed one order that day. Could you remove the duplicate charge?\nWoman: Since one is still pending, it may drop off automatically within two business days. However, I'll file a dispute note right now just in case.",
+    "questionText": "Why is the man calling?",
+    "options": [
+      "To request a higher credit limit",
+      "To report a lost company card",
+      "To question a duplicate billing",
+      "To update his billing address"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao người đàn ông gọi điện?\n(A) Để yêu cầu tăng hạn mức tín dụng\n(B) Để báo mất thẻ công ty\n(C) Để thắc mắc về một khoản tính phí bị trùng\n(D) Để cập nhật địa chỉ thanh toán",
+    "explanation": "Người đàn ông nói có hai khoản phí giống hệt nhau ('two identical charges of 240 dollars') dù công ty chỉ đặt một đơn hàng và nhờ xóa khoản trùng ('remove the duplicate charge').",
+    "vocab": [
+      ["statement", "n", "bảng sao kê"],
+      ["identical", "adj", "giống hệt nhau"],
+      ["duplicate charge", "n", "khoản phí bị tính trùng"]
+    ]
+  },
+  {
+    "id": 63,
+    "part": 3,
+    "passageTitle": "Questions 62-64 refer to the following conversation:",
+    "audioScript": "Man: Hi, I'm calling about our company credit card statement. There are two identical charges of 240 dollars from Metro Office Supplies on May 12.\nWoman: Let me pull up your account, sir. Yes, I see two pending transactions for the exact same amount.\nMan: We only placed one order that day. Could you remove the duplicate charge?\nWoman: Since one is still pending, it may drop off automatically within two business days. However, I'll file a dispute note right now just in case.",
+    "questionText": "Where does the woman most likely work?",
+    "options": [
+      "At an office supply store",
+      "At a financial institution",
+      "At a shipping company",
+      "At an accounting firm"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người phụ nữ nhiều khả năng làm việc ở đâu?\n(A) Tại một cửa hàng văn phòng phẩm\n(B) Tại một tổ chức tài chính / ngân hàng\n(C) Tại một công ty vận chuyển\n(D) Tại một công ty kế toán",
+    "explanation": "Người phụ nữ tra cứu tài khoản thẻ tín dụng ('pull up your account', 'pending transactions', 'file a dispute note'), cho thấy cô là nhân viên ngân hàng hoặc đơn vị phát hành thẻ ('financial institution').",
+    "vocab": [
+      ["pending transaction", "n", "giao dịch đang chờ xử lý"],
+      ["drop off", "phr", "tự động biến mất / hủy bỏ"],
+      ["dispute", "n", "khiếu nại giao dịch"]
+    ]
+  },
+  {
+    "id": 64,
+    "part": 3,
+    "passageTitle": "Questions 62-64 refer to the following conversation:",
+    "audioScript": "Man: Hi, I'm calling about our company credit card statement. There are two identical charges of 240 dollars from Metro Office Supplies on May 12.\nWoman: Let me pull up your account, sir. Yes, I see two pending transactions for the exact same amount.\nMan: We only placed one order that day. Could you remove the duplicate charge?\nWoman: Since one is still pending, it may drop off automatically within two business days. However, I'll file a dispute note right now just in case.",
+    "questionText": "What will the woman do right now?",
+    "options": [
+      "Cancel the company credit card",
+      "Call Metro Office Supplies",
+      "Record a dispute on the account",
+      "Mail a paper copy of the statement"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người phụ nữ sẽ làm gì ngay bây giờ?\n(A) Hủy thẻ tín dụng công ty\n(B) Gọi cho Metro Office Supplies\n(C) Ghi nhận một khiếu nại trên tài khoản\n(D) Gửi bản sao kê giấy qua đường bưu điện",
+    "explanation": "Cô ấy nói: 'I'll file a dispute note right now just in case' — tương ứng với 'Record a dispute on the account'.",
+    "vocab": [
+      ["pull up", "phr", "mở (hồ sơ/tài khoản) trên màn hình"],
+      ["just in case", "phr", "phòng trường hợp"],
+      ["amount", "n", "số tiền"]
+    ]
+  },
+  {
+    "id": 65,
+    "part": 3,
+    "passageTitle": "Questions 65-67 refer to the following conversation:",
+    "audioScript": "Woman: Hello, Oakridge Dental Clinic. How can I help you?\nMan: Hi, I have a routine cleaning scheduled for Wednesday at three, but my office just set an urgent meeting at that time. Can I move it to Friday morning?\nWoman: Let me check Dr. Lee's calendar. We have an opening at nine thirty on Friday. Does that work for you?\nMan: Nine thirty is perfect. Also, I switched health insurance plans last month, so I'll bring my new card when I come in.",
+    "questionText": "Why does the man need to reschedule his appointment?",
+    "options": [
+      "He is going out of town on Wednesday.",
+      "He has a conflicting work meeting.",
+      "His dentist will be unavailable.",
+      "He is waiting for his new insurance card."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao người đàn ông cần dời lịch hẹn?\n(A) Anh ấy đi công tác xa vào thứ Tư.\n(B) Anh ấy bị trùng lịch họp công việc.\n(C) Nha sĩ của anh ấy sẽ vắng mặt.\n(D) Anh ấy đang đợi thẻ bảo hiểm mới.",
+    "explanation": "Người đàn ông nói: 'my office just set an urgent meeting at that time' — tức là bị trùng lịch với một cuộc họp công việc.",
+    "vocab": [
+      ["routine cleaning", "n", "lấy cao răng / vệ sinh răng định kỳ"],
+      ["reschedule", "v", "dời lịch"],
+      ["opening", "n", "khung giờ trống"]
+    ]
+  },
+  {
+    "id": 66,
+    "part": 3,
+    "passageTitle": "Questions 65-67 refer to the following conversation:",
+    "audioScript": "Woman: Hello, Oakridge Dental Clinic. How can I help you?\nMan: Hi, I have a routine cleaning scheduled for Wednesday at three, but my office just set an urgent meeting at that time. Can I move it to Friday morning?\nWoman: Let me check Dr. Lee's calendar. We have an opening at nine thirty on Friday. Does that work for you?\nMan: Nine thirty is perfect. Also, I switched health insurance plans last month, so I'll bring my new card when I come in.",
+    "questionText": "When will the man visit the clinic?",
+    "options": [
+      "Wednesday at 3:00 P.M.",
+      "Thursday at 9:30 A.M.",
+      "Friday at 9:30 A.M.",
+      "Friday at 3:00 P.M."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Khi nào người đàn ông sẽ đến phòng khám?\n(A) Thứ Tư lúc 3 giờ chiều\n(B) Thứ Năm lúc 9 giờ 30 sáng\n(C) Thứ Sáu lúc 9 giờ 30 sáng\n(D) Thứ Sáu lúc 3 giờ chiều",
+    "explanation": "Nhân viên phòng khám đề nghị khung giờ trống 'nine thirty on Friday' và người đàn ông đồng ý: 'Nine thirty is perfect'.",
+    "vocab": [
+      ["urgent", "adj", "khẩn cấp"],
+      ["calendar", "n", "lịch làm việc"],
+      ["clinic", "n", "phòng khám"]
+    ]
+  },
+  {
+    "id": 67,
+    "part": 3,
+    "passageTitle": "Questions 65-67 refer to the following conversation:",
+    "audioScript": "Woman: Hello, Oakridge Dental Clinic. How can I help you?\nMan: Hi, I have a routine cleaning scheduled for Wednesday at three, but my office just set an urgent meeting at that time. Can I move it to Friday morning?\nWoman: Let me check Dr. Lee's calendar. We have an opening at nine thirty on Friday. Does that work for you?\nMan: Nine thirty is perfect. Also, I switched health insurance plans last month, so I'll bring my new card when I come in.",
+    "questionText": "What will the man bring to his next visit?",
+    "options": [
+      "Previous dental X-rays",
+      "A list of medications",
+      "Updated insurance information",
+      "A referral form from his doctor"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người đàn ông sẽ mang gì tới lần khám tới?\n(A) Phim X-quang răng trước đây\n(B) Danh sách thuốc đang dùng\n(C) Thông tin bảo hiểm mới cập nhật\n(D) Giấy giới thiệu từ bác sĩ",
+    "explanation": "Anh ấy nói: 'I switched health insurance plans last month, so I'll bring my new card when I come in' — tức là mang thông tin bảo hiểm mới.",
+    "vocab": [
+      ["health insurance", "n", "bảo hiểm y tế"],
+      ["switch", "v", "chuyển đổi"],
+      ["referral", "n", "giấy chuyển viện / giới thiệu"]
+    ]
+  },
+  {
+    "id": 68,
+    "part": 3,
+    "passageTitle": "Questions 68-70 refer to the following conversation:",
+    "audioScript": "Woman: Have you reviewed the sample proof for our autumn furniture catalog?\nMan: Yes, the photos look sharp, but there's a pricing typo on page twelve. The oak dining table is listed at 450 dollars instead of 540.\nWoman: Good catch! I'm glad we checked before approving the full print run of five thousand copies.\nMan: Definitely. Let's email the print shop right away so they can correct page twelve and send us a revised digital proof.",
+    "questionText": "What error did the man find in the sample catalog?",
+    "options": [
+      "A blurry product photograph",
+      "A missing table of contents",
+      "An incorrect product price",
+      "A misspelled company name"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người đàn ông đã phát hiện lỗi gì trong cuốn danh mục sản phẩm mẫu?\n(A) Một bức ảnh sản phẩm bị mờ\n(B) Thiếu mục lục\n(C) Giá sản phẩm bị sai\n(D) Tên công ty bị viết sai chính tả",
+    "explanation": "Người đàn ông nói: 'there's a pricing typo on page twelve. The oak dining table is listed at 450 dollars instead of 540'. 'Pricing typo' là lỗi đánh máy về giá ('An incorrect product price').",
+    "vocab": [
+      ["sample proof", "n", "bản in thử"],
+      ["typo", "n", "lỗi đánh máy"],
+      ["print run", "n", "đợt in ấn"]
+    ]
+  },
+  {
+    "id": 69,
+    "part": 3,
+    "passageTitle": "Questions 68-70 refer to the following conversation:",
+    "audioScript": "Woman: Have you reviewed the sample proof for our autumn furniture catalog?\nMan: Yes, the photos look sharp, but there's a pricing typo on page twelve. The oak dining table is listed at 450 dollars instead of 540.\nWoman: Good catch! I'm glad we checked before approving the full print run of five thousand copies.\nMan: Definitely. Let's email the print shop right away so they can correct page twelve and send us a revised digital proof.",
+    "questionText": "How many copies of the catalog does the company plan to print?",
+    "options": [
+      "450",
+      "540",
+      "1,200",
+      "5,000"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Công ty dự định in bao nhiêu bản danh mục sản phẩm?\n(A) 450\n(B) 540\n(C) 1.200\n(D) 5.000",
+    "explanation": "Người phụ nữ nói: 'before approving the full print run of five thousand copies'. Đáp án đúng là 5,000.",
+    "vocab": [
+      ["catalog", "n", "danh mục sản phẩm"],
+      ["sharp", "adj", "sắc nét (hình ảnh)"],
+      ["approve", "v", "phê duyệt"]
+    ]
+  },
+  {
+    "id": 70,
+    "part": 3,
+    "passageTitle": "Questions 68-70 refer to the following conversation:",
+    "audioScript": "Woman: Have you reviewed the sample proof for our autumn furniture catalog?\nMan: Yes, the photos look sharp, but there's a pricing typo on page twelve. The oak dining table is listed at 450 dollars instead of 540.\nWoman: Good catch! I'm glad we checked before approving the full print run of five thousand copies.\nMan: Definitely. Let's email the print shop right away so they can correct page twelve and send us a revised digital proof.",
+    "questionText": "What will the speakers do next?",
+    "options": [
+      "Contact the printing company",
+      "Take new photos of the dining table",
+      "Reduce the number of pages",
+      "Visit the print shop in person"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Hai người sẽ làm gì tiếp theo?\n(A) Liên hệ với công ty in ấn\n(B) Chụp ảnh mới cho chiếc bàn ăn\n(C) Giảm bớt số trang\n(D) Đến trực tiếp cửa hàng in",
+    "explanation": "Người đàn ông đề nghị: 'Let's email the print shop right away so they can correct page twelve'. 'Email the print shop' tương ứng với 'Contact the printing company'.",
+    "vocab": [
+      ["good catch", "phr", "phát hiện rất kịp thời"],
+      ["digital proof", "n", "bản in thử dạng kỹ thuật số"],
+      ["oak", "n", "gỗ sồi"]
+    ]
+  }
+]

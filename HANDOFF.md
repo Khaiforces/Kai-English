@@ -299,3 +299,10 @@ node --check app.js
 - Đổi 6 câu hỏi từ "hỏi chi tiết" sang "suy luận": Q37 (mục đích xin tên/SĐT), Q52 (Sarah sẽ làm gì với tablet cũ), Q66 (suy ra về công ty), Q73 (khách >10 món phải làm gì), Q85 (vì sao nhắc cửa hàng lưu niệm), Q91 (suy ra về trả sách sau giờ đóng cửa). Cập nhật `translation` + `explanation` tương ứng.
 - Sinh lại 13 MP3 bị ảnh hưởng (`p3-g02/g07/g12`, `p4-g01..g10`); 165 file còn lại giữ nguyên (vẫn đủ 178 file/đề).
 - `tools/build_listening_test.js`: URL audio của mọi đề giờ mang `?v=<md5 8 ký tự>` băm từ chính phần chữ được đọc (`questionScript`/`audioScript`/`audioVoiceText`/`questionText`/`options` + `AUDIO_PROFILE`). File MP3 để `immutable` 1 năm nên đổi text là URL tự đổi, không cần tăng số tay; sửa `translation`/`explanation` không làm đổi URL. Đổi giọng/tốc độ trong `build_audio.py` thì tăng `AUDIO_PROFILE`.
+
+## Thêm 4 đề Luyện nghe Level 3 - Test 02..05 (11/12/2026)
+- Soạn mới **400 câu** trình độ Level 3 (`550–700`) tại `content/listening/level-3/test-02..05/p1..p4.json` (mỗi đề 100 câu: Part 1 = 6, Part 2 = 25, Part 3 = 39 [13×3], Part 4 = 30 [10×3]).
+- Tạo & chuẩn hoá **24 ảnh Part 1** (ảnh tạo + Wikimedia Commons) sang `960×720` grayscale JPEG tại `listening/images/lv3-test-02..05/part1/q1..6.jpg` (chỉ Part 1 có `imageUrl`; Part 2–4 giữ rỗng).
+- Biên dịch bằng `node tools/build_listening_test.js 3 2 3 4 5` → `listening/level-3/test-02.js` .. `test-05.js` (`node --check` OK).
+- Sinh trọn bộ **712 file MP3** neural TTS (`178` file/đề: `124` single + `54` full/group, giọng Narrator chuẩn `en-US-ChristopherNeural`) qua `python tools/build_level_listening_audio.py 3 2..5` tại `listening/audio/lv3-test-02..05/`.
+- Gắn vào `index.html` sau `listening/level-3/test-01.js`. Smoke test xác nhận 4 đề mới đạt `exercises=100`, `mp3=178`, `img=6`, `missImg=0`, `missAud=0`.

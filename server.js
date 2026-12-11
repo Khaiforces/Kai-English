@@ -295,12 +295,9 @@ const server = http.createServer(async (req, res) => {
                         linkedProviders: ["google.com"],
                         lastSyncedAt: nowStr
                     },
-                    streak: 3,
-                    savedWords: [
-                        { word: "complimentary", pos: "adj", meaning: "miễn phí (= free of charge)" },
-                        { word: "reimbursement", pos: "n", meaning: "sự hoàn tiền / bồi hoàn chi phí" }
-                    ],
-                    learnedVocabIds: ["w1", "w2", "w13"],
+                    streak: 0,
+                    savedWords: [],
+                    learnedVocabIds: [],
                     examHistory: [],
                     updatedAt: nowStr
                 };
@@ -365,8 +362,7 @@ const server = http.createServer(async (req, res) => {
             isOAuthConfigured: Boolean(config.clientId && config.clientSecret),
             clientIdPreview: config.clientId ? `${config.clientId.slice(0, 14)}...apps.googleusercontent.com` : "",
             redirectUri: config.redirectUri,
-            profile: currentProfile,
-            allAccounts: db.users
+            profile: currentProfile
         });
     }
 
@@ -393,13 +389,14 @@ const server = http.createServer(async (req, res) => {
     // API: Đồng bộ (Lưu & Tải) dữ liệu học tập của tài khoản lên Server (/api/user/sync)
     // -------------------------------------------------------------------------
     if (pathname === "/api/user/sync" && req.method === "POST") {
-        const body = await parseRequestBody(req);
-        const emailKey = (body.user?.email || body.email || "").toLowerCase();
-        if (!emailKey) {
-            return sendJson(res, 400, { ok: false, error: "Thiếu email tài khoản" });
-        }
-
+        const cookies = parseCookies(req);
+        const sessionToken = cookies.kai_session || req.headers.authorization?.replace("Bearer ", "");
         const db = getUsersDb();
+        if (!sessionToken || !db.sessions[sessionToken]) {
+            return sendJson(res, 401, { ok: false, error: "Phiên đăng nhập không hợp lệ hoặc đã hết hạn" });
+        }
+        const emailKey = db.sessions[sessionToken].email;
+        const body = await parseRequestBody(req);
         const existing = db.users[emailKey] || {};
         const nowStr = new Date().toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" }) + " " + new Date().toLocaleDateString("vi-VN");
 
@@ -419,7 +416,7 @@ const server = http.createServer(async (req, res) => {
                 email: emailKey,
                 lastSyncedAt: nowStr
             },
-            streak: body.streak ?? existing.streak ?? 3,
+            streak: body.streak ?? existing.streak ?? 0,
             savedWords: Array.isArray(body.savedWords) ? body.savedWords : (existing.savedWords || []),
             learnedVocabIds: Array.isArray(body.learnedVocabIds) ? body.learnedVocabIds : (existing.learnedVocabIds || []),
             examHistory: Array.isArray(body.examHistory) ? body.examHistory : (existing.examHistory || []),

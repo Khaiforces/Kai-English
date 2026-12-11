@@ -1,0 +1,632 @@
+[
+  {
+    "id": 71,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention, library visitors. Starting next Monday, the City Central Library will extend its weekday operating hours until nine in the evening to better serve students and working professionals. Our quiet study rooms on the third floor can now be reserved up to seven days in advance through our mobile app. Please note that the main reading hall will be closed this Sunday for carpet cleaning, though the outdoor book drop near the parking lot will remain open twenty-four hours a day. For assistance with reservations, please speak with a librarian at the information desk.",
+    "questionText": "What change will take place next Monday?",
+    "options": [
+      "The library will open earlier on weekends.",
+      "Weekday closing time will be pushed later.",
+      "A new mobile app will be launched.",
+      "Membership fees will be eliminated."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Thay đổi nào sẽ diễn ra vào thứ Hai tới?\n(A) Thư viện sẽ mở cửa sớm hơn vào cuối tuần.\n(B) Giờ đóng cửa ngày thường sẽ được lùi muộn hơn.\n(C) Một ứng dụng di động mới sẽ được ra mắt.\n(D) Phí thành viên sẽ được bãi bỏ.",
+    "explanation": "Thông báo nêu rõ: 'Starting next Monday, the City Central Library will extend its weekday operating hours until nine in the evening'. 'Extend its weekday operating hours' tương ứng với 'Weekday closing time will be pushed later'.",
+    "vocab": [
+      ["operating hours", "n", "giờ hoạt động"],
+      ["in advance", "phr", "trước (về thời gian)"],
+      ["book drop", "n", "hòm trả sách tự động"]
+    ]
+  },
+  {
+    "id": 72,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention, library visitors. Starting next Monday, the City Central Library will extend its weekday operating hours until nine in the evening to better serve students and working professionals. Our quiet study rooms on the third floor can now be reserved up to seven days in advance through our mobile app. Please note that the main reading hall will be closed this Sunday for carpet cleaning, though the outdoor book drop near the parking lot will remain open twenty-four hours a day. For assistance with reservations, please speak with a librarian at the information desk.",
+    "questionText": "How can visitors book a study room on the third floor?",
+    "options": [
+      "By calling the main reception",
+      "By using a smartphone application",
+      "By filling out a paper form",
+      "By sending an email to a librarian"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Khách đến thư viện có thể đặt phòng học ở tầng ba bằng cách nào?\n(A) Gọi điện cho quầy lễ tân chính\n(B) Sử dụng ứng dụng trên điện thoại thông minh\n(C) Điền vào mẫu đơn giấy\n(D) Gửi email cho thủ thư",
+    "explanation": "Người nói cho biết các phòng học yên tĩnh có thể đặt trước 'through our mobile app' — tương ứng với 'By using a smartphone application'.",
+    "vocab": [
+      ["reserve", "v", "đặt trước"],
+      ["reading hall", "n", "phòng đọc lớn"],
+      ["librarian", "n", "thủ thư"]
+    ]
+  },
+  {
+    "id": 73,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following announcement:",
+    "audioScript": "Attention, library visitors. Starting next Monday, the City Central Library will extend its weekday operating hours until nine in the evening to better serve students and working professionals. Our quiet study rooms on the third floor can now be reserved up to seven days in advance through our mobile app. Please note that the main reading hall will be closed this Sunday for carpet cleaning, though the outdoor book drop near the parking lot will remain open twenty-four hours a day. For assistance with reservations, please speak with a librarian at the information desk.",
+    "questionText": "Why will the main reading hall be closed this Sunday?",
+    "options": [
+      "Staff training is taking place.",
+      "New bookshelves are being installed.",
+      "The flooring is being cleaned.",
+      "A local author event is scheduled."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao phòng đọc chính sẽ đóng cửa vào Chủ nhật này?\n(A) Có buổi đào tạo nhân viên.\n(B) Các giá sách mới đang được lắp đặt.\n(C) Sàn nhà (thảm) đang được vệ sinh.\n(D) Có sự kiện giao lưu tác giả địa phương.",
+    "explanation": "Thông báo nói: 'the main reading hall will be closed this Sunday for carpet cleaning'. 'Carpet cleaning' được paraphrase thành 'The flooring is being cleaned'.",
+    "vocab": [
+      ["carpet cleaning", "n", "giặt thảm, vệ sinh thảm"],
+      ["outdoor", "adj", "ngoài trời"],
+      ["assistance", "n", "sự hỗ trợ"]
+    ]
+  },
+  {
+    "id": 74,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following voicemail message:",
+    "audioScript": "Hello, Ms. Nguyen. This is Sam from Reliable Appliance Repair calling about the washing machine service you scheduled for tomorrow morning. Unfortunately, our senior technician called in sick today, so we need to adjust his route. Would it be possible to push your appointment from nine o'clock to one thirty in the afternoon? We will waive the twenty-five-dollar diagnostic fee for the inconvenience. Please call me back at 555-0184 by five o'clock today to confirm if the afternoon slot works for you. Thank you.",
+    "questionText": "Why is the speaker calling Ms. Nguyen?",
+    "options": [
+      "To confirm a delivery address",
+      "To request a change in appointment time",
+      "To explain a repair cost estimate",
+      "To notify her that a part is out of stock"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao người nói gọi cho cô Nguyễn?\n(A) Để xác nhận địa chỉ giao hàng\n(B) Để đề nghị thay đổi thời gian hẹn\n(C) Để giải thích bảng dự toán chi phí sửa chữa\n(D) Để thông báo một linh kiện đã hết hàng",
+    "explanation": "Sam gọi điện để hỏi liệu có thể dời lịch hẹn sửa máy giặt từ 9 giờ sáng sang 1 giờ 30 chiều không ('push your appointment from nine o'clock to one thirty in the afternoon').",
+    "vocab": [
+      ["appliance", "n", "thiết bị gia dụng"],
+      ["call in sick", "phr", "gọi điện xin nghỉ ốm"],
+      ["diagnostic fee", "n", "phí kiểm tra chẩn đoán lỗi"]
+    ]
+  },
+  {
+    "id": 75,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following voicemail message:",
+    "audioScript": "Hello, Ms. Nguyen. This is Sam from Reliable Appliance Repair calling about the washing machine service you scheduled for tomorrow morning. Unfortunately, our senior technician called in sick today, so we need to adjust his route. Would it be possible to push your appointment from nine o'clock to one thirty in the afternoon? We will waive the twenty-five-dollar diagnostic fee for the inconvenience. Please call me back at 555-0184 by five o'clock today to confirm if the afternoon slot works for you. Thank you.",
+    "questionText": "What does the company offer to compensate for the inconvenience?",
+    "options": [
+      "A free extended warranty",
+      "A discount on future repairs",
+      "No charge for the inspection fee",
+      "A loaner washing machine"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Công ty đề nghị gì để bù đắp cho sự bất tiện này?\n(A) Gói bảo hành mở rộng miễn phí\n(B) Giảm giá cho các lần sửa chữa sau\n(C) Miễn phí kiểm tra ban đầu\n(D) Cho mượn một máy giặt dùng tạm",
+    "explanation": "Sam nói: 'We will waive the twenty-five-dollar diagnostic fee for the inconvenience'. 'Waive the diagnostic fee' tương ứng với 'No charge for the inspection fee'.",
+    "vocab": [
+      ["adjust", "v", "điều chỉnh"],
+      ["inconvenience", "n", "sự bất tiện"],
+      ["slot", "n", "khung giờ"]
+    ]
+  },
+  {
+    "id": 76,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following voicemail message:",
+    "audioScript": "Hello, Ms. Nguyen. This is Sam from Reliable Appliance Repair calling about the washing machine service you scheduled for tomorrow morning. Unfortunately, our senior technician called in sick today, so we need to adjust his route. Would it be possible to push your appointment from nine o'clock to one thirty in the afternoon? We will waive the twenty-five-dollar diagnostic fee for the inconvenience. Please call me back at 555-0184 by five o'clock today to confirm if the afternoon slot works for you. Thank you.",
+    "questionText": "What is Ms. Nguyen asked to do by five o'clock?",
+    "options": [
+      "Return the phone call",
+      "Unplug the washing machine",
+      "Pay the deposit online",
+      "Send a photo of the model number"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Cô Nguyễn được yêu cầu làm gì trước năm giờ chiều?\n(A) Gọi lại điện thoại\n(B) Rút phích cắm máy giặt\n(C) Thanh toán tiền đặt cọc trực tuyến\n(D) Gửi ảnh chụp số hiệu máy",
+    "explanation": "Sam dặn: 'Please call me back at 555-0184 by five o'clock today to confirm'. 'Call me back' tương ứng với 'Return the phone call'.",
+    "vocab": [
+      ["route", "n", "tuyến đường, lộ trình"],
+      ["confirm", "v", "xác nhận"],
+      ["senior technician", "n", "kỹ thuật viên giàu kinh nghiệm"]
+    ]
+  },
+  {
+    "id": 77,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following radio broadcast:",
+    "audioScript": "Good morning, commuters. This is your seven-thirty traffic update on WKTN Radio. Drivers heading downtown should avoid the Harbor Bridge this morning due to an overnight water main repair that is taking longer than expected. Two eastbound lanes remain closed, causing a backup of nearly three miles. City crews estimate the lanes will reopen around ten o'clock. In the meantime, motorists are advised to take the River Tunnel or use Route 9 as an alternate route. Stay tuned for weather news right after these messages.",
+    "questionText": "What is causing the traffic delay on the Harbor Bridge?",
+    "options": [
+      "A minor vehicle collision",
+      "Utility repair work",
+      "Heavy morning fog",
+      "A marathon race"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Điều gì gây ra tình trạng ùn tắc giao thông trên cầu Harbor?\n(A) Một vụ va chạm xe nhẹ\n(B) Công việc sửa chữa đường ống hạ tầng\n(C) Sương mù dày đặc buổi sáng\n(D) Một giải chạy marathon",
+    "explanation": "Bản tin cho biết nguyên nhân là 'an overnight water main repair' (sửa chữa đường ống nước chính qua đêm) — tương ứng với 'Utility repair work'.",
+    "vocab": [
+      ["commuter", "n", "người đi làm hàng ngày"],
+      ["water main", "n", "đường ống cấp nước chính"],
+      ["backup", "n", "tình trạng ùn tắc xe"]
+    ]
+  },
+  {
+    "id": 78,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following radio broadcast:",
+    "audioScript": "Good morning, commuters. This is your seven-thirty traffic update on WKTN Radio. Drivers heading downtown should avoid the Harbor Bridge this morning due to an overnight water main repair that is taking longer than expected. Two eastbound lanes remain closed, causing a backup of nearly three miles. City crews estimate the lanes will reopen around ten o'clock. In the meantime, motorists are advised to take the River Tunnel or use Route 9 as an alternate route. Stay tuned for weather news right after these messages.",
+    "questionText": "When are the closed lanes expected to reopen?",
+    "options": [
+      "At 7:30 A.M.",
+      "At 9:00 A.M.",
+      "At 10:00 A.M.",
+      "At 12:00 P.M."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Khi nào các làn đường bị đóng dự kiến mở lại?\n(A) Lúc 7 giờ 30 sáng\n(B) Lúc 9 giờ sáng\n(C) Lúc 10 giờ sáng\n(D) Lúc 12 giờ trưa",
+    "explanation": "Người dẫn chương trình nói: 'City crews estimate the lanes will reopen around ten o'clock'.",
+    "vocab": [
+      ["eastbound", "adj", "hướng về phía đông"],
+      ["motorist", "n", "người lái xe"],
+      ["alternate route", "n", "tuyến đường thay thế"]
+    ]
+  },
+  {
+    "id": 79,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following radio broadcast:",
+    "audioScript": "Good morning, commuters. This is your seven-thirty traffic update on WKTN Radio. Drivers heading downtown should avoid the Harbor Bridge this morning due to an overnight water main repair that is taking longer than expected. Two eastbound lanes remain closed, causing a backup of nearly three miles. City crews estimate the lanes will reopen around ten o'clock. In the meantime, motorists are advised to take the River Tunnel or use Route 9 as an alternate route. Stay tuned for weather news right after these messages.",
+    "questionText": "What will follow after the commercial break?",
+    "options": [
+      "A weather report",
+      "A sports score summary",
+      "An interview with the mayor",
+      "A transit schedule update"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Chương trình nào sẽ tiếp nối sau phần quảng cáo?\n(A) Bản tin thời tiết\n(B) Tóm tắt tỷ số thể thao\n(C) Phỏng vấn thị trưởng\n(D) Cập nhật lịch trình giao thông công cộng",
+    "explanation": "Câu kết bản tin: 'Stay tuned for weather news right after these messages'. 'Weather news' tương ứng với 'A weather report'.",
+    "vocab": [
+      ["stay tuned", "phr", "tiếp tục theo dõi"],
+      ["in the meantime", "phr", "trong lúc đó"],
+      ["avoid", "v", "tránh"]
+    ]
+  },
+  {
+    "id": 80,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide talk:",
+    "audioScript": "Welcome everyone to the Seaport Maritime Museum. Before we head into the main gallery, please take a look at the restored wooden fishing boat displayed here in the atrium. Built in 1924, it operated along the northern coast for nearly forty years before being donated to our collection. During our forty-five-minute tour, we'll explore navigation instruments, historic ship models, and sailors' journals. Feel free to take photos throughout the museum, but please turn off your camera flash to protect the delicate artifacts. Let's begin on the left.",
+    "questionText": "What can visitors see in the museum's atrium?",
+    "options": [
+      "A collection of antique maps",
+      "A restored fishing vessel",
+      "A video about northern coastlines",
+      "A gift shop selling ship models"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Du khách có thể xem gì ở sảnh chính của bảo tàng?\n(A) Một bộ sưu tập bản đồ cổ\n(B) Một chiếc thuyền đánh cá được phục chế\n(C) Một đoạn phim về bờ biển phía bắc\n(D) Một cửa hàng quà tặng bán mô hình tàu",
+    "explanation": "Hướng dẫn viên giới thiệu: 'please take a look at the restored wooden fishing boat displayed here in the atrium'. 'Fishing boat' được paraphrase thành 'fishing vessel'.",
+    "vocab": [
+      ["maritime", "adj", "thuộc về hàng hải"],
+      ["restore", "v", "phục chế, khôi phục"],
+      ["atrium", "n", "sảnh lớn (thường có giếng trời)"]
+    ]
+  },
+  {
+    "id": 81,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide talk:",
+    "audioScript": "Welcome everyone to the Seaport Maritime Museum. Before we head into the main gallery, please take a look at the restored wooden fishing boat displayed here in the atrium. Built in 1924, it operated along the northern coast for nearly forty years before being donated to our collection. During our forty-five-minute tour, we'll explore navigation instruments, historic ship models, and sailors' journals. Feel free to take photos throughout the museum, but please turn off your camera flash to protect the delicate artifacts. Let's begin on the left.",
+    "questionText": "How long will the guided tour last?",
+    "options": [
+      "24 minutes",
+      "40 minutes",
+      "45 minutes",
+      "60 minutes"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Chuyến tham quan có hướng dẫn sẽ kéo dài bao lâu?\n(A) 24 phút\n(B) 40 phút\n(C) 45 phút\n(D) 60 phút",
+    "explanation": "Người nói đề cập: 'During our forty-five-minute tour...'. Đáp án đúng là 45 minutes.",
+    "vocab": [
+      ["navigation instrument", "n", "dụng cụ hàng hải / định vị"],
+      ["donate", "v", "hiến tặng, quyên góp"],
+      ["journal", "n", "nhật ký"]
+    ]
+  },
+  {
+    "id": 82,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide talk:",
+    "audioScript": "Welcome everyone to the Seaport Maritime Museum. Before we head into the main gallery, please take a look at the restored wooden fishing boat displayed here in the atrium. Built in 1924, it operated along the northern coast for nearly forty years before being donated to our collection. During our forty-five-minute tour, we'll explore navigation instruments, historic ship models, and sailors' journals. Feel free to take photos throughout the museum, but please turn off your camera flash to protect the delicate artifacts. Let's begin on the left.",
+    "questionText": "What rule does the guide mention about photography?",
+    "options": [
+      "Photos are only allowed in the atrium.",
+      "Tripods cannot be brought inside.",
+      "Flash must be disabled.",
+      "Visitors must buy a photo pass."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Hướng dẫn viên nhắc đến quy định nào về việc chụp ảnh?\n(A) Chỉ được chụp ảnh ở sảnh chính.\n(B) Không được mang chân máy ảnh vào bên trong.\n(C) Phải tắt đèn flash.\n(D) Du khách phải mua thẻ chụp ảnh.",
+    "explanation": "Hướng dẫn viên dặn: 'please turn off your camera flash to protect the delicate artifacts'. 'Turn off your camera flash' tương ứng với 'Flash must be disabled'.",
+    "vocab": [
+      ["delicate", "adj", "mỏng manh, dễ hư hại"],
+      ["artifact", "n", "hiện vật lịch sử"],
+      ["disable", "v", "tắt, vô hiệu hóa"]
+    ]
+  },
+  {
+    "id": 83,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following excerpt from a meeting:",
+    "audioScript": "Thanks for joining today's staff meeting. Based on the recent employee survey, seventy-five percent of you prefer a flexible hybrid schedule. Therefore, starting next month, all full-time staff will work in the office on Tuesdays, Wednesdays, and Thursdays, and may work remotely on Mondays and Fridays. To support this change, we are introducing a shared desk booking system on the company intranet. Please reserve your workstation by Friday afternoon for the following week. If you need an ergonomic chair or extra monitor at home, submit a request to Facilities by the twentieth.",
+    "questionText": "Why is the company changing its work schedule?",
+    "options": [
+      "To reduce office electricity costs",
+      "To respond to employee feedback",
+      "To prepare for an office renovation",
+      "To match clients in other time zones"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao công ty thay đổi lịch làm việc?\n(A) Để giảm chi phí điện văn phòng\n(B) Để đáp lại ý kiến phản hồi của nhân viên\n(C) Để chuẩn bị cho việc cải tạo văn phòng\n(D) Để khớp giờ với khách hàng ở múi giờ khác",
+    "explanation": "Người nói mở đầu: 'Based on the recent employee survey, seventy-five percent of you prefer a flexible hybrid schedule'. 'Employee survey' tương ứng với 'employee feedback'.",
+    "vocab": [
+      ["hybrid schedule", "n", "lịch làm việc kết hợp (tại văn phòng và từ xa)"],
+      ["survey", "n", "cuộc khảo sát"],
+      ["intranet", "n", "mạng nội bộ công ty"]
+    ]
+  },
+  {
+    "id": 84,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following excerpt from a meeting:",
+    "audioScript": "Thanks for joining today's staff meeting. Based on the recent employee survey, seventy-five percent of you prefer a flexible hybrid schedule. Therefore, starting next month, all full-time staff will work in the office on Tuesdays, Wednesdays, and Thursdays, and may work remotely on Mondays and Fridays. To support this change, we are introducing a shared desk booking system on the company intranet. Please reserve your workstation by Friday afternoon for the following week. If you need an ergonomic chair or extra monitor at home, submit a request to Facilities by the twentieth.",
+    "questionText": "How many days a week will employees work in the office?",
+    "options": [
+      "Two days",
+      "Three days",
+      "Four days",
+      "Five days"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Nhân viên sẽ làm việc tại văn phòng mấy ngày một tuần?\n(A) Hai ngày\n(B) Ba ngày\n(C) Bốn ngày\n(D) Năm ngày",
+    "explanation": "Lịch quy định: 'work in the office on Tuesdays, Wednesdays, and Thursdays' — tức là 3 ngày mỗi tuần.",
+    "vocab": [
+      ["workstation", "n", "chỗ ngồi / bàn làm việc"],
+      ["remotely", "adv", "từ xa"],
+      ["ergonomic", "adj", "công thái học (tốt cho tư thế ngồi)"]
+    ]
+  },
+  {
+    "id": 85,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following excerpt from a meeting:",
+    "audioScript": "Thanks for joining today's staff meeting. Based on the recent employee survey, seventy-five percent of you prefer a flexible hybrid schedule. Therefore, starting next month, all full-time staff will work in the office on Tuesdays, Wednesdays, and Thursdays, and may work remotely on Mondays and Fridays. To support this change, we are introducing a shared desk booking system on the company intranet. Please reserve your workstation by Friday afternoon for the following week. If you need an ergonomic chair or extra monitor at home, submit a request to Facilities by the twentieth.",
+    "questionText": "What should employees do if they need home office equipment?",
+    "options": [
+      "Purchase it and submit a receipt",
+      "Contact the Facilities department",
+      "Borrow items from the third floor",
+      "Send an email to their team leader"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Nhân viên nên làm gì nếu cần thiết bị làm việc tại nhà?\n(A) Tự mua và nộp hóa đơn\n(B) Liên hệ bộ phận Cơ sở vật chất (Facilities)\n(C) Mượn đồ từ tầng ba\n(D) Gửi email cho trưởng nhóm",
+    "explanation": "Người nói hướng dẫn: 'If you need an ergonomic chair or extra monitor at home, submit a request to Facilities by the twentieth'.",
+    "vocab": [
+      ["facilities", "n", "bộ phận cơ sở vật chất"],
+      ["monitor", "n", "màn hình máy tính"],
+      ["flexible", "adj", "linh hoạt"]
+    ]
+  },
+  {
+    "id": 86,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following advertisement:",
+    "audioScript": "Tired of spending your evenings grocery shopping and cooking? Try FreshPlate, the local meal delivery service designed for busy households. Every week, our chefs prepare balanced, ready-to-heat meals using fresh ingredients from regional farms. Choose from twenty rotating dishes, including high-protein, gluten-free, and plant-based options. Your insulated box arrives right at your doorstep every Sunday morning, with no long-term contract required. Sign up at freshplate.com before May 31 and use code SPRING25 to get twenty-five percent off your first two boxes.",
+    "questionText": "What type of service is being advertised?",
+    "options": [
+      "An organic grocery store",
+      "A prepared meal delivery service",
+      "An online cooking class",
+      "A restaurant reservation app"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Dịch vụ nào đang được quảng cáo?\n(A) Một cửa hàng thực phẩm hữu cơ\n(B) Dịch vụ giao bữa ăn chế biến sẵn\n(C) Một lớp học nấu ăn trực tuyến\n(D) Ứng dụng đặt bàn nhà hàng",
+    "explanation": "Quảng cáo giới thiệu FreshPlate là 'the local meal delivery service' với các món 'ready-to-heat meals' (chỉ cần hâm nóng là ăn) — tương ứng với 'prepared meal delivery service'.",
+    "vocab": [
+      ["ready-to-heat", "adj", "chế biến sẵn chỉ cần hâm nóng"],
+      ["insulated", "adj", "cách nhiệt, giữ nhiệt"],
+      ["plant-based", "adj", "có nguồn gốc thực vật / thuần chay"]
+    ]
+  },
+  {
+    "id": 87,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following advertisement:",
+    "audioScript": "Tired of spending your evenings grocery shopping and cooking? Try FreshPlate, the local meal delivery service designed for busy households. Every week, our chefs prepare balanced, ready-to-heat meals using fresh ingredients from regional farms. Choose from twenty rotating dishes, including high-protein, gluten-free, and plant-based options. Your insulated box arrives right at your doorstep every Sunday morning, with no long-term contract required. Sign up at freshplate.com before May 31 and use code SPRING25 to get twenty-five percent off your first two boxes.",
+    "questionText": "What is mentioned as a feature of FreshPlate?",
+    "options": [
+      "Free kitchen utensils with every order",
+      "Same-day delivery within two hours",
+      "Ingredients sourced from local farms",
+      "A mandatory six-month subscription"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Điều nào được nhắc đến như một điểm nổi bật của FreshPlate?\n(A) Tặng kèm dụng cụ bếp miễn phí cho mỗi đơn\n(B) Giao hàng trong ngày trong vòng hai giờ\n(C) Nguyên liệu có nguồn gốc từ nông trại địa phương\n(D) Gói đăng ký bắt buộc tối thiểu sáu tháng",
+    "explanation": "Quảng cáo nêu: 'using fresh ingredients from regional farms'. 'Regional farms' được paraphrase thành 'local farms'. (D) sai vì quảng cáo nói 'no long-term contract required'.",
+    "vocab": [
+      ["regional", "adj", "thuộc khu vực, địa phương"],
+      ["rotating", "adj", "luân phiên thay đổi"],
+      ["doorstep", "n", "bậc cửa nhà"]
+    ]
+  },
+  {
+    "id": 88,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following advertisement:",
+    "audioScript": "Tired of spending your evenings grocery shopping and cooking? Try FreshPlate, the local meal delivery service designed for busy households. Every week, our chefs prepare balanced, ready-to-heat meals using fresh ingredients from regional farms. Choose from twenty rotating dishes, including high-protein, gluten-free, and plant-based options. Your insulated box arrives right at your doorstep every Sunday morning, with no long-term contract required. Sign up at freshplate.com before May 31 and use code SPRING25 to get twenty-five percent off your first two boxes.",
+    "questionText": "What does the promotional code SPRING25 offer?",
+    "options": [
+      "A free dessert with the first box",
+      "A 25 percent discount on two orders",
+      "Free Sunday delivery for a year",
+      "A complimentary recipe booklet"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Mã khuyến mãi SPRING25 mang lại ưu đãi gì?\n(A) Một món tráng miệng miễn phí cho hộp đầu tiên\n(B) Giảm giá 25% cho hai đơn hàng\n(C) Miễn phí giao hàng Chủ nhật trong một năm\n(D) Một cuốn sách công thức nấu ăn tặng kèm",
+    "explanation": "Quảng cáo nói rõ: 'use code SPRING25 to get twenty-five percent off your first two boxes'.",
+    "vocab": [
+      ["promotional code", "n", "mã khuyến mãi"],
+      ["household", "n", "hộ gia đình"],
+      ["long-term contract", "n", "hợp đồng dài hạn"]
+    ]
+  },
+  {
+    "id": 89,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following recorded message:",
+    "audioScript": "Thank you for calling the Grandview Cinema. Our box office opens daily at eleven-thirty A.M., thirty minutes before the first matinee screening. For current showtimes or to purchase reserved seating without waiting in line, please visit grandviewcinema.org. If you are calling to inquire about discounted group tickets for fifteen or more guests, press one to leave a message for our events coordinator. To report a lost item left inside one of our theaters, press two to reach the manager's office directly.",
+    "questionText": "What time does the first movie of the day begin?",
+    "options": [
+      "At 11:00 A.M.",
+      "At 11:30 A.M.",
+      "At 12:00 P.M.",
+      "At 12:30 P.M."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Bộ phim đầu tiên trong ngày bắt đầu lúc mấy giờ?\n(A) 11:00 sáng\n(B) 11:30 sáng\n(C) 12:00 trưa\n(D) 12:30 trưa",
+    "explanation": "Tin nhắn nói: 'Our box office opens daily at eleven-thirty A.M., thirty minutes before the first matinee screening'. 11:30 cộng thêm 30 phút là 12:00 trưa.",
+    "vocab": [
+      ["box office", "n", "quầy bán vé"],
+      ["matinee", "n", "suất chiếu ban ngày / buổi trưa"],
+      ["reserved seating", "n", "chỗ ngồi đặt trước"]
+    ]
+  },
+  {
+    "id": 90,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following recorded message:",
+    "audioScript": "Thank you for calling the Grandview Cinema. Our box office opens daily at eleven-thirty A.M., thirty minutes before the first matinee screening. For current showtimes or to purchase reserved seating without waiting in line, please visit grandviewcinema.org. If you are calling to inquire about discounted group tickets for fifteen or more guests, press one to leave a message for our events coordinator. To report a lost item left inside one of our theaters, press two to reach the manager's office directly.",
+    "questionText": "Who is eligible for discounted group tickets?",
+    "options": [
+      "Students with valid IDs",
+      "Parties of at least fifteen people",
+      "Senior citizens on weekdays",
+      "Cinema loyalty cardholders"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Đối tượng nào đủ điều kiện mua vé nhóm giảm giá?\n(A) Sinh viên có thẻ hợp lệ\n(B) Nhóm từ mười lăm người trở lên\n(C) Người cao tuổi vào ngày thường\n(D) Chủ thẻ thành viên rạp chiếu phim",
+    "explanation": "Tin nhắn nêu: 'discounted group tickets for fifteen or more guests'. 'Fifteen or more guests' tương ứng với 'Parties of at least fifteen people'.",
+    "vocab": [
+      ["inquire about", "phr", "hỏi thông tin về"],
+      ["eligible", "adj", "đủ điều kiện"],
+      ["showtime", "n", "giờ chiếu phim"]
+    ]
+  },
+  {
+    "id": 91,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following recorded message:",
+    "audioScript": "Thank you for calling the Grandview Cinema. Our box office opens daily at eleven-thirty A.M., thirty minutes before the first matinee screening. For current showtimes or to purchase reserved seating without waiting in line, please visit grandviewcinema.org. If you are calling to inquire about discounted group tickets for fifteen or more guests, press one to leave a message for our events coordinator. To report a lost item left inside one of our theaters, press two to reach the manager's office directly.",
+    "questionText": "Why should a caller press two?",
+    "options": [
+      "To hear current movie listings",
+      "To speak with the events coordinator",
+      "To report a misplaced belonging",
+      "To cancel an online ticket order"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người gọi nên nhấn phím 2 để làm gì?\n(A) Nghe danh sách phim đang chiếu\n(B) Nói chuyện với điều phối viên sự kiện\n(C) Báo cáo đồ bị bỏ quên/thất lạc\n(D) Hủy đơn đặt vé trực tuyến",
+    "explanation": "Tin nhắn hướng dẫn: 'To report a lost item left inside one of our theaters, press two'. 'A lost item' được paraphrase thành 'a misplaced belonging'.",
+    "vocab": [
+      ["misplaced", "adj", "để nhầm chỗ, thất lạc"],
+      ["belonging", "n", "đồ đạc cá nhân"],
+      ["wait in line", "phr", "xếp hàng chờ"]
+    ]
+  },
+  {
+    "id": 92,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following announcement:",
+    "audioScript": "May I have your attention, all production floor staff. Our annual safety audit will take place this Thursday between eight and eleven in the morning. Inspectors from the regional safety board will walk through sections A through D to check emergency exits, fire extinguishers, and protective gear compliance. Please make sure all walkways are completely clear of empty pallets and tools by Wednesday at five P.M. Supervisors will conduct a brief pre-inspection check tomorrow afternoon. Thank you for helping keep our facility safe.",
+    "questionText": "Who is the intended audience for this announcement?",
+    "options": [
+      "Regional safety inspectors",
+      "Factory production workers",
+      "Outside delivery drivers",
+      "Corporate sales managers"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Đối tượng hướng tới của thông báo này là ai?\n(A) Thanh tra an toàn khu vực\n(B) Công nhân sản xuất tại nhà máy\n(C) Tài xế giao hàng bên ngoài\n(D) Quản lý kinh doanh công ty",
+    "explanation": "Người nói gọi ngay câu đầu: 'May I have your attention, all production floor staff' — tức là toàn thể nhân viên khu vực sản xuất tại nhà máy.",
+    "vocab": [
+      ["production floor", "n", "xưởng sản xuất"],
+      ["safety audit", "n", "đợt kiểm tra/đánh giá an toàn"],
+      ["fire extinguisher", "n", "bình chữa cháy"]
+    ]
+  },
+  {
+    "id": 93,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following announcement:",
+    "audioScript": "May I have your attention, all production floor staff. Our annual safety audit will take place this Thursday between eight and eleven in the morning. Inspectors from the regional safety board will walk through sections A through D to check emergency exits, fire extinguishers, and protective gear compliance. Please make sure all walkways are completely clear of empty pallets and tools by Wednesday at five P.M. Supervisors will conduct a brief pre-inspection check tomorrow afternoon. Thank you for helping keep our facility safe.",
+    "questionText": "What are workers asked to do by Wednesday at 5:00 P.M.?",
+    "options": [
+      "Attend a fire drill",
+      "Submit equipment repair forms",
+      "Keep all aisles free of obstacles",
+      "Replace old protective helmets"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Công nhân được yêu cầu làm gì trước 5 giờ chiều thứ Tư?\n(A) Tham gia diễn tập phòng cháy\n(B) Nộp phiếu sửa chữa thiết bị\n(C) Giữ cho tất cả lối đi không có vật cản\n(D) Thay mũ bảo hộ cũ",
+    "explanation": "Thông báo yêu cầu: 'make sure all walkways are completely clear of empty pallets and tools by Wednesday at five P.M.'. 'Walkways are completely clear of...' được paraphrase thành 'Keep all aisles free of obstacles'.",
+    "vocab": [
+      ["protective gear", "n", "đồ bảo hộ lao động"],
+      ["compliance", "n", "sự tuân thủ"],
+      ["obstacle", "n", "vật cản"]
+    ]
+  },
+  {
+    "id": 94,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following announcement:",
+    "audioScript": "May I have your attention, all production floor staff. Our annual safety audit will take place this Thursday between eight and eleven in the morning. Inspectors from the regional safety board will walk through sections A through D to check emergency exits, fire extinguishers, and protective gear compliance. Please make sure all walkways are completely clear of empty pallets and tools by Wednesday at five P.M. Supervisors will conduct a brief pre-inspection check tomorrow afternoon. Thank you for helping keep our facility safe.",
+    "questionText": "What will supervisors do tomorrow afternoon?",
+    "options": [
+      "Distribute new uniforms",
+      "Perform a preliminary check",
+      "Escort the external inspectors",
+      "Close sections A through D"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Các giám sát viên sẽ làm gì vào chiều mai?\n(A) Phát đồng phục mới\n(B) Thực hiện một đợt kiểm tra sơ bộ\n(C) Dẫn đoàn thanh tra bên ngoài đi xem\n(D) Đóng cửa các khu vực từ A đến D",
+    "explanation": "Người nói cho biết: 'Supervisors will conduct a brief pre-inspection check tomorrow afternoon'. 'Pre-inspection check' tương ứng với 'preliminary check'.",
+    "vocab": [
+      ["pre-inspection", "n", "kiểm tra trước (tiền kiểm)"],
+      ["supervisor", "n", "người giám sát"],
+      ["walkway", "n", "lối đi"]
+    ]
+  },
+  {
+    "id": 95,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following excerpt from a meeting:",
+    "audioScript": "Let's look at the launch timeline for our new line of eco-friendly water bottles. Our manufacturing partner in Portland confirmed that the first batch of ten thousand bottles will ship on August 5. That gives our marketing team two weeks to finalize the social media ads before the retail launch on August 20. However, our packaging designer suggested switching to recycled cardboard boxes, which could add three days to the printing schedule. Let's review the sample boxes today so we don't miss our launch window.",
+    "questionText": "What product is the company preparing to launch?",
+    "options": [
+      "Insulated lunch boxes",
+      "Environmentally friendly water bottles",
+      "Recycled paper notebooks",
+      "Portable water filters"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Công ty đang chuẩn bị ra mắt sản phẩm gì?\n(A) Hộp cơm giữ nhiệt\n(B) Bình nước thân thiện với môi trường\n(C) Sổ tay làm từ giấy tái chế\n(D) Bình lọc nước cầm tay",
+    "explanation": "Người nói đề cập ngay đầu đoạn: 'our new line of eco-friendly water bottles'. 'Eco-friendly' tương ứng với 'Environmentally friendly'.",
+    "vocab": [
+      ["eco-friendly", "adj", "thân thiện với môi trường"],
+      ["batch", "n", "lô (sản xuất)"],
+      ["retail launch", "n", "ngày mở bán lẻ"]
+    ]
+  },
+  {
+    "id": 96,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following excerpt from a meeting:",
+    "audioScript": "Let's look at the launch timeline for our new line of eco-friendly water bottles. Our manufacturing partner in Portland confirmed that the first batch of ten thousand bottles will ship on August 5. That gives our marketing team two weeks to finalize the social media ads before the retail launch on August 20. However, our packaging designer suggested switching to recycled cardboard boxes, which could add three days to the printing schedule. Let's review the sample boxes today so we don't miss our launch window.",
+    "questionText": "When will the product become available in stores?",
+    "options": [
+      "On August 5",
+      "On August 8",
+      "On August 15",
+      "On August 20"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Khi nào sản phẩm sẽ có mặt tại các cửa hàng?\n(A) Ngày 5 tháng 8\n(B) Ngày 8 tháng 8\n(C) Ngày 15 tháng 8\n(D) Ngày 20 tháng 8",
+    "explanation": "Người nói nêu rõ ngày ra mắt bán lẻ là 'the retail launch on August 20'. (Ngày 5/8 là ngày nhà máy xuất hàng).",
+    "vocab": [
+      ["manufacturing partner", "n", "đối tác sản xuất"],
+      ["recycled cardboard", "n", "bìa carton tái chế"],
+      ["launch window", "n", "khung thời gian ra mắt"]
+    ]
+  },
+  {
+    "id": 97,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following excerpt from a meeting:",
+    "audioScript": "Let's look at the launch timeline for our new line of eco-friendly water bottles. Our manufacturing partner in Portland confirmed that the first batch of ten thousand bottles will ship on August 5. That gives our marketing team two weeks to finalize the social media ads before the retail launch on August 20. However, our packaging designer suggested switching to recycled cardboard boxes, which could add three days to the printing schedule. Let's review the sample boxes today so we don't miss our launch window.",
+    "questionText": "Why might the printing schedule be delayed by three days?",
+    "options": [
+      "The marketing ads need revision.",
+      "The factory in Portland is behind schedule.",
+      "A change in packaging material was proposed.",
+      "The shipping company raised its rates."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao lịch in ấn có thể bị trễ ba ngày?\n(A) Quảng cáo tiếp thị cần chỉnh sửa.\n(B) Nhà máy ở Portland đang chậm tiến độ.\n(C) Có đề xuất thay đổi chất liệu bao bì.\n(D) Công ty vận chuyển tăng giá cước.",
+    "explanation": "Người nói giải thích: 'our packaging designer suggested switching to recycled cardboard boxes, which could add three days to the printing schedule'.",
+    "vocab": [
+      ["packaging designer", "n", "nhà thiết kế bao bì"],
+      ["finalize", "v", "hoàn thiện"],
+      ["confirm", "v", "xác nhận"]
+    ]
+  },
+  {
+    "id": 98,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following voicemail message:",
+    "audioScript": "Hi David, this is Rachel from the Greenwood Chamber of Commerce. I'm calling regarding next Tuesday's small-business networking breakfast. Because over ninety people registered, we've outgrown the Oak Café dining room. We've moved the event to the Grand Ballroom at the Marriott Hotel on Pine Street, just two blocks away. The start time is still seven-thirty A.M., and parking in the hotel garage will be validated for all attendees. Could you please update the venue address on our event webpage today? Give me a call if you need the new logo banner.",
+    "questionText": "Why did the organizers change the event venue?",
+    "options": [
+      "The original café is closed for repairs.",
+      "Registration exceeded the room's capacity.",
+      "The hotel offered a lower catering price.",
+      "The guest speaker requested a larger stage."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao ban tổ chức thay đổi địa điểm sự kiện?\n(A) Quán cà phê ban đầu đóng cửa để sửa chữa.\n(B) Số người đăng ký vượt quá sức chứa của phòng.\n(C) Khách sạn đưa ra mức giá tiệc thấp hơn.\n(D) Diễn giả khách mời yêu cầu sân khấu lớn hơn.",
+    "explanation": "Rachel giải thích: 'Because over ninety people registered, we've outgrown the Oak Café dining room'. 'Outgrown' nghĩa là số lượng vượt quá sức chứa ('exceeded the room's capacity').",
+    "vocab": [
+      ["Chamber of Commerce", "n", "Phòng Thương mại"],
+      ["outgrow", "v", "lớn vượt quá sức chứa của"],
+      ["networking", "n", "giao lưu kết nối"]
+    ]
+  },
+  {
+    "id": 99,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following voicemail message:",
+    "audioScript": "Hi David, this is Rachel from the Greenwood Chamber of Commerce. I'm calling regarding next Tuesday's small-business networking breakfast. Because over ninety people registered, we've outgrown the Oak Café dining room. We've moved the event to the Grand Ballroom at the Marriott Hotel on Pine Street, just two blocks away. The start time is still seven-thirty A.M., and parking in the hotel garage will be validated for all attendees. Could you please update the venue address on our event webpage today? Give me a call if you need the new logo banner.",
+    "questionText": "What benefit is mentioned for event attendees?",
+    "options": [
+      "A complimentary breakfast buffet",
+      "Free parking validation",
+      "A discount on hotel rooms",
+      "Printed business directories"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Quyền lợi nào được nhắc đến cho người tham dự sự kiện?\n(A) Tiệc buffet sáng miễn phí\n(B) Xác nhận miễn phí đỗ xe\n(C) Giảm giá phòng khách sạn\n(D) Danh bạ doanh nghiệp bản in",
+    "explanation": "Rachel nói: 'parking in the hotel garage will be validated for all attendees' — tức là vé gửi xe ở hầm khách sạn sẽ được xác nhận miễn phí.",
+    "vocab": [
+      ["validate", "v", "xác nhận (vé đỗ xe để miễn/giảm phí)"],
+      ["attendee", "n", "người tham dự"],
+      ["ballroom", "n", "phòng tiệc lớn / hội trường"]
+    ]
+  },
+  {
+    "id": 100,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following voicemail message:",
+    "audioScript": "Hi David, this is Rachel from the Greenwood Chamber of Commerce. I'm calling regarding next Tuesday's small-business networking breakfast. Because over ninety people registered, we've outgrown the Oak Café dining room. We've moved the event to the Grand Ballroom at the Marriott Hotel on Pine Street, just two blocks away. The start time is still seven-thirty A.M., and parking in the hotel garage will be validated for all attendees. Could you please update the venue address on our event webpage today? Give me a call if you need the new logo banner.",
+    "questionText": "What does Rachel ask David to do today?",
+    "options": [
+      "Reserve parking spaces at the hotel",
+      "Email all ninety registered guests",
+      "Change the location listed on the website",
+      "Design a new promotional banner"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Rachel nhờ David làm gì hôm nay?\n(A) Đặt trước chỗ đỗ xe tại khách sạn\n(B) Gửi email cho toàn bộ 90 khách đã đăng ký\n(C) Thay đổi địa điểm hiển thị trên trang web\n(D) Thiết kế biểu ngữ quảng cáo mới",
+    "explanation": "Rachel hỏi: 'Could you please update the venue address on our event webpage today?' — tương ứng với 'Change the location listed on the website'.",
+    "vocab": [
+      ["venue", "n", "địa điểm tổ chức"],
+      ["register", "v", "đăng ký"],
+      ["webpage", "n", "trang web"]
+    ]
+  }
+]

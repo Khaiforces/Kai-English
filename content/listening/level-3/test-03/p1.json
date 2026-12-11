@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "imageType": "office_laptop_window",
+    "imageCaption": "Một người phụ nữ đang gõ máy tính xách tay tại bàn gỗ cạnh cửa sổ văn phòng lớn, trên bàn có chậu cây nhỏ và cốc sứ.",
+    "imageUrl": "listening/images/lv3-test-03/part1/q1.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A woman is watering a potted plant on an outdoor balcony.",
+      "Several office chairs have been stacked against the glass wall.",
+      "A woman is typing on a laptop at a wooden desk near a large window.",
+      "She is pouring coffee from a glass pot into a ceramic mug."
+    ],
+    "correct": "C",
+    "translation": "(A) Một người phụ nữ đang tưới chậu cây ngoài ban công.\n(B) Nhiều chiếc ghế văn phòng đã được xếp chồng dựa vào bức tường kính.\n(C) Một người phụ nữ đang gõ máy tính xách tay tại bàn gỗ gần một cửa sổ lớn.\n(D) Cô ấy đang rót cà phê từ bình thủy tinh vào chiếc cốc sứ.",
+    "explanation": "Trong ảnh, người phụ nữ đang ngồi gõ phím trên laptop đặt trên bàn gỗ ngay cạnh cửa sổ lớn. Dù trên bàn có chậu cây nhỏ và cốc sứ, cô ấy không tưới cây hay rót cà phê, và cũng không có ghế nào xếp chồng.",
+    "vocab": [
+      ["potted plant", "n", "chậu cây cảnh"],
+      ["ceramic mug", "n", "cốc sứ"],
+      ["stack", "v", "xếp chồng lên nhau"]
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "imageType": "lobby_handshake",
+    "imageCaption": "Hai doanh nhân mặc vest đang bắt tay nhau tại sảnh đón tiếp sáng sủa của một tòa nhà văn phòng hiện đại.",
+    "imageUrl": "listening/images/lv3-test-03/part1/q2.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Two people in business suits are shaking hands in a bright lobby.",
+      "Two colleagues are exchanging documents across a conference table.",
+      "A receptionist is handing a visitor badge to a guest.",
+      "Some executives are walking through a revolving glass door."
+    ],
+    "correct": "A",
+    "translation": "(A) Hai người mặc trang phục công sở đang bắt tay nhau trong một sảnh đón tiếp sáng sủa.\n(B) Hai đồng nghiệp đang trao đổi tài liệu qua một chiếc bàn họp.\n(C) Một lễ tân đang đưa thẻ khách cho một vị khách.\n(D) Một số giám đốc đang đi qua cửa kính xoay.",
+    "explanation": "Hai doanh nhân mặc vest đứng đối diện và bắt tay nhau tại sảnh tòa nhà văn phòng. Không có bàn họp, thẻ khách hay cửa kính xoay trong hành động được mô tả ở các đáp án nhiễu.",
+    "vocab": [
+      ["business suit", "n", "bộ đồ vest công sở"],
+      ["visitor badge", "n", "thẻ ra vào dành cho khách"],
+      ["revolving door", "n", "cửa xoay"]
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "imageType": "sidewalk_bicycles",
+    "imageCaption": "Nhiều chiếc xe đạp được dựng ngay ngắn thành hàng trên giá đỡ kim loại dọc theo vỉa hè lát đá trước cửa hàng gạch đỏ.",
+    "imageUrl": "listening/images/lv3-test-03/part1/q3.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A cyclist is locking a bicycle to a wooden fence.",
+      "Workers are repairing brick tiles on the front wall of a shop.",
+      "Bicycles are being loaded onto the back of a delivery truck.",
+      "Several bicycles are parked in a row along a paved sidewalk."
+    ],
+    "correct": "D",
+    "translation": "(A) Một người đi xe đạp đang khóa xe vào hàng rào gỗ.\n(B) Các công nhân đang sửa những viên gạch trên bức tường mặt tiền cửa hàng.\n(C) Những chiếc xe đạp đang được chất lên thùng sau của xe tải giao hàng.\n(D) Nhiều chiếc xe đạp đang được dựng thành hàng dọc theo vỉa hè lát đá.",
+    "explanation": "Ảnh chỉ có các xe đạp dựng ngay ngắn trên giá kim loại dọc vỉa hè trước cửa hàng gạch đỏ, không có người đi xe, công nhân hay xe tải.",
+    "vocab": [
+      ["metal rack", "n", "giá đỡ kim loại"],
+      ["paved sidewalk", "n", "vỉa hè lát đá"],
+      ["in a row", "phr", "thành một hàng"]
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "imageType": "restaurant_chef",
+    "imageCaption": "Một đầu bếp đội mũ bếp trắng và đeo tạp dề đang thái rau củ trên thớt gỗ trong bếp nhà hàng, phía trên có các nồi chảo treo.",
+    "imageUrl": "listening/images/lv3-test-03/part1/q4.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A cook is washing pots and pans in a stainless steel sink.",
+      "A chef is slicing vegetables on a wooden cutting board.",
+      "Plates of food are being arranged on a dining counter.",
+      "The chef is taking a tray of bread out of an oven."
+    ],
+    "correct": "B",
+    "translation": "(A) Một đầu bếp đang rửa nồi chảo trong bồn rửa bằng thép không gỉ.\n(B) Một đầu bếp đang thái rau củ trên một chiếc thớt gỗ.\n(C) Các đĩa thức ăn đang được bày lên quầy ăn.\n(D) Đầu bếp đang lấy một khay bánh mì ra khỏi lò nướng.",
+    "explanation": "Đầu bếp đội mũ trắng, đeo tạp dề đang trực tiếp thái rau củ trên thớt gỗ. Các nồi chảo chỉ được treo phía trên chứ không phải đang được rửa trong bồn.",
+    "vocab": [
+      ["apron", "n", "tạp dề"],
+      ["cutting board", "n", "thớt"],
+      ["stainless steel", "n", "thép không gỉ"]
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "imageType": "airport_checkin",
+    "imageCaption": "Một nhóm nhỏ hành khách đang kéo vali có bánh xe và xếp hàng tại quầy làm thủ tục sân bay.",
+    "imageUrl": "listening/images/lv3-test-03/part1/q5.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A group of travelers with wheeled suitcases is waiting in line at a counter.",
+      "Passengers are boarding an airplane through a covered walkway.",
+      "A clerk is lifting heavy luggage onto a conveyor belt.",
+      "Travelers are seated near a boarding gate reading magazines."
+    ],
+    "correct": "A",
+    "translation": "(A) Một nhóm hành khách mang theo vali kéo có bánh xe đang xếp hàng chờ tại một quầy.\n(B) Hành khách đang lên máy bay qua lối đi có mái che.\n(C) Một nhân viên đang nhấc hành lý nặng lên băng chuyền.\n(D) Hành khách đang ngồi đọc tạp chí gần cổng lên máy bay.",
+    "explanation": "Hành khách đang đứng xếp hàng cùng vali kéo tại quầy làm thủ tục sân bay, khớp hoàn toàn với phương án (A). Các phương án khác mô tả hành động lên máy bay, nhấc hành lý hoặc ngồi đọc tạp chí không có trong ảnh.",
+    "vocab": [
+      ["wheeled suitcase", "n", "vali kéo có bánh xe"],
+      ["check-in counter", "n", "quầy làm thủ tục"],
+      ["conveyor belt", "n", "băng chuyền"]
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "imageType": "library_bookshelves",
+    "imageCaption": "Các hàng sách được xếp ngay ngắn trên kệ gỗ cao trong thư viện yên tĩnh, phía trước có bàn đọc sách và đèn bàn.",
+    "imageUrl": "listening/images/lv3-test-03/part1/q6.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A librarian is placing returned books onto a rolling cart.",
+      "Students are gathered around a table with open notebooks.",
+      "Books are neatly arranged on tall wooden shelves behind a reading table.",
+      "A reading lamp is being unplugged from a wall outlet."
+    ],
+    "correct": "C",
+    "translation": "(A) Một thủ thư đang đặt sách đã trả lên xe đẩy có bánh xe.\n(B) Các sinh viên đang tụ tập quanh bàn với những cuốn vở mở sẵn.\n(C) Sách được sắp xếp ngay ngắn trên các kệ gỗ cao phía sau một bàn đọc sách.\n(D) Một chiếc đèn đọc sách đang được rút phích cắm khỏi ổ điện trên tường.",
+    "explanation": "Bức ảnh không có người (thủ thư hay sinh viên) mà chỉ tập trung vào không gian thư viện yên tĩnh với các kệ sách gỗ cao đầy sách ở phía sau bàn đọc và đèn bàn.",
+    "vocab": [
+      ["neatly arranged", "phr", "được sắp xếp ngay ngắn"],
+      ["rolling cart", "n", "xe đẩy có bánh xe"],
+      ["wall outlet", "n", "ổ cắm điện trên tường"]
+    ]
+  }
+]

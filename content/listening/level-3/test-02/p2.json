@@ -1,0 +1,477 @@
+[
+  {
+    "id": 7,
+    "part": 2,
+    "questionScript": "Who is responsible for ordering new badges for the incoming interns?",
+    "questionVi": "Ai chịu trách nhiệm đặt làm thẻ tên mới cho các thực tập sinh sắp vào?",
+    "options": [
+      "Ms. Carter in Human Resources handles that.",
+      "Yes, the internship starts next Monday.",
+      "We ordered lunch from the bakery."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Ai chịu trách nhiệm đặt làm thẻ tên mới cho các thực tập sinh sắp vào?\n(A) Cô Carter bên phòng Nhân sự phụ trách việc đó.\n(B) Vâng, kỳ thực tập bắt đầu vào thứ Hai tới.\n(C) Chúng tôi đã đặt bữa trưa từ tiệm bánh.",
+    "explanation": "Câu hỏi bắt đầu bằng 'Who' yêu cầu xác định người phụ trách. Phương án (A) nêu rõ tên người và phòng ban ('Ms. Carter in Human Resources'). (B) trả lời 'Yes' cho câu hỏi Wh- (lỗi kinh điển) và lặp từ 'intern', còn (C) lặp động từ 'order' nhưng sai ngữ cảnh.",
+    "vocab": [
+      ["be responsible for", "phr", "chịu trách nhiệm về"],
+      ["incoming", "adj", "sắp tới, mới vào"],
+      ["badge", "n", "thẻ tên, phù hiệu"]
+    ]
+  },
+  {
+    "id": 8,
+    "part": 2,
+    "questionScript": "Where should I store the extra boxes of printer paper?",
+    "questionVi": "Tôi nên cất những thùng giấy in thừa ở đâu?",
+    "options": [
+      "About five hundred sheets per ream.",
+      "Put them on the bottom shelf in the supply closet.",
+      "The printer needs a new ink cartridge."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Tôi nên cất những thùng giấy in thừa ở đâu?\n(A) Khoảng năm trăm tờ mỗi ram.\n(B) Hãy đặt chúng lên kệ dưới cùng trong tủ vật tư.\n(C) Máy in cần một hộp mực mới.",
+    "explanation": "Câu hỏi 'Where' hỏi vị trí cất giữ đồ. Phương án (B) chỉ rõ nơi đặt ('bottom shelf in the supply closet'). (A) trả lời về số lượng, còn (C) lặp từ 'printer' nhưng không trả lời câu hỏi địa điểm.",
+    "vocab": [
+      ["supply closet", "n", "tủ đựng vật tư văn phòng"],
+      ["bottom shelf", "n", "kệ dưới cùng"],
+      ["ream", "n", "ram giấy (500 tờ)"]
+    ]
+  },
+  {
+    "id": 9,
+    "part": 2,
+    "questionScript": "When will the revised budget proposal be ready for review?",
+    "questionVi": "Khi nào bản đề xuất ngân sách đã chỉnh sửa sẽ sẵn sàng để xem xét?",
+    "options": [
+      "The budget was approved last quarter.",
+      "I think the finance team will send it by noon.",
+      "Yes, we reviewed the figures twice."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Khi nào bản đề xuất ngân sách đã chỉnh sửa sẽ sẵn sàng để xem xét?\n(A) Ngân sách đã được phê duyệt vào quý trước.\n(B) Tôi nghĩ nhóm tài chính sẽ gửi nó trước buổi trưa.\n(C) Vâng, chúng tôi đã xem lại các con số hai lần.",
+    "explanation": "Câu hỏi 'When' ở thì tương lai ('will ... be ready'). Phương án (B) đưa ra mốc thời gian dự kiến trong tương lai ('by noon'). (A) chia thì quá khứ ('was approved') và lặp từ 'budget', còn (C) dùng 'Yes' sai cho câu hỏi Wh- và lặp từ 'review'.",
+    "vocab": [
+      ["revised", "adj", "đã chỉnh sửa, sửa đổi"],
+      ["proposal", "n", "bản đề xuất"],
+      ["figure", "n", "con số, số liệu"]
+    ]
+  },
+  {
+    "id": 10,
+    "part": 2,
+    "questionScript": "Why was the client presentation postponed until Thursday?",
+    "questionVi": "Tại sao buổi thuyết trình với khách hàng bị hoãn đến thứ Năm?",
+    "options": [
+      "In conference room B on the fourth floor.",
+      "Because two board members are traveling out of town.",
+      "The presentation lasted nearly an hour."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Tại sao buổi thuyết trình với khách hàng bị hoãn đến thứ Năm?\n(A) Tại phòng họp B trên tầng bốn.\n(B) Bởi vì hai thành viên ban giám đốc đang đi công tác xa.\n(C) Buổi thuyết trình kéo dài gần một giờ.",
+    "explanation": "Câu hỏi 'Why' hỏi lý do hoãn lịch. Phương án (B) giải thích nguyên nhân trực tiếp bắt đầu bằng 'Because'. (A) trả lời cho 'Where', còn (C) lặp từ 'presentation' nhưng nói về thời lượng.",
+    "vocab": [
+      ["postpone", "v", "trì hoãn"],
+      ["board member", "n", "thành viên ban giám đốc"],
+      ["out of town", "phr", "đi xa, vắng mặt khỏi thành phố"]
+    ]
+  },
+  {
+    "id": 11,
+    "part": 2,
+    "questionScript": "Would you prefer to meet at the downtown cafe or in my office?",
+    "questionVi": "Bạn thích gặp nhau ở quán cà phê trung tâm hay tại văn phòng của tôi?",
+    "options": [
+      "My office is right across from the elevator.",
+      "Either place works fine for me.",
+      "I usually drink coffee without sugar."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Bạn thích gặp nhau ở quán cà phê trung tâm hay tại văn phòng của tôi?\n(A) Văn phòng của tôi nằm ngay đối diện thang máy.\n(B) Chỗ nào cũng ổn với tôi cả.\n(C) Tôi thường uống cà phê không đường.",
+    "explanation": "Đây là câu hỏi lựa chọn (Choice question) với 'or'. Phương án (B) dùng cách trả lời linh hoạt chuẩn TOEIC ('Either place works fine for me' — nơi nào cũng được). (A) lặp từ 'office', còn (C) bẫy liên tưởng 'cafe' -> 'coffee'.",
+    "vocab": [
+      ["prefer", "v", "thích hơn"],
+      ["either", "det", "một trong hai, cái nào cũng"],
+      ["work fine", "phr", "ổn, phù hợp"]
+    ]
+  },
+  {
+    "id": 12,
+    "part": 2,
+    "questionScript": "You submitted the travel expense report yesterday, didn't you?",
+    "questionVi": "Hôm qua bạn đã nộp báo cáo chi phí đi lại rồi phải không?",
+    "options": [
+      "Actually, I am waiting for one more hotel receipt.",
+      "The train ticket was surprisingly cheap.",
+      "To the accounting office on the first floor."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Hôm qua bạn đã nộp báo cáo chi phí đi lại rồi phải không?\n(A) Thực ra tôi vẫn đang chờ thêm một hóa đơn khách sạn nữa.\n(B) Vé tàu rẻ đến bất ngờ.\n(C) Tới phòng kế toán ở tầng một.",
+    "explanation": "Câu hỏi đuôi (Tag question) xác nhận đã nộp báo cáo chưa. Phương án (A) trả lời gián tiếp: vẫn đang chờ thêm hóa đơn khách sạn, ngụ ý là chưa nộp. (B) liên tưởng sai sang 'travel', còn (C) trả lời như câu hỏi 'Where'.",
+    "vocab": [
+      ["expense report", "n", "báo cáo chi phí"],
+      ["receipt", "n", "hóa đơn, biên lai"],
+      ["submit", "v", "nộp, đệ trình"]
+    ]
+  },
+  {
+    "id": 13,
+    "part": 2,
+    "questionScript": "How did you manage to fix the network connection so quickly?",
+    "questionVi": "Làm thế nào mà bạn sửa được kết nối mạng nhanh như vậy?",
+    "options": [
+      "It was just a loose cable behind the router.",
+      "The internet speed is much faster now.",
+      "Sure, I can connect you to the manager."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Làm thế nào mà bạn sửa được kết nối mạng nhanh như vậy?\n(A) Chỉ là do một sợi dây cáp bị lỏng phía sau bộ định tuyến thôi.\n(B) Tốc độ mạng giờ nhanh hơn nhiều rồi.\n(C) Chắc chắn rồi, tôi có thể nối máy cho bạn gặp quản lý.",
+    "explanation": "Câu hỏi 'How' hỏi cách thức xử lý sự cố. Phương án (A) giải thích gián tiếp nguyên nhân đơn giản dẫn đến việc sửa nhanh ('just a loose cable'). (B) nói về kết quả hiện tại, còn (C) dùng bẫy từ đồng gốc 'connection' -> 'connect'.",
+    "vocab": [
+      ["loose", "adj", "lỏng lẻo, bị tuột"],
+      ["cable", "n", "dây cáp"],
+      ["router", "n", "bộ định tuyến (Wi-Fi)"]
+    ]
+  },
+  {
+    "id": 14,
+    "part": 2,
+    "questionScript": "Didn't we receive a shipment of winter coats this morning?",
+    "questionVi": "Chẳng phải sáng nay chúng ta đã nhận được một lô áo khoác mùa đông rồi sao?",
+    "options": [
+      "No, the delivery truck got delayed by snow.",
+      "The winter sale ends this Sunday.",
+      "I wore my gray coat to work today."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Chẳng phải sáng nay chúng ta đã nhận được một lô áo khoác mùa đông rồi sao?\n(A) Chưa đâu, xe tải giao hàng bị trễ vì tuyết rơi.\n(B) Đợt giảm giá mùa đông kết thúc vào Chủ nhật này.\n(C) Hôm nay tôi mặc chiếc áo khoác màu xám đi làm.",
+    "explanation": "Câu hỏi phủ định (Negative question) xác nhận lô hàng đã tới chưa. Phương án (A) phủ nhận và nêu lý do xe giao hàng bị trễ. (B) và (C) đều lặp lại từ khóa 'winter' và 'coat' nhưng lạc đề.",
+    "vocab": [
+      ["shipment", "n", "lô hàng, chuyến hàng"],
+      ["delay", "v", "làm chậm trễ"],
+      ["delivery truck", "n", "xe tải giao hàng"]
+    ]
+  },
+  {
+    "id": 15,
+    "part": 2,
+    "questionScript": "Could you help me carry these display stands to the lobby?",
+    "questionVi": "Bạn có thể giúp tôi khiêng mấy giá trưng bày này ra sảnh không?",
+    "options": [
+      "The lobby was recently renovated.",
+      "Let me grab my gloves first.",
+      "They are displayed near the entrance."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Bạn có thể giúp tôi khiêng mấy giá trưng bày này ra sảnh không?\n(A) Sảnh chính mới được cải tạo gần đây.\n(B) Để tôi lấy găng tay đã nhé.\n(C) Chúng được trưng bày gần lối vào.",
+    "explanation": "Lời đề nghị giúp đỡ ('Could you help me...'). Phương án (B) là câu trả lời gián tiếp thể hiện sự đồng ý: bảo chờ lấy găng tay rồi làm cùng. (A) lặp từ 'lobby', còn (C) bẫy biến thể từ 'display' -> 'displayed'.",
+    "vocab": [
+      ["display stand", "n", "giá trưng bày"],
+      ["renovate", "v", "cải tạo, tu sửa"],
+      ["grab", "v", "lấy nhanh, chộp lấy"]
+    ]
+  },
+  {
+    "id": 16,
+    "part": 2,
+    "questionScript": "Which catering company did the event planner hire for the gala?",
+    "questionVi": "Người tổ chức sự kiện đã thuê công ty cung cấp tiệc nào cho buổi gala?",
+    "options": [
+      "We hired three new coordinators in May.",
+      "The same one we used for last year's banquet.",
+      "Dinner will be served at seven thirty."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Người tổ chức sự kiện đã thuê công ty cung cấp tiệc nào cho buổi gala?\n(A) Chúng tôi đã tuyển ba điều phối viên mới vào tháng Năm.\n(B) Chính công ty mà chúng ta đã dùng cho buổi tiệc năm ngoái.\n(C) Bữa tối sẽ được phục vụ lúc bảy giờ rưỡi.",
+    "explanation": "Câu hỏi 'Which' hỏi lựa chọn/danh tính công ty. Phương án (B) trả lời gián tiếp nhưng chính xác bằng cách đối chiếu ('The same one we used...'). (A) bẫy lặp động từ 'hire', còn (C) trả lời về thời gian ('When').",
+    "vocab": [
+      ["catering company", "n", "công ty cung cấp dịch vụ ăn uống"],
+      ["banquet", "n", "buổi tiệc lớn"],
+      ["coordinator", "n", "điều phối viên"]
+    ]
+  },
+  {
+    "id": 17,
+    "part": 2,
+    "questionScript": "The projector in the main auditorium isn't turning on.",
+    "questionVi": "Máy chiếu trong hội trường chính không bật lên được.",
+    "options": [
+      "Have you checked if the power strip is switched on?",
+      "The main entrance is locked after six.",
+      "Yes, the project deadline was extended."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Máy chiếu trong hội trường chính không bật lên được.\n(A) Bạn đã kiểm tra xem ổ cắm điện đã bật công tắc chưa?\n(B) Lối vào chính bị khóa sau sáu giờ.\n(C) Vâng, hạn chót dự án đã được gia hạn.",
+    "explanation": "Đây là câu trần thuật (Statement) nêu sự cố kỹ thuật. Phương án (A) đưa ra gợi ý khắc phục hợp lý nhất. (B) lặp từ 'main', còn (C) dùng bẫy gần âm 'projector' -> 'project'.",
+    "vocab": [
+      ["projector", "n", "máy chiếu"],
+      ["auditorium", "n", "hội trường, khán phòng"],
+      ["power strip", "n", "ổ cắm điện nhiều lỗ"]
+    ]
+  },
+  {
+    "id": 18,
+    "part": 2,
+    "questionScript": "How often does the shuttle bus run between the station and the hotel?",
+    "questionVi": "Xe buýt trung chuyển chạy giữa nhà ga và khách sạn với tần suất thế nào?",
+    "options": [
+      "Every twenty minutes until midnight.",
+      "It takes about fifteen minutes by taxi.",
+      "The bus stop is around the corner."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Xe buýt trung chuyển chạy giữa nhà ga và khách sạn với tần suất thế nào?\n(A) Cứ hai mươi phút một chuyến cho đến nửa đêm.\n(B) Đi taxi mất khoảng mười lăm phút.\n(C) Trạm xe buýt nằm ngay ở góc phố.",
+    "explanation": "Câu hỏi 'How often' hỏi tần suất. Phương án (A) trả lời trực tiếp bằng tần suất ('Every twenty minutes'). (B) trả lời cho 'How long' (thời gian di chuyển), còn (C) trả lời cho 'Where'.",
+    "vocab": [
+      ["shuttle bus", "n", "xe buýt trung chuyển"],
+      ["every twenty minutes", "phr", "mỗi 20 phút một lần"],
+      ["around the corner", "phr", "ngay ở góc phố, gần đây"]
+    ]
+  },
+  {
+    "id": 19,
+    "part": 2,
+    "questionScript": "Are you planning to attend the software training workshop this afternoon?",
+    "questionVi": "Chiều nay bạn có định tham gia hội thảo đào tạo phần mềm không?",
+    "options": [
+      "The training manual has forty pages.",
+      "No, I have a dentist appointment at two.",
+      "Yes, the train arrives at platform four."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Chiều nay bạn có định tham gia hội thảo đào tạo phần mềm không?\n(A) Sách hướng dẫn đào tạo dày bốn mươi trang.\n(B) Không, tôi có lịch hẹn nha sĩ lúc hai giờ.\n(C) Vâng, tàu sẽ đến sân ga số bốn.",
+    "explanation": "Câu hỏi Yes-No về kế hoạch cá nhân. Phương án (B) từ chối và nêu lý do bận lịch hẹn khác. (A) lặp từ 'training', còn (C) bẫy đồng âm/gần âm 'training' -> 'train'.",
+    "vocab": [
+      ["workshop", "n", "hội thảo thực hành"],
+      ["manual", "n", "sách hướng dẫn"],
+      ["appointment", "n", "cuộc hẹn"]
+    ]
+  },
+  {
+    "id": 20,
+    "part": 2,
+    "questionScript": "Let's review the safety checklist before the factory tour begins.",
+    "questionVi": "Hãy cùng xem lại danh sách kiểm tra an toàn trước khi chuyến tham quan nhà máy bắt đầu nhé.",
+    "options": [
+      "The tour guide speaks both English and Spanish.",
+      "That's a good idea, especially for the assembly area.",
+      "We checked into the hotel early."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Hãy cùng xem lại danh sách kiểm tra an toàn trước khi chuyến tham quan nhà máy bắt đầu nhé.\n(A) Hướng dẫn viên nói được cả tiếng Anh và tiếng Tây Ban Nha.\n(B) Ý kiến hay đấy, đặc biệt là đối với khu vực lắp ráp.\n(C) Chúng tôi đã nhận phòng khách sạn sớm.",
+    "explanation": "Câu đề xuất bắt đầu bằng 'Let's...'. Phương án (B) tán thành đề xuất và bổ sung chi tiết hợp lý ('That's a good idea...'). (A) lặp từ 'tour', còn (C) bẫy biến thể từ 'checklist' -> 'checked into'.",
+    "vocab": [
+      ["safety checklist", "n", "danh sách kiểm tra an toàn"],
+      ["assembly area", "n", "khu vực lắp ráp"],
+      ["check into", "phr", "làm thủ tục nhận phòng"]
+    ]
+  },
+  {
+    "id": 21,
+    "part": 2,
+    "questionScript": "Who left the package on the reception desk without a label?",
+    "questionVi": "Ai đã để gói hàng không dán nhãn ở quầy lễ tân vậy?",
+    "options": [
+      "A courier dropped it off while you were at lunch.",
+      "Please label all folders alphabetically.",
+      "The receptionist is away from her desk."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Ai đã để gói hàng không dán nhãn ở quầy lễ tân vậy?\n(A) Một nhân viên giao hàng đã gửi lại khi bạn đang đi ăn trưa.\n(B) Vui lòng dán nhãn tất cả hồ sơ theo thứ tự bảng chữ cái.\n(C) Nhân viên lễ tân đang không có ở bàn làm việc.",
+    "explanation": "Câu hỏi 'Who' hỏi người đã để lại gói hàng. Phương án (A) xác định chính xác chủ thể ('A courier') và thời điểm. (B) lặp từ 'label', còn (C) bẫy từ đồng gốc 'reception' -> 'receptionist' nhưng không trả lời ai để gói hàng.",
+    "vocab": [
+      ["courier", "n", "nhân viên giao nhận hàng"],
+      ["drop off", "phr", "gửi lại, giao đến"],
+      ["alphabetically", "adv", "theo thứ tự bảng chữ cái"]
+    ]
+  },
+  {
+    "id": 22,
+    "part": 2,
+    "questionScript": "Should we print the brochures in color or in black and white?",
+    "questionVi": "Chúng ta nên in tờ rơi quảng cáo có màu hay đen trắng?",
+    "options": [
+      "The print shop closes at five thirty.",
+      "Color looks much more professional for clients.",
+      "I'll buy some black pens later."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Chúng ta nên in tờ rơi quảng cáo có màu hay đen trắng?\n(A) Cửa hàng in đóng cửa lúc năm giờ rưỡi.\n(B) In màu trông chuyên nghiệp hơn nhiều đối với khách hàng.\n(C) Lát nữa tôi sẽ mua vài cây bút đen.",
+    "explanation": "Câu hỏi lựa chọn 'in color or in black and white'. Phương án (B) chọn một phương án ('Color') kèm lý do thuyết phục. (A) lặp từ 'print', còn (C) lặp từ 'black' nhưng sai nghĩa.",
+    "vocab": [
+      ["brochure", "n", "tờ rơi, cuốn giới thiệu"],
+      ["in color", "phr", "in màu"],
+      ["professional", "adj", "chuyên nghiệp"]
+    ]
+  },
+  {
+    "id": 23,
+    "part": 2,
+    "questionScript": "Why don't we invite the design team to Friday's brainstorming session?",
+    "questionVi": "Sao chúng ta không mời nhóm thiết kế tham gia buổi họp lên ý tưởng vào thứ Sáu nhỉ?",
+    "options": [
+      "They already have a client deadline that morning.",
+      "The new logo design looks very modern.",
+      "Friday is the last day of the month."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Sao chúng ta không mời nhóm thiết kế tham gia buổi họp lên ý tưởng vào thứ Sáu nhỉ?\n(A) Sáng hôm đó họ đã có hạn chót bàn giao cho khách hàng rồi.\n(B) Thiết kế logo mới trông rất hiện đại.\n(C) Thứ Sáu là ngày cuối cùng của tháng.",
+    "explanation": "'Why don't we...' là câu gợi ý. Phương án (A) từ chối gián tiếp bằng cách nêu lịch bận của nhóm thiết kế vào sáng thứ Sáu. (B) và (C) lặp lại các từ 'design' và 'Friday' nhưng không phản hồi lời gợi ý.",
+    "vocab": [
+      ["brainstorming session", "n", "buổi họp lên ý tưởng"],
+      ["deadline", "n", "hạn chót"],
+      ["modern", "adj", "hiện đại"]
+    ]
+  },
+  {
+    "id": 24,
+    "part": 2,
+    "questionScript": "Do you know if the pharmacy across the street is still open?",
+    "questionVi": "Bạn có biết hiệu thuốc bên kia đường còn mở cửa không?",
+    "options": [
+      "It usually stays open until nine on weekdays.",
+      "The prescription is ready for pickup.",
+      "Across from the post office on Oak Street."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Bạn có biết hiệu thuốc bên kia đường còn mở cửa không?\n(A) Ngày thường ở đó mở cửa đến tận chín giờ tối.\n(B) Đơn thuốc đã sẵn sàng để đến lấy.\n(C) Đối diện bưu điện trên phố Oak.",
+    "explanation": "Câu hỏi gián tiếp dạng Yes-No về giờ mở cửa. Phương án (A) cung cấp thông tin giờ đóng cửa ngày thường để người hỏi tự đối chiếu. (B) liên tưởng sai tới 'pharmacy', còn (C) lặp từ 'across' để trả lời địa điểm.",
+    "vocab": [
+      ["pharmacy", "n", "hiệu thuốc"],
+      ["weekday", "n", "ngày trong tuần (thứ 2–6)"],
+      ["prescription", "n", "đơn thuốc"]
+    ]
+  },
+  {
+    "id": 25,
+    "part": 2,
+    "questionScript": "How much does it cost to upgrade to a business-class seat?",
+    "questionVi": "Nâng cấp lên ghế hạng thương gia tốn bao nhiêu tiền?",
+    "options": [
+      "The flight takes off from gate twelve.",
+      "You'll need to check with the airline counter.",
+      "Yes, the business trip was very productive."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Nâng cấp lên ghế hạng thương gia tốn bao nhiêu tiền?\n(A) Chuyến bay cất cánh từ cổng số mười hai.\n(B) Bạn sẽ cần hỏi lại quầy của hãng hàng không.\n(C) Vâng, chuyến công tác rất hiệu quả.",
+    "explanation": "Câu hỏi 'How much' hỏi giá cả, nhưng được trả lời gián tiếp bằng cách chỉ dẫn người hỏi liên hệ đúng nơi có thông tin ('check with the airline counter'). (A) nói về cổng bay, (C) bẫy lặp từ 'business' và dùng 'Yes' sai cho câu hỏi Wh-.",
+    "vocab": [
+      ["upgrade", "v", "nâng cấp"],
+      ["business-class", "adj", "hạng thương gia"],
+      ["productive", "adj", "năng suất, hiệu quả"]
+    ]
+  },
+  {
+    "id": 26,
+    "part": 2,
+    "questionScript": "The air inside this studio feels quite humid today, doesn't it?",
+    "questionVi": "Không khí trong phòng thu này hôm nay thấy khá ẩm ướt phải không?",
+    "options": [
+      "I'll turn on the dehumidifier right away.",
+      "The recording studio is fully booked.",
+      "No, I didn't hear the weather forecast."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Không khí trong phòng thu này hôm nay thấy khá ẩm ướt phải không?\n(A) Tôi sẽ bật máy hút ẩm lên ngay lập tức.\n(B) Phòng thu âm đã được đặt kín lịch rồi.\n(C) Không, tôi chưa nghe dự báo thời tiết.",
+    "explanation": "Câu hỏi đuôi phàn nàn về độ ẩm không khí. Phương án (A) phản hồi tự nhiên bằng hành động khắc phục ('turn on the dehumidifier'). (B) lặp từ 'studio', còn (C) không giải quyết vấn đề.",
+    "vocab": [
+      ["humid", "adj", "ẩm ướt"],
+      ["dehumidifier", "n", "máy hút ẩm"],
+      ["fully booked", "phr", "đặt kín chỗ/lịch"]
+    ]
+  },
+  {
+    "id": 27,
+    "part": 2,
+    "questionScript": "Where are the spare keys to the delivery van kept?",
+    "questionVi": "Chìa khóa dự phòng của xe tải giao hàng được cất ở đâu?",
+    "options": [
+      "Ask the security guard at the front gate.",
+      "We delivered twenty crates of fruit.",
+      "The van is parked in space number four."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Chìa khóa dự phòng của xe tải giao hàng được cất ở đâu?\n(A) Hãy hỏi nhân viên bảo vệ ở cổng trước nhé.\n(B) Chúng tôi đã giao hai mươi thùng trái cây.\n(C) Xe tải đang đỗ ở ô số bốn.",
+    "explanation": "Câu hỏi 'Where' hỏi chỗ cất chìa khóa, được trả lời gián tiếp bằng cách chỉ người nắm giữ thông tin ('Ask the security guard'). (B) bẫy biến thể từ 'delivery' -> 'delivered', còn (C) lặp từ 'van' nhưng nói chỗ đỗ xe chứ không phải chỗ cất chìa khóa.",
+    "vocab": [
+      ["spare key", "n", "chìa khóa dự phòng"],
+      ["security guard", "n", "nhân viên bảo vệ"],
+      ["crate", "n", "thùng gỗ, sọt hàng"]
+    ]
+  },
+  {
+    "id": 28,
+    "part": 2,
+    "questionScript": "Can I borrow your stapler for a few minutes?",
+    "questionVi": "Tôi mượn cái dập ghim của bạn vài phút được không?",
+    "options": [
+      "Help yourself, it's next to my monitor.",
+      "I stapled the pages together this morning.",
+      "The stationery store is on the corner."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Tôi mượn cái dập ghim của bạn vài phút được không?\n(A) Cứ tự nhiên nhé, nó nằm ngay cạnh màn hình của tôi đấy.\n(B) Sáng nay tôi đã dập ghim các trang giấy lại rồi.\n(C) Cửa hàng văn phòng phẩm nằm ở góc đường.",
+    "explanation": "Câu xin phép 'Can I borrow...'. Phương án (A) đồng ý bằng cụm 'Help yourself' (cứ tự nhiên dùng) và chỉ vị trí đồ vật. (B) bẫy biến thể từ 'stapler' -> 'stapled', còn (C) nói về cửa hàng văn phòng phẩm.",
+    "vocab": [
+      ["stapler", "n", "cái dập ghim"],
+      ["help yourself", "phr", "cứ tự nhiên lấy/dùng"],
+      ["stationery", "n", "văn phòng phẩm"]
+    ]
+  },
+  {
+    "id": 29,
+    "part": 2,
+    "questionScript": "What kind of refreshments should we order for the orientation?",
+    "questionVi": "Chúng ta nên đặt loại đồ ăn nhẹ nào cho buổi định hướng nhân viên mới?",
+    "options": [
+      "Around thirty new hires are expected.",
+      "Sandwiches and bottled water are always popular.",
+      "The orientation begins at nine sharp."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Chúng ta nên đặt loại đồ ăn nhẹ nào cho buổi định hướng nhân viên mới?\n(A) Dự kiến có khoảng ba mươi nhân viên mới.\n(B) Bánh mì kẹp và nước đóng chai lúc nào cũng được ưa chuộng.\n(C) Buổi định hướng bắt đầu đúng chín giờ.",
+    "explanation": "Câu hỏi 'What kind of...' yêu cầu nêu tên loại đồ ăn thức uống. Phương án (B) gợi ý cụ thể ('Sandwiches and bottled water'). (A) trả lời số lượng người, còn (C) lặp từ 'orientation' và trả lời thời gian.",
+    "vocab": [
+      ["refreshments", "n", "đồ ăn nhẹ và thức uống"],
+      ["orientation", "n", "buổi định hướng"],
+      ["new hire", "n", "nhân viên mới tuyển"]
+    ]
+  },
+  {
+    "id": 30,
+    "part": 2,
+    "questionScript": "Haven't you already sent the contract to the legal department?",
+    "questionVi": "Không phải bạn đã gửi hợp đồng sang phòng pháp chế rồi sao?",
+    "options": [
+      "I'm waiting for Mr. Kim to sign the last page.",
+      "Yes, the department expanded last year.",
+      "The contract is valid for two years."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Không phải bạn đã gửi hợp đồng sang phòng pháp chế rồi sao?\n(A) Tôi đang đợi anh Kim ký nốt trang cuối cùng.\n(B) Vâng, phòng ban đó đã mở rộng năm ngoái.\n(C) Hợp đồng có hiệu lực trong hai năm.",
+    "explanation": "Câu hỏi phủ định xác nhận đã gửi hợp đồng chưa. Phương án (A) trả lời gián tiếp rằng chưa gửi vì còn chờ chữ ký ở trang cuối. (B) và (C) lặp lại các từ 'department' và 'contract' nhưng lạc hướng.",
+    "vocab": [
+      ["legal department", "n", "phòng pháp chế"],
+      ["valid", "adj", "có hiệu lực"],
+      ["expand", "v", "mở rộng"]
+    ]
+  },
+  {
+    "id": 31,
+    "part": 2,
+    "questionScript": "I'm having trouble logging into the company's payroll portal.",
+    "questionVi": "Tôi đang gặp khó khăn khi đăng nhập vào cổng thông tin bảng lương của công ty.",
+    "options": [
+      "Try resetting your password through the IT help desk.",
+      "Paychecks are deposited every other Friday.",
+      "The front door requires a keycard."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Tôi đang gặp khó khăn khi đăng nhập vào cổng thông tin bảng lương của công ty.\n(A) Hãy thử đặt lại mật khẩu qua bộ phận hỗ trợ IT xem.\n(B) Tiền lương được chuyển khoản hai tuần một lần vào thứ Sáu.\n(C) Cửa trước yêu cầu phải quẹt thẻ từ.",
+    "explanation": "Câu trần thuật nêu vấn đề đăng nhập hệ thống. Phương án (A) đưa ra giải pháp phù hợp ('resetting your password through the IT help desk'). (B) liên tưởng sai tới 'payroll' (nói về lịch trả lương), còn (C) nói về cửa ra vào.",
+    "vocab": [
+      ["payroll portal", "n", "cổng thông tin bảng lương"],
+      ["reset", "v", "đặt lại, thiết lập lại"],
+      ["every other Friday", "phr", "cách một thứ Sáu một lần (2 tuần/lần)"]
+    ]
+  }
+]

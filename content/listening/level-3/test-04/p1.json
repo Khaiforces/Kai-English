@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "imageType": "conference_projector",
+    "imageCaption": "Một người đàn ông đeo kính đang cắm dây cáp vào laptop kết nối với máy chiếu trên bàn phòng hội nghị.",
+    "imageUrl": "listening/images/lv3-test-04/part1/q1.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A man wearing glasses is plugging a cable into a laptop on a conference table.",
+      "Several employees are taking notes around a projector screen.",
+      "A technician is replacing a bulb inside a ceiling-mounted projector.",
+      "The laptop is being packed into a carrying case after a meeting."
+    ],
+    "correct": "A",
+    "translation": "(A) Một người đàn ông đeo kính đang cắm dây cáp vào một chiếc máy tính xách tay trên bàn phòng hội nghị.\n(B) Một vài nhân viên đang ghi chép xung quanh màn hình máy chiếu.\n(C) Một kỹ thuật viên đang thay bóng đèn bên trong máy chiếu gắn trần.\n(D) Chiếc máy tính xách tay đang được cất vào túi đựng sau cuộc họp.",
+    "explanation": "Trong ảnh, người đàn ông đeo kính đang cúi xuống cắm dây kết nối máy chiếu vào chiếc laptop đặt trên bàn hội nghị. Các phương án còn lại đều mô tả hành động hoặc vị trí sai: không có nhân viên khác đang ghi chép, máy chiếu đặt trên bàn chứ không gắn trần, và laptop đang được kết nối chứ không phải cất vào túi.",
+    "vocab": [
+      ["plug into", "phr", "cắm vào (ổ cắm, cổng kết nối)"],
+      ["conference table", "n", "bàn phòng hội nghị"],
+      ["ceiling-mounted", "adj", "gắn trên trần nhà"]
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "imageType": "flower_shop_sidewalk",
+    "imageCaption": "Một nữ chủ tiệm hoa đang sắp xếp các bó hoa tươi vào xô trưng bày trên vỉa hè bên ngoài cửa hàng hoa.",
+    "imageUrl": "listening/images/lv3-test-04/part1/q2.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A florist is watering potted plants inside a greenhouse.",
+      "A woman is arranging fresh bouquets into display buckets outside a shop.",
+      "Customers are lining up on the sidewalk to pay for their flowers.",
+      "Wooden crates of flowers are being unloaded from a delivery van."
+    ],
+    "correct": "B",
+    "translation": "(A) Một người bán hoa đang tưới các chậu cây bên trong nhà kính.\n(B) Một người phụ nữ đang sắp xếp các bó hoa tươi vào những xô trưng bày bên ngoài cửa hàng.\n(C) Khách hàng đang xếp hàng trên vỉa hè để trả tiền mua hoa.\n(D) Những thùng hoa bằng gỗ đang được dỡ xuống từ xe tải giao hàng.",
+    "explanation": "Người phụ nữ đang đứng trên vỉa hè trước cửa hàng hoa và đặt từng bó hoa vào các xô trưng bày. Phương án (A) sai bối cảnh (nhà kính), (C) sai vì không có hàng khách chờ thanh toán, còn (D) sai vì không có xe tải giao hàng hay thùng gỗ đang được dỡ xuống.",
+    "vocab": [
+      ["bouquet", "n", "bó hoa"],
+      ["display bucket", "n", "xô trưng bày"],
+      ["unload", "v", "dỡ hàng xuống"]
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "imageType": "construction_blueprint",
+    "imageCaption": "Hai công nhân xây dựng đội mũ bảo hiểm và mặc áo bảo hộ đang xem bản vẽ kỹ thuật trải trên nắp ca-pô xe bán tải tại công trường.",
+    "imageUrl": "listening/images/lv3-test-04/part1/q3.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Two workers are loading building materials into the back of a truck.",
+      "A supervisor is climbing a ladder beside an unfinished building.",
+      "Two construction workers are examining a blueprint spread across a vehicle's hood.",
+      "Hard hats and safety vests have been hung along a metal fence."
+    ],
+    "correct": "C",
+    "translation": "(A) Hai công nhân đang chất vật liệu xây dựng lên thùng sau của xe tải.\n(B) Một người giám sát đang trèo thang bên cạnh một tòa nhà đang xây dở.\n(C) Hai công nhân xây dựng đang xem xét một bản vẽ kỹ thuật trải trên nắp ca-pô của xe.\n(D) Mũ bảo hiểm và áo bảo hộ đã được treo dọc theo hàng rào kim loại.",
+    "explanation": "Hai công nhân đội mũ bảo hiểm và mặc áo phản quang đang đứng cạnh chiếc xe bán tải và cùng xem bản vẽ trải trên nắp ca-pô. Các phương án nhiễu mô tả sai hành động (chất vật liệu, trèo thang) hoặc trạng thái đồ bảo hộ (bị treo trên hàng rào thay vì đang được mặc).",
+    "vocab": [
+      ["blueprint", "n", "bản vẽ kỹ thuật"],
+      ["vehicle's hood", "n", "nắp ca-pô xe"],
+      ["safety vest", "n", "áo bảo hộ, áo phản quang"]
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "imageType": "restaurant_table_setting",
+    "imageCaption": "Một bàn ăn nhà hàng chưa có khách ngồi, được bày sẵn khăn trải bàn trắng, ly thủy tinh, đĩa và dao nĩa gọn gàng.",
+    "imageUrl": "listening/images/lv3-test-04/part1/q4.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Waiters are clearing dirty dishes from a crowded dining area.",
+      "Guests are seated around a table covered with a white tablecloth.",
+      "A server is pouring beverages into glasses at a restaurant table.",
+      "A dining table has been set with plates, glassware, and silverware."
+    ],
+    "correct": "D",
+    "translation": "(A) Các nhân viên phục vụ đang dọn đĩa bẩn khỏi khu vực ăn uống đông đúc.\n(B) Thực khách đang ngồi quanh một chiếc bàn phủ khăn trải bàn trắng.\n(C) Một nhân viên phục vụ đang rót đồ uống vào ly tại bàn nhà hàng.\n(D) Một bàn ăn đã được bày sẵn đĩa, ly thủy tinh và bộ dao nĩa.",
+    "explanation": "Bức ảnh không có người; bàn ăn nhà hàng đã được chuẩn bị sẵn sàng với khăn trải bàn trắng, đĩa, ly và dao nĩa. Phương án (A), (B) và (C) đều nhắc đến sự hiện diện của người (nhân viên hoặc thực khách), không khớp với cảnh trống.",
+    "vocab": [
+      ["glassware", "n", "đồ thủy tinh (ly, cốc)"],
+      ["silverware", "n", "bộ dao muỗng nĩa"],
+      ["tablecloth", "n", "khăn trải bàn"]
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "imageType": "bus_stop_waiting",
+    "imageCaption": "Một người phụ nữ đang đứng chờ xe buýt dưới mái che kính ở trạm xe buýt, tay cầm ô gập và túi đeo vai.",
+    "imageUrl": "listening/images/lv3-test-04/part1/q5.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A woman holding a folded umbrella is waiting beneath a bus shelter.",
+      "Passengers are stepping off a city bus onto the curb.",
+      "A pedestrian is opening an umbrella while crossing a busy street.",
+      "A bench at the transit station is being painted by a worker."
+    ],
+    "correct": "A",
+    "translation": "(A) Một người phụ nữ tay cầm ô gập đang đứng chờ dưới mái che trạm xe buýt.\n(B) Hành khách đang bước xuống từ xe buýt thành phố lên lề đường.\n(C) Một người đi bộ đang mở ô trong lúc băng qua con phố đông đúc.\n(D) Một chiếc ghế dài tại trạm trung chuyển đang được công nhân sơn lại.",
+    "explanation": "Người phụ nữ đứng dưới mái che kính của trạm xe buýt và tay cầm chiếc ô đang gập. Phương án (B) sai vì không có xe buýt đang dừng đón trả khách, (C) sai vì ô đang gập và cô ấy đứng yên chờ chứ không băng qua đường, (D) sai vì không có ai đang sơn ghế.",
+    "vocab": [
+      ["bus shelter", "n", "mái che trạm xe buýt"],
+      ["folded umbrella", "n", "ô (dù) đã gập lại"],
+      ["curb", "n", "lề đường, bó vỉa"]
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "imageType": "window_cleaning",
+    "imageCaption": "Một nhân viên vệ sinh nam đang dùng cây gạt kính cán dài để lau cửa kính lớn phía trước một cửa hàng.",
+    "imageUrl": "listening/images/lv3-test-04/part1/q6.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A store clerk is hanging promotional signs inside a glass window.",
+      "A man is using a long-handled squeegee to clean a storefront window.",
+      "Two pedestrians are looking at merchandise displayed behind the glass.",
+      "A repairman is installing a new glass pane in a shop door."
+    ],
+    "correct": "B",
+    "translation": "(A) Một nhân viên cửa hàng đang treo biển quảng cáo bên trong cửa kính.\n(B) Một người đàn ông đang dùng cây gạt kính cán dài để lau cửa kính mặt tiền cửa hàng.\n(C) Hai người đi bộ đang ngắm hàng hóa trưng bày sau lớp kính.\n(D) Một thợ sửa chữa đang lắp tấm kính mới cho cửa ra vào của tiệm.",
+    "explanation": "Người đàn ông đứng bên ngoài cửa hàng và sử dụng dụng cụ gạt kính có cán dài để lau tấm kính lớn ở mặt tiền. Phương án (A), (C) và (D) đều mô tả sai đối tượng và hành động đang diễn ra.",
+    "vocab": [
+      ["squeegee", "n", "cây gạt nước, cây lau kính"],
+      ["long-handled", "adj", "có cán dài"],
+      ["storefront", "n", "mặt tiền cửa hàng"]
+    ]
+  }
+]

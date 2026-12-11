@@ -1,0 +1,632 @@
+[
+  {
+    "id": 71,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Mr. Takahashi. This is Hannah calling from Oakwood Dental Clinic to remind you about your routine cleaning appointment tomorrow morning at nine-fifteen. Because our main patient parking lot on Elm Street is being repaved this week, please use the municipal parking garage on Pine Avenue instead. Bring your parking ticket to our reception desk so we can validate it for two hours of free parking. Also, please arrive ten minutes early to update your medical insurance form. If you need to reschedule, call us before five o'clock today.",
+    "questionText": "Why is Hannah calling Mr. Takahashi?",
+    "options": [
+      "To confirm a dental appointment",
+      "To request a missing insurance payment",
+      "To cancel tomorrow's morning schedule",
+      "To offer a free dental checkup"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Tại sao Hannah gọi cho ông Takahashi?\n(A) Để xác nhận lịch hẹn khám răng\n(B) Để yêu cầu khoản thanh toán bảo hiểm còn thiếu\n(C) Để hủy lịch trình sáng mai\n(D) Để tặng một buổi kiểm tra răng miễn phí",
+    "explanation": "Hannah gọi từ phòng khám nha khoa Oakwood để nhắc ông Takahashi về lịch hẹn vệ sinh răng định kỳ vào 9:15 sáng mai.",
+    "vocab": [
+      ["routine cleaning", "n", "lấy cao răng/vệ sinh răng định kỳ"],
+      ["repave", "v", "trải lại mặt đường"],
+      ["validate", "v", "xác nhận (vé đỗ xe để được miễn/giảm phí)"]
+    ]
+  },
+  {
+    "id": 72,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Mr. Takahashi. This is Hannah calling from Oakwood Dental Clinic to remind you about your routine cleaning appointment tomorrow morning at nine-fifteen. Because our main patient parking lot on Elm Street is being repaved this week, please use the municipal parking garage on Pine Avenue instead. Bring your parking ticket to our reception desk so we can validate it for two hours of free parking. Also, please arrive ten minutes early to update your medical insurance form. If you need to reschedule, call us before five o'clock today.",
+    "questionText": "Where is the listener advised to park?",
+    "options": [
+      "In the main patient lot on Elm Street",
+      "Along the curb in front of the clinic",
+      "In a public garage on Pine Avenue",
+      "Behind the municipal courthouse"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người nghe được khuyên đỗ xe ở đâu?\n(A) Tại bãi đỗ xe chính dành cho bệnh nhân trên đường Elm\n(B) Dọc theo lề đường trước phòng khám\n(C) Trong nhà xe công cộng trên đại lộ Pine\n(D) Phía sau tòa án thành phố",
+    "explanation": "Do bãi đỗ chính trên đường Elm đang được trải lại nhựa tuần này, Hannah khuyên ông dùng nhà xe công cộng (municipal parking garage) trên đại lộ Pine.",
+    "vocab": [
+      ["municipal", "adj", "thuộc thành phố, công cộng"],
+      ["parking garage", "n", "nhà để xe nhiều tầng"],
+      ["instead", "adv", "thay vào đó"]
+    ]
+  },
+  {
+    "id": 73,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Mr. Takahashi. This is Hannah calling from Oakwood Dental Clinic to remind you about your routine cleaning appointment tomorrow morning at nine-fifteen. Because our main patient parking lot on Elm Street is being repaved this week, please use the municipal parking garage on Pine Avenue instead. Bring your parking ticket to our reception desk so we can validate it for two hours of free parking. Also, please arrive ten minutes early to update your medical insurance form. If you need to reschedule, call us before five o'clock today.",
+    "questionText": "Why should the listener arrive ten minutes early?",
+    "options": [
+      "To complete an X-ray scan",
+      "To update his insurance paperwork",
+      "To meet a new dentist",
+      "To pay his parking fee in advance"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao người nghe nên đến sớm mười phút?\n(A) Để chụp X-quang\n(B) Để cập nhật giấy tờ bảo hiểm\n(C) Để gặp nha sĩ mới\n(D) Để trả trước phí đỗ xe",
+    "explanation": "Cô ấy dặn: 'please arrive ten minutes early to update your medical insurance form' (vui lòng đến sớm mười phút để cập nhật mẫu bảo hiểm y tế).",
+    "vocab": [
+      ["medical insurance", "n", "bảo hiểm y tế"],
+      ["reschedule", "v", "đổi lịch hẹn"],
+      ["reception desk", "n", "quầy lễ tân"]
+    ]
+  },
+  {
+    "id": 74,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following announcement:",
+    "audioScript": "Attention, passengers traveling on Horizon Airlines Flight 418 to Montreal. Please note that your departure gate has been changed from Gate B12 to Gate C4 due to an aircraft maintenance inspection. Boarding will now begin at three-forty instead of three-fifteen, though our arrival time in Montreal is not expected to change. Passengers who require extra time or assistance boarding are invited to check in with our gate agents at Gate C4 at least fifteen minutes prior to boarding. Thank you for your patience and cooperation.",
+    "questionText": "What is the main purpose of the announcement?",
+    "options": [
+      "To announce a flight cancellation",
+      "To inform passengers of a gate and boarding time change",
+      "To ask for volunteers to give up their seats",
+      "To report severe weather in Montreal"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Mục đích chính của thông báo là gì?\n(A) Để thông báo hủy chuyến bay\n(B) Để báo cho hành khách về việc thay đổi cổng và giờ lên máy bay\n(C) Để tìm tình nguyện viên nhường ghế\n(D) Để báo cáo thời tiết xấu ở Montreal",
+    "explanation": "Thông báo cho biết cổng khởi hành đổi từ B12 sang C4 và giờ lên máy bay dời từ 3:15 sang 3:40.",
+    "vocab": [
+      ["departure gate", "n", "cổng khởi hành"],
+      ["boarding", "n", "việc lên máy bay"],
+      ["aircraft", "n", "máy bay"]
+    ]
+  },
+  {
+    "id": 75,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following announcement:",
+    "audioScript": "Attention, passengers traveling on Horizon Airlines Flight 418 to Montreal. Please note that your departure gate has been changed from Gate B12 to Gate C4 due to an aircraft maintenance inspection. Boarding will now begin at three-forty instead of three-fifteen, though our arrival time in Montreal is not expected to change. Passengers who require extra time or assistance boarding are invited to check in with our gate agents at Gate C4 at least fifteen minutes prior to boarding. Thank you for your patience and cooperation.",
+    "questionText": "What caused the schedule adjustment?",
+    "options": [
+      "A late incoming crew",
+      "A baggage loading delay",
+      "A technical check on the plane",
+      "Congestion on the runway"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Điều gì đã gây ra sự điều chỉnh lịch trình?\n(A) Tổ bay đến muộn\n(B) Chậm trễ bốc xếp hành lý\n(C) Kiểm tra kỹ thuật trên máy bay\n(D) Tắc nghẽn trên đường băng",
+    "explanation": "Thông báo nêu rõ nguyên nhân là 'due to an aircraft maintenance inspection' (do cuộc kiểm tra bảo trì máy bay).",
+    "vocab": [
+      ["adjustment", "n", "sự điều chỉnh"],
+      ["prior to", "prep", "trước khi"],
+      ["cooperation", "n", "sự hợp tác"]
+    ]
+  },
+  {
+    "id": 76,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following announcement:",
+    "audioScript": "Attention, passengers traveling on Horizon Airlines Flight 418 to Montreal. Please note that your departure gate has been changed from Gate B12 to Gate C4 due to an aircraft maintenance inspection. Boarding will now begin at three-forty instead of three-fifteen, though our arrival time in Montreal is not expected to change. Passengers who require extra time or assistance boarding are invited to check in with our gate agents at Gate C4 at least fifteen minutes prior to boarding. Thank you for your patience and cooperation.",
+    "questionText": "What is stated about the arrival time in Montreal?",
+    "options": [
+      "It will be delayed by twenty-five minutes.",
+      "It will be earlier than originally scheduled.",
+      "It is expected to remain on schedule.",
+      "It will be announced after takeoff."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Điều gì được nêu về thời gian hạ cánh tại Montreal?\n(A) Sẽ bị trễ hai mươi lăm phút.\n(B) Sẽ sớm hơn lịch trình ban đầu.\n(C) Dự kiến vẫn đúng lịch trình.\n(D) Sẽ được thông báo sau khi cất cánh.",
+    "explanation": "Người nói khẳng định: 'though our arrival time in Montreal is not expected to change' (tuy nhiên giờ đến Montreal dự kiến không thay đổi).",
+    "vocab": [
+      ["arrival time", "n", "thời gian đến nơi"],
+      ["remain", "v", "vẫn giữ nguyên"],
+      ["assistance", "n", "sự hỗ trợ"]
+    ]
+  },
+  {
+    "id": 77,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following advertisement:",
+    "audioScript": "Looking to upgrade your outdoor gear this spring? Summit Trail Outfitters is excited to announce the grand opening of our newest store in Westfield Shopping Center this Saturday at ten in the morning. Whether you enjoy weekend hiking, camping, or cycling, we carry top-quality backpacks, tents, and weatherproof jackets at competitive prices. During opening weekend only, all running shoes and hydration packs will be twenty percent off. Plus, bring your old reusable water bottle to recycle and receive a five-dollar coupon toward any purchase. Visit summittrail.com for directions.",
+    "questionText": "What is being advertised?",
+    "options": [
+      "A seasonal clearance at an online store",
+      "The opening of a new outdoor gear shop",
+      "A guided hiking tour in Westfield",
+      "A community recycling drive at a park"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Điều gì đang được quảng cáo?\n(A) Đợt xả hàng theo mùa tại một cửa hàng trực tuyến\n(B) Lễ khai trương một cửa hàng đồ dã ngoại mới\n(C) Một chuyến đi bộ đường dài có hướng dẫn ở Westfield\n(D) Một chiến dịch tái chế cộng đồng tại công viên",
+    "explanation": "Quảng cáo thông báo lễ khai trương cửa hàng mới nhất của Summit Trail Outfitters tại trung tâm thương mại Westfield vào thứ Bảy này.",
+    "vocab": [
+      ["outdoor gear", "n", "đồ dùng hoạt động ngoài trời"],
+      ["grand opening", "n", "lễ khai trương"],
+      ["weatherproof", "adj", "chống chịu thời tiết, chống thấm"]
+    ]
+  },
+  {
+    "id": 78,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following advertisement:",
+    "audioScript": "Looking to upgrade your outdoor gear this spring? Summit Trail Outfitters is excited to announce the grand opening of our newest store in Westfield Shopping Center this Saturday at ten in the morning. Whether you enjoy weekend hiking, camping, or cycling, we carry top-quality backpacks, tents, and weatherproof jackets at competitive prices. During opening weekend only, all running shoes and hydration packs will be twenty percent off. Plus, bring your old reusable water bottle to recycle and receive a five-dollar coupon toward any purchase. Visit summittrail.com for directions.",
+    "questionText": "Which items will be discounted by twenty percent during opening weekend?",
+    "options": [
+      "Tents and backpacks",
+      "Weatherproof jackets",
+      "Running shoes and hydration packs",
+      "Cycling helmets and gloves"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Những mặt hàng nào sẽ được giảm giá hai mươi phần trăm trong cuối tuần khai trương?\n(A) Lều và ba lô\n(B) Áo khoác chống thời tiết\n(C) Giày chạy bộ và túi/ba lô nước\n(D) Mũ bảo hiểm và găng tay đạp xe",
+    "explanation": "Quảng cáo nói rõ: 'all running shoes and hydration packs will be twenty percent off' (tất cả giày chạy bộ và túi đựng nước sẽ giảm 20%).",
+    "vocab": [
+      ["competitive price", "n", "giá cả cạnh tranh"],
+      ["hydration pack", "n", "ba lô/túi đựng nước chạy bộ"],
+      ["discount", "v", "giảm giá"]
+    ]
+  },
+  {
+    "id": 79,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following advertisement:",
+    "audioScript": "Looking to upgrade your outdoor gear this spring? Summit Trail Outfitters is excited to announce the grand opening of our newest store in Westfield Shopping Center this Saturday at ten in the morning. Whether you enjoy weekend hiking, camping, or cycling, we carry top-quality backpacks, tents, and weatherproof jackets at competitive prices. During opening weekend only, all running shoes and hydration packs will be twenty percent off. Plus, bring your old reusable water bottle to recycle and receive a five-dollar coupon toward any purchase. Visit summittrail.com for directions.",
+    "questionText": "How can shoppers earn a five-dollar coupon?",
+    "options": [
+      "By subscribing to an email newsletter",
+      "By bringing in an old water bottle",
+      "By spending over fifty dollars",
+      "By arriving before ten in the morning"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người mua sắm có thể nhận phiếu giảm giá năm đô la bằng cách nào?\n(A) Bằng cách đăng ký nhận bản tin email\n(B) Bằng cách mang tới một bình nước cũ\n(C) Bằng cách chi tiêu trên năm mươi đô la\n(D) Bằng cách đến trước mười giờ sáng",
+    "explanation": "Người nói mời khách hàng: 'bring your old reusable water bottle to recycle and receive a five-dollar coupon toward any purchase'.",
+    "vocab": [
+      ["reusable", "adj", "có thể tái sử dụng"],
+      ["coupon", "n", "phiếu giảm giá"],
+      ["directions", "n", "chỉ dẫn đường đi"]
+    ]
+  },
+  {
+    "id": 80,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide speech:",
+    "audioScript": "Welcome aboard the Maritime Heritage Museum's historic cargo vessel, the SS Meridian. Built in 1938, this ship transported grain and timber across the Atlantic for nearly four decades. Over the next forty-five minutes, we will explore the main cargo hold, the captain's quarters, and the restored engine room on the lower deck. Please keep in mind that the metal stairways leading below deck are quite steep, so hold onto the handrails at all times. Photography without flash is welcome everywhere, except inside the navigation bridge where delicate antique instruments are displayed.",
+    "questionText": "Where is this tour taking place?",
+    "options": [
+      "On a modern cruise liner",
+      "Inside a historic cargo ship",
+      "At a commercial shipyard",
+      "In a downtown history gallery"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Chuyến tham quan này đang diễn ra ở đâu?\n(A) Trên một tàu du lịch hiện đại\n(B) Bên trong một con tàu chở hàng lịch sử\n(C) Tại một xưởng đóng tàu thương mại\n(D) Trong một phòng trưng bày lịch sử ở trung tâm",
+    "explanation": "Hướng dẫn viên chào mừng khách lên tàu chở hàng lịch sử SS Meridian thuộc Bảo tàng Di sản Hàng hải ('historic cargo vessel').",
+    "vocab": [
+      ["cargo vessel", "n", "tàu chở hàng"],
+      ["timber", "n", "gỗ xây dựng"],
+      ["engine room", "n", "phòng máy (trên tàu)"]
+    ]
+  },
+  {
+    "id": 81,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide speech:",
+    "audioScript": "Welcome aboard the Maritime Heritage Museum's historic cargo vessel, the SS Meridian. Built in 1938, this ship transported grain and timber across the Atlantic for nearly four decades. Over the next forty-five minutes, we will explore the main cargo hold, the captain's quarters, and the restored engine room on the lower deck. Please keep in mind that the metal stairways leading below deck are quite steep, so hold onto the handrails at all times. Photography without flash is welcome everywhere, except inside the navigation bridge where delicate antique instruments are displayed.",
+    "questionText": "Why does the speaker tell visitors to hold onto the handrails?",
+    "options": [
+      "The floor is wet from recent rain.",
+      "The ship is moving in rough waves.",
+      "The metal stairs are very steep.",
+      "The lower deck has dim lighting."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao người nói dặn du khách bám vào tay vịn?\n(A) Sàn bị ướt do cơn mưa gần đây.\n(B) Con tàu đang di chuyển trên sóng lớn.\n(C) Cầu thang kim loại rất dốc.\n(D) Tầng dưới có ánh sáng mờ.",
+    "explanation": "Người hướng dẫn lưu ý: 'the metal stairways leading below deck are quite steep, so hold onto the handrails at all times'.",
+    "vocab": [
+      ["steep", "adj", "dốc đứng"],
+      ["handrail", "n", "tay vịn cầu thang"],
+      ["lower deck", "n", "boong dưới"]
+    ]
+  },
+  {
+    "id": 82,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide speech:",
+    "audioScript": "Welcome aboard the Maritime Heritage Museum's historic cargo vessel, the SS Meridian. Built in 1938, this ship transported grain and timber across the Atlantic for nearly four decades. Over the next forty-five minutes, we will explore the main cargo hold, the captain's quarters, and the restored engine room on the lower deck. Please keep in mind that the metal stairways leading below deck are quite steep, so hold onto the handrails at all times. Photography without flash is welcome everywhere, except inside the navigation bridge where delicate antique instruments are displayed.",
+    "questionText": "Where is photography prohibited?",
+    "options": [
+      "In the main cargo hold",
+      "In the captain's quarters",
+      "In the engine room",
+      "Inside the navigation bridge"
+    ],
+    "correct": "D",
+    "translation": "Câu hỏi: Khu vực nào bị cấm chụp ảnh?\n(A) Trong khoang hàng chính\n(B) Trong phòng thuyền trưởng\n(C) Trong phòng máy\n(D) Bên trong đài chỉ huy (buồng lái tàu)",
+    "explanation": "Cuối bài nói: 'Photography without flash is welcome everywhere, except inside the navigation bridge' (chụp ảnh không đèn flash được phép ở mọi nơi, trừ bên trong đài chỉ huy).",
+    "vocab": [
+      ["navigation bridge", "n", "đài chỉ huy/buồng lái tàu"],
+      ["antique", "adj", "cổ xưa"],
+      ["instrument", "n", "dụng cụ, thiết bị đo"]
+    ]
+  },
+  {
+    "id": 83,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following announcement:",
+    "audioScript": "Good morning, everyone. Starting next Monday, our company is switching to a new electronic keycard system for all building entrances and elevator access. To receive your updated card, please visit the security office on the first floor any time between ten and three this Thursday or Friday. Be sure to bring your current photo ID badge so the security staff can deactivate it and transfer your access permissions. Remember that your old card will stop working at midnight on Sunday. Thank you for helping us keep our workplace secure.",
+    "questionText": "What change is the company making next Monday?",
+    "options": [
+      "Hiring additional security guards",
+      "Introducing a new keycard access system",
+      "Closing the first-floor entrance for repairs",
+      "Extending building hours until midnight"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Công ty sẽ thực hiện thay đổi gì vào thứ Hai tới?\n(A) Tuyển thêm nhân viên bảo vệ\n(B) Áp dụng hệ thống thẻ từ ra vào mới\n(C) Đóng cửa lối vào tầng một để sửa chữa\n(D) Kéo dài giờ mở cửa tòa nhà đến nửa đêm",
+    "explanation": "Thông báo nêu rõ từ thứ Hai tới công ty sẽ chuyển sang hệ thống thẻ khóa điện tử mới cho mọi lối vào tòa nhà và thang máy.",
+    "vocab": [
+      ["keycard", "n", "thẻ khóa điện tử"],
+      ["access", "n", "quyền ra vào, truy cập"],
+      ["deactivate", "v", "hủy kích hoạt, vô hiệu hóa"]
+    ]
+  },
+  {
+    "id": 84,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following announcement:",
+    "audioScript": "Good morning, everyone. Starting next Monday, our company is switching to a new electronic keycard system for all building entrances and elevator access. To receive your updated card, please visit the security office on the first floor any time between ten and three this Thursday or Friday. Be sure to bring your current photo ID badge so the security staff can deactivate it and transfer your access permissions. Remember that your old card will stop working at midnight on Sunday. Thank you for helping us keep our workplace secure.",
+    "questionText": "What should employees bring to the security office?",
+    "options": [
+      "A signed supervisor approval form",
+      "A recent passport photograph",
+      "Their existing employee ID badge",
+      "A ten-dollar replacement deposit"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Nhân viên nên mang gì tới phòng bảo vệ?\n(A) Mẫu phê duyệt có chữ ký của quản lý\n(B) Một tấm ảnh hộ chiếu mới chụp\n(C) Thẻ nhân viên có ảnh hiện tại của họ\n(D) Khoản tiền đặt cọc mười đô la",
+    "explanation": "Thông báo nhắc: 'Be sure to bring your current photo ID badge' (hãy nhớ mang theo thẻ nhân viên có ảnh hiện tại).",
+    "vocab": [
+      ["permission", "n", "quyền hạn, sự cho phép"],
+      ["security office", "n", "phòng an ninh/bảo vệ"],
+      ["at midnight", "phr", "vào lúc nửa đêm"]
+    ]
+  },
+  {
+    "id": 85,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following announcement:",
+    "audioScript": "Good morning, everyone. Starting next Monday, our company is switching to a new electronic keycard system for all building entrances and elevator access. To receive your updated card, please visit the security office on the first floor any time between ten and three this Thursday or Friday. Be sure to bring your current photo ID badge so the security staff can deactivate it and transfer your access permissions. Remember that your old card will stop working at midnight on Sunday. Thank you for helping us keep our workplace secure.",
+    "questionText": "When will the old cards stop functioning?",
+    "options": [
+      "Thursday afternoon",
+      "Friday at three o'clock",
+      "Sunday at midnight",
+      "Monday at noon"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Khi nào thẻ cũ sẽ ngừng hoạt động?\n(A) Chiều thứ Năm\n(B) Thứ Sáu lúc ba giờ\n(C) Chủ nhật lúc nửa đêm\n(D) Thứ Hai lúc giữa trưa",
+    "explanation": "Người nói nhắc: 'your old card will stop working at midnight on Sunday' (thẻ cũ của bạn sẽ ngừng hoạt động vào nửa đêm Chủ nhật).",
+    "vocab": [
+      ["function", "v", "hoạt động"],
+      ["existing", "adj", "hiện có, đang dùng"],
+      ["workplace", "n", "nơi làm việc"]
+    ]
+  },
+  {
+    "id": 86,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following telephone message:",
+    "audioScript": "Hi, Ms. Delgado, this is Leo from Modern Workspace Furniture calling about your order number 8942. The twelve ergonomic office chairs and two conference tables you ordered are ready for delivery. Our truck is scheduled to arrive at your office on Wednesday between nine and eleven in the morning. Please make sure the service elevator is reserved during that window so our crew can bring the items upstairs smoothly. Also, our assembly team will need a manager's signature upon completion. Call 555-0148 if you need to adjust the delivery window.",
+    "questionText": "What kind of company does Leo work for?",
+    "options": [
+      "An office furniture supplier",
+      "A commercial moving service",
+      "An elevator maintenance firm",
+      "An interior design magazine"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Leo làm việc cho loại hình công ty nào?\n(A) Một nhà cung cấp nội thất văn phòng\n(B) Một dịch vụ chuyển văn phòng thương mại\n(C) Một công ty bảo trì thang máy\n(D) Một tạp chí thiết kế nội thất",
+    "explanation": "Leo gọi từ 'Modern Workspace Furniture' để giao 12 ghế công thái học và 2 bàn họp.",
+    "vocab": [
+      ["ergonomic", "adj", "công thái học (thiết kế tốt cho sức khỏe)"],
+      ["service elevator", "n", "thang máy chở hàng/dịch vụ"],
+      ["upon completion", "phr", "khi hoàn tất"]
+    ]
+  },
+  {
+    "id": 87,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following telephone message:",
+    "audioScript": "Hi, Ms. Delgado, this is Leo from Modern Workspace Furniture calling about your order number 8942. The twelve ergonomic office chairs and two conference tables you ordered are ready for delivery. Our truck is scheduled to arrive at your office on Wednesday between nine and eleven in the morning. Please make sure the service elevator is reserved during that window so our crew can bring the items upstairs smoothly. Also, our assembly team will need a manager's signature upon completion. Call 555-0148 if you need to adjust the delivery window.",
+    "questionText": "What does Leo ask Ms. Delgado to arrange for Wednesday morning?",
+    "options": [
+      "Clear out the conference room",
+      "Book the freight elevator",
+      "Pay the remaining balance online",
+      "Meet the driver at the front entrance"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Leo nhờ cô Delgado sắp xếp việc gì cho sáng thứ Tư?\n(A) Dọn trống phòng họp\n(B) Đặt trước thang máy chở hàng\n(C) Thanh toán số tiền còn lại trực tuyến\n(D) Đón tài xế ở cửa chính",
+    "explanation": "Leo dặn: 'Please make sure the service elevator is reserved during that window' (hãy đảm bảo thang máy dịch vụ được đặt trước trong khung giờ đó).",
+    "vocab": [
+      ["delivery window", "n", "khung giờ giao hàng"],
+      ["assembly team", "n", "đội lắp ráp"],
+      ["smoothly", "adv", "trôi chảy, thuận lợi"]
+    ]
+  },
+  {
+    "id": 88,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following telephone message:",
+    "audioScript": "Hi, Ms. Delgado, this is Leo from Modern Workspace Furniture calling about your order number 8942. The twelve ergonomic office chairs and two conference tables you ordered are ready for delivery. Our truck is scheduled to arrive at your office on Wednesday between nine and eleven in the morning. Please make sure the service elevator is reserved during that window so our crew can bring the items upstairs smoothly. Also, our assembly team will need a manager's signature upon completion. Call 555-0148 if you need to adjust the delivery window.",
+    "questionText": "What will the assembly team require after finishing their work?",
+    "options": [
+      "A customer satisfaction survey",
+      "A manager's signature",
+      "A parking validation stamp",
+      "An updated invoice number"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Đội lắp ráp sẽ cần gì sau khi hoàn thành công việc?\n(A) Một khảo sát mức độ hài lòng khách hàng\n(B) Chữ ký của người quản lý\n(C) Dấu xác nhận đỗ xe\n(D) Số hóa đơn cập nhật",
+    "explanation": "Leo nói: 'our assembly team will need a manager's signature upon completion' (đội lắp ráp sẽ cần chữ ký của quản lý sau khi hoàn tất).",
+    "vocab": [
+      ["conference table", "n", "bàn phòng họp"],
+      ["crew", "n", "đội ngũ nhân viên"],
+      ["invoice", "n", "hóa đơn"]
+    ]
+  },
+  {
+    "id": 89,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following introduction:",
+    "audioScript": "Good afternoon, everyone, and welcome to the second session of our Global Logistics Forum. Our next speaker, Dr. Naomi Brooks, has spent fifteen years advising major manufacturers on supply chain efficiency. After earning her doctorate in industrial engineering, she led distribution operations across Europe and Asia before founding Brooks Consulting Group. Today, she will share practical strategies for reducing shipping delays and managing warehouse inventory during peak demand. Following her thirty-minute talk, we'll have a fifteen-minute question-and-answer period. Please join me in welcoming Dr. Brooks to the stage.",
+    "questionText": "What is Dr. Brooks's area of expertise?",
+    "options": [
+      "Software security",
+      "Supply chain management",
+      "Corporate tax law",
+      "Retail store architecture"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Lĩnh vực chuyên môn của Tiến sĩ Brooks là gì?\n(A) Bảo mật phần mềm\n(B) Quản lý chuỗi cung ứng\n(C) Luật thuế doanh nghiệp\n(D) Kiến trúc cửa hàng bán lẻ",
+    "explanation": "Người giới thiệu nêu rõ bà đã dành 15 năm tư vấn cho các nhà sản xuất lớn về hiệu quả chuỗi cung ứng ('supply chain efficiency').",
+    "vocab": [
+      ["supply chain", "n", "chuỗi cung ứng"],
+      ["doctorate", "n", "bằng tiến sĩ"],
+      ["peak demand", "n", "giai đoạn nhu cầu cao điểm"]
+    ]
+  },
+  {
+    "id": 90,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following introduction:",
+    "audioScript": "Good afternoon, everyone, and welcome to the second session of our Global Logistics Forum. Our next speaker, Dr. Naomi Brooks, has spent fifteen years advising major manufacturers on supply chain efficiency. After earning her doctorate in industrial engineering, she led distribution operations across Europe and Asia before founding Brooks Consulting Group. Today, she will share practical strategies for reducing shipping delays and managing warehouse inventory during peak demand. Following her thirty-minute talk, we'll have a fifteen-minute question-and-answer period. Please join me in welcoming Dr. Brooks to the stage.",
+    "questionText": "What will Dr. Brooks focus on in her presentation today?",
+    "options": [
+      "Recruiting international engineers",
+      "Cutting shipping delays and handling stock",
+      "Expanding retail branches in Europe",
+      "Negotiating lower airline freight rates"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tiến sĩ Brooks sẽ tập trung vào nội dung gì trong bài thuyết trình hôm nay?\n(A) Tuyển dụng kỹ sư quốc tế\n(B) Giảm chậm trễ vận chuyển và quản lý hàng tồn kho\n(C) Mở rộng chi nhánh bán lẻ tại châu Âu\n(D) Đàm phán giá cước hàng không thấp hơn",
+    "explanation": "Bài giới thiệu nói bà sẽ chia sẻ chiến lược thực tế để giảm chậm trễ giao hàng và quản lý hàng tồn kho ('reducing shipping delays and managing warehouse inventory').",
+    "vocab": [
+      ["distribution", "n", "sự phân phối"],
+      ["inventory", "n", "hàng tồn kho"],
+      ["strategy", "n", "chiến lược"]
+    ]
+  },
+  {
+    "id": 91,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following introduction:",
+    "audioScript": "Good afternoon, everyone, and welcome to the second session of our Global Logistics Forum. Our next speaker, Dr. Naomi Brooks, has spent fifteen years advising major manufacturers on supply chain efficiency. After earning her doctorate in industrial engineering, she led distribution operations across Europe and Asia before founding Brooks Consulting Group. Today, she will share practical strategies for reducing shipping delays and managing warehouse inventory during peak demand. Following her thirty-minute talk, we'll have a fifteen-minute question-and-answer period. Please join me in welcoming Dr. Brooks to the stage.",
+    "questionText": "What will happen immediately after the talk?",
+    "options": [
+      "A coffee break in the lobby",
+      "A fifteen-minute Q&A session",
+      "A book signing ceremony",
+      "A panel discussion with executives"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Điều gì sẽ diễn ra ngay sau bài nói?\n(A) Giờ nghỉ giải lao uống cà phê ở sảnh\n(B) Phiên hỏi đáp kéo dài mười lăm phút\n(C) Buổi ký tặng sách\n(D) Phiên thảo luận cùng các giám đốc điều hành",
+    "explanation": "Người nói cho biết: 'Following her thirty-minute talk, we'll have a fifteen-minute question-and-answer period'.",
+    "vocab": [
+      ["logistics", "n", "hậu cần, vận tải"],
+      ["forum", "n", "diễn đàn"],
+      ["industrial engineering", "n", "kỹ thuật công nghiệp"]
+    ]
+  },
+  {
+    "id": 92,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following announcement:",
+    "audioScript": "Attention, GreenLeaf Market shoppers. It is now eight-forty-five, and our store will be closing in fifteen minutes at nine o'clock sharp. Before you head to the checkout lanes, please stop by our bakery counter in the back, where all freshly baked bread, muffins, and croissants are marked down by forty percent for the final fifteen minutes. Also, if you brought reusable shopping bags today, remember to mention them to your cashier to earn double loyalty points. Thank you for shopping at GreenLeaf Market, and have a pleasant evening.",
+    "questionText": "When will the store close?",
+    "options": [
+      "At eight-forty-five",
+      "At nine o'clock",
+      "At nine-fifteen",
+      "At ten o'clock"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Khi nào cửa hàng sẽ đóng cửa?\n(A) Lúc tám giờ bốn mươi lăm\n(B) Lúc chín giờ đúng\n(C) Lúc chín giờ mười lăm\n(D) Lúc mười giờ",
+    "explanation": "Thông báo nói hiện tại là 8:45 và cửa hàng sẽ đóng cửa sau 15 phút nữa, tức đúng 9 giờ ('at nine o'clock sharp').",
+    "vocab": [
+      ["sharp", "adv", "đúng (giờ)"],
+      ["mark down", "phr", "giảm giá (trên nhãn)"],
+      ["loyalty points", "n", "điểm thưởng khách hàng thân thiết"]
+    ]
+  },
+  {
+    "id": 93,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following announcement:",
+    "audioScript": "Attention, GreenLeaf Market shoppers. It is now eight-forty-five, and our store will be closing in fifteen minutes at nine o'clock sharp. Before you head to the checkout lanes, please stop by our bakery counter in the back, where all freshly baked bread, muffins, and croissants are marked down by forty percent for the final fifteen minutes. Also, if you brought reusable shopping bags today, remember to mention them to your cashier to earn double loyalty points. Thank you for shopping at GreenLeaf Market, and have a pleasant evening.",
+    "questionText": "What is currently on sale for forty percent off?",
+    "options": [
+      "Fresh produce",
+      "Dairy products",
+      "Baked goods",
+      "Reusable bags"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Mặt hàng nào hiện đang được giảm giá bốn mươi phần trăm?\n(A) Nông sản tươi sống\n(B) Các sản phẩm từ sữa\n(C) Đồ bánh nướng\n(D) Túi mua sắm tái sử dụng",
+    "explanation": "Quầy bánh mì phía sau giảm 40% cho tất cả bánh mì tươi, bánh muffin và bánh sừng bò (tức các mặt hàng bánh nướng).",
+    "vocab": [
+      ["bakery counter", "n", "quầy bánh ngọt/bánh mì"],
+      ["checkout lane", "n", "làn quầy thanh toán"],
+      ["cashier", "n", "nhân viên thu ngân"]
+    ]
+  },
+  {
+    "id": 94,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following announcement:",
+    "audioScript": "Attention, GreenLeaf Market shoppers. It is now eight-forty-five, and our store will be closing in fifteen minutes at nine o'clock sharp. Before you head to the checkout lanes, please stop by our bakery counter in the back, where all freshly baked bread, muffins, and croissants are marked down by forty percent for the final fifteen minutes. Also, if you brought reusable shopping bags today, remember to mention them to your cashier to earn double loyalty points. Thank you for shopping at GreenLeaf Market, and have a pleasant evening.",
+    "questionText": "How can shoppers receive double loyalty points?",
+    "options": [
+      "By paying with a store credit card",
+      "By using their own shopping bags",
+      "By visiting the bakery counter",
+      "By spending at least forty dollars"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Khách hàng có thể nhận gấp đôi điểm thưởng bằng cách nào?\n(A) Bằng cách thanh toán bằng thẻ tín dụng của cửa hàng\n(B) Bằng cách dùng túi mua sắm riêng của họ\n(C) Bằng cách ghé quầy bánh nướng\n(D) Bằng cách chi tiêu ít nhất bốn mươi đô la",
+    "explanation": "Người nói dặn nếu mang theo túi mua sắm tái sử dụng hôm nay, hãy báo cho thu ngân để được nhân đôi điểm thưởng.",
+    "vocab": [
+      ["freshly baked", "adj", "mới nướng"],
+      ["mention", "v", "nhắc tới, đề cập"],
+      ["pleasant", "adj", "dễ chịu, vui vẻ"]
+    ]
+  },
+  {
+    "id": 95,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following traffic report:",
+    "audioScript": "Now for your morning commuter update on Metro Radio. Drivers heading downtown on Interstate 90 should expect heavy delays near the Riverview Bridge, where two eastbound lanes are closed for emergency guardrail repairs. Traffic is currently backed up for nearly three miles, adding about twenty-five minutes to your commute. To avoid the bottleneck, city officials recommend taking Exit 14 onto River Road, which runs parallel to the highway. Repair crews expect to reopen all lanes by eleven o'clock this morning. Stay tuned for weather after the break.",
+    "questionText": "What is causing traffic delays on Interstate 90?",
+    "options": [
+      "A multi-vehicle accident",
+      "Emergency bridge rail repairs",
+      "Dense morning fog near the river",
+      "A marathon race through downtown"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Nguyên nhân nào gây ra ùn tắc giao thông trên xa lộ Liên bang 90?\n(A) Một vụ tai nạn liên hoàn\n(B) Việc sửa chữa khẩn cấp lan can cầu\n(C) Sương mù buổi sáng dày đặc gần sông\n(D) Một giải chạy marathon qua trung tâm thành phố",
+    "explanation": "Bản tin cho biết hai làn hướng đông gần cầu Riverview đang đóng để sửa chữa lan can khẩn cấp ('emergency guardrail repairs').",
+    "vocab": [
+      ["commuter", "n", "người đi làm hằng ngày"],
+      ["guardrail", "n", "lan can bảo vệ đường/cầu"],
+      ["backed up", "adj", "bị ùn tắc, nối đuôi dài"]
+    ]
+  },
+  {
+    "id": 96,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following traffic report:",
+    "audioScript": "Now for your morning commuter update on Metro Radio. Drivers heading downtown on Interstate 90 should expect heavy delays near the Riverview Bridge, where two eastbound lanes are closed for emergency guardrail repairs. Traffic is currently backed up for nearly three miles, adding about twenty-five minutes to your commute. To avoid the bottleneck, city officials recommend taking Exit 14 onto River Road, which runs parallel to the highway. Repair crews expect to reopen all lanes by eleven o'clock this morning. Stay tuned for weather after the break.",
+    "questionText": "What alternate route is recommended?",
+    "options": [
+      "Exiting onto River Road",
+      "Taking the Riverview ferry",
+      "Using the westbound express lane",
+      "Waiting until after noon to travel"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Tuyến đường thay thế nào được khuyến nghị?\n(A) Rẽ ra lối thoát vào đường River\n(B) Đi phà Riverview\n(C) Dùng làn cao tốc hướng tây\n(D) Chờ đến sau trưa mới đi",
+    "explanation": "Để tránh điểm nghẽn, giới chức thành phố khuyên tài xế đi theo Lối ra số 14 vào đường River ('taking Exit 14 onto River Road').",
+    "vocab": [
+      ["bottleneck", "n", "nút thắt cổ chai, điểm nghẽn giao thông"],
+      ["parallel to", "adj", "song song với"],
+      ["alternate route", "n", "tuyến đường thay thế"]
+    ]
+  },
+  {
+    "id": 97,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following traffic report:",
+    "audioScript": "Now for your morning commuter update on Metro Radio. Drivers heading downtown on Interstate 90 should expect heavy delays near the Riverview Bridge, where two eastbound lanes are closed for emergency guardrail repairs. Traffic is currently backed up for nearly three miles, adding about twenty-five minutes to your commute. To avoid the bottleneck, city officials recommend taking Exit 14 onto River Road, which runs parallel to the highway. Repair crews expect to reopen all lanes by eleven o'clock this morning. Stay tuned for weather after the break.",
+    "questionText": "When are all lanes expected to reopen?",
+    "options": [
+      "At nine-thirty",
+      "At eleven o'clock",
+      "At two o'clock",
+      "Tomorrow morning"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Khi nào tất cả các làn đường dự kiến mở lại?\n(A) Lúc chín giờ rưỡi\n(B) Lúc mười một giờ\n(C) Lúc hai giờ\n(D) Sáng ngày mai",
+    "explanation": "Đội sửa chữa dự kiến mở lại toàn bộ làn đường trước mười một giờ sáng nay ('by eleven o'clock this morning').",
+    "vocab": [
+      ["eastbound", "adj/adv", "hướng về phía đông"],
+      ["reopen", "v", "mở cửa lại, thông xe lại"],
+      ["stay tuned", "phr", "tiếp tục theo dõi (chương trình)"]
+    ]
+  },
+  {
+    "id": 98,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following staff briefing:",
+    "audioScript": "Thanks for gathering quickly before the store opens. Starting today, we're updating our return policy at the customer service desk. Previously, shoppers without a paper receipt could only receive store credit. From now on, if a customer paid by credit card, you can look up their purchase in our new register system using their card number and issue a full refund. However, electronics that have been opened still require a ten percent restocking fee unless the item is defective. Let's review the new lookup steps on the training tablet before unlocking the doors.",
+    "questionText": "Who is the speaker most likely addressing?",
+    "options": [
+      "Retail store employees",
+      "Credit card company agents",
+      "Software developers",
+      "Store loyalty club members"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Người nói nhiều khả năng đang phát biểu với ai?\n(A) Nhân viên cửa hàng bán lẻ\n(B) Nhân viên công ty thẻ tín dụng\n(C) Các nhà phát triển phần mềm\n(D) Hội viên câu lạc bộ khách hàng thân thiết",
+    "explanation": "Người nói tập hợp nhân viên trước giờ mở cửa hàng để phổ biến chính sách đổi trả mới tại quầy dịch vụ khách hàng.",
+    "vocab": [
+      ["return policy", "n", "chính sách trả hàng"],
+      ["store credit", "n", "phiếu/tiền tích lũy mua hàng tại cửa hàng"],
+      ["register system", "n", "hệ thống máy tính tiền"]
+    ]
+  },
+  {
+    "id": 99,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following staff briefing:",
+    "audioScript": "Thanks for gathering quickly before the store opens. Starting today, we're updating our return policy at the customer service desk. Previously, shoppers without a paper receipt could only receive store credit. From now on, if a customer paid by credit card, you can look up their purchase in our new register system using their card number and issue a full refund. However, electronics that have been opened still require a ten percent restocking fee unless the item is defective. Let's review the new lookup steps on the training tablet before unlocking the doors.",
+    "questionText": "What can staff now do for customers who lost their paper receipt?",
+    "options": [
+      "Give them a gift card for the next visit",
+      "Look up credit card purchases for a full refund",
+      "Ask a manager to sign a manual voucher",
+      "Decline all returns without printed proof"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Nhân viên hiện có thể làm gì cho khách hàng làm mất hóa đơn giấy?\n(A) Tặng thẻ quà tặng cho lần mua sau\n(B) Tra cứu giao dịch thẻ tín dụng để hoàn tiền đầy đủ\n(C) Nhờ quản lý ký phiếu xác nhận thủ công\n(D) Từ chối mọi đơn trả hàng nếu không có chứng từ in",
+    "explanation": "Từ nay nếu khách thanh toán bằng thẻ tín dụng, nhân viên có thể tra cứu giao dịch bằng số thẻ trên máy tính tiền mới và hoàn tiền đủ.",
+    "vocab": [
+      ["look up", "phr", "tra cứu, tìm kiếm thông tin"],
+      ["full refund", "n", "hoàn tiền đầy đủ"],
+      ["defective", "adj", "bị lỗi, hỏng hóc"]
+    ]
+  },
+  {
+    "id": 100,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following staff briefing:",
+    "audioScript": "Thanks for gathering quickly before the store opens. Starting today, we're updating our return policy at the customer service desk. Previously, shoppers without a paper receipt could only receive store credit. From now on, if a customer paid by credit card, you can look up their purchase in our new register system using their card number and issue a full refund. However, electronics that have been opened still require a ten percent restocking fee unless the item is defective. Let's review the new lookup steps on the training tablet before unlocking the doors.",
+    "questionText": "When is a ten percent restocking fee charged?",
+    "options": [
+      "On all items returned after thirty days",
+      "On opened electronics that are not faulty",
+      "On purchases made with cash only",
+      "On clearance items bought on weekends"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Khi nào phí nhập kho lại mười phần trăm được áp dụng?\n(A) Đối với mọi mặt hàng trả lại sau ba mươi ngày\n(B) Đối với đồ điện tử đã mở hộp nhưng không bị lỗi\n(C) Chỉ đối với các giao dịch mua bằng tiền mặt\n(D) Đối với hàng giảm giá mua vào cuối tuần",
+    "explanation": "Người nói lưu ý: 'electronics that have been opened still require a ten percent restocking fee unless the item is defective' (đồ điện tử đã mở hộp vẫn mất phí nhập kho 10% trừ khi sản phẩm bị lỗi).",
+    "vocab": [
+      ["restocking fee", "n", "phí nhập kho lại (khi trả hàng)"],
+      ["briefing", "n", "cuộc họp ngắn phổ biến thông tin"],
+      ["tablet", "n", "máy tính bảng"]
+    ]
+  }
+]

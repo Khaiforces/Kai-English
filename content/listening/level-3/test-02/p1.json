@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "imageType": "office_presentation",
+    "imageCaption": "Một người đàn ông mặc vest đang chỉ vào biểu đồ trên bảng trắng khi thuyết trình trong phòng họp, có hai đồng nghiệp ngồi nghe quanh bàn.",
+    "imageUrl": "listening/images/lv3-test-02/part1/q1.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "The presenter is erasing a diagram from a whiteboard.",
+      "A man in a suit is pointing at a chart during a meeting.",
+      "Several employees are standing around a table taking notes.",
+      "Chairs are being stacked against the wall of the conference room."
+    ],
+    "correct": "B",
+    "translation": "(A) Người thuyết trình đang xóa một sơ đồ khỏi bảng trắng.\n(B) Một người đàn ông mặc vest đang chỉ vào biểu đồ trong một cuộc họp.\n(C) Một vài nhân viên đang đứng quanh bàn để ghi chép.\n(D) Những chiếc ghế đang được xếp chồng dựa vào tường phòng họp.",
+    "explanation": "Trong ảnh, một người đàn ông mặc vest đang đứng thuyết trình và chỉ tay vào biểu đồ trên bảng trắng trước hai đồng nghiệp ngồi nghe. Phương án (A) sai động từ ('erasing' thay vì 'pointing'), (C) sai tư thế (đồng nghiệp đang ngồi chứ không đứng), và (D) dùng bị động tiếp diễn mô tả hành động không có thật.",
+    "vocab": [
+      ["presenter", "n", "người thuyết trình"],
+      ["diagram", "n", "sơ đồ, biểu đồ"],
+      ["stack", "v", "xếp chồng lên nhau"]
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "imageType": "warehouse_pallet",
+    "imageCaption": "Hai nhân viên kho mặc áo phản quang đang dùng xe nâng tay di chuyển các thùng carton xếp trên pallet gỗ trong nhà kho sáng sủa.",
+    "imageUrl": "listening/images/lv3-test-02/part1/q2.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Cardboard boxes are being loaded onto the back of a delivery truck.",
+      "One of the workers is sealing a package with packing tape.",
+      "Warehouse staff in safety vests are moving boxes on a pallet.",
+      "Wooden pallets have been leaning against the storage shelves."
+    ],
+    "correct": "C",
+    "translation": "(A) Các thùng carton đang được chất lên thùng sau của xe tải giao hàng.\n(B) Một trong các công nhân đang dán kín kiện hàng bằng băng keo đóng gói.\n(C) Nhân viên kho mặc áo phản quang đang di chuyển các thùng hàng trên pallet.\n(D) Các pallet gỗ đang được dựng nghiêng vào kệ chứa hàng.",
+    "explanation": "Hai nhân viên mặc áo phản quang đang đẩy xe nâng tay chở các thùng carton đặt trên pallet gỗ trong kho. Phương án (A) sai bối cảnh (không có xe tải giao hàng), (B) sai hành động (không ai đang dán băng keo), còn (D) sai vị trí và trạng thái của pallet.",
+    "vocab": [
+      ["safety vest", "n", "áo bảo hộ phản quang"],
+      ["pallet", "n", "tấm kê hàng, pallet"],
+      ["storage shelf", "n", "kệ chứa hàng"]
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "imageType": "cafe_barista",
+    "imageCaption": "Một nữ nhân viên pha chế mặc tạp dề đang rót cà phê nóng vào tách sứ trên quầy gỗ quán cà phê; phía sau có máy pha cà phê và bảng thực đơn treo tường.",
+    "imageUrl": "listening/images/lv3-test-02/part1/q3.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A barista is pouring coffee into a cup on the counter.",
+      "A customer is paying for a beverage at the cash register.",
+      "The menu board is being taken down from the wall.",
+      "Dirty dishes are being wiped dry with a cloth."
+    ],
+    "correct": "A",
+    "translation": "(A) Một nhân viên pha chế đang rót cà phê vào tách trên quầy.\n(B) Một khách hàng đang thanh toán đồ uống tại quầy thu ngân.\n(C) Bảng thực đơn đang được tháo xuống khỏi tường.\n(D) Bát đĩa bẩn đang được lau khô bằng khăn.",
+    "explanation": "Nữ nhân viên pha chế mặc tạp dề đang rót cà phê vào tách sứ đặt trên quầy gỗ. Phương án (B) sai chủ thể và hành động (không có khách thanh toán), (C) và (D) đều dùng bị động tiếp diễn mô tả hành động không diễn ra trong ảnh.",
+    "vocab": [
+      ["barista", "n", "nhân viên pha chế cà phê"],
+      ["pour", "v", "rót, đổ"],
+      ["cash register", "n", "máy tính tiền, quầy thu ngân"]
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "imageType": "park_picnic_table",
+    "imageCaption": "Một bàn gỗ công viên trống kèm ghế băng đặt trên sân lát đá, xung quanh có cây xanh và lối đi.",
+    "imageUrl": "listening/images/lv3-test-02/part1/q4.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Some visitors are having lunch at an outdoor picnic table.",
+      "A gardener is trimming the bushes beside a paved walkway.",
+      "Folding chairs have been arranged around a metal patio table.",
+      "An empty wooden table with benches sits on a stone patio."
+    ],
+    "correct": "D",
+    "translation": "(A) Một vài du khách đang ăn trưa tại bàn dã ngoại ngoài trời.\n(B) Một người làm vườn đang cắt tỉa bụi cây cạnh lối đi lát đá.\n(C) Những chiếc ghế gấp đã được sắp xếp quanh một chiếc bàn sân vườn bằng kim loại.\n(D) Một chiếc bàn gỗ trống kèm ghế băng nằm trên sân lát đá.",
+    "explanation": "Bức ảnh không có người, chỉ có chiếc bàn gỗ công viên kèm ghế băng đặt trên sân lát đá giữa không gian cây xanh. Phương án (A) và (B) sai vì xuất hiện con người không có trong ảnh, còn (C) sai cả loại ghế ('folding chairs') lẫn chất liệu bàn ('metal' thay vì 'wooden').",
+    "vocab": [
+      ["patio", "n", "sân lát đá ngoài trời"],
+      ["trim", "v", "cắt tỉa"],
+      ["folding chair", "n", "ghế gấp"]
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "imageType": "office_filing_cabinet",
+    "imageCaption": "Một người phụ nữ mặc đồ công sở đang cúi nhẹ kiểm tra hồ sơ trong ngăn kéo mở của tủ tài liệu kim loại ở văn phòng.",
+    "imageUrl": "listening/images/lv3-test-02/part1/q5.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "She is locking the drawers of a wooden desk.",
+      "A woman is looking through files in an open cabinet drawer.",
+      "Binders are being carried across the office by a clerk.",
+      "The woman is typing a report on a laptop computer."
+    ],
+    "correct": "B",
+    "translation": "(A) Cô ấy đang khóa các ngăn kéo của một chiếc bàn gỗ.\n(B) Một người phụ nữ đang xem qua các tập hồ sơ trong ngăn kéo tủ đang mở.\n(C) Các bìa còng đang được một nhân viên văn phòng mang băng qua phòng.\n(D) Người phụ nữ đang gõ báo cáo trên máy tính xách tay.",
+    "explanation": "Người phụ nữ mặc đồ công sở đang cúi nhẹ kiểm tra các tập hồ sơ bên trong ngăn kéo đang mở của tủ tài liệu kim loại. (A) sai động từ và đồ vật ('locking', 'wooden desk'), (C) dùng bị động tiếp diễn sai sự thật, (D) sai hành động hoàn toàn.",
+    "vocab": [
+      ["look through", "phr", "xem qua, kiểm tra"],
+      ["cabinet drawer", "n", "ngăn kéo tủ"],
+      ["binder", "n", "bìa còng đựng tài liệu"]
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "imageType": "hallway_maintenance",
+    "imageCaption": "Một kỹ thuật viên nam đứng trên thang chữ A đang sửa đèn trần trong hành lang văn phòng.",
+    "imageUrl": "listening/images/lv3-test-02/part1/q6.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A worker is sweeping the floor along a narrow corridor.",
+      "A ladder is being folded up and stored in a closet.",
+      "A technician is standing on a ladder to repair a ceiling light.",
+      "Two painters are applying fresh paint to the hallway walls."
+    ],
+    "correct": "C",
+    "translation": "(A) Một công nhân đang quét sàn dọc theo hành lang hẹp.\n(B) Một chiếc thang đang được gấp lại và cất vào tủ.\n(C) Một kỹ thuật viên đang đứng trên thang để sửa đèn trần.\n(D) Hai thợ sơn đang sơn lớp sơn mới lên tường hành lang.",
+    "explanation": "Kỹ thuật viên nam đang đứng trên thang chữ A và thao tác sửa chiếc đèn gắn trên trần hành lang. (A) sai hành động, (B) sai trạng thái của thang (đang dựng để đứng lên chứ không gấp cất), (D) sai cả số lượng người lẫn hành động.",
+    "vocab": [
+      ["technician", "n", "kỹ thuật viên"],
+      ["ceiling light", "n", "đèn trần"],
+      ["corridor", "n", "hành lang"]
+    ]
+  }
+]

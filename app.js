@@ -302,12 +302,6 @@ const app = {
                 this.backendRedirectUri = data.redirectUri;
             }
 
-            // Đồng bộ danh sách các tài khoản đã lưu trên Backend về máy
-            if (data.allAccounts && typeof data.allAccounts === "object") {
-                const merged = { ...this.getAccountsMap(), ...data.allAccounts };
-                this.saveAccountsMap(merged);
-            }
-
             // Nếu Bước 4 trên Backend vừa xác thực thành công và trả về hồ sơ người dùng
             if (data.profile && data.profile.user) {
                 this.state.user = data.profile.user;
@@ -1175,51 +1169,9 @@ const app = {
 
     // ================= 1. TRANG CHỦ & TRANG ĐĂNG NHẬP GOOGLE (/login?redirect=%2F) =================
     renderLoginPage(container) {
-        const accountsMap = this.getAccountsMap();
-        const savedEmails = Object.keys(accountsMap);
         const savedClientId = localStorage.getItem(GOOGLE_CLIENT_ID_KEY) || "";
         const isFileProtocol = window.location.protocol === "file:";
         const currentOrigin = isFileProtocol ? "http://localhost:5500 (Cần chạy qua Local Server)" : window.location.origin;
-
-        const savedAccountsHtml = savedEmails.length > 0 ? `
-            <div class="mt-6 pt-5 border-t border-slate-200/80 text-left">
-                <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-2.5 flex items-center justify-between">
-                    <span>Tài khoản đã đồng bộ trên thiết bị này:</span>
-                    <span class="text-emerald-600"><i class="fa-solid fa-cloud-check mr-1"></i>Tự động sao lưu</span>
-                </div>
-                <div class="space-y-2">
-                    ${savedEmails.map(emailKey => {
-                        const acc = accountsMap[emailKey];
-                        const u = acc.user || {};
-                        const isCurrent = this.state.user && this.state.user.email && this.state.user.email.toLowerCase() === emailKey;
-                        const learnedCount = (acc.learnedVocabIds || []).length;
-                        const examCount = (acc.examHistory || []).length;
-                        const avatarEl = u.photoURL
-                            ? `<img src="${this.escapeHtml(u.photoURL)}" class="w-10 h-10 rounded-full object-cover shrink-0 border border-slate-200" />`
-                            : `<div class="w-10 h-10 rounded-full bg-gradient-to-br from-brand-600 to-indigo-700 text-white font-extrabold text-sm flex items-center justify-center shrink-0 shadow-sm">${this.escapeHtml((u.name || emailKey).charAt(0).toUpperCase())}</div>`;
-
-                        return `
-                            <div onclick="app.switchGoogleAccount('${this.escapeJsString(emailKey)}', true)" class="cursor-pointer p-3 rounded-xl border ${isCurrent ? 'border-brand-600 bg-brand-50/70 ring-2 ring-brand-500/20' : 'border-slate-200 hover:border-brand-400 bg-white hover:bg-slate-50'} flex items-center justify-between gap-3 transition">
-                                <div class="flex items-center gap-3 min-w-0">
-                                    ${avatarEl}
-                                    <div class="min-w-0">
-                                        <div class="text-xs sm:text-sm font-extrabold text-slate-900 truncate flex items-center gap-1.5">
-                                            <span>${this.escapeHtml(u.name || "Học viên")}</span>
-                                            ${isCurrent ? `<span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 font-extrabold">Đang dùng</span>` : ""}
-                                        </div>
-                                        <div class="text-xs text-slate-500 truncate">${this.escapeHtml(u.email || emailKey)}</div>
-                                        <div class="text-[11px] text-brand-600 font-semibold mt-0.5">
-                                            <i class="fa-solid fa-cloud-arrow-up mr-1"></i>Đã lưu: ${learnedCount} từ vựng • ${examCount} đề thi
-                                        </div>
-                                    </div>
-                                </div>
-                                <i class="fa-solid fa-chevron-right text-slate-400 text-xs"></i>
-                            </div>
-                        `;
-                    }).join("")}
-                </div>
-            </div>
-        ` : "";
 
         container.innerHTML = `
             <div class="animate-fade-page min-h-[86vh] bg-gradient-to-b from-brand-50/70 via-white to-slate-50 flex items-center justify-center px-4 sm:px-6 lg:px-8 py-10">
@@ -1263,9 +1215,6 @@ const app = {
                                     Bằng việc tiếp tục, bạn đồng ý với <a href="/privacy.html" class="text-brand-600 hover:underline font-semibold">Chính sách quyền riêng tư</a> của Witkivo.
                                 </p>
                             </div>
-
-                            <!-- Danh sách tài khoản đã lưu trên trình duyệt -->
-                            ${savedAccountsHtml}
 
                             <!-- Quay lại trang chủ -->
                             <div class="mt-8 flex items-center justify-between text-xs sm:text-sm text-slate-500 pt-4 border-t border-slate-100">
