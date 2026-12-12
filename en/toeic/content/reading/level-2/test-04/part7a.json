@@ -1,0 +1,584 @@
+[
+  {
+    "passageTitle": "Questions 147-148 refer to the following e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">RIVERSIDE DENTAL CLINIC &mdash; APPOINTMENT REMINDER</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Daniel Park &lt;dpark@mail.com&gt;<br>From: Riverside Dental Clinic<br>Date: May 5<br>Subject: Your dental checkup on May 8</p><p class=\"mt-2\">Dear Mr. Park,</p><p class=\"mt-2\">This is a friendly reminder of your tooth cleaning with Dr. Nora Kim on Thursday, May 8, at 10:30 a.m. Please arrive ten minutes early to update your address and insurance form.</p><p class=\"mt-2\">If you cannot attend, please call 555-0192 at least 24 hours ahead to avoid a $25 missed-visit fee. Free parking is available behind our building.</p></div>",
+    "questions": [
+      {
+        "n": 147,
+        "q": "Why should Mr. Park arrive at 10:20 a.m.?",
+        "options": [
+          "To pay a missed-visit fee",
+          "To update his personal paperwork",
+          "To meet a new dentist",
+          "To find a paid parking space"
+        ],
+        "answer": "B",
+        "translation": "Tại sao ông Park nên đến lúc 10:20 sáng?",
+        "explanation": "Lịch hẹn của ông Park là lúc 10:30 sáng và thư nhắc ông đến sớm 10 phút (tức 10:20) để cập nhật địa chỉ và mẫu bảo hiểm, tức là cập nhật giấy tờ cá nhân.",
+        "vocab": [
+          ["reminder", "n", "lời nhắc nhở"],
+          ["insurance", "n", "bảo hiểm"],
+          ["ahead", "adv", "trước"]
+        ]
+      },
+      {
+        "n": 148,
+        "q": "What happens if Mr. Park cancels only two hours before his appointment?",
+        "options": [
+          "He will have to pay $25.",
+          "His next visit will be free.",
+          "Dr. Kim will visit his home.",
+          "He will lose his insurance card."
+        ],
+        "answer": "A",
+        "translation": "Điều gì sẽ xảy ra nếu ông Park hủy hẹn chỉ hai giờ trước giờ khám?",
+        "explanation": "Thư nêu rõ nếu không thể đến, bệnh nhân phải gọi báo trước ít nhất 24 giờ để tránh khoản phí 25 đô la vì lỡ hẹn.",
+        "vocab": [
+          ["attend", "v", "tham dự, đến"],
+          ["avoid", "v", "tránh"],
+          ["fee", "n", "khoản phí"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 149-151 refer to the following notice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">WESTSIDE PUBLIC LIBRARY &mdash; STUDY ROOMS &amp; PRINTING</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Library members may reserve a private study room for up to two hours per day at no charge. Each room seats four people and includes a whiteboard and power outlets. Food is not permitted inside study rooms, though covered water bottles are welcome.</p><p class=\"mt-2\">Self-service printers are located near the reference desk on the first floor. Black-and-white copies cost 10 cents per page, and color prints cost 40 cents per page. Please buy a print card from the machine using coins or a bank card.</p></div>",
+    "questions": [
+      {
+        "n": 149,
+        "q": "How much does it cost for a member to book a study room for two hours?",
+        "options": [
+          "Nothing",
+          "Ten cents",
+          "Forty cents",
+          "Four dollars"
+        ],
+        "answer": "A",
+        "translation": "Thành viên phải trả bao nhiêu tiền để đặt phòng học trong hai giờ?",
+        "explanation": "Thông báo viết rằng thành viên thư viện có thể đặt phòng học riêng tối đa hai giờ mỗi ngày miễn phí ('at no charge').",
+        "vocab": [
+          ["reserve", "v", "đặt trước"],
+          ["at no charge", "prep", "miễn phí"],
+          ["outlet", "n", "ổ cắm điện"]
+        ]
+      },
+      {
+        "n": 150,
+        "q": "What are visitors allowed to bring into a study room?",
+        "options": [
+          "Hot meals",
+          "Snack bags",
+          "Closed water bottles",
+          "Open coffee cups"
+        ],
+        "answer": "C",
+        "translation": "Khách được phép mang gì vào phòng học?",
+        "explanation": "Thông báo cấm mang đồ ăn vào phòng học, nhưng cho phép mang chai nước có nắp đậy ('covered water bottles').",
+        "vocab": [
+          ["permit", "v", "cho phép"],
+          ["covered", "adj", "có nắp đậy"],
+          ["reference desk", "n", "quầy tra cứu"]
+        ]
+      },
+      {
+        "n": 151,
+        "q": "Where can visitors find the self-service printers?",
+        "options": [
+          "Inside each study room",
+          "On the ground floor near the reference desk",
+          "Outside the library entrance",
+          "In the basement storage area"
+        ],
+        "answer": "B",
+        "translation": "Khách có thể tìm thấy máy in tự phục vụ ở đâu?",
+        "explanation": "Đoạn hai ghi rõ các máy in tự phục vụ nằm gần quầy tra cứu ở tầng một ('near the reference desk on the first floor').",
+        "vocab": [
+          ["self-service", "adj", "tự phục vụ"],
+          ["copy", "n", "bản sao"],
+          ["bank card", "n", "thẻ ngân hàng"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 152-154 refer to the following schedule:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">CEDAR PLAZA &mdash; MAY MAINTENANCE SCHEDULE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Please note the following repair work planned for Cedar Plaza next week:</p><p class=\"mt-2\"><strong>Monday, May 12 (8:00 a.m.&ndash;12:00 p.m.):</strong> Painting in the west stairwell. Use the east stairs during these hours.<br><strong>Wednesday, May 14 (1:00 p.m.&ndash;4:00 p.m.):</strong> Fire alarm testing on all floors. Short bells will ring several times.<br><strong>Friday, May 16 (9:00 a.m.&ndash;11:30 a.m.):</strong> Elevator B inspection. Elevator A will operate normally.</p><p class=\"mt-2\">Contact the building office at ext. 204 with any urgent questions.</p></div>",
+    "questions": [
+      {
+        "n": 152,
+        "q": "What will happen on Wednesday afternoon?",
+        "options": [
+          "A stairwell will be painted.",
+          "The fire alarms will be tested.",
+          "Both elevators will be shut down.",
+          "The building office will close early."
+        ],
+        "answer": "B",
+        "translation": "Điều gì sẽ xảy ra vào chiều thứ Tư?",
+        "explanation": "Lịch trình cho biết từ 1:00 đến 4:00 chiều thứ Tư, ngày 14 tháng 5 sẽ diễn ra việc kiểm tra chuông báo cháy ở tất cả các tầng.",
+        "vocab": [
+          ["stairwell", "n", "buồng cầu thang bộ"],
+          ["alarm", "n", "chuông báo động"],
+          ["urgent", "adj", "khẩn cấp"]
+        ]
+      },
+      {
+        "n": 153,
+        "q": "Which facility will NOT be available on Monday morning?",
+        "options": [
+          "The east stairs",
+          "The west stairwell",
+          "Elevator A",
+          "The building office"
+        ],
+        "answer": "B",
+        "translation": "Khu vực nào sẽ KHÔNG sử dụng được vào sáng thứ Hai?",
+        "explanation": "Sáng thứ Hai (8:00–12:00) sẽ sơn khu vực cầu thang phía tây và mọi người được yêu cầu dùng cầu thang phía đông, nên cầu thang phía tây không sử dụng được.",
+        "vocab": [
+          ["operate", "v", "hoạt động"],
+          ["normally", "adv", "bình thường"],
+          ["inspection", "n", "việc kiểm tra"]
+        ]
+      },
+      {
+        "n": 154,
+        "q": "What is indicated about Friday morning?",
+        "options": [
+          "Visitors can still ride Elevator A.",
+          "All offices on the top floor are closed.",
+          "Loud alarm bells will ring at 9:00 a.m.",
+          "Painters will finish the west stairwell."
+        ],
+        "answer": "A",
+        "translation": "Điều gì được nêu về sáng thứ Sáu?",
+        "explanation": "Vào sáng thứ Sáu, thang máy B được kiểm tra nhưng thang máy A vẫn hoạt động bình thường, nên khách vẫn có thể đi thang máy A.",
+        "vocab": [
+          ["available", "adj", "có sẵn, dùng được"],
+          ["schedule", "n", "lịch trình"],
+          ["repair", "n", "việc sửa chữa"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 155-157 refer to the following advertisement:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">SUNNY CORNER CAF&Eacute; &amp; BAKERY &mdash; WEEKEND BRUNCH</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Start your Saturday and Sunday mornings at Sunny Corner Caf&eacute;! From 8:30 a.m. to 1:00 p.m., we serve a special brunch plate for $16. Each plate includes two fresh eggs, roasted potatoes, warm sourdough toast, and seasonal fruit.</p><p class=\"mt-2\">Guests who order before 10:00 a.m. receive a free cup of drip coffee or herbal tea. Vegetarian and gluten-free bread options are available upon request.</p><p class=\"mt-2\">Visit us at 18 Oak Street or call 555-0136 to hold a table for groups of five or more.</p></div>",
+    "questions": [
+      {
+        "n": 155,
+        "q": "When is the special brunch plate offered?",
+        "options": [
+          "Every weekday morning",
+          "Saturday and Sunday mornings",
+          "Friday evenings only",
+          "Every afternoon after 1:00 p.m."
+        ],
+        "answer": "B",
+        "translation": "Suất ăn sáng muộn đặc biệt được phục vụ vào lúc nào?",
+        "explanation": "Quảng cáo mời khách đến dùng bữa vào sáng thứ Bảy và Chủ Nhật từ 8:30 sáng đến 1:00 chiều.",
+        "vocab": [
+          ["brunch", "n", "bữa ăn kết hợp sáng và trưa"],
+          ["seasonal", "adj", "theo mùa"],
+          ["roast", "v", "nướng, quay"]
+        ]
+      },
+      {
+        "n": 156,
+        "q": "How can a customer get free coffee or tea?",
+        "options": [
+          "By bringing a group of five people",
+          "By ordering the brunch before 10:00 a.m.",
+          "By choosing gluten-free bread",
+          "By calling the café on Friday"
+        ],
+        "answer": "B",
+        "translation": "Khách hàng có thể nhận cà phê hoặc trà miễn phí bằng cách nào?",
+        "explanation": "Đoạn hai nêu rõ khách gọi món trước 10:00 sáng sẽ được tặng một cốc cà phê phin hoặc trà thảo mộc miễn phí.",
+        "vocab": [
+          ["herbal", "adj", "thảo mộc"],
+          ["available", "adj", "có sẵn"],
+          ["request", "n", "yêu cầu"]
+        ]
+      },
+      {
+        "n": 157,
+        "q": "Who is advised to call 555-0136?",
+        "options": [
+          "Customers ordering takeaway coffee",
+          "People looking for a baking job",
+          "Parties of at least five diners",
+          "Guests who arrive after 1:00 p.m."
+        ],
+        "answer": "C",
+        "translation": "Ai được khuyên gọi số 555-0136?",
+        "explanation": "Dòng cuối khuyên các nhóm từ năm người trở lên ('groups of five or more') gọi 555-0136 để giữ bàn.",
+        "vocab": [
+          ["hold a table", "v", "giữ bàn"],
+          ["vegetarian", "adj", "chay"],
+          ["bakery", "n", "tiệm bánh"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 158-160 refer to the following notice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">VOLUNTEERS NEEDED: AUTUMN MUSIC &amp; ARTS FAIR</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">The City Cultural Center is seeking friendly volunteers for our annual Autumn Music &amp; Arts Fair on Sunday, October 12. Helpers are needed between 8:00 a.m. and 6:00 p.m. to greet visitors, hand out event maps, and guide guests to concert stages.</p><p class=\"mt-2\">No prior event experience is required, though applicants must be at least 18 years old. All volunteers will receive a green event T-shirt, lunch, and free entry to the evening concert.</p><p class=\"mt-2\">Sign up at citycultural.org before October 1.</p></div>",
+    "questions": [
+      {
+        "n": 158,
+        "q": "What is NOT listed as a volunteer duty?",
+        "options": [
+          "Welcoming guests",
+          "Distributing event maps",
+          "Directing people to stages",
+          "Selling tickets at the gate"
+        ],
+        "answer": "D",
+        "translation": "Việc nào KHÔNG được liệt kê là nhiệm vụ của tình nguyện viên?",
+        "explanation": "Thông báo nêu tình nguyện viên sẽ chào đón khách, phát bản đồ sự kiện và hướng dẫn khách đến các sân khấu hòa nhạc; việc bán vé tại cổng không được nhắc đến.",
+        "vocab": [
+          ["volunteer", "n", "tình nguyện viên"],
+          ["hand out", "v", "phát ra"],
+          ["stage", "n", "sân khấu"]
+        ]
+      },
+      {
+        "n": 159,
+        "q": "What is required to apply as a volunteer?",
+        "options": [
+          "Previous work at a fair",
+          "Being 18 years of age or older",
+          "Wearing a personal green jacket",
+          "Working on Saturday afternoon"
+        ],
+        "answer": "B",
+        "translation": "Điều kiện để đăng ký làm tình nguyện viên là gì?",
+        "explanation": "Thông báo nói không yêu cầu kinh nghiệm sự kiện trước đó, nhưng người đăng ký phải từ 18 tuổi trở lên.",
+        "vocab": [
+          ["prior", "adj", "trước đây"],
+          ["applicant", "n", "người đăng ký"],
+          ["entry", "n", "vé vào cửa"]
+        ]
+      },
+      {
+        "n": 160,
+        "q": "What will volunteers receive in return for their help?",
+        "options": [
+          "An hourly cash payment",
+          "A free meal and concert access",
+          "A discount at art booths",
+          "A bus pass for October"
+        ],
+        "answer": "B",
+        "translation": "Tình nguyện viên sẽ nhận được gì để đổi lại sự giúp đỡ của họ?",
+        "explanation": "Tất cả tình nguyện viên sẽ nhận được áo phông sự kiện màu xanh, bữa trưa và vé vào cửa miễn phí cho buổi hòa nhạc buổi tối.",
+        "vocab": [
+          ["annual", "adj", "hằng năm"],
+          ["sign up", "v", "đăng ký"],
+          ["fair", "n", "hội chợ"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 161-163 refer to the following announcement:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">BROOKLINE MEDICAL CENTER &mdash; PHARMACY HOURS</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Starting July 1, the Brookline Medical Center Pharmacy will open earlier on weekdays, from 7:30 a.m. to 7:00 p.m., Monday through Friday. Weekend hours remain 9:00 a.m. to 3:00 p.m. on Saturdays, and closed on Sundays.</p><p class=\"mt-2\">To save waiting time, patients may order refills on our mobile app before arriving. When your medicine is ready, you will receive a text alert. Please bring a photo ID when picking up prescriptions at Window 2.</p></div>",
+    "questions": [
+      {
+        "n": 161,
+        "q": "What is changing at the pharmacy on July 1?",
+        "options": [
+          "It will close earlier on Saturdays.",
+          "It will open earlier on Monday through Friday.",
+          "It will start opening on Sundays.",
+          "It will move to another floor."
+        ],
+        "answer": "B",
+        "translation": "Điều gì sẽ thay đổi tại nhà thuốc từ ngày 1 tháng 7?",
+        "explanation": "Thông báo nêu rõ từ ngày 1 tháng 7, nhà thuốc sẽ mở cửa sớm hơn vào các ngày trong tuần từ thứ Hai đến thứ Sáu (7:30 sáng đến 7:00 tối).",
+        "vocab": [
+          ["pharmacy", "n", "nhà thuốc"],
+          ["weekday", "n", "ngày trong tuần"],
+          ["prescription", "n", "đơn thuốc"]
+        ]
+      },
+      {
+        "n": 162,
+        "q": "The word \"alert\" in paragraph 2 is closest in meaning to",
+        "options": [
+          "price",
+          "notification",
+          "discount",
+          "signature"
+        ],
+        "answer": "B",
+        "translation": "Từ \"alert\" ở đoạn 2 gần nghĩa nhất với từ nào?",
+        "explanation": "Trong cụm 'receive a text alert' (nhận tin nhắn thông báo khi thuốc đã sẵn sàng), 'alert' đồng nghĩa với 'notification' (thông báo).",
+        "vocab": [
+          ["refill", "n", "việc cấp lại thuốc"],
+          ["alert", "n", "thông báo, cảnh báo"],
+          ["pick up", "v", "đến lấy"]
+        ]
+      },
+      {
+        "n": 163,
+        "q": "What must patients show at Window 2?",
+        "options": [
+          "A clinic receipt",
+          "A mobile app code",
+          "A photo identification card",
+          "An insurance bill"
+        ],
+        "answer": "C",
+        "translation": "Bệnh nhân phải xuất trình gì tại Quầy số 2?",
+        "explanation": "Câu cuối yêu cầu bệnh nhân mang theo giấy tờ tùy thân có ảnh ('photo ID') khi đến lấy thuốc theo đơn tại Quầy số 2.",
+        "vocab": [
+          ["wait", "v", "chờ đợi"],
+          ["patient", "n", "bệnh nhân"],
+          ["remain", "v", "vẫn giữ nguyên"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 164-166 refer to the following notice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">NORTHGATE LIBRARY &mdash; ANNUAL USED BOOK SALE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Support your local library by visiting our Annual Used Book Sale in the main lobby on Saturday, September 6, from 9:00 a.m. to 4:00 p.m. Novels, cookbooks, and children's stories will be sold for $1 to $3 each.</p><p class=\"mt-2\">We are also accepting clean, gently used book donations until August 30. Please drop boxes off at the front desk during regular hours. Unfortunately, we cannot accept old magazines, textbooks, or damaged items. All money raised will buy new reading chairs.</p></div>",
+    "questions": [
+      {
+        "n": 164,
+        "q": "What is the purpose of the book sale?",
+        "options": [
+          "To clear space for a new café",
+          "To raise funds for new library furniture",
+          "To replace damaged textbooks",
+          "To celebrate the library's 50th year"
+        ],
+        "answer": "B",
+        "translation": "Mục đích của hội chợ bán sách là gì?",
+        "explanation": "Câu cuối cho biết toàn bộ số tiền thu được sẽ dùng để mua ghế đọc sách mới ('buy new reading chairs'), tức gây quỹ mua đồ nội thất mới cho thư viện.",
+        "vocab": [
+          ["lobby", "n", "sảnh chính"],
+          ["donation", "n", "đồ quyên góp"],
+          ["raise money", "v", "gây quỹ"]
+        ]
+      },
+      {
+        "n": 165,
+        "q": "Which of the following items will the library NOT accept as a donation?",
+        "options": [
+          "Clean novels",
+          "Children's storybooks",
+          "Lightly used cookbooks",
+          "School textbooks"
+        ],
+        "answer": "D",
+        "translation": "Món đồ nào sau đây thư viện sẽ KHÔNG nhận quyên góp?",
+        "explanation": "Thông báo ghi rõ thư viện không nhận tạp chí cũ, sách giáo khoa ('textbooks') hoặc đồ bị hư hỏng.",
+        "vocab": [
+          ["accept", "v", "chấp nhận"],
+          ["textbook", "n", "sách giáo khoa"],
+          ["damaged", "adj", "bị hư hỏng"]
+        ]
+      },
+      {
+        "n": 166,
+        "q": "When is the last day to donate books?",
+        "options": [
+          "August 30",
+          "September 1",
+          "September 6",
+          "September 9"
+        ],
+        "answer": "A",
+        "translation": "Ngày cuối cùng để quyên góp sách là khi nào?",
+        "explanation": "Đoạn hai nêu thư viện nhận sách quyên góp cho đến hết ngày 30 tháng 8 ('until August 30').",
+        "vocab": [
+          ["gently used", "adj", "đã qua sử dụng còn mới"],
+          ["drop off", "v", "gửi lại, thả xuống"],
+          ["novel", "n", "tiểu thuyết"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 167-169 refer to the following quote:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">BRIGHTSPARK PLUMBING &amp; HEATING &mdash; REPAIR QUOTE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\"><strong>Prepared for:</strong> Maple Café (55 Elm Street)<br><strong>Date:</strong> March 18<br><strong>Valid for:</strong> 14 days</p><p class=\"mt-2\">1. Replace leaking kitchen sink pipe: $140<br>2. Install new hot water heater valve: $95<br>3. Labor and safety check (2 hours): $120<br><strong>Total Estimate: $355</strong></p><p class=\"mt-2\">Work can be completed on Tuesday morning before the café opens at 9:00 a.m. No payment is due until the job is finished. Call 555-0177 to approve.</p></div>",
+    "questions": [
+      {
+        "n": 167,
+        "q": "Who will receive the repair service?",
+        "options": [
+          "An apartment building",
+          "A local café",
+          "A medical office",
+          "A public library"
+        ],
+        "answer": "B",
+        "translation": "Đơn vị nào sẽ nhận dịch vụ sửa chữa?",
+        "explanation": "Bảng báo giá ghi rõ được lập cho 'Maple Café' ở địa chỉ 55 Elm Street.",
+        "vocab": [
+          ["quote", "n", "bảng báo giá"],
+          ["valve", "n", "van (nước/khí)"],
+          ["estimate", "n", "ước tính chi phí"]
+        ]
+      },
+      {
+        "n": 168,
+        "q": "What is true about the payment?",
+        "options": [
+          "Half must be paid on March 18.",
+          "It is paid only after the repair is done.",
+          "It includes a 14-day late fee.",
+          "Cash is not accepted."
+        ],
+        "answer": "B",
+        "translation": "Điều nào đúng về việc thanh toán?",
+        "explanation": "Đoạn cuối ghi 'No payment is due until the job is finished', nghĩa là không phải trả tiền cho đến khi công việc hoàn tất.",
+        "vocab": [
+          ["due", "adj", "đến hạn trả"],
+          ["approve", "v", "chấp thuận"],
+          ["labor", "n", "tiền công lao động"]
+        ]
+      },
+      {
+        "n": 169,
+        "q": "Why is Tuesday morning suggested for the work?",
+        "options": [
+          "Parts are cheaper on Tuesdays.",
+          "The café is not open to customers yet.",
+          "The safety inspector visits on Tuesday.",
+          "The quote expires at 9:00 a.m. Tuesday."
+        ],
+        "answer": "B",
+        "translation": "Tại sao sáng thứ Ba được đề xuất để thực hiện công việc?",
+        "explanation": "Báo giá ghi công việc có thể hoàn thành vào sáng thứ Ba trước khi quán cà phê mở cửa lúc 9:00 sáng, giúp tránh ảnh hưởng đến khách hàng.",
+        "vocab": [
+          ["valid", "adj", "có hiệu lực"],
+          ["install", "v", "lắp đặt"],
+          ["complete", "v", "hoàn thành"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 170-172 refer to the following policy:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">OLIVE TREE GRILL &mdash; PRIVATE DINING POLICY</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Thank you for booking our Willow Room for your private dinner or company event. The room holds up to 30 guests and requires a $150 deposit at the time of booking.</p><p class=\"mt-2\">Menu choices and final guest counts must be sent at least five days before your event. Please inform us of any vegetarian guests or food allergies early so our kitchen can prepare.</p><p class=\"mt-2\">Cancellations made seven or more days ahead receive a full deposit refund. Cancellations made later than that cannot be refunded, though you may move your event date once within 60 days.</p></div>",
+    "questions": [
+      {
+        "n": 170,
+        "q": "What is the maximum capacity of the Willow Room?",
+        "options": [
+          "15 guests",
+          "30 guests",
+          "60 guests",
+          "150 guests"
+        ],
+        "answer": "B",
+        "translation": "Sức chứa tối đa của phòng Willow là bao nhiêu?",
+        "explanation": "Đoạn đầu nêu phòng Willow chứa được tối đa 30 khách ('holds up to 30 guests').",
+        "vocab": [
+          ["deposit", "n", "tiền đặt cọc"],
+          ["capacity", "n", "sức chứa"],
+          ["policy", "n", "chính sách"]
+        ]
+      },
+      {
+        "n": 171,
+        "q": "When must the restaurant receive the final number of guests?",
+        "options": [
+          "On the day of the event",
+          "At least five days prior to the event",
+          "Seven days after booking",
+          "Within 60 days"
+        ],
+        "answer": "B",
+        "translation": "Khi nào nhà hàng phải nhận được số lượng khách cuối cùng?",
+        "explanation": "Đoạn hai quy định lựa chọn thực đơn và số lượng khách cuối cùng phải được gửi ít nhất năm ngày trước sự kiện.",
+        "vocab": [
+          ["guest count", "n", "số lượng khách"],
+          ["cancellation", "n", "việc hủy đặt chỗ"],
+          ["refund", "n/v", "hoàn tiền"]
+        ]
+      },
+      {
+        "n": 172,
+        "q": "What happens if a customer cancels three days before the dinner?",
+        "options": [
+          "The $150 deposit is returned in full.",
+          "The customer must pay an extra $150.",
+          "The deposit is not refunded, but the date can be changed once.",
+          "The restaurant chooses a new menu automatically."
+        ],
+        "answer": "C",
+        "translation": "Điều gì xảy ra nếu khách hàng hủy đặt phòng ba ngày trước bữa tối?",
+        "explanation": "Chính sách chỉ hoàn cọc đủ nếu hủy trước 7 ngày trở lên. Hủy muộn hơn (như trước 3 ngày) sẽ không được hoàn tiền cọc, nhưng khách được dời ngày tổ chức một lần trong vòng 60 ngày.",
+        "vocab": [
+          ["full", "adj", "đầy đủ, toàn bộ"],
+          ["move", "v", "dời, chuyển"],
+          ["require", "v", "yêu cầu"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 173-175 refer to the following meeting minutes:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">HERITAGE FESTIVAL COMMITTEE &mdash; MEETING MINUTES</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\"><strong>Date:</strong> August 14 | <strong>Location:</strong> Town Hall Room 2B<br><strong>Present:</strong> Helen Cho, Sam Baker, Priya Nair, Tom Lee</p><p class=\"mt-2\"><strong>1. Food Stalls:</strong> Sam reported that 14 local restaurants have confirmed booths for the September 20 festival. Two more bakeries will reply by Friday.<br><strong>2. Tent Rental:</strong> Priya shared three quotes for rain tents. The committee selected SunShade Rentals because it offered the lowest delivery cost.<br><strong>3. Next Meeting:</strong> August 28 at 3:00 p.m. to check final sound equipment plans with Tom.</p></div>",
+    "questions": [
+      {
+        "n": 173,
+        "q": "How many restaurants have already agreed to set up food booths?",
+        "options": [
+          "2",
+          "3",
+          "14",
+          "16"
+        ],
+        "answer": "C",
+        "translation": "Có bao nhiêu nhà hàng đã xác nhận mở gian hàng đồ ăn?",
+        "explanation": "Mục 1 ghi Sam báo cáo có 14 nhà hàng địa phương đã xác nhận tham gia gian hàng; hai tiệm bánh nữa sẽ trả lời sau vào thứ Sáu.",
+        "vocab": [
+          ["minutes", "n", "biên bản cuộc họp"],
+          ["booth", "n", "gian hàng"],
+          ["confirm", "v", "xác nhận"]
+        ]
+      },
+      {
+        "n": 174,
+        "q": "Why did the committee choose SunShade Rentals?",
+        "options": [
+          "It provided free bakery snacks.",
+          "It had the cheapest delivery fee.",
+          "It also supplied sound equipment.",
+          "It was located near Town Hall."
+        ],
+        "answer": "B",
+        "translation": "Tại sao ủy ban chọn SunShade Rentals?",
+        "explanation": "Mục 2 giải thích ủy ban chọn SunShade Rentals vì công ty này đưa ra chi phí giao hàng thấp nhất ('the lowest delivery cost').",
+        "vocab": [
+          ["tent", "n", "lều bạt"],
+          ["delivery cost", "n", "chi phí giao hàng"],
+          ["equipment", "n", "thiết bị"]
+        ]
+      },
+      {
+        "n": 175,
+        "q": "Who will present the sound equipment plans at the next meeting?",
+        "options": [
+          "Helen Cho",
+          "Sam Baker",
+          "Priya Nair",
+          "Tom Lee"
+        ],
+        "answer": "D",
+        "translation": "Ai sẽ phụ trách phần kế hoạch thiết bị âm thanh ở cuộc họp tiếp theo?",
+        "explanation": "Mục 3 ghi cuộc họp tiếp theo ngày 28 tháng 8 để kiểm tra kế hoạch thiết bị âm thanh cuối cùng cùng với Tom ('with Tom').",
+        "vocab": [
+          ["committee", "n", "ủy ban"],
+          ["present", "adj", "có mặt"],
+          ["local", "adj", "địa phương"]
+        ]
+      }
+    ]
+  }
+]

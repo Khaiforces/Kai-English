@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "imageType": "outdoor_phone_call",
+    "imageCaption": "Một người đàn ông đeo kính đang nghe điện thoại di động ngoài trời cạnh bãi đỗ xe.",
+    "imageUrl": "listening/images/lv1-test-05/part1/q1.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A man wearing glasses is talking on a mobile phone outdoors.",
+      "A man is unlocking the door of a parked car.",
+      "Two men are walking across a parking lot together.",
+      "A man is putting a suitcase into the trunk of a vehicle."
+    ],
+    "correct": "A",
+    "translation": "(A) Một người đàn ông đeo kính đang nói chuyện điện thoại di động ngoài trời.\n(B) Một người đàn ông đang mở khóa cửa một chiếc ô tô đang đỗ.\n(C) Hai người đàn ông đang cùng nhau đi bộ băng qua bãi đỗ xe.\n(D) Một người đàn ông đang đặt chiếc vali vào cốp xe.",
+    "explanation": "Phương án (A) mô tả chính xác hình ảnh người đàn ông đeo kính đang nghe điện thoại di động ở ngoài trời cạnh bãi đỗ xe. Các phương án (B), (C), (D) nói về mở cửa xe, hai người đi bộ và xếp vali vào cốp đều không đúng với ảnh.",
+    "vocab": [
+      ["glasses", "n", "kính mắt"],
+      ["mobile phone", "n", "điện thoại di động"],
+      ["outdoors", "adv", "ở ngoài trời"]
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "imageType": "train_platform_waiting",
+    "imageCaption": "Nhiều hành khách đeo ba lô đang đứng chờ tàu trên sân ga.",
+    "imageUrl": "listening/images/lv1-test-05/part1/q2.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Passengers are sitting inside a crowded train car.",
+      "Several travelers with backpacks are waiting on a train platform.",
+      "A ticket clerk is checking passes at a station gate.",
+      "Workers are cleaning the floor of a subway station."
+    ],
+    "correct": "B",
+    "translation": "(A) Hành khách đang ngồi bên trong một toa tàu đông đúc.\n(B) Nhiều hành khách đeo ba lô đang đứng chờ trên sân ga.\n(C) Một nhân viên bán vé đang kiểm tra thẻ tại cổng nhà ga.\n(D) Các công nhân đang lau sàn của một ga tàu điện ngầm.",
+    "explanation": "Phương án (B) mô tả đúng cảnh nhiều hành khách đeo ba lô đang đứng đợi tàu trên sân ga. Các phương án (A), (C), (D) nói về ngồi trong toa tàu, kiểm tra vé ở cổng và lau sàn ga đều sai.",
+    "vocab": [
+      ["traveler", "n", "hành khách, người đi lại"],
+      ["backpack", "n", "ba lô"],
+      ["platform", "n", "sân ga"]
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "imageType": "mechanic_engine_repair",
+    "imageCaption": "Một người thợ cơ khí đang kiểm tra và sửa chữa động cơ ô tô dưới nắp ca-pô mở.",
+    "imageUrl": "listening/images/lv1-test-05/part1/q3.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A driver is washing the windows of a truck.",
+      "A customer is paying for fuel at a gas station.",
+      "A mechanic is working on a car engine under an open hood.",
+      "A technician is replacing a flat tire on a bicycle."
+    ],
+    "correct": "C",
+    "translation": "(A) Một tài xế đang rửa cửa kính của một chiếc xe tải.\n(B) Một khách hàng đang trả tiền xăng tại trạm xăng.\n(C) Một người thợ cơ khí đang sửa động cơ ô tô dưới nắp ca-pô đang mở.\n(D) Một kỹ thuật viên đang thay lốp xẹp cho một chiếc xe đạp.",
+    "explanation": "Phương án (C) mô tả chính xác người thợ cơ khí đang kiểm tra và sửa chữa động cơ ô tô dưới nắp ca-pô mở. Các phương án (A), (B), (D) nói về rửa kính xe tải, trả tiền xăng và thay lốp xe đạp đều không khớp.",
+    "vocab": [
+      ["mechanic", "n", "thợ cơ khí, thợ sửa xe"],
+      ["engine", "n", "động cơ"],
+      ["hood", "n", "nắp ca-pô xe ô tô"]
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "imageType": "garden_watering_can",
+    "imageCaption": "Một chiếc bình tưới cây đặt trên mặt đất bên cạnh bụi hoa nở rộ và hàng rào gỗ trước nhà.",
+    "imageUrl": "listening/images/lv1-test-05/part1/q4.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A gardener is trimming bushes along a stone wall.",
+      "Potted plants are lined up on an indoor windowsill.",
+      "Some people are planting flowers in a public park.",
+      "A watering can is resting on the ground next to blooming flowers."
+    ],
+    "correct": "D",
+    "translation": "(A) Một người làm vườn đang tỉa bụi cây dọc theo bức tường đá.\n(B) Các chậu cây được xếp thành hàng trên bệ cửa sổ trong nhà.\n(C) Một vài người đang trồng hoa trong công viên công cộng.\n(D) Một chiếc bình tưới cây đang đặt trên mặt đất bên cạnh những bông hoa đang nở.",
+    "explanation": "Bức ảnh không có người, chỉ có chiếc bình tưới cây đặt trên mặt đất cạnh bụi hoa nở rộ và hàng rào gỗ, nên phương án (D) là chính xác. Các phương án (A), (C) có người và (B) nói về bệ cửa sổ trong nhà đều sai.",
+    "vocab": [
+      ["watering can", "n", "bình tưới cây"],
+      ["ground", "n", "mặt đất"],
+      ["blooming", "adj", "đang nở rộ"]
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "imageType": "empty_checkout_counters",
+    "imageCaption": "Các quầy thanh toán trống trong siêu thị với màn hình thu ngân và giá treo túi mua sắm.",
+    "imageUrl": "listening/images/lv1-test-05/part1/q5.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "The checkout counters in a supermarket are currently empty.",
+      "Cashiers are scanning groceries for waiting customers.",
+      "Shoppers are pushing full carts toward the exit.",
+      "Store clerks are stacking canned food on high shelves."
+    ],
+    "correct": "A",
+    "translation": "(A) Các quầy thanh toán trong siêu thị hiện đang trống.\n(B) Các nhân viên thu ngân đang quét mã hàng hóa cho khách hàng đang chờ.\n(C) Người mua hàng đang đẩy những chiếc xe đẩy đầy hàng ra lối thoát.\n(D) Nhân viên cửa hàng đang xếp đồ hộp lên các kệ cao.",
+    "explanation": "Phương án (A) mô tả đúng hình ảnh các quầy thanh toán trống với màn hình thu ngân và giá treo túi mua sắm, không có nhân viên hay khách hàng. Các phương án (B), (C), (D) đều mô tả có người đang hoạt động nên không đúng.",
+    "vocab": [
+      ["checkout counter", "n", "quầy thanh toán"],
+      ["empty", "adj", "trống không"],
+      ["cashier", "n", "nhân viên thu ngân"]
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "imageType": "moored_motorboat_dock",
+    "imageCaption": "Một chiếc thuyền máy nhỏ đang neo đậu cạnh bến cảng gỗ trên mặt nước yên tĩnh.",
+    "imageUrl": "listening/images/lv1-test-05/part1/q6.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Several tourists are boarding a large ferry.",
+      "A small motorboat is tied up beside a wooden dock.",
+      "A fisherman is throwing a net from a bridge.",
+      "Waves are crashing against the side of a ship."
+    ],
+    "correct": "B",
+    "translation": "(A) Một vài khách du lịch đang lên một chiếc phà lớn.\n(B) Một chiếc thuyền máy nhỏ đang neo đậu bên cạnh bến tàu bằng gỗ.\n(C) Một người đánh cá đang quăng lưới từ trên cầu.\n(D) Những con sóng đang đánh mạnh vào mạn của một con tàu.",
+    "explanation": "Phương án (B) mô tả đúng cảnh chiếc thuyền máy nhỏ neo đậu cạnh bến gỗ trên mặt nước yên tĩnh (không có người). Các phương án (A), (C), (D) nói về khách du lịch, người đánh cá và sóng đánh mạnh đều sai.",
+    "vocab": [
+      ["motorboat", "n", "thuyền máy"],
+      ["tied up", "phr", "được buộc/neo đậu"],
+      ["wooden dock", "n", "bến tàu bằng gỗ"]
+    ]
+  }
+]

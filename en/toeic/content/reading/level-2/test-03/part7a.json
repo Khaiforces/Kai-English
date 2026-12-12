@@ -1,0 +1,584 @@
+[
+  {
+    "passageTitle": "Questions 147-148 refer to the following text message chain:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">TEXT MESSAGE CHAIN</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\"><strong>Minh Tran (10:15 a.m.):</strong> Hi Nadia, the guest for Room 408 just called. His train arrived early, so he is asking if he can check in at 12:30 p.m. instead of 2:00 p.m.</p><p class=\"mt-2\"><strong>Nadia Patel (10:18 a.m.):</strong> Let me check our cleaning list. Our housekeeping team is finishing the third floor right now. I will ask Maria to clean Room 408 next.</p><p class=\"mt-2\"><strong>Minh Tran (10:20 a.m.):</strong> Thanks! Please tell me once it is ready so I can call him back. Also, he requested two extra pillows.</p><p class=\"mt-2\"><strong>Nadia Patel (10:22 a.m.):</strong> Got it. I will put them in the room myself by noon.</p></div>",
+    "questions": [
+      {
+        "n": 147,
+        "q": "Why did the guest for Room 408 contact the hotel?",
+        "options": [
+          "To cancel his train ticket",
+          "To ask for an earlier check-in time",
+          "To change his room to the third floor",
+          "To complain about missing pillows"
+        ],
+        "answer": "B",
+        "translation": "Tại sao vị khách của Phòng 408 liên hệ với khách sạn? — Để xin nhận phòng sớm hơn.",
+        "explanation": "Trong tin nhắn đầu tiên, Minh Tran cho biết tàu của khách đến sớm nên khách hỏi liệu có thể nhận phòng lúc 12:30 trưa thay vì 2:00 chiều hay không.",
+        "vocab": [
+          ["check in", "v", "làm thủ tục nhận phòng"],
+          ["housekeeping", "n", "bộ phận buồng phòng"],
+          ["pillow", "n", "cái gối"]
+        ]
+      },
+      {
+        "n": 148,
+        "q": "What will Nadia Patel most likely do next?",
+        "options": [
+          "Call the guest back immediately",
+          "Clean the third-floor lobby herself",
+          "Assign Maria to prepare Room 408",
+          "Buy two new pillows from a store"
+        ],
+        "answer": "C",
+        "translation": "Nadia Patel nhiều khả năng sẽ làm gì tiếp theo? — Phân công Maria chuẩn bị Phòng 408.",
+        "explanation": "Nadia nhắn rằng cô sẽ bảo Maria dọn Phòng 408 tiếp theo ('ask Maria to clean Room 408 next') và sau đó tự mình mang hai chiếc gối thêm vào phòng trước trưa.",
+        "vocab": [
+          ["assign", "v", "phân công"],
+          ["extra", "adj", "thêm, bổ sung"],
+          ["noon", "n", "buổi trưa (12 giờ)"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 149-151 refer to the following advertisement:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">PINEWOOD MART &mdash; WEEKEND SAVINGS</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Refresh your workspace or home this Friday through Sunday at Pinewood Mart! Enjoy 25% off all desk lamps, filing cabinets, and storage baskets. In addition, customers who spend $60 or more in a single trip will receive a free cotton tote bag at the checkout counter.</p><p class=\"mt-2\">Need heavy items delivered? Local home and office delivery is free on orders over $100 within ten miles of our store. Please note that sale items cannot be combined with member reward coupons.</p><p class=\"mt-2\">Open daily from 8:30 a.m. to 9:00 p.m. at 180 Pinewood Avenue.</p></div>",
+    "questions": [
+      {
+        "n": 149,
+        "q": "What is being advertised?",
+        "options": [
+          "A new furniture repair shop",
+          "A weekend discount event at a store",
+          "A delivery driver job opening",
+          "A business membership program"
+        ],
+        "answer": "B",
+        "translation": "Quảng cáo đang giới thiệu điều gì? — Một sự kiện giảm giá cuối tuần tại một cửa hàng.",
+        "explanation": "Tờ rơi có tiêu đề 'Weekend Savings' (Tiết kiệm cuối tuần) thông báo giảm 25% một số mặt hàng từ thứ Sáu đến Chủ nhật tại Pinewood Mart.",
+        "vocab": [
+          ["workspace", "n", "không gian làm việc"],
+          ["filing cabinet", "n", "tủ đựng hồ sơ"],
+          ["checkout counter", "n", "quầy thanh toán"]
+        ]
+      },
+      {
+        "n": 150,
+        "q": "How can shoppers get a free tote bag?",
+        "options": [
+          "By arriving before 8:30 a.m.",
+          "By using a member reward coupon",
+          "By spending at least $60 in one visit",
+          "By ordering online instead of in person"
+        ],
+        "answer": "C",
+        "translation": "Người mua sắm làm thế nào để nhận được túi vải miễn phí? — Chi tiêu ít nhất 60 đô la trong một lần mua.",
+        "explanation": "Quảng cáo nêu rõ khách hàng chi tiêu từ 60 đô la trở lên trong một lần mua sắm ('in a single trip') sẽ nhận được một túi vải cotton miễn phí tại quầy thu ngân.",
+        "vocab": [
+          ["tote bag", "n", "túi vải quai xách"],
+          ["single trip", "n", "một lần mua sắm"],
+          ["combine", "v", "kết hợp"]
+        ]
+      },
+      {
+        "n": 151,
+        "q": "What is true about delivery from Pinewood Mart?",
+        "options": [
+          "It costs nothing for qualifying large orders.",
+          "It is available only on Sunday afternoons.",
+          "It covers addresses up to twenty miles away.",
+          "It includes setup for filing cabinets."
+        ],
+        "answer": "A",
+        "translation": "Điều nào đúng về dịch vụ giao hàng của Pinewood Mart? — Miễn phí đối với các đơn hàng lớn đủ điều kiện.",
+        "explanation": "Văn bản cho biết giao hàng tận nhà và văn phòng trong khu vực là miễn phí đối với các đơn hàng trên 100 đô la trong phạm vi 10 dặm ('free on orders over $100').",
+        "vocab": [
+          ["local", "adj", "trong khu vực"],
+          ["mile", "n", "dặm (đơn vị đo khoảng cách)"],
+          ["coupon", "n", "phiếu giảm giá"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 152-154 refer to the following e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">E-MAIL: RESERVATION CONFIRMATION</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Paulina Novak &lt;pnovak@cresttech.com&gt;<br>From: bookings@lakesideinn.com<br>Subject: Group Booking #LI-492</p><p class=\"mt-2\">Dear Ms. Novak,</p><p class=\"mt-2\">We are pleased to confirm your company's reservation at Lakeside Inn from June 18 to June 20. Your group has booked eight standard guest rooms on the fifth floor and one meeting room for your team workshop.</p><p class=\"mt-2\">Breakfast buffet is included each morning from 6:30 to 9:30 a.m. Please send us the full list of guest names by June 11 so we can prepare the key cards in advance. Contact us if anyone in your group needs airport pickup.</p></div>",
+    "questions": [
+      {
+        "n": 152,
+        "q": "What did CrestTech reserve at Lakeside Inn?",
+        "options": [
+          "Eight guest rooms and a meeting space",
+          "Airport shuttle buses for five days",
+          "A private dining room for dinner",
+          "Ten computers for a workshop"
+        ],
+        "answer": "A",
+        "translation": "CrestTech đã đặt gì tại Khách sạn Lakeside Inn? — Tám phòng nghỉ và một không gian họp.",
+        "explanation": "Email xác nhận nhóm của cô Novak đã đặt tám phòng tiêu chuẩn ở tầng năm và một phòng họp cho buổi tập huấn nhóm.",
+        "vocab": [
+          ["confirmation", "n", "sự xác nhận"],
+          ["standard", "adj", "tiêu chuẩn"],
+          ["in advance", "adv", "trước"]
+        ]
+      },
+      {
+        "n": 153,
+        "q": "What is Ms. Novak asked to do by June 11?",
+        "options": [
+          "Pay a deposit for the meeting room",
+          "Provide the names of all visitors",
+          "Choose items for the breakfast menu",
+          "Pick up the room key cards early"
+        ],
+        "answer": "B",
+        "translation": "Cô Novak được yêu cầu làm gì trước ngày 11 tháng 6? — Cung cấp danh sách tên của tất cả khách.",
+        "explanation": "Khách sạn đề nghị gửi danh sách đầy đủ tên khách trước ngày 11 tháng 6 ('send us the full list of guest names by June 11') để chuẩn bị trước thẻ chìa khóa.",
+        "vocab": [
+          ["breakfast buffet", "n", "tiệc sáng tự chọn"],
+          ["key card", "n", "thẻ khóa phòng"],
+          ["airport pickup", "n", "dịch vụ đón tại sân bay"]
+        ]
+      },
+      {
+        "n": 154,
+        "q": "The word 'pleased' in paragraph 1 is closest in meaning to",
+        "options": [
+          "busy",
+          "surprised",
+          "happy",
+          "careful"
+        ],
+        "answer": "C",
+        "translation": "Từ 'pleased' trong đoạn 1 gần nghĩa nhất với từ nào? — happy (vui mừng/hài lòng).",
+        "explanation": "Trong câu 'We are pleased to confirm your company's reservation' (Chúng tôi rất vui mừng xác nhận...), 'pleased' đồng nghĩa với 'happy' hoặc 'glad'.",
+        "vocab": [
+          ["pleased", "adj", "vui mừng, hài lòng"],
+          ["confirm", "v", "xác nhận"],
+          ["reserve", "v", "đặt trước"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 155-157 refer to the following schedule:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">OAKWOOD OFFICE PARK &mdash; SHUTTLE SCHEDULE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">This free shuttle bus runs Monday through Friday for employees wearing an Oakwood office badge. Please wait at Stop 2 outside Central Station.</p><p class=\"mt-2\"><strong>Morning Departures (Central Station &rarr; Oakwood Park):</strong><br>7:30 a.m. &bull; 8:00 a.m. &bull; 8:30 a.m. &bull; 9:00 a.m.</p><p class=\"mt-2\"><strong>Evening Departures (Oakwood Park &rarr; Central Station):</strong><br>5:00 p.m. &bull; 5:30 p.m. &bull; 6:00 p.m. &bull; 6:30 p.m.</p><p class=\"mt-2\">The ride takes about fifteen minutes depending on traffic. Large bicycles are not allowed inside the bus, and no food or hot drinks may be brought on board.</p></div>",
+    "questions": [
+      {
+        "n": 155,
+        "q": "Who is allowed to ride the shuttle bus?",
+        "options": [
+          "Any train passenger at Central Station",
+          "Workers with an Oakwood office badge",
+          "Visitors delivering packages to the park",
+          "Weekend shoppers going downtown"
+        ],
+        "answer": "B",
+        "translation": "Ai được phép đi xe buýt đưa đón? — Nhân viên đeo thẻ văn phòng Oakwood.",
+        "explanation": "Lịch trình nêu rõ xe buýt miễn phí này chạy từ thứ Hai đến thứ Sáu dành cho nhân viên đeo thẻ văn phòng Oakwood.",
+        "vocab": [
+          ["office badge", "n", "thẻ nhân viên văn phòng"],
+          ["departure", "n", "chuyến khởi hành"],
+          ["traffic", "n", "giao thông"]
+        ]
+      },
+      {
+        "n": 156,
+        "q": "When does the last morning bus leave Central Station?",
+        "options": [
+          "At 8:00 a.m.",
+          "At 8:30 a.m.",
+          "At 9:00 a.m.",
+          "At 9:15 a.m."
+        ],
+        "answer": "C",
+        "translation": "Chuyến xe buýt buổi sáng cuối cùng rời Ga Trung tâm lúc mấy giờ? — Lúc 9:00 sáng.",
+        "explanation": "Danh sách các chuyến khởi hành buổi sáng từ Central Station gồm: 7:30, 8:00, 8:30 và chuyến muộn nhất là 9:00 a.m.",
+        "vocab": [
+          ["depend on", "v", "tùy thuộc vào"],
+          ["allowed", "adj", "được phép"],
+          ["on board", "adv", "trên xe"]
+        ]
+      },
+      {
+        "n": 157,
+        "q": "What is NOT permitted on the shuttle bus?",
+        "options": [
+          "Briefcases",
+          "Bottled water",
+          "Large bicycles",
+          "Mobile phones"
+        ],
+        "answer": "C",
+        "translation": "Thứ gì KHÔNG được phép mang lên xe buýt đưa đón? — Xe đạp cỡ lớn.",
+        "explanation": "Đoạn cuối quy định xe đạp cỡ lớn ('Large bicycles'), đồ ăn và đồ uống nóng không được phép mang lên xe.",
+        "vocab": [
+          ["bicycle", "n", "xe đạp"],
+          ["permit", "v", "cho phép"],
+          ["hot drink", "n", "đồ uống nóng"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 158-160 refer to the following guidelines:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">METROPARCEL &mdash; PACKING GUIDELINES</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To prevent damage during transport, please follow these steps when preparing breakable items such as dishes, lamps, or electronics:</p><p class=\"mt-2\">1. Choose a strong double-wall box that leaves at least five centimeters of space around the item.<br>2. Wrap each piece separately with foam sheets or bubble wrap.<br>3. Fill all empty corners with soft packing paper so nothing moves inside.<br>4. Seal the top and bottom edges with wide plastic tape.<br>5. Attach a bright orange 'Fragile' label on the top side of the box.</p><p class=\"mt-2\">Need packing supplies? Our counter sells boxes and tape at low prices.</p></div>",
+    "questions": [
+      {
+        "n": 158,
+        "q": "Who are these guidelines intended for?",
+        "options": [
+          "Customers shipping fragile goods",
+          "Drivers loading heavy trucks",
+          "Factory workers making cardboard boxes",
+          "Clerks repairing broken lamps"
+        ],
+        "answer": "A",
+        "translation": "Hướng dẫn này dành cho ai? — Khách hàng gửi hàng hóa dễ vỡ.",
+        "explanation": "Tài liệu hướng dẫn các bước chuẩn bị và đóng gói đồ dễ vỡ ('breakable items' như bát đĩa, đèn, đồ điện tử) khi gửi qua MetroParcel.",
+        "vocab": [
+          ["breakable", "adj", "dễ vỡ"],
+          ["foam sheet", "n", "tấm xốp lót"],
+          ["seal", "v", "dán kín"]
+        ]
+      },
+      {
+        "n": 159,
+        "q": "Why should senders fill empty corners with packing paper?",
+        "options": [
+          "To make the box heavier",
+          "To stop items from shifting inside",
+          "To save money on plastic tape",
+          "To keep water out of the package"
+        ],
+        "answer": "B",
+        "translation": "Tại sao người gửi nên nhét đầy các góc trống bằng giấy gói? — Để ngăn đồ vật dịch chuyển bên trong.",
+        "explanation": "Bước 3 giải thích nhét giấy gói mềm vào các góc trống để không có món đồ nào bị xê dịch bên trong ('so nothing moves inside').",
+        "vocab": [
+          ["empty", "adj", "trống"],
+          ["corner", "n", "góc"],
+          ["fragile", "adj", "dễ vỡ"]
+        ]
+      },
+      {
+        "n": 160,
+        "q": "Where can customers buy boxes and tape?",
+        "options": [
+          "At an electronics store",
+          "From the delivery driver",
+          "At the MetroParcel counter",
+          "Through a weekly catalog"
+        ],
+        "answer": "C",
+        "translation": "Khách hàng có thể mua hộp và băng dính ở đâu? — Tại quầy của MetroParcel.",
+        "explanation": "Câu cuối cùng của hướng dẫn MetroParcel viết: quầy giao dịch của chúng tôi có bán thùng hộp và băng dính với giá thấp.",
+        "vocab": [
+          ["packing supplies", "n", "vật tư đóng gói"],
+          ["label", "n", "nhãn dán"],
+          ["transport", "n", "sự vận chuyển"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 161-163 refer to the following e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">INTERNAL E-MAIL</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: All Store Cashiers<br>From: Rachel Cho, Regional Trainer<br>Date: September 5<br>Subject: New Checkout Software Training</p><p class=\"mt-2\">Hello everyone,</p><p class=\"mt-2\">Next month, all five city stores will update their register screens to a faster payment program. Before the change happens, I will visit your store on Thursday, September 19, to lead a hands-on training session.</p><p class=\"mt-2\">The workshop runs from 1:00 p.m. to 3:00 p.m. in the staff lounge. You will practice scanning gift cards and applying discount codes. You will be paid your regular hourly wage for attending. Please sign the attendance sheet in the break area by Tuesday.</p></div>",
+    "questions": [
+      {
+        "n": 161,
+        "q": "What is the main topic of the e-mail?",
+        "options": [
+          "A store closing for repairs",
+          "An upcoming software training session",
+          "A change in employee hourly wages",
+          "A new gift card promotion for buyers"
+        ],
+        "answer": "B",
+        "translation": "Chủ đề chính của e-mail là gì? — Một buổi đào tạo phần mềm sắp tới.",
+        "explanation": "Email có tiêu đề về đào tạo phần mềm thanh toán mới, thông báo giảng viên khu vực sẽ đến tổ chức buổi thực hành tại cửa hàng vào ngày 19 tháng 9.",
+        "vocab": [
+          ["register screen", "n", "màn hình máy tính tiền"],
+          ["hands-on", "adj", "thực hành trực tiếp"],
+          ["hourly wage", "n", "tiền lương theo giờ"]
+        ]
+      },
+      {
+        "n": 162,
+        "q": "What will cashiers practice during the workshop?",
+        "options": [
+          "Repairing broken register screens",
+          "Using gift cards and discount codes",
+          "Cleaning the staff lounge",
+          "Interviewing new store staff"
+        ],
+        "answer": "B",
+        "translation": "Các thu ngân sẽ thực hành điều gì trong buổi tập huấn? — Sử dụng thẻ quà tặng và mã giảm giá.",
+        "explanation": "Đoạn cuối nêu rõ nhân viên sẽ thực hành quét thẻ quà tặng ('scanning gift cards') và áp dụng mã giảm giá ('applying discount codes').",
+        "vocab": [
+          ["scan", "v", "quét mã"],
+          ["gift card", "n", "thẻ quà tặng"],
+          ["discount code", "n", "mã giảm giá"]
+        ]
+      },
+      {
+        "n": 163,
+        "q": "What is indicated about the training hours?",
+        "options": [
+          "Staff will receive normal pay for the time.",
+          "Trainees must bring their own laptops.",
+          "The session is optional for full-time workers.",
+          "The trainer will meet staff at another branch."
+        ],
+        "answer": "A",
+        "translation": "Điều gì được nêu về thời gian đào tạo? — Nhân viên sẽ nhận lương bình thường cho khoảng thời gian đó.",
+        "explanation": "Email khẳng định nhân viên sẽ được trả mức lương theo giờ thông thường khi tham dự buổi học ('paid your regular hourly wage for attending').",
+        "vocab": [
+          ["attendance sheet", "n", "bảng điểm danh"],
+          ["regional", "adj", "thuộc khu vực"],
+          ["update", "v", "cập nhật"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 164-166 refer to the following invoice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">NORTHSTAR OFFICE GEAR &mdash; INVOICE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Invoice #: NS-7714 &bull; Date: November 2<br>Customer: Bluebird Travel Agency<br>Delivery Address: 88 Cedar Road, Suite 200</p><p class=\"mt-2\">- 10 boxes of A4 copy paper ($32 each): $320<br>- 4 black toner cartridges ($55 each): $220<br>- 2 boxes of pens &amp; markers ($15 each): $30<br>Subtotal: $570<br>Delivery fee: $0 (free over $500)<br><strong>Total Paid: $570 (Credit Card)</strong></p><p class=\"mt-2\">Delivered by: Sam Reyes on November 3.<br>Questions? Call 555-0193 within seven days for missing items or billing errors.</p></div>",
+    "questions": [
+      {
+        "n": 164,
+        "q": "Which item was the most expensive per unit?",
+        "options": [
+          "A4 copy paper",
+          "Black toner cartridges",
+          "Pens and markers",
+          "Shipping boxes"
+        ],
+        "answer": "B",
+        "translation": "Mặt hàng nào có đơn giá đắt nhất? — Hộp mực in màu đen.",
+        "explanation": "So sánh đơn giá trên hóa đơn: giấy photo 32 đô/thùng, bút và bút đánh dấu 15 đô/hộp, còn hộp mực đen là 55 đô/hộp — cao nhất.",
+        "vocab": [
+          ["toner cartridge", "n", "hộp mực máy in"],
+          ["subtotal", "n", "tạm tính"],
+          ["billing error", "n", "lỗi tính tiền/hóa đơn"]
+        ]
+      },
+      {
+        "n": 165,
+        "q": "Why was Bluebird Travel Agency not charged a delivery fee?",
+        "options": [
+          "It picked up the order at the store.",
+          "It is located next door to Northstar.",
+          "Its total purchase exceeded $500.",
+          "It paid by credit card in advance."
+        ],
+        "answer": "C",
+        "translation": "Tại sao Bluebird Travel Agency không bị tính phí giao hàng? — Tổng đơn hàng của họ vượt quá 500 đô la.",
+        "explanation": "Hóa đơn ghi rõ phí giao hàng là 0 đô la vì được miễn phí cho đơn trên 500 đô la ('free over $500'), và tổng đơn là 570 đô la.",
+        "vocab": [
+          ["delivery fee", "n", "phí giao hàng"],
+          ["exceed", "v", "vượt quá"],
+          ["credit card", "n", "thẻ tín dụng"]
+        ]
+      },
+      {
+        "n": 166,
+        "q": "What should the customer do if an item is missing?",
+        "options": [
+          "Send an e-mail to Sam Reyes",
+          "Phone the supplier within a week",
+          "Return to 88 Cedar Road",
+          "Wait until the next monthly bill"
+        ],
+        "answer": "B",
+        "translation": "Khách hàng nên làm gì nếu thiếu hàng? — Gọi điện cho nhà cung cấp trong vòng một tuần.",
+        "explanation": "Dòng cuối cùng hướng dẫn gọi số 555-0193 trong vòng 7 ngày ('within seven days') nếu thiếu hàng hoặc sai hóa đơn. ('seven days' được diễn đạt lại thành 'a week').",
+        "vocab": [
+          ["missing", "adj", "bị thiếu"],
+          ["supplier", "n", "nhà cung cấp"],
+          ["charge", "v", "tính phí"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 167-169 refer to the following notice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">GRAND PLAZA HOTEL &mdash; GUEST NOTICE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Dear Guests,</p><p class=\"mt-2\">To keep our facilities safe and comfortable, technicians will inspect and service the two main lobby elevators this Wednesday, April 9, between 1:00 p.m. and 4:00 p.m.</p><p class=\"mt-2\">During these three hours, the main elevators will be closed. Guests may use the East Wing elevator near the gift shop, or take the stairs located next to the front desk. Bellhops will also be stationed on the ground floor to carry heavy luggage up to your room free of charge.</p><p class=\"mt-2\">We apologize for any inconvenience and appreciate your patience.</p></div>",
+    "questions": [
+      {
+        "n": 167,
+        "q": "Why is the notice posted?",
+        "options": [
+          "To announce a new gift shop opening",
+          "To inform guests about elevator maintenance",
+          "To advertise a luggage storage service",
+          "To change hotel check-out hours"
+        ],
+        "answer": "B",
+        "translation": "Tại sao thông báo này được đăng? — Để thông báo cho khách về việc bảo trì thang máy.",
+        "explanation": "Thông báo cho khách lưu trú biết kỹ thuật viên sẽ kiểm tra và bảo dưỡng hai thang máy chính ở sảnh vào chiều thứ Tư ngày 9 tháng 4.",
+        "vocab": [
+          ["facility", "n", "cơ sở vật chất, tiện nghi"],
+          ["inspect", "v", "kiểm tra"],
+          ["service", "v", "bảo dưỡng, sửa chữa"]
+        ]
+      },
+      {
+        "n": 168,
+        "q": "Where can guests find an operating elevator on Wednesday afternoon?",
+        "options": [
+          "Inside the parking garage",
+          "Behind the restaurant kitchen",
+          "Near the hotel gift shop",
+          "Next to the front desk"
+        ],
+        "answer": "C",
+        "translation": "Khách có thể tìm thấy thang máy đang hoạt động ở đâu vào chiều thứ Tư? — Gần cửa hàng quà tặng của khách sạn.",
+        "explanation": "Văn bản hướng dẫn khách có thể sử dụng thang máy khu Cánh Đông ở gần cửa hàng quà tặng ('the East Wing elevator near the gift shop'). Cầu thang bộ mới nằm cạnh quầy lễ tân.",
+        "vocab": [
+          ["gift shop", "n", "cửa hàng quà tặng"],
+          ["stairs", "n", "cầu thang bộ"],
+          ["bellhop", "n", "nhân viên khuân hành lý"]
+        ]
+      },
+      {
+        "n": 169,
+        "q": "What help will the hotel provide during the three hours?",
+        "options": [
+          "Free drinks in the lobby",
+          "Staff assistance with heavy bags",
+          "A discount on Wednesday night rooms",
+          "Shuttle rides to the East Wing"
+        ],
+        "answer": "B",
+        "translation": "Khách sạn sẽ hỗ trợ gì trong ba giờ đó? — Nhân viên giúp mang hành lý nặng.",
+        "explanation": "Khách sạn bố trí nhân viên hành lý ('Bellhops') ở tầng trệt để mang giúp vali nặng lên phòng miễn phí.",
+        "vocab": [
+          ["luggage", "n", "hành lý"],
+          ["inconvenience", "n", "sự bất tiện"],
+          ["patience", "n", "sự kiên nhẫn"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 170-172 refer to the following online review:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">CUSTOMER REVIEW &mdash; URBANHOME FURNITURE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\"><strong>Rating:</strong> 4 out of 5 stars &bull; <strong>Posted by:</strong> Daniel Ortiz</p><p class=\"mt-2\">Last week I ordered a wooden bookcase and two office chairs from UrbanHome's website. The delivery crew called thirty minutes before arriving, which helped me step away from my work meeting on time. Both drivers were very friendly and put the bookcase together quickly in my study.</p><p class=\"mt-2\">The only reason I took off one star is that one chair arrived with a small scratch on the armrest. However, customer support promised to send a replacement chair this Friday at no extra cost.</p></div>",
+    "questions": [
+      {
+        "n": 170,
+        "q": "What did Daniel Ortiz buy from UrbanHome?",
+        "options": [
+          "A desk and a lamp",
+          "A bookcase and two chairs",
+          "Two wooden tables",
+          "A sofa and a rug"
+        ],
+        "answer": "B",
+        "translation": "Daniel Ortiz đã mua gì từ UrbanHome? — Một tủ sách và hai chiếc ghế.",
+        "explanation": "Đoạn văn viết anh ấy đã đặt một tủ sách bằng gỗ ('wooden bookcase') và hai ghế văn phòng ('two office chairs') trên trang web của UrbanHome.",
+        "vocab": [
+          ["bookcase", "n", "tủ sách"],
+          ["delivery crew", "n", "đội giao hàng"],
+          ["study", "n", "phòng làm việc/đọc sách tại nhà"]
+        ]
+      },
+      {
+        "n": 171,
+        "q": "What did Mr. Ortiz like about the delivery crew?",
+        "options": [
+          "They delivered the items a day early.",
+          "They called ahead and assembled the bookcase.",
+          "They offered him a discount on future orders.",
+          "They carried old furniture out of his house."
+        ],
+        "answer": "B",
+        "translation": "Ông Ortiz thích điều gì ở đội giao hàng? — Họ gọi báo trước và lắp ráp tủ sách.",
+        "explanation": "Ông khen đội giao hàng đã gọi điện trước 30 phút khi tới và lắp ráp chiếc tủ sách rất nhanh chóng ('put the bookcase together quickly').",
+        "vocab": [
+          ["assemble", "v", "lắp ráp"],
+          ["scratch", "n", "vết xước"],
+          ["armrest", "n", "tay vịn ghế"]
+        ]
+      },
+      {
+        "n": 172,
+        "q": "Why did Mr. Ortiz give four stars instead of five?",
+        "options": [
+          "The drivers arrived late for the appointment.",
+          "The website charged the wrong delivery fee.",
+          "One piece of furniture had minor damage.",
+          "Customer support took a week to reply."
+        ],
+        "answer": "C",
+        "translation": "Tại sao ông Ortiz chấm bốn sao thay vì năm sao? — Một món đồ nội thất bị hư hại nhẹ.",
+        "explanation": "Ông giải thích lý do trừ một sao là do một chiếc ghế bị vết xước nhỏ ở tay vịn ('a small scratch on the armrest').",
+        "vocab": [
+          ["replacement", "n", "sản phẩm thay thế"],
+          ["at no extra cost", "adv", "không tốn thêm chi phí"],
+          ["rating", "n", "đánh giá xếp hạng"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 173-175 refer to the following policy:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">HORIZON OFFICE CENTER &mdash; MEETING ROOM POLICY</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Shared meeting rooms on the second floor are open to all companies in the building from 8:00 a.m. to 7:00 p.m. on weekdays. Please follow these guidelines:</p><p class=\"mt-2\">- Reserve a room through the online calendar before your meeting.<br>- Bookings are limited to two hours per team each day so everyone gets a fair turn.<br>- Cancel your booking at least one hour ahead if your plans change.<br>- Wipe the whiteboard clean, push chairs under the table, and turn off the projector before leaving.</p><p class=\"mt-2\">Light cold snacks are fine, but hot meals with strong smells are not allowed.</p></div>",
+    "questions": [
+      {
+        "n": 173,
+        "q": "Where can staff reserve a shared meeting room?",
+        "options": [
+          "At the second-floor reception desk",
+          "Using an online booking calendar",
+          "By calling the building manager",
+          "On a paper sheet outside the room"
+        ],
+        "answer": "B",
+        "translation": "Nhân viên có thể đặt phòng họp chung ở đâu? — Sử dụng lịch đặt phòng trực tuyến.",
+        "explanation": "Quy định đầu tiên nêu rõ: hãy đặt phòng thông qua lịch trực tuyến ('through the online calendar') trước cuộc họp.",
+        "vocab": [
+          ["shared", "adj", "dùng chung"],
+          ["fair turn", "n", "lượt sử dụng công bằng"],
+          ["projector", "n", "máy chiếu"]
+        ]
+      },
+      {
+        "n": 174,
+        "q": "How long can one team use a meeting room per day?",
+        "options": [
+          "Up to one hour",
+          "Up to two hours",
+          "Up to three hours",
+          "All day on weekdays"
+        ],
+        "answer": "B",
+        "translation": "Một nhóm có thể sử dụng phòng họp tối đa bao lâu mỗi ngày? — Tối đa hai giờ.",
+        "explanation": "Chính sách giới hạn thời gian đặt phòng tối đa là hai giờ mỗi ngày cho mỗi nhóm ('limited to two hours per team each day').",
+        "vocab": [
+          ["limit", "v", "giới hạn"],
+          ["whiteboard", "n", "bảng trắng"],
+          ["cancel", "v", "hủy bỏ"]
+        ]
+      },
+      {
+        "n": 175,
+        "q": "Which of the following is NOT mentioned as a rule for leaving the room?",
+        "options": [
+          "Cleaning the whiteboard",
+          "Putting chairs back in place",
+          "Locking the front door",
+          "Switching off the projector"
+        ],
+        "answer": "C",
+        "translation": "Điều nào sau đây KHÔNG được nhắc tới như một quy định khi rời khỏi phòng? — Khóa cửa trước.",
+        "explanation": "Trước khi rời đi, nhân viên cần xóa sạch bảng trắng, đẩy ghế vào gầm bàn và tắt máy chiếu; không có quy định nào nhắc đến việc khóa cửa trước.",
+        "vocab": [
+          ["wipe", "v", "lau, xóa"],
+          ["switch off", "v", "tắt (thiết bị)"],
+          ["strong smell", "n", "mùi nồng/mạnh"]
+        ]
+      }
+    ]
+  }
+]

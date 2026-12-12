@@ -1,0 +1,482 @@
+[
+  {
+    "passageTitle": "Questions 176-180 refer to the following flyer and e-mail.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">QUICKBOX OFFICE COURIER &mdash; RATE GUIDE</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Flyer</p><p class=\"mt-2\"><strong>Standard Parcel (up to 5 kg):</strong> $12 per box &mdash; Same-day delivery by 5:00 p.m. when booked before noon.<br><strong>Large Box Service (up to 20 kg):</strong> $30 per box &mdash; Same-day delivery when booked before 2:00 p.m.<br><strong>Express 2-Hour Option:</strong> Add $8 per box to either service for guaranteed delivery within two hours.</p><p class=\"mt-2\">Pickup fee is $10 per trip, or <strong>free</strong> for orders of 3 or more boxes. All deliveries include electronic signature confirmation at no extra cost.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: E-mail</p><p class=\"mt-2\"><strong>To:</strong> dispatch@quickboxcourier.com<br><strong>From:</strong> Hannah Kim &lt;hkim@beaconlaw.com&gt;<br><strong>Date:</strong> May 14, 1:30 p.m.<br><strong>Subject:</strong> Urgent Court Delivery</p><p class=\"mt-2\">Hello,</p><p class=\"mt-2\">Beacon Law needs to send 4 file boxes to the District Court at 210 Main Street today. Each box weighs 12 kilograms. Because our hearing starts at 4:00 p.m., we need the boxes to arrive within two hours of pickup.</p><p class=\"mt-2\">Please let me know if a driver can collect them from our reception desk right away. Also, our office requires proof showing who received the boxes.</p><p class=\"mt-2\">Thank you,<br>Hannah Kim</p></div>",
+    "questions": [
+      {
+        "n": 176,
+        "q": "Why did Hannah Kim send the e-mail?",
+        "options": [
+          "To change the address of Beacon Law",
+          "To arrange an urgent box delivery",
+          "To complain about a missing signature",
+          "To request a discount for small parcels"
+        ],
+        "answer": "B",
+        "translation": "Tại sao Hannah Kim gửi e-mail? — Để sắp xếp một chuyến giao hộp hồ sơ khẩn cấp.",
+        "explanation": "Trong thư, cô Kim cho biết công ty luật cần gửi 4 hộp hồ sơ tới tòa án trong ngày hôm nay và cần tới nơi trong vòng hai tiếng để kịp phiên điều trần lúc 4:00 chiều.",
+        "vocab": [
+          ["urgent", "adj", "khẩn cấp"],
+          ["pickup", "n", "việc đến lấy hàng"],
+          ["signature", "n", "chữ ký"]
+        ]
+      },
+      {
+        "n": 177,
+        "q": "Which service must Beacon Law use for its boxes?",
+        "options": [
+          "Standard Parcel without pickup",
+          "Large Box Service with Express Option",
+          "Standard Parcel with Express Option",
+          "Large Box Service with Standard Pickup"
+        ],
+        "answer": "B",
+        "translation": "Beacon Law phải sử dụng dịch vụ nào cho các hộp hàng của mình? — Dịch vụ Hộp Lớn kèm Tùy chọn Hỏa tốc.",
+        "explanation": "Đối chiếu hai tài liệu: mỗi hộp nặng 12 kg nên vượt mức 5 kg của gói Standard Parcel, buộc phải dùng gói Large Box Service (tối đa 20 kg); ngoài ra thư được gửi lúc 1:30 chiều (trước hạn 2:00 chiều) và cần giao trong 2 tiếng nên phải cộng thêm Express 2-Hour Option.",
+        "vocab": [
+          ["weigh", "v", "nặng"],
+          ["guaranteed", "adj", "được đảm bảo"],
+          ["option", "n", "tùy chọn"]
+        ]
+      },
+      {
+        "n": 178,
+        "q": "How much will Ms. Kim pay for the pickup fee?",
+        "options": [
+          "$0",
+          "$8",
+          "$10",
+          "$12"
+        ],
+        "answer": "A",
+        "translation": "Cô Kim sẽ phải trả bao nhiêu tiền phí lấy hàng? — 0 đô la.",
+        "explanation": "Theo tờ rơi, phí lấy hàng được miễn phí đối với đơn từ 3 hộp trở lên ('free for orders of 3 or more boxes'). Cô Kim gửi 4 hộp nên không mất phí lấy hàng.",
+        "vocab": [
+          ["pickup fee", "n", "phí đến lấy hàng"],
+          ["trip", "n", "chuyến đi"],
+          ["collect", "v", "thu gom, đến lấy"]
+        ]
+      },
+      {
+        "n": 179,
+        "q": "What can be inferred about Ms. Kim's request for delivery proof?",
+        "options": [
+          "She will need to pay an extra fee for it.",
+          "It is already included in QuickBox's normal service.",
+          "The driver will send a paper receipt by mail.",
+          "The court does not allow electronic signatures."
+        ],
+        "answer": "B",
+        "translation": "Có thể suy ra điều gì về yêu cầu xác nhận giao hàng của cô Kim? — Nó đã nằm sẵn trong dịch vụ thông thường của QuickBox.",
+        "explanation": "Cô Kim yêu cầu bằng chứng cho biết ai đã nhận các hộp hồ sơ, còn tờ rơi nêu rõ mọi chuyến giao đều kèm xác nhận chữ ký điện tử miễn phí ('electronic signature confirmation at no extra cost').",
+        "vocab": [
+          ["proof", "n", "bằng chứng"],
+          ["confirmation", "n", "sự xác nhận"],
+          ["electronic", "adj", "điện tử"]
+        ]
+      },
+      {
+        "n": 180,
+        "q": "The word 'booked' in Document 1 is closest in meaning to",
+        "options": [
+          "packed",
+          "paid",
+          "scheduled",
+          "opened"
+        ],
+        "answer": "C",
+        "translation": "Từ 'booked' trong Tài liệu 1 gần nghĩa nhất với từ nào? — scheduled (được đặt lịch).",
+        "explanation": "Cụm 'when booked before noon' mang nghĩa 'khi được đặt lịch giao hàng trước buổi trưa', đồng nghĩa với 'scheduled'.",
+        "vocab": [
+          ["book", "v", "đặt chỗ, đặt lịch"],
+          ["noon", "n", "buổi trưa"],
+          ["rate guide", "n", "bảng hướng dẫn giá cước"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 181-185 refer to the following training schedule and text message chain.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">SILVERSTAR RETAIL &mdash; OCTOBER STAFF TRAINING</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Training Schedule</p><p class=\"mt-2\"><strong>Oct 10 (Tue), 9:00&ndash;11:00 a.m.:</strong> Cash Register Basics &bull; Room 201 &bull; Trainer: Leo Grant<br><em>(Required for all newly hired cashiers)</em></p><p class=\"mt-2\"><strong>Oct 12 (Thu), 2:00&ndash;4:00 p.m.:</strong> Handling Customer Returns &bull; Room 204 &bull; Trainer: Maya Lin<br><em>(Open to all sales associates)</em></p><p class=\"mt-2\"><strong>Oct 15 (Sun), 10:00 a.m.&ndash;12:00 p.m.:</strong> Safe Lifting in the Stockroom &bull; Loading Bay 2 &bull; Trainer: Omar Hassan<br><em>(Required for warehouse and stock clerks)</em></p><p class=\"mt-2\"><strong>Oct 17 (Tue), 1:00&ndash;3:00 p.m.:</strong> Holiday Display Setup &bull; Room 201 &bull; Trainer: Maya Lin<br><em>(For department supervisors only)</em></p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: Text Message Chain</p><p class=\"mt-2\"><strong>Owen Reyes (Oct 8, 4:10 p.m.):</strong> Hi Claire, I just started as a cashier last week. I saw the October training list, and I want to join the class on handling customer returns, but I have a dentist appointment on Thursday afternoon at 2:30.</p><p class=\"mt-2\"><strong>Claire Park (Oct 8, 4:15 p.m.):</strong> No problem, Owen. That class is helpful, though not mandatory for you. Make sure you do not miss your Tuesday morning session with Leo Grant instead!</p><p class=\"mt-2\"><strong>Owen Reyes (Oct 8, 4:18 p.m.):</strong> Got it, I will be there on Tuesday. Is there another way to learn about customer returns?</p><p class=\"mt-2\"><strong>Claire Park (Oct 8, 4:21 p.m.):</strong> Yes, you can watch the 20-minute training video on our staff website or ask Maya Lin for a printed guide.</p></div>",
+    "questions": [
+      {
+        "n": 181,
+        "q": "Where will Owen Reyes go for his required training session?",
+        "options": [
+          "Room 201",
+          "Room 204",
+          "Loading Bay 2",
+          "The dentist's office"
+        ],
+        "answer": "A",
+        "translation": "Owen Reyes sẽ đi đâu để tham dự buổi đào tạo bắt buộc của mình? — Phòng 201.",
+        "explanation": "Trong tin nhắn, Claire nhắc Owen không được bỏ lỡ buổi học sáng thứ Ba với giảng viên Leo Grant (do Owen là thu ngân mới). Đối chiếu sang lịch đào tạo, lớp của Leo Grant vào sáng thứ Ba ngày 10/10 diễn ra tại Room 201.",
+        "vocab": [
+          ["newly hired", "adj", "mới được tuyển dụng"],
+          ["sales associate", "n", "nhân viên bán hàng"],
+          ["mandatory", "adj", "bắt buộc"]
+        ]
+      },
+      {
+        "n": 182,
+        "q": "Why cannot Owen attend the October 12 workshop?",
+        "options": [
+          "He is scheduled to work in the stockroom.",
+          "He has a dental appointment that afternoon.",
+          "The class is full for new cashiers.",
+          "He already watched the training video."
+        ],
+        "answer": "B",
+        "translation": "Tại sao Owen không thể tham dự buổi tập huấn ngày 12 tháng 10? — Anh ấy có lịch hẹn nha sĩ vào buổi chiều hôm đó.",
+        "explanation": "Owen nhắn rằng anh muốn học lớp xử lý hàng trả lại (diễn ra vào chiều thứ Năm 12/10 lúc 2:00–4:00), nhưng có hẹn khám răng vào chiều thứ Năm lúc 2:30.",
+        "vocab": [
+          ["dentist appointment", "n", "lịch hẹn nha sĩ"],
+          ["handle", "v", "xử lý"],
+          ["miss", "v", "bỏ lỡ"]
+        ]
+      },
+      {
+        "n": 183,
+        "q": "Who teaches more than one session in October?",
+        "options": [
+          "Leo Grant",
+          "Maya Lin",
+          "Omar Hassan",
+          "Claire Park"
+        ],
+        "answer": "B",
+        "translation": "Ai giảng dạy nhiều hơn một buổi trong tháng Mười? — Maya Lin.",
+        "explanation": "Theo lịch đào tạo, cô Maya Lin phụ trách hai buổi: ngày 12/10 (Handling Customer Returns) và ngày 17/10 (Holiday Display Setup).",
+        "vocab": [
+          ["supervisor", "n", "người giám sát, trưởng bộ phận"],
+          ["holiday display", "n", "trưng bày dịp lễ"],
+          ["printed guide", "n", "tài liệu hướng dẫn bản in"]
+        ]
+      },
+      {
+        "n": 184,
+        "q": "What can be inferred about Owen Reyes?",
+        "options": [
+          "He is not yet a department supervisor.",
+          "He works mainly in Loading Bay 2.",
+          "He plans to miss Leo Grant's session.",
+          "He wrote the 20-minute training video."
+        ],
+        "answer": "A",
+        "translation": "Có thể suy ra điều gì về Owen Reyes? — Anh ấy chưa phải là trưởng bộ phận.",
+        "explanation": "Owen cho biết mình mới bắt đầu làm thu ngân từ tuần trước ('started as a cashier last week'), do đó anh ấy là nhân viên mới chứ không phải trưởng bộ phận (department supervisor).",
+        "vocab": [
+          ["department", "n", "bộ phận, gian hàng"],
+          ["stockroom", "n", "phòng kho"],
+          ["website", "n", "trang web"]
+        ]
+      },
+      {
+        "n": 185,
+        "q": "Which of the following is NOT true about the October training schedule?",
+        "options": [
+          "One session takes place on a Sunday.",
+          "Each workshop lasts two hours.",
+          "All four classes are held in Room 201.",
+          "Different trainers lead the stockroom class and the register class."
+        ],
+        "answer": "C",
+        "translation": "Điều nào sau đây KHÔNG đúng về lịch đào tạo tháng Mười? — Cả bốn lớp đều được tổ chức tại Phòng 201.",
+        "explanation": "Xem lịch đào tạo: chỉ có lớp ngày 10/10 và 17/10 học ở Room 201; lớp ngày 12/10 ở Room 204 và lớp ngày 15/10 ở Loading Bay 2, nên câu nói cả bốn lớp ở Room 201 là sai.",
+        "vocab": [
+          ["last", "v", "kéo dài"],
+          ["register", "n", "máy tính tiền"],
+          ["schedule", "n", "lịch trình"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 186-190 refer to the following hotel rate sheet and two e-mails.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">MAPLE CREST HOTEL &mdash; CORPORATE BOOKING</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Room &amp; Facility Rates</p><p class=\"mt-2\"><strong>Standard Single ($110/night):</strong> 1 queen bed, breakfast, free Wi-Fi<br><strong>Deluxe Twin ($140/night):</strong> 2 single beds, breakfast, free Wi-Fi, river view<br><strong>Business Suite ($195/night):</strong> 1 king bed, sofa, work desk, breakfast, airport shuttle<br><strong>Add-ons:</strong> Oak Meeting Room (seats 15): $160/day &bull; Early check-in (before 1:00 p.m.): $25 per room</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: E-mail</p><p class=\"mt-2\"><strong>To:</strong> bookings@maplecresthotel.com<br><strong>From:</strong> Victor Mendez, SunPeak Foods<br><strong>Subject:</strong> Trade Fair Stay (Nov 4&ndash;6)</p><p class=\"mt-2\">Dear Hotel Team,</p><p class=\"mt-2\">Five employees from SunPeak Foods will visit for a trade fair from November 4 to November 6 (two nights). We would like to book one room with a work desk and airport shuttle for our director, Ms. Sato, plus two rooms with two single beds each for four staff members.</p><p class=\"mt-2\">Could we also reserve the Oak Meeting Room for November 5, and request early check-in at 11:30 a.m. on November 4 for all three rooms?</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 3: E-mail</p><p class=\"mt-2\"><strong>To:</strong> Victor Mendez &lt;vmendez@sunpeakfoods.com&gt;<br><strong>From:</strong> Clara Diaz, Maple Crest Hotel<br><strong>Subject:</strong> Re: Trade Fair Stay (Nov 4&ndash;6)</p><p class=\"mt-2\">Dear Mr. Mendez,</p><p class=\"mt-2\">We have reserved one Business Suite and two Deluxe Twin rooms for November 4&ndash;6. Unfortunately, the Oak Meeting Room is already booked by another company on November 5. However, our smaller Pine Meeting Room (seats 8) is open that day at a reduced rate of $120.</p><p class=\"mt-2\">Regarding early check-in at 11:30 a.m., we are happy to waive the fee for Ms. Sato's suite. The standard early check-in charge will still apply to the two Deluxe Twin rooms.</p></div>",
+    "questions": [
+      {
+        "n": 186,
+        "q": "Which room type is booked for Ms. Sato?",
+        "options": [
+          "Standard Single",
+          "Deluxe Twin",
+          "Business Suite",
+          "Oak Meeting Room"
+        ],
+        "answer": "C",
+        "translation": "Loại phòng nào được đặt cho cô Sato? — Business Suite.",
+        "explanation": "Tài liệu 2 yêu cầu một phòng có bàn làm việc và xe đưa đón sân bay cho giám đốc Sato; đối chiếu Tài liệu 1 và Tài liệu 3, chỉ có phòng Business Suite có hai tiện ích này và khách sạn cũng xác nhận 'Ms. Sato's suite'.",
+        "vocab": [
+          ["trade fair", "n", "hội chợ thương mại"],
+          ["work desk", "n", "bàn làm việc"],
+          ["rate", "n", "mức giá"]
+        ]
+      },
+      {
+        "n": 187,
+        "q": "How much will SunPeak Foods pay in total for early check-in on November 4?",
+        "options": [
+          "$0",
+          "$25",
+          "$50",
+          "$75"
+        ],
+        "answer": "C",
+        "translation": "SunPeak Foods sẽ trả tổng cộng bao nhiêu cho việc nhận phòng sớm vào ngày 4 tháng 11? — 50 đô la.",
+        "explanation": "Tài liệu 1 ghi phí nhận phòng sớm là 25 đô la/phòng. Tài liệu 3 xác nhận khách sạn miễn phí cho phòng suite của cô Sato, nhưng vẫn tính phí chuẩn cho hai phòng Deluxe Twin (2 × 25 = 50 đô la).",
+        "vocab": [
+          ["waive", "v", "miễn (phí)"],
+          ["charge", "n", "khoản phí"],
+          ["apply to", "v", "áp dụng cho"]
+        ]
+      },
+      {
+        "n": 188,
+        "q": "Why can the group NOT use the Oak Meeting Room on November 5?",
+        "options": [
+          "It is being painted during November.",
+          "It is too small for five people.",
+          "Another business reserved it first.",
+          "Its daily price increased to $160."
+        ],
+        "answer": "C",
+        "translation": "Tại sao nhóm không thể sử dụng Phòng họp Oak vào ngày 5 tháng 11? — Một doanh nghiệp khác đã đặt trước phòng này.",
+        "explanation": "Trong Tài liệu 3, Clara Diaz thông báo Phòng họp Oak đã được một công ty khác đặt vào ngày 5 tháng 11 ('already booked by another company').",
+        "vocab": [
+          ["unfortunately", "adv", "rất tiếc là"],
+          ["reduced rate", "n", "mức giá giảm"],
+          ["reserve", "v", "đặt trước"]
+        ]
+      },
+      {
+        "n": 189,
+        "q": "What can be inferred about the Pine Meeting Room?",
+        "options": [
+          "It has enough seats for the SunPeak group.",
+          "It is more expensive than the Oak Meeting Room.",
+          "It has a view of the river.",
+          "It is unavailable on November 5."
+        ],
+        "answer": "A",
+        "translation": "Có thể suy ra điều gì về Phòng họp Pine? — Nó có đủ chỗ ngồi cho nhóm của SunPeak.",
+        "explanation": "Tài liệu 2 cho biết đoàn SunPeak Foods có 5 nhân viên; Tài liệu 3 cho biết Phòng họp Pine có 8 chỗ ngồi ('seats 8'), nên hoàn toàn đủ chỗ cho đoàn 5 người.",
+        "vocab": [
+          ["corporate", "adj", "thuộc doanh nghiệp"],
+          ["available", "adj", "còn trống, sẵn sàng"],
+          ["add-on", "n", "dịch vụ bổ sung"]
+        ]
+      },
+      {
+        "n": 190,
+        "q": "Which of the following is NOT included with a Deluxe Twin room?",
+        "options": [
+          "Two single beds",
+          "Morning breakfast",
+          "Airport shuttle service",
+          "Free wireless Internet"
+        ],
+        "answer": "C",
+        "translation": "Tiện ích nào sau đây KHÔNG đi kèm với phòng Deluxe Twin? — Dịch vụ xe đưa đón sân bay.",
+        "explanation": "Theo bảng giá ở Tài liệu 1, phòng Deluxe Twin gồm 2 giường đơn, bữa sáng, Wi-Fi miễn phí và tầm nhìn ra sông; dịch vụ xe đưa đón sân bay ('airport shuttle') chỉ có ở hạng phòng Business Suite.",
+        "vocab": [
+          ["river view", "n", "tầm nhìn ra sông"],
+          ["single bed", "n", "giường đơn"],
+          ["breakfast", "n", "bữa sáng"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 191-195 refer to the following job posting, interview schedule, and e-mail.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">RIVERPORT DISTRIBUTION &mdash; HIRING</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Job Posting</p><p class=\"mt-2\"><strong>Position:</strong> Part-Time Warehouse Assistant ($19/hour)<br><strong>Hours:</strong> Monday, Wednesday, and Friday, 1:00 p.m.&ndash;6:00 p.m.<br><strong>Duties:</strong> Count incoming boxes, put bar code labels on packages, and place cartons on storage shelves. Must be able to lift up to 15 kg and use a tablet computer. No prior warehouse work is required; successful applicants complete a three-day paid training course.</p><p class=\"mt-2\">Apply by July 18 to Eric Shaw at jobs@riverportdist.com.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: Interview Schedule (July 22, Room 102)</p><p class=\"mt-2\">9:30 a.m. &mdash; Kevin Brooks<br>10:15 a.m. &mdash; Tina Nguyen<br>11:00 a.m. &mdash; Marcus Reed<br>11:45 a.m. &mdash; Sofia Morales<br><em>Note: Candidates should bring a photo ID and one printed copy of their resume. New hires begin paid training on August 1.</em></p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 3: E-mail</p><p class=\"mt-2\"><strong>To:</strong> Eric Shaw &lt;jobs@riverportdist.com&gt;<br><strong>From:</strong> Tina Nguyen &lt;tnguyen@mailservice.com&gt;<br><strong>Date:</strong> July 20<br><strong>Subject:</strong> July 22 Interview Time</p><p class=\"mt-2\">Dear Mr. Shaw,</p><p class=\"mt-2\">Thank you for inviting me to interview on July 22. Unfortunately, my morning bus from Cedar Town arrives at 10:30 a.m., so I cannot reach your office in time for my scheduled slot. Could we move my meeting to that afternoon or the morning of July 23?</p><p class=\"mt-2\">I am very excited about this job. I worked for one year in a supermarket stockroom and regularly used handheld scanners to label goods.</p></div>",
+    "questions": [
+      {
+        "n": 191,
+        "q": "How many hours per week does the Warehouse Assistant work?",
+        "options": [
+          "10 hours",
+          "15 hours",
+          "19 hours",
+          "24 hours"
+        ],
+        "answer": "B",
+        "translation": "Trợ lý kho làm việc bao nhiêu giờ mỗi tuần? — 15 giờ.",
+        "explanation": "Tin tuyển dụng ghi lịch làm việc vào thứ Hai, thứ Tư và thứ Sáu (3 ngày/tuần), mỗi ngày từ 1:00 chiều đến 6:00 chiều (5 tiếng). Tổng cộng 3 × 5 = 15 giờ mỗi tuần.",
+        "vocab": [
+          ["duty", "n", "nhiệm vụ công việc"],
+          ["bar code", "n", "mã vạch"],
+          ["applicant", "n", "ứng viên"]
+        ]
+      },
+      {
+        "n": 192,
+        "q": "What time was Tina Nguyen originally scheduled to interview?",
+        "options": [
+          "9:30 a.m.",
+          "10:15 a.m.",
+          "10:30 a.m.",
+          "11:00 a.m."
+        ],
+        "answer": "B",
+        "translation": "Ban đầu Tina Nguyen được lên lịch phỏng vấn lúc mấy giờ? — 10:15 sáng.",
+        "explanation": "Theo lịch phỏng vấn ở Tài liệu 2, tên của Tina Nguyen được xếp vào khung giờ 10:15 sáng ngày 22 tháng 7.",
+        "vocab": [
+          ["scheduled slot", "n", "khung giờ đã lên lịch"],
+          ["resume", "n", "sơ yếu lý lịch"],
+          ["candidate", "n", "ứng cử viên"]
+        ]
+      },
+      {
+        "n": 193,
+        "q": "Why did Tina Nguyen send the e-mail to Mr. Shaw?",
+        "options": [
+          "To turn down the job offer",
+          "To ask about the hourly pay rate",
+          "To request a later interview time",
+          "To send her photo identification"
+        ],
+        "answer": "C",
+        "translation": "Tại sao Tina Nguyen gửi e-mail cho ông Shaw? — Để xin dời sang một giờ phỏng vấn muộn hơn.",
+        "explanation": "Vì chuyến xe buýt buổi sáng đến lúc 10:30 (muộn hơn lịch hẹn 10:15), cô xin dời cuộc phỏng vấn sang chiều ngày 22 hoặc sáng ngày 23 tháng 7.",
+        "vocab": [
+          ["arrive", "v", "đến nơi"],
+          ["in time", "adv", "kịp giờ"],
+          ["inquire", "v", "hỏi thông tin"]
+        ]
+      },
+      {
+        "n": 194,
+        "q": "What is suggested about Tina Nguyen's work background?",
+        "options": [
+          "She has more experience than the job requires.",
+          "She does not know how to label cartons.",
+          "She used to drive a delivery truck for RiverPort.",
+          "She already completed training on August 1."
+        ],
+        "answer": "A",
+        "translation": "Điều gì được gợi ý về nền tảng công việc của Tina Nguyen? — Cô ấy có nhiều kinh nghiệm hơn mức công việc yêu cầu.",
+        "explanation": "Tài liệu 1 nêu rõ không yêu cầu kinh nghiệm kho bãi trước đó ('No prior warehouse work is required'), nhưng trong Tài liệu 3 cô cho biết mình đã có một năm kinh nghiệm làm ở kho siêu thị và quen sử dụng máy quét cầm tay.",
+        "vocab": [
+          ["prior", "adj", "trước đây"],
+          ["handheld scanner", "n", "máy quét cầm tay"],
+          ["label", "v", "dán nhãn"]
+        ]
+      },
+      {
+        "n": 195,
+        "q": "Which of the following is NOT required for the interview or job?",
+        "options": [
+          "Bringing a photo ID",
+          "Bringing a printed resume",
+          "Lifting boxes up to 15 kg",
+          "Having previous warehouse experience"
+        ],
+        "answer": "D",
+        "translation": "Điều nào sau đây KHÔNG bắt buộc đối với buổi phỏng vấn hoặc công việc? — Có kinh nghiệm làm kho trước đó.",
+        "explanation": "Tin tuyển dụng khẳng định không yêu cầu kinh nghiệm làm việc trong kho từ trước; các yếu tố còn lại (mang CMND có ảnh, mang CV bản in và nâng thùng nặng tới 15 kg) đều được yêu cầu.",
+        "vocab": [
+          ["lift", "v", "nâng, nhấc"],
+          ["incoming", "adj", "nhập vào, đến"],
+          ["paid training", "n", "đào tạo có trả lương"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 196-200 refer to the following invoice, store policy, and e-mail.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">WORKSPACE DIRECT &mdash; ORDER &amp; RETURNS</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Order Invoice</p><p class=\"mt-2\"><strong>Order #:</strong> WD-5520 &bull; <strong>Order Date:</strong> March 2 &bull; <strong>Delivered:</strong> March 6<br><strong>Customer:</strong> Alan Cooper, BrightPath Design</p><p class=\"mt-2\">- 2 Standing Desks ($240 each): $480<br>- 3 Mesh Office Chairs ($120 each): $360<br>- 1 Desk Lamp (Clearance &mdash; Final Sale): $35<br>Shipping: $0 (Free over $300) &bull; <strong>Total Paid: $875</strong></p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: Return &amp; Exchange Policy</p><p class=\"mt-2\">Unused items in their original boxes may be returned within 30 days of delivery for a full refund. Customers pay a $20 return shipping fee per item, unless the product arrived damaged or incorrect. Please note that clearance items marked 'Final Sale' cannot be returned or exchanged.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 3: E-mail</p><p class=\"mt-2\"><strong>To:</strong> support@workspacedirect.com<br><strong>From:</strong> Alan Cooper &lt;acooper@brightpath.com&gt;<br><strong>Date:</strong> March 10<br><strong>Subject:</strong> Help with Order WD-5520</p><p class=\"mt-2\">Hello Support Team,</p><p class=\"mt-2\">Our office received order WD-5520 on March 6. Both standing desks are working great. However, when we opened one of the three mesh chairs, the fabric on the back was torn. Could you send a replacement chair?</p><p class=\"mt-2\">Also, the desk lamp is much dimmer than we expected, and it is still unused in its box. I would like to return the lamp for a $35 refund. Please tell me if I owe any return shipping fee for either item.</p><p class=\"mt-2\">Regards,<br>Alan Cooper</p></div>",
+    "questions": [
+      {
+        "n": 196,
+        "q": "How much did Alan Cooper spend on the office chairs?",
+        "options": [
+          "$120",
+          "$240",
+          "$360",
+          "$480"
+        ],
+        "answer": "C",
+        "translation": "Alan Cooper đã chi bao nhiêu tiền cho những chiếc ghế văn phòng? — 360 đô la.",
+        "explanation": "Hóa đơn ở Tài liệu 1 ghi 3 chiếc ghế lưới văn phòng (Mesh Office Chairs) có giá 120 đô la mỗi chiếc, thành tiền 360 đô la.",
+        "vocab": [
+          ["mesh", "n", "lưới (vải lưới)"],
+          ["standing desk", "n", "bàn làm việc đứng"],
+          ["invoice", "n", "hóa đơn"]
+        ]
+      },
+      {
+        "n": 197,
+        "q": "Why will Mr. Cooper NOT be able to return the desk lamp?",
+        "options": [
+          "He already threw away its original box.",
+          "More than 30 days have passed since delivery.",
+          "It was sold as a final-sale clearance item.",
+          "Free shipping orders cannot be refunded."
+        ],
+        "answer": "C",
+        "translation": "Tại sao ông Cooper sẽ KHÔNG thể trả lại chiếc đèn bàn? — Nó được bán dưới dạng hàng thanh lý không đổi trả.",
+        "explanation": "Đối chiếu Tài liệu 1 và Tài liệu 2: hóa đơn ghi chiếc đèn bàn là hàng thanh lý bán đứt ('Clearance — Final Sale'), và chính sách cửa hàng quy định mặt hàng này không được trả lại hay đổi.",
+        "vocab": [
+          ["clearance", "n", "hàng thanh lý, giảm giá dọn kho"],
+          ["final sale", "n", "hàng bán không đổi trả"],
+          ["refund", "n", "khoản tiền hoàn lại"]
+        ]
+      },
+      {
+        "n": 198,
+        "q": "According to the policy, how much return shipping will Mr. Cooper pay to exchange the torn chair?",
+        "options": [
+          "$0",
+          "$20",
+          "$35",
+          "$120"
+        ],
+        "answer": "A",
+        "translation": "Theo chính sách, ông Cooper phải trả bao nhiêu phí gửi trả để đổi chiếc ghế bị rách? — 0 đô la.",
+        "explanation": "Tài liệu 2 quy định khách phải trả phí gửi trả 20 đô la trừ khi sản phẩm đến nơi trong tình trạng hư hỏng ('unless the product arrived damaged'). Trong Tài liệu 3, ghế lưới bị rách vải khi mở hộp nên ông được miễn phí.",
+        "vocab": [
+          ["torn", "adj", "bị rách"],
+          ["fabric", "n", "vải"],
+          ["replacement", "n", "sản phẩm thay thế"]
+        ]
+      },
+      {
+        "n": 199,
+        "q": "The word 'dimmer' in Document 3 is closest in meaning to",
+        "options": [
+          "heavier",
+          "less bright",
+          "more expensive",
+          "harder to assemble"
+        ],
+        "answer": "B",
+        "translation": "Từ 'dimmer' trong Tài liệu 3 gần nghĩa nhất với cụm từ nào? — less bright (kém sáng hơn).",
+        "explanation": "Khi nhận xét về chiếc đèn bàn ('the desk lamp is much dimmer than we expected'), 'dim' có nghĩa là tối/mờ, nên 'dimmer' đồng nghĩa với 'less bright' (ít sáng hơn).",
+        "vocab": [
+          ["dim", "adj", "tối, mờ"],
+          ["unused", "adj", "chưa sử dụng"],
+          ["owe", "v", "nợ, phải trả"]
+        ]
+      },
+      {
+        "n": 200,
+        "q": "What can be inferred about Mr. Cooper's delivery date and return deadline?",
+        "options": [
+          "He wrote his e-mail four days after receiving the items.",
+          "His return window ends in early March.",
+          "He must pay $300 to qualify for a refund.",
+          "He plans to return both standing desks next week."
+        ],
+        "answer": "A",
+        "translation": "Có thể suy ra điều gì về ngày giao hàng và hạn trả hàng của ông Cooper? — Ông ấy viết e-mail bốn ngày sau khi nhận hàng.",
+        "explanation": "Đơn hàng được giao vào ngày 6 tháng 3 (Tài liệu 1 & 3) và ông Cooper gửi email vào ngày 10 tháng 3 — tức là 4 ngày sau khi nhận hàng (hoàn toàn nằm trong hạn 30 ngày kéo dài tới đầu tháng 4).",
+        "vocab": [
+          ["original", "adj", "ban đầu, gốc"],
+          ["within", "prep", "trong vòng"],
+          ["policy", "n", "chính sách"]
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "passageTitle": "Questions 131-134 refer to the following e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">E-MAIL: MOBILE BANKING UPDATE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Valued Customers<br>From: Metro Trust Bank<br>Subject: New features in our mobile app</p><p class=\"mt-2\">Dear Customer,</p><p class=\"mt-2\">Thank you for banking with Metro Trust. Next Monday, we <strong>[131]</strong> version 4.2 of our mobile banking application. With this update, you can check your account balance and pay utility bills much faster than before.</p><p class=\"mt-2\">In addition, domestic transfers will be completely free of charge <strong>[132]</strong> personal account holders. Simply open the app, choose a receiver, and enter the amount you want to send.</p><p class=\"mt-2\">To keep your money safe, please download the update only from official app stores. If you need any <strong>[133]</strong>, call our 24-hour customer desk at 555-0190. <strong>[134]</strong></p><p class=\"mt-2\">Sincerely,<br>Metro Trust Customer Care</p></div>",
+    "questions": [
+      {
+        "n": 131,
+        "q": "Select the best answer to complete blank [131].",
+        "options": ["release", "released", "will release", "releasing"],
+        "answer": "C",
+        "translation": "Thứ Hai tới, chúng tôi sẽ phát hành phiên bản 4.2 của ứng dụng ngân hàng di động.",
+        "explanation": "Cụm thời gian 'Next Monday' chỉ sự việc sắp diễn ra trong tương lai nên dùng thì tương lai đơn 'will release'.",
+        "vocab": [
+          ["release", "v", "phát hành, ra mắt"],
+          ["balance", "n", "số dư tài khoản"],
+          ["utility bill", "n", "hóa đơn điện nước"]
+        ]
+      },
+      {
+        "n": 132,
+        "q": "Select the best answer to complete blank [132].",
+        "options": ["for", "until", "between", "under"],
+        "answer": "A",
+        "translation": "Ngoài ra, giao dịch chuyển khoản trong nước sẽ hoàn toàn miễn phí đối với chủ tài khoản cá nhân.",
+        "explanation": "Cụm 'free of charge for + đối tượng' mang nghĩa miễn phí cho ai đó nên dùng giới từ 'for'.",
+        "vocab": [
+          ["domestic", "adj", "trong nước"],
+          ["free of charge", "adj", "miễn phí"],
+          ["account holder", "n", "chủ tài khoản"]
+        ]
+      },
+      {
+        "n": 133,
+        "q": "Select the best answer to complete blank [133].",
+        "options": ["help", "helpful", "helped", "helping"],
+        "answer": "A",
+        "translation": "Nếu bạn cần bất kỳ sự trợ giúp nào, hãy gọi tới tổng đài khách hàng 24 giờ của chúng tôi theo số 555-0190.",
+        "explanation": "Sau 'any' cần một danh từ làm tân ngữ cho động từ 'need', nên chọn danh từ 'help'. Các từ còn lại là tính từ hoặc dạng động từ.",
+        "vocab": [
+          ["official", "adj", "chính thức"],
+          ["safe", "adj", "an toàn"],
+          ["customer desk", "n", "quầy hỗ trợ khách hàng"]
+        ]
+      },
+      {
+        "n": 134,
+        "q": "Which of the following sentences best fits in blank [134]?",
+        "options": [
+          "The branch closes early on national holidays.",
+          "Our friendly staff are ready to answer your questions anytime.",
+          "Our oldest ATM on Pine Street was painted last week.",
+          "Paper checks will cost five dollars per booklet."
+        ],
+        "answer": "B",
+        "translation": "Đội ngũ nhân viên thân thiện của chúng tôi luôn sẵn sàng giải đáp thắc mắc của bạn bất cứ lúc nào.",
+        "explanation": "Câu đứng trước cho số tổng đài hỗ trợ 24 giờ để khách hàng gọi khi cần giúp đỡ, nên câu tiếp theo nói về việc nhân viên luôn sẵn sàng giải đáp thắc mắc bất cứ lúc nào là hợp mạch nhất.",
+        "vocab": [
+          ["transfer", "n", "giao dịch chuyển khoản"],
+          ["receiver", "n", "người nhận"],
+          ["anytime", "adv", "bất cứ lúc nào"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 135-138 refer to the following notice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">HARBOR FITNESS CLUB &mdash; NOTICE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Summer Hours &amp; Locker Rules</p><p class=\"mt-2\">Starting on June 1, Harbor Fitness Club will stay open until 11:00 p.m. on weekdays. We made this change <strong>[135]</strong> many members asked for more time to exercise after work.</p><p class=\"mt-2\">Our new indoor cycling class will also begin next month. The studio has twenty <strong>[136]</strong>, so please reserve your spot online at least two hours before class starts.</p><p class=\"mt-2\">Finally, please empty your locker before you go home each night. Items found inside after midnight will be moved to the lost-and-found box at the front desk.</p><p class=\"mt-2\">We hope you enjoy the <strong>[137]</strong> schedule and new classes! <strong>[138]</strong></p></div>",
+    "questions": [
+      {
+        "n": 135,
+        "q": "Select the best answer to complete blank [135].",
+        "options": ["because", "although", "unless", "or"],
+        "answer": "A",
+        "translation": "Chúng tôi thực hiện thay đổi này bởi vì nhiều hội viên đã yêu cầu có thêm thời gian tập luyện sau giờ làm.",
+        "explanation": "Mệnh đề sau nêu lý do cho việc câu lạc bộ mở cửa muộn hơn, nên dùng liên từ chỉ nguyên nhân 'because'.",
+        "vocab": [
+          ["weekday", "n", "ngày trong tuần"],
+          ["exercise", "v", "tập thể dục"],
+          ["member", "n", "hội viên"]
+        ]
+      },
+      {
+        "n": 136,
+        "q": "Select the best answer to complete blank [136].",
+        "options": ["bike", "bikes", "biking", "biked"],
+        "answer": "B",
+        "translation": "Phòng tập có hai mươi chiếc xe đạp, vì vậy vui lòng đặt chỗ trực tuyến ít nhất hai giờ trước khi lớp bắt đầu.",
+        "explanation": "Sau số từ 'twenty' cần danh từ đếm được số nhiều, nên chọn 'bikes'.",
+        "vocab": [
+          ["indoor cycling", "n", "đạp xe trong nhà"],
+          ["studio", "n", "phòng tập"],
+          ["reserve", "v", "đặt trước"]
+        ]
+      },
+      {
+        "n": 137,
+        "q": "Select the best answer to complete blank [137].",
+        "options": ["extend", "extended", "extending", "extension"],
+        "answer": "B",
+        "translation": "Chúng tôi hy vọng bạn sẽ hài lòng với lịch mở cửa được kéo dài và các lớp học mới!",
+        "explanation": "Đứng trước danh từ 'schedule' cần tính từ mang nghĩa bị động 'được kéo dài/mở rộng', nên dùng phân từ quá khứ làm tính từ 'extended'.",
+        "vocab": [
+          ["schedule", "n", "lịch trình"],
+          ["front desk", "n", "quầy lễ tân"],
+          ["enjoy", "v", "tận hưởng, thích"]
+        ]
+      },
+      {
+        "n": 138,
+        "q": "Which of the following sentences best fits in blank [138]?",
+        "options": [
+          "Please check our website every Friday for holiday hour updates.",
+          "Swimming lessons are offered only in the winter months.",
+          "Old gym towels were donated to a local hotel.",
+          "Please bring your own tennis racket to the front gate."
+        ],
+        "answer": "A",
+        "translation": "Vui lòng kiểm tra trang web của chúng tôi vào mỗi thứ Sáu để xem cập nhật giờ mở cửa dịp lễ.",
+        "explanation": "Đoạn cuối nói về lịch mở cửa kéo dài và lớp học mới của câu lạc bộ, nên câu kết phù hợp nhất là nhắc hội viên xem cập nhật giờ mở cửa dịp lễ trên trang web.",
+        "vocab": [
+          ["empty", "v", "làm trống, dọn sạch"],
+          ["holiday", "n", "ngày lễ"],
+          ["lost-and-found", "n", "nơi giữ đồ thất lạc"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 139-142 refer to the following announcement:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">BRIGHTCART ONLINE &mdash; DELIVERY UPDATE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Faster Weekend Shipping</p><p class=\"mt-2\">Great news for online shoppers! BrightCart now delivers orders on Saturdays and Sundays across twenty major cities. Orders placed before 3:00 p.m. will arrive the very next morning at no extra cost if you spend <strong>[139]</strong> fifty dollars.</p><p class=\"mt-2\">We have also simplified our return process. If a shirt or pair of shoes does not fit well, you can request a free pickup right from your home.</p><p class=\"mt-2\">All refunded money is sent back to your original payment card <strong>[140]</strong> three business days after our warehouse inspects the item. Visit our help page for <strong>[141]</strong> information. <strong>[142]</strong></p></div>",
+    "questions": [
+      {
+        "n": 139,
+        "q": "Select the best answer to complete blank [139].",
+        "options": ["at least", "as soon as", "instead of", "next to"],
+        "answer": "A",
+        "translation": "Các đơn hàng đặt trước 3 giờ chiều sẽ được giao ngay sáng hôm sau mà không tốn thêm phí nếu bạn chi tiêu ít nhất năm mươi đô-la.",
+        "explanation": "Cụm từ chỉ mức tối thiểu trước con số tiền tệ 'fifty dollars' là 'at least' (ít nhất).",
+        "vocab": [
+          ["major", "adj", "lớn, chính"],
+          ["extra cost", "n", "chi phí phát sinh"],
+          ["spend", "v", "chi tiêu"]
+        ]
+      },
+      {
+        "n": 140,
+        "q": "Select the best answer to complete blank [140].",
+        "options": ["within", "among", "during", "behind"],
+        "answer": "A",
+        "translation": "Toàn bộ tiền hoàn lại sẽ được chuyển về thẻ thanh toán ban đầu của bạn trong vòng ba ngày làm việc sau khi kho hàng kiểm tra sản phẩm.",
+        "explanation": "Giới từ 'within' đi với khoảng thời gian ('three business days') mang nghĩa 'trong vòng'. 'During' đi với sự kiện hoặc khoảng thời gian xác định, không dùng để chỉ hạn xử lý.",
+        "vocab": [
+          ["business day", "n", "ngày làm việc"],
+          ["inspect", "v", "kiểm tra"],
+          ["original", "adj", "ban đầu"]
+        ]
+      },
+      {
+        "n": 141,
+        "q": "Select the best answer to complete blank [141].",
+        "options": ["more", "many", "few", "several"],
+        "answer": "A",
+        "translation": "Hãy truy cập trang trợ giúp của chúng tôi để biết thêm thông tin.",
+        "explanation": "Danh từ 'information' là danh từ không đếm được nên chỉ đi được với 'more' ('more information'). Các từ 'many', 'few', 'several' đều đòi hỏi danh từ đếm được số nhiều.",
+        "vocab": [
+          ["refunded", "adj", "được hoàn lại"],
+          ["payment card", "n", "thẻ thanh toán"],
+          ["help page", "n", "trang trợ giúp"]
+        ]
+      },
+      {
+        "n": 142,
+        "q": "Which of the following sentences best fits in blank [142]?",
+        "options": [
+          "Our delivery drivers are hiring new warehouse managers.",
+          "There you can also track every step of your return shipment online.",
+          "The winter clothing sale ended two weeks ago.",
+          "Most customers prefer buying furniture in large stores."
+        ],
+        "answer": "B",
+        "translation": "Tại đó bạn cũng có thể theo dõi trực tuyến từng bước của đơn hàng trả lại.",
+        "explanation": "Câu trước giới thiệu trang trợ giúp ('Visit our help page'), nên câu tiếp theo dùng 'There' để chỉ trang web đó và giải thích thêm tính năng theo dõi đơn trả hàng trực tuyến là hợp lý nhất.",
+        "vocab": [
+          ["simplify", "v", "đơn giản hóa"],
+          ["pickup", "n", "việc đến lấy hàng"],
+          ["shipment", "n", "lô hàng, kiện hàng"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 143-146 refer to the following memo:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">INTERNAL MEMO &mdash; IT UPGRADE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: All Office Staff<br>From: Nadia Rahman, IT Director<br>Date: October 8</p><p class=\"mt-2\">This Friday evening, our technical team will upgrade the company cloud drive and install two <strong>[143]</strong> wireless printers on the fourth floor. Because the server must restart, shared folders will be offline from 7:00 p.m. until 10:00 p.m.</p><p class=\"mt-2\">Please save your work onto your local computer before <strong>[144]</strong> the office on Friday. On Monday morning, you will see a new shortcut icon on your desktop.</p><p class=\"mt-2\">If your laptop cannot connect to the new printers on Monday, please send a message to the IT help desk. A technician will come to your desk <strong>[145]</strong> your device quickly. <strong>[146]</strong></p></div>",
+    "questions": [
+      {
+        "n": 143,
+        "q": "Select the best answer to complete blank [143].",
+        "options": ["fast", "faster", "fastest", "fastly"],
+        "answer": "B",
+        "translation": "Tối thứ Sáu này, đội ngũ kỹ thuật của chúng tôi sẽ nâng cấp ổ đĩa đám mây công ty và lắp đặt hai máy in không dây nhanh hơn ở tầng bốn.",
+        "explanation": "Trong ngữ cảnh nâng cấp thiết bị văn phòng, máy in mới được thay thế có tốc độ 'nhanh hơn' trước đây nên dùng tính từ so sánh hơn 'faster'. 'Fastest' cần 'the', còn 'fastly' không tồn tại.",
+        "vocab": [
+          ["cloud drive", "n", "ổ đĩa lưu trữ đám mây"],
+          ["offline", "adj", "ngoại tuyến, ngừng kết nối"],
+          ["restart", "v", "khởi động lại"]
+        ]
+      },
+      {
+        "n": 144,
+        "q": "Select the best answer to complete blank [144].",
+        "options": ["leave", "leaving", "left", "to leave"],
+        "answer": "B",
+        "translation": "Vui lòng lưu công việc vào máy tính cá nhân trước khi rời văn phòng vào thứ Sáu.",
+        "explanation": "Sau giới từ 'before' khi không có chủ ngữ mới theo sau thì dùng danh động từ V-ing: 'before leaving'.",
+        "vocab": [
+          ["local computer", "n", "máy tính tại chỗ"],
+          ["shortcut icon", "n", "biểu tượng lối tắt"],
+          ["desktop", "n", "màn hình máy tính"]
+        ]
+      },
+      {
+        "n": 145,
+        "q": "Select the best answer to complete blank [145].",
+        "options": ["check", "checked", "to check", "checking"],
+        "answer": "C",
+        "translation": "Một kỹ thuật viên sẽ đến bàn làm việc của bạn để kiểm tra thiết bị nhanh chóng.",
+        "explanation": "Cần động từ nguyên mẫu có 'to' để chỉ mục đích ('to check your device' = để kiểm tra thiết bị của bạn).",
+        "vocab": [
+          ["help desk", "n", "bộ phận hỗ trợ"],
+          ["device", "n", "thiết bị"],
+          ["connect", "v", "kết nối"]
+        ]
+      },
+      {
+        "n": 146,
+        "q": "Which of the following sentences best fits in blank [146]?",
+        "options": [
+          "We appreciate your patience while we improve our office network.",
+          "The parking garage is closed for cleaning on Sunday.",
+          "Staff meals will be served in the cafeteria at noon.",
+          "Please return all library books before the summer break."
+        ],
+        "answer": "A",
+        "translation": "Chúng tôi trân trọng sự kiên nhẫn của các bạn trong thời gian chúng tôi cải thiện mạng văn phòng.",
+        "explanation": "Đây là câu kết của thông báo nội bộ về việc nâng cấp hệ thống mạng và máy in văn phòng, nên lời cảm ơn nhân viên đã kiên nhẫn trong lúc nâng cấp hệ thống là phù hợp nhất.",
+        "vocab": [
+          ["appreciate", "v", "trân trọng, cảm kích"],
+          ["patience", "n", "sự kiên nhẫn"],
+          ["upgrade", "v", "nâng cấp"]
+        ]
+      }
+    ]
+  }
+]

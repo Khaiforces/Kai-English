@@ -1,0 +1,821 @@
+[
+  {
+    "id": 32,
+    "part": 3,
+    "passageTitle": "Questions 32-34 refer to the following conversation:",
+    "audioScript": "Woman: Good afternoon, City Bookstore. How can I help you?\nMan: Hi, I am looking for a beginner's Spanish dictionary. Do you have any in stock?\nWoman: Yes, we have two sizes on the language shelf near the back. Would you like a pocket size or a large desk edition?\nMan: A pocket size would be great because I want to carry it in my backpack.",
+    "questionText": "Where does the woman work?",
+    "options": [
+      "At a language school",
+      "At a bookstore",
+      "At a public library",
+      "At a travel agency"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người phụ nữ làm việc ở đâu?\n(A) Tại một trường ngoại ngữ\n(B) Tại một hiệu sách\n(C) Tại một thư viện công cộng\n(D) Tại một công ty du lịch",
+    "explanation": "Người phụ nữ mở đầu cuộc gọi bằng 'Good afternoon, City Bookstore', nên cô ấy làm việc tại một hiệu sách như ở (B).",
+    "vocab": [
+      ["bookstore", "n", "hiệu sách"],
+      ["dictionary", "n", "từ điển"],
+      ["in stock", "phr", "còn hàng"]
+    ]
+  },
+  {
+    "id": 33,
+    "part": 3,
+    "passageTitle": "Questions 32-34 refer to the following conversation:",
+    "audioScript": "Woman: Good afternoon, City Bookstore. How can I help you?\nMan: Hi, I am looking for a beginner's Spanish dictionary. Do you have any in stock?\nWoman: Yes, we have two sizes on the language shelf near the back. Would you like a pocket size or a large desk edition?\nMan: A pocket size would be great because I want to carry it in my backpack.",
+    "questionText": "What is the man looking for?",
+    "options": [
+      "A travel guidebook",
+      "A Spanish dictionary",
+      "A new backpack",
+      "A children's storybook"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người đàn ông đang tìm mua thứ gì?\n(A) Một cuốn sách hướng dẫn du lịch\n(B) Một cuốn từ điển tiếng Tây Ban Nha\n(C) Một chiếc ba lô mới\n(D) Một cuốn truyện thiếu nhi",
+    "explanation": "Người đàn ông nói rõ 'I am looking for a beginner's Spanish dictionary', khớp với phương án (B).",
+    "vocab": [
+      ["shelf", "n", "kệ sách"],
+      ["pocket size", "n", "cỡ bỏ túi"],
+      ["backpack", "n", "ba lô"]
+    ]
+  },
+  {
+    "id": 34,
+    "part": 3,
+    "passageTitle": "Questions 32-34 refer to the following conversation:",
+    "audioScript": "Woman: Good afternoon, City Bookstore. How can I help you?\nMan: Hi, I am looking for a beginner's Spanish dictionary. Do you have any in stock?\nWoman: Yes, we have two sizes on the language shelf near the back. Would you like a pocket size or a large desk edition?\nMan: A pocket size would be great because I want to carry it in my backpack.",
+    "questionText": "Which size does the man choose?",
+    "options": [
+      "The pocket size",
+      "The large desk edition",
+      "Both sizes",
+      "He decides not to buy one."
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Người đàn ông chọn kích cỡ nào?\n(A) Cỡ bỏ túi\n(B) Bản lớn để bàn\n(C) Cả hai kích cỡ\n(D) Anh ấy quyết định không mua.",
+    "explanation": "Người đàn ông trả lời 'A pocket size would be great because I want to carry it in my backpack', khớp với phương án (A).",
+    "vocab": [
+      ["edition", "n", "phiên bản, ấn bản"],
+      ["carry", "v", "mang theo"],
+      ["choose", "v", "lựa chọn"]
+    ]
+  },
+  {
+    "id": 35,
+    "part": 3,
+    "passageTitle": "Questions 35-37 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, Anna. Have you seen the blue folder for the Johnson project?\nWoman: I think Mark borrowed it before lunch. He needed to check the price list inside.\nMan: Oh, right. Do you know when he will be back at his desk?\nWoman: He went to the post office to mail some letters, so he should return in about ten minutes.",
+    "questionText": "What is the man looking for?",
+    "options": [
+      "A price tag",
+      "A blue folder",
+      "Some mail stamps",
+      "His lunch bag"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người đàn ông đang tìm kiếm thứ gì?\n(A) Một nhãn giá\n(B) Một bìa hồ sơ màu xanh dương\n(C) Một ít tem thư\n(D) Túi đồ ăn trưa của anh ấy",
+    "explanation": "Người đàn ông hỏi 'Have you seen the blue folder for the Johnson project?', nên anh ấy đang tìm bìa hồ sơ màu xanh dương như ở (B).",
+    "vocab": [
+      ["folder", "n", "bìa đựng hồ sơ"],
+      ["price list", "n", "bảng giá"],
+      ["borrow", "v", "mượn"]
+    ]
+  },
+  {
+    "id": 36,
+    "part": 3,
+    "passageTitle": "Questions 35-37 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, Anna. Have you seen the blue folder for the Johnson project?\nWoman: I think Mark borrowed it before lunch. He needed to check the price list inside.\nMan: Oh, right. Do you know when he will be back at his desk?\nWoman: He went to the post office to mail some letters, so he should return in about ten minutes.",
+    "questionText": "Who has the item right now?",
+    "options": [
+      "Anna",
+      "Mr. Johnson",
+      "Mark",
+      "The receptionist"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Ai đang giữ món đồ đó lúc này?\n(A) Anna\n(B) Ông Johnson\n(C) Mark\n(D) Nhân viên lễ tân",
+    "explanation": "Anna nói 'I think Mark borrowed it before lunch', cho biết Mark đang cầm bìa hồ sơ đó như ở (C).",
+    "vocab": [
+      ["project", "n", "dự án"],
+      ["check", "v", "kiểm tra"],
+      ["desk", "n", "bàn làm việc"]
+    ]
+  },
+  {
+    "id": 37,
+    "part": 3,
+    "passageTitle": "Questions 35-37 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, Anna. Have you seen the blue folder for the Johnson project?\nWoman: I think Mark borrowed it before lunch. He needed to check the price list inside.\nMan: Oh, right. Do you know when he will be back at his desk?\nWoman: He went to the post office to mail some letters, so he should return in about ten minutes.",
+    "questionText": "Why did Mark leave the office?",
+    "options": [
+      "To buy office supplies",
+      "To meet a new client",
+      "To mail some letters",
+      "To pick up lunch"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao Mark rời khỏi văn phòng?\n(A) Để mua đồ dùng văn phòng\n(B) Để gặp một khách hàng mới\n(C) Để gửi vài lá thư\n(D) Để đi lấy bữa trưa",
+    "explanation": "Anna giải thích 'He went to the post office to mail some letters', khớp hoàn toàn với phương án (C).",
+    "vocab": [
+      ["mail", "v", "gửi thư"],
+      ["letter", "n", "lá thư"],
+      ["return", "v", "quay trở lại"]
+    ]
+  },
+  {
+    "id": 38,
+    "part": 3,
+    "passageTitle": "Questions 38-40 refer to the following conversation:",
+    "audioScript": "Woman: Welcome to Green Park Hotel. Checking in?\nMan: Yes, my name is Daniel Kim. I reserved a single room for two nights.\nWoman: Let me check our computer. Ah, yes, Mr. Kim. Your room is on the fourth floor, room 408. Here is your key card.\nMan: Thank you. What time is breakfast served in the morning?",
+    "questionText": "Where are the speakers?",
+    "options": [
+      "At an airport counter",
+      "At a hotel front desk",
+      "At a coffee shop",
+      "At an apartment building"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Những người nói đang ở đâu?\n(A) Tại quầy ở sân bay\n(B) Tại quầy lễ tân khách sạn\n(C) Tại một quán cà phê\n(D) Tại một tòa nhà chung cư",
+    "explanation": "Người phụ nữ chào 'Welcome to Green Park Hotel. Checking in?' và đưa thẻ phòng, nên họ đang ở quầy lễ tân khách sạn như ở (B).",
+    "vocab": [
+      ["check in", "phr", "làm thủ tục nhận phòng"],
+      ["reserve", "v", "đặt trước"],
+      ["key card", "n", "thẻ từ mở phòng"]
+    ]
+  },
+  {
+    "id": 39,
+    "part": 3,
+    "passageTitle": "Questions 38-40 refer to the following conversation:",
+    "audioScript": "Woman: Welcome to Green Park Hotel. Checking in?\nMan: Yes, my name is Daniel Kim. I reserved a single room for two nights.\nWoman: Let me check our computer. Ah, yes, Mr. Kim. Your room is on the fourth floor, room 408. Here is your key card.\nMan: Thank you. What time is breakfast served in the morning?",
+    "questionText": "How long will the man stay?",
+    "options": [
+      "One night",
+      "Two nights",
+      "Three nights",
+      "Four nights"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người đàn ông sẽ ở lại bao lâu?\n(A) Một đêm\n(B) Hai đêm\n(C) Ba đêm\n(D) Bốn đêm",
+    "explanation": "Người đàn ông nói 'I reserved a single room for two nights', khớp với phương án (B).",
+    "vocab": [
+      ["single room", "n", "phòng đơn"],
+      ["fourth floor", "n", "tầng bốn"],
+      ["serve", "v", "phục vụ"]
+    ]
+  },
+  {
+    "id": 40,
+    "part": 3,
+    "passageTitle": "Questions 38-40 refer to the following conversation:",
+    "audioScript": "Woman: Welcome to Green Park Hotel. Checking in?\nMan: Yes, my name is Daniel Kim. I reserved a single room for two nights.\nWoman: Let me check our computer. Ah, yes, Mr. Kim. Your room is on the fourth floor, room 408. Here is your key card.\nMan: Thank you. What time is breakfast served in the morning?",
+    "questionText": "What does the man ask about at the end?",
+    "options": [
+      "The Wi-Fi password",
+      "Checkout time",
+      "Breakfast hours",
+      "Airport shuttle service"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người đàn ông hỏi về điều gì ở cuối hội thoại?\n(A) Mật khẩu Wi-Fi\n(B) Giờ trả phòng\n(C) Giờ phục vụ bữa sáng\n(D) Dịch vụ xe đưa đón sân bay",
+    "explanation": "Câu cuối cùng người đàn ông hỏi 'What time is breakfast served in the morning?', tức là hỏi giờ ăn sáng như ở (C).",
+    "vocab": [
+      ["breakfast", "n", "bữa sáng"],
+      ["checkout", "n", "trả phòng"],
+      ["shuttle", "n", "xe đưa đón"]
+    ]
+  },
+  {
+    "id": 41,
+    "part": 3,
+    "passageTitle": "Questions 41-43 refer to the following conversation:",
+    "audioScript": "Man: Hi, Lisa. Are you ready for the team meeting at two o'clock?\nWoman: Almost ready. I am just printing the sales charts for everyone.\nMan: Do we have enough chairs in Conference Room A?\nWoman: I checked earlier, and there are ten chairs. Since only eight people are attending today, we are all set.",
+    "questionText": "What is the woman doing right now?",
+    "options": [
+      "Booking a meeting room",
+      "Printing sales charts",
+      "Writing an email",
+      "Calling a client"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người phụ nữ đang làm gì ngay lúc này?\n(A) Đặt phòng họp\n(B) In biểu đồ doanh số\n(C) Viết một email\n(D) Gọi điện cho khách hàng",
+    "explanation": "Người phụ nữ nói 'I am just printing the sales charts for everyone', khớp với phương án (B).",
+    "vocab": [
+      ["sales chart", "n", "biểu đồ doanh số"],
+      ["attend", "v", "tham dự"],
+      ["all set", "phr", "đã sẵn sàng hết"]
+    ]
+  },
+  {
+    "id": 42,
+    "part": 3,
+    "passageTitle": "Questions 41-43 refer to the following conversation:",
+    "audioScript": "Man: Hi, Lisa. Are you ready for the team meeting at two o'clock?\nWoman: Almost ready. I am just printing the sales charts for everyone.\nMan: Do we have enough chairs in Conference Room A?\nWoman: I checked earlier, and there are ten chairs. Since only eight people are attending today, we are all set.",
+    "questionText": "When will the meeting start?",
+    "options": [
+      "At 1:00 P.M.",
+      "At 2:00 P.M.",
+      "At 8:00 A.M.",
+      "At 10:00 A.M."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Cuộc họp sẽ bắt đầu lúc mấy giờ?\n(A) Lúc 1 giờ chiều.\n(B) Lúc 2 giờ chiều.\n(C) Lúc 8 giờ sáng.\n(D) Lúc 10 giờ sáng.",
+    "explanation": "Người đàn ông hỏi 'Are you ready for the team meeting at two o'clock?', nên cuộc họp bắt đầu lúc 2 giờ chiều như ở (B).",
+    "vocab": [
+      ["team meeting", "n", "cuộc họp nhóm"],
+      ["earlier", "adv", "trước đó, sớm hơn"],
+      ["enough", "adj", "đủ"]
+    ]
+  },
+  {
+    "id": 43,
+    "part": 3,
+    "passageTitle": "Questions 41-43 refer to the following conversation:",
+    "audioScript": "Man: Hi, Lisa. Are you ready for the team meeting at two o'clock?\nWoman: Almost ready. I am just printing the sales charts for everyone.\nMan: Do we have enough chairs in Conference Room A?\nWoman: I checked earlier, and there are ten chairs. Since only eight people are attending today, we are all set.",
+    "questionText": "How many people will attend the meeting today?",
+    "options": [
+      "Two",
+      "Eight",
+      "Ten",
+      "Twelve"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Có bao nhiêu người sẽ tham dự cuộc họp hôm nay?\n(A) Hai người\n(B) Tám người\n(C) Mười người\n(D) Mười hai người",
+    "explanation": "Người phụ nữ nói 'only eight people are attending today', nên số người tham dự là 8 người như ở (B). 10 là số lượng ghế trong phòng.",
+    "vocab": [
+      ["chair", "n", "cái ghế"],
+      ["conference room", "n", "phòng hội nghị"],
+      ["ready", "adj", "sẵn sàng"]
+    ]
+  },
+  {
+    "id": 44,
+    "part": 3,
+    "passageTitle": "Questions 44-46 refer to the following conversation:",
+    "audioScript": "Woman: Good morning. I would like to buy a monthly bus pass, please.\nMan: Certainly. A regular monthly pass is forty-five dollars. Are you a student?\nWoman: No, I work at the hospital nearby.\nMan: Okay, then it is forty-five dollars. You can pay by cash or credit card.",
+    "questionText": "What does the woman want to buy?",
+    "options": [
+      "A train ticket",
+      "A monthly bus pass",
+      "A city map",
+      "A parking permit"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người phụ nữ muốn mua gì?\n(A) Một vé tàu hỏa\n(B) Một vé xe buýt tháng\n(C) Một bản đồ thành phố\n(D) Một thẻ đỗ xe",
+    "explanation": "Người phụ nữ nói ngay đầu câu 'I would like to buy a monthly bus pass, please', khớp với phương án (B).",
+    "vocab": [
+      ["bus pass", "n", "vé/thẻ đi xe buýt"],
+      ["monthly", "adj", "hàng tháng"],
+      ["nearby", "adv", "gần đây"]
+    ]
+  },
+  {
+    "id": 45,
+    "part": 3,
+    "passageTitle": "Questions 44-46 refer to the following conversation:",
+    "audioScript": "Woman: Good morning. I would like to buy a monthly bus pass, please.\nMan: Certainly. A regular monthly pass is forty-five dollars. Are you a student?\nWoman: No, I work at the hospital nearby.\nMan: Okay, then it is forty-five dollars. You can pay by cash or credit card.",
+    "questionText": "Where does the woman work?",
+    "options": [
+      "At a school",
+      "At a bus station",
+      "At a hospital",
+      "At a bank"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người phụ nữ làm việc ở đâu?\n(A) Tại một trường học\n(B) Tại một trạm xe buýt\n(C) Tại một bệnh viện\n(D) Tại một ngân hàng",
+    "explanation": "Người phụ nữ nói 'I work at the hospital nearby', khớp với phương án (C).",
+    "vocab": [
+      ["hospital", "n", "bệnh viện"],
+      ["student", "n", "sinh viên, học sinh"],
+      ["regular", "adj", "thông thường"]
+    ]
+  },
+  {
+    "id": 46,
+    "part": 3,
+    "passageTitle": "Questions 44-46 refer to the following conversation:",
+    "audioScript": "Woman: Good morning. I would like to buy a monthly bus pass, please.\nMan: Certainly. A regular monthly pass is forty-five dollars. Are you a student?\nWoman: No, I work at the hospital nearby.\nMan: Okay, then it is forty-five dollars. You can pay by cash or credit card.",
+    "questionText": "How much does the woman have to pay?",
+    "options": [
+      "Twenty-five dollars",
+      "Thirty-five dollars",
+      "Forty-five dollars",
+      "Fifty-five dollars"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người phụ nữ phải trả bao nhiêu tiền?\n(A) Hai mươi lăm đô la\n(B) Ba mươi lăm đô la\n(C) Bốn mươi lăm đô la\n(D) Năm mươi lăm đô la",
+    "explanation": "Nhân viên bán vé xác nhận 'Okay, then it is forty-five dollars', khớp với phương án (C).",
+    "vocab": [
+      ["cash", "n", "tiền mặt"],
+      ["credit card", "n", "thẻ tín dụng"],
+      ["pay", "v", "trả tiền, thanh toán"]
+    ]
+  },
+  {
+    "id": 47,
+    "part": 3,
+    "passageTitle": "Questions 47-49 refer to the following conversation with three speakers:",
+    "audioScript": "Man: Hi, Emma and Rachel. We need to choose a date for the office picnic next month.\nWoman: How about Saturday, June twelfth?\nWoman 2: I am afraid I will be out of town that weekend. What about the following Saturday, June nineteenth?\nMan: June nineteenth works for me. Emma, are you free on the nineteenth?\nWoman: Yes, I have nothing planned that day. Let's pick June nineteenth.",
+    "questionText": "What are the speakers planning?",
+    "options": [
+      "A training seminar",
+      "An office picnic",
+      "A birthday party",
+      "A company dinner"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Những người nói đang lên kế hoạch cho sự kiện gì?\n(A) Một hội thảo đào tạo\n(B) Một buổi dã ngoại của văn phòng\n(C) Một bữa tiệc sinh nhật\n(D) Một bữa tối công ty",
+    "explanation": "Người đàn ông nói 'We need to choose a date for the office picnic next month', khớp với phương án (B).",
+    "vocab": [
+      ["picnic", "n", "buổi dã ngoại"],
+      ["out of town", "phr", "đi vắng, ra khỏi thành phố"],
+      ["plan", "v", "lên kế hoạch"]
+    ]
+  },
+  {
+    "id": 48,
+    "part": 3,
+    "passageTitle": "Questions 47-49 refer to the following conversation with three speakers:",
+    "audioScript": "Man: Hi, Emma and Rachel. We need to choose a date for the office picnic next month.\nWoman: How about Saturday, June twelfth?\nWoman 2: I am afraid I will be out of town that weekend. What about the following Saturday, June nineteenth?\nMan: June nineteenth works for me. Emma, are you free on the nineteenth?\nWoman: Yes, I have nothing planned that day. Let's pick June nineteenth.",
+    "questionText": "Why does the second woman suggest changing the first date?",
+    "options": [
+      "The park is closed on June 12.",
+      "She will be out of town.",
+      "It is supposed to rain.",
+      "She has to work overtime."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao người phụ nữ thứ hai đề xuất đổi ngày đầu tiên?\n(A) Công viên đóng cửa vào ngày 12 tháng 6.\n(B) Cô ấy sẽ đi vắng khỏi thành phố.\n(C) Dự báo trời sẽ mưa.\n(D) Cô ấy phải làm thêm giờ.",
+    "explanation": "Người phụ nữ thứ hai nói 'I am afraid I will be out of town that weekend', khớp với phương án (B).",
+    "vocab": [
+      ["suggest", "v", "đề xuất"],
+      ["weekend", "n", "cuối tuần"],
+      ["following", "adj", "tiếp theo"]
+    ]
+  },
+  {
+    "id": 49,
+    "part": 3,
+    "passageTitle": "Questions 47-49 refer to the following conversation with three speakers:",
+    "audioScript": "Man: Hi, Emma and Rachel. We need to choose a date for the office picnic next month.\nWoman: How about Saturday, June twelfth?\nWoman 2: I am afraid I will be out of town that weekend. What about the following Saturday, June nineteenth?\nMan: June nineteenth works for me. Emma, are you free on the nineteenth?\nWoman: Yes, I have nothing planned that day. Let's pick June nineteenth.",
+    "questionText": "When will the event take place?",
+    "options": [
+      "On June 12",
+      "On June 13",
+      "On June 19",
+      "On June 26"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Sự kiện sẽ diễn ra vào ngày nào?\n(A) Ngày 12 tháng 6\n(B) Ngày 13 tháng 6\n(C) Ngày 19 tháng 6\n(D) Ngày 26 tháng 6",
+    "explanation": "Cả ba người đều đồng ý chọn ngày thứ Bảy tuần sau đó: 'Let's pick June nineteenth', khớp với phương án (C).",
+    "vocab": [
+      ["take place", "phr", "diễn ra"],
+      ["free", "adj", "rảnh rỗi"],
+      ["pick", "v", "chọn"]
+    ]
+  },
+  {
+    "id": 50,
+    "part": 3,
+    "passageTitle": "Questions 50-52 refer to the following conversation:",
+    "audioScript": "Woman: Hello, I bought this electric kettle here three days ago, but it does not turn on when I plug it in.\nMan: I am very sorry about that. Do you have your receipt with you?\nWoman: Yes, here it is. Can I exchange it for a new one?\nMan: Of course. Let me get a replacement kettle from the shelf for you right now.",
+    "questionText": "What problem does the woman have with the kettle?",
+    "options": [
+      "It is the wrong color.",
+      "It is too small.",
+      "It does not turn on.",
+      "Its lid is broken."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người phụ nữ gặp vấn đề gì với chiếc ấm đun nước?\n(A) Nó bị sai màu.\n(B) Nó quá nhỏ.\n(C) Nó không bật lên được.\n(D) Nắp của nó bị vỡ.",
+    "explanation": "Người phụ nữ nói 'it does not turn on when I plug it in' (khi cắm điện nó không bật lên), khớp với phương án (C).",
+    "vocab": [
+      ["electric kettle", "n", "ấm đun nước siêu tốc"],
+      ["turn on", "phr", "bật lên"],
+      ["plug in", "phr", "cắm điện"]
+    ]
+  },
+  {
+    "id": 51,
+    "part": 3,
+    "passageTitle": "Questions 50-52 refer to the following conversation:",
+    "audioScript": "Woman: Hello, I bought this electric kettle here three days ago, but it does not turn on when I plug it in.\nMan: I am very sorry about that. Do you have your receipt with you?\nWoman: Yes, here it is. Can I exchange it for a new one?\nMan: Of course. Let me get a replacement kettle from the shelf for you right now.",
+    "questionText": "What does the man ask the woman for?",
+    "options": [
+      "Her phone number",
+      "Her receipt",
+      "Her ID card",
+      "The original box"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người đàn ông hỏi xin người phụ nữ thứ gì?\n(A) Số điện thoại của cô ấy\n(B) Hóa đơn mua hàng của cô ấy\n(C) Thẻ căn cước của cô ấy\n(D) Chiếc hộp ban đầu",
+    "explanation": "Nhân viên cửa hàng hỏi 'Do you have your receipt with you?', khớp với phương án (B).",
+    "vocab": [
+      ["receipt", "n", "hóa đơn, biên lai"],
+      ["exchange", "v", "đổi (hàng)"],
+      ["replacement", "n", "sản phẩm thay thế"]
+    ]
+  },
+  {
+    "id": 52,
+    "part": 3,
+    "passageTitle": "Questions 50-52 refer to the following conversation:",
+    "audioScript": "Woman: Hello, I bought this electric kettle here three days ago, but it does not turn on when I plug it in.\nMan: I am very sorry about that. Do you have your receipt with you?\nWoman: Yes, here it is. Can I exchange it for a new one?\nMan: Of course. Let me get a replacement kettle from the shelf for you right now.",
+    "questionText": "What will the man do next?",
+    "options": [
+      "Give the woman a refund",
+      "Call a repair technician",
+      "Get a new kettle from the shelf",
+      "Test the old kettle"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người đàn ông sẽ làm gì tiếp theo?\n(A) Hoàn tiền cho người phụ nữ\n(B) Gọi thợ sửa chữa\n(C) Lấy một chiếc ấm mới từ trên kệ\n(D) Kiểm tra chiếc ấm cũ",
+    "explanation": "Người đàn ông nói 'Let me get a replacement kettle from the shelf for you right now', khớp với phương án (C).",
+    "vocab": [
+      ["refund", "n", "tiền hoàn lại"],
+      ["of course", "phr", "tất nhiên rồi"],
+      ["right now", "adv", "ngay bây giờ"]
+    ]
+  },
+  {
+    "id": 53,
+    "part": 3,
+    "passageTitle": "Questions 53-55 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, does this train stop at Central Station?\nWoman: No, this is the express train to North Beach. You need the local train on platform three.\nMan: Oh, thank you! When is the next local train coming?\nWoman: In about five minutes. You have plenty of time to walk over there.",
+    "questionText": "Where is the man trying to go?",
+    "options": [
+      "To North Beach",
+      "To Central Station",
+      "To Platform Two",
+      "To the airport"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người đàn ông đang cố gắng đi đến đâu?\n(A) Đến Bãi biển Bắc\n(B) Đến Ga Trung tâm\n(C) Đến Sân ga số Hai\n(D) Đến sân bay",
+    "explanation": "Người đàn ông hỏi 'does this train stop at Central Station?', cho thấy điểm đến của anh ấy là Central Station như ở (B).",
+    "vocab": [
+      ["express train", "n", "tàu tốc hành (ít dừng)"],
+      ["local train", "n", "tàu thường (dừng nhiều trạm)"],
+      ["platform", "n", "sân ga, ke ga"]
+    ]
+  },
+  {
+    "id": 54,
+    "part": 3,
+    "passageTitle": "Questions 53-55 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, does this train stop at Central Station?\nWoman: No, this is the express train to North Beach. You need the local train on platform three.\nMan: Oh, thank you! When is the next local train coming?\nWoman: In about five minutes. You have plenty of time to walk over there.",
+    "questionText": "Which platform should the man go to?",
+    "options": [
+      "Platform 1",
+      "Platform 2",
+      "Platform 3",
+      "Platform 5"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người đàn ông nên đi tới sân ga số mấy?\n(A) Sân ga số 1\n(B) Sân ga số 2\n(C) Sân ga số 3\n(D) Sân ga số 5",
+    "explanation": "Người phụ nữ chỉ dẫn 'You need the local train on platform three', khớp với phương án (C).",
+    "vocab": [
+      ["station", "n", "nhà ga"],
+      ["plenty of", "phr", "rất nhiều, dư dả"],
+      ["walk over", "phr", "đi bộ sang"]
+    ]
+  },
+  {
+    "id": 55,
+    "part": 3,
+    "passageTitle": "Questions 53-55 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, does this train stop at Central Station?\nWoman: No, this is the express train to North Beach. You need the local train on platform three.\nMan: Oh, thank you! When is the next local train coming?\nWoman: In about five minutes. You have plenty of time to walk over there.",
+    "questionText": "How soon will the next local train arrive?",
+    "options": [
+      "In two minutes",
+      "In five minutes",
+      "In ten minutes",
+      "In fifteen minutes"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Bao lâu nữa chuyến tàu thường tiếp theo sẽ đến?\n(A) Trong hai phút nữa\n(B) Trong năm phút nữa\n(C) Trong mười phút nữa\n(D) Trong mười lăm phút nữa",
+    "explanation": "Người phụ nữ trả lời 'In about five minutes', khớp với phương án (B).",
+    "vocab": [
+      ["arrive", "v", "đến nơi"],
+      ["next", "adj", "tiếp theo"],
+      ["minute", "n", "phút"]
+    ]
+  },
+  {
+    "id": 56,
+    "part": 3,
+    "passageTitle": "Questions 56-58 refer to the following conversation:",
+    "audioScript": "Woman: Good morning, Kevin. Did you finish checking the bakery's morning delivery?\nMan: Almost. The flour and sugar arrived on time, and all thirty bags look fine.\nWoman: Great. What about the fresh milk and butter?\nMan: The driver said the dairy truck is running twenty minutes late because of heavy traffic, so it will be here around eight thirty.",
+    "questionText": "Where do the speakers most likely work?",
+    "options": [
+      "At a bakery",
+      "At a dairy farm",
+      "At a trucking company",
+      "At a flower shop"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Những người nói có khả năng cao nhất đang làm việc ở đâu?\n(A) Tại một tiệm bánh\n(B) Tại một trang trại bò sữa\n(C) Tại một công ty vận tải\n(D) Tại một cửa hàng hoa",
+    "explanation": "Người phụ nữ hỏi 'Did you finish checking the bakery's morning delivery?', nên họ làm việc tại một tiệm bánh như ở (A).",
+    "vocab": [
+      ["bakery", "n", "tiệm bánh"],
+      ["flour", "n", "bột mì"],
+      ["dairy", "adj", "thuộc về sữa/chế phẩm sữa"]
+    ]
+  },
+  {
+    "id": 57,
+    "part": 3,
+    "passageTitle": "Questions 56-58 refer to the following conversation:",
+    "audioScript": "Woman: Good morning, Kevin. Did you finish checking the bakery's morning delivery?\nMan: Almost. The flour and sugar arrived on time, and all thirty bags look fine.\nWoman: Great. What about the fresh milk and butter?\nMan: The driver said the dairy truck is running twenty minutes late because of heavy traffic, so it will be here around eight thirty.",
+    "questionText": "Which items have already arrived?",
+    "options": [
+      "Milk and butter",
+      "Flour and sugar",
+      "Eggs and fruit",
+      "Coffee and tea"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Những mặt hàng nào đã được giao tới rồi?\n(A) Sữa và bơ\n(B) Bột mì và đường\n(C) Trứng và trái cây\n(D) Cà phê và trà",
+    "explanation": "Kevin nói 'The flour and sugar arrived on time', tức là bột mì và đường đã đến rồi như ở (B).",
+    "vocab": [
+      ["on time", "phr", "đúng giờ"],
+      ["butter", "n", "bơ"],
+      ["heavy traffic", "n", "kẹt xe, giao thông đông đúc"]
+    ]
+  },
+  {
+    "id": 58,
+    "part": 3,
+    "passageTitle": "Questions 56-58 refer to the following conversation:",
+    "audioScript": "Woman: Good morning, Kevin. Did you finish checking the bakery's morning delivery?\nMan: Almost. The flour and sugar arrived on time, and all thirty bags look fine.\nWoman: Great. What about the fresh milk and butter?\nMan: The driver said the dairy truck is running twenty minutes late because of heavy traffic, so it will be here around eight thirty.",
+    "questionText": "Why is the dairy truck late?",
+    "options": [
+      "The truck broke down.",
+      "The driver got lost.",
+      "There is heavy traffic.",
+      "The order was placed late."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tại sao xe tải chở sữa lại đến muộn?\n(A) Xe tải bị hỏng.\n(B) Tài xế bị lạc đường.\n(C) Giao thông bị ùn tắc.\n(D) Đơn hàng được đặt muộn.",
+    "explanation": "Kevin giải thích 'running twenty minutes late because of heavy traffic', khớp với phương án (C).",
+    "vocab": [
+      ["late", "adj", "muộn, trễ"],
+      ["driver", "n", "tài xế"],
+      ["truck", "n", "xe tải"]
+    ]
+  },
+  {
+    "id": 59,
+    "part": 3,
+    "passageTitle": "Questions 59-61 refer to the following conversation:",
+    "audioScript": "Man: Hi, Julia. Have you heard about the new gym near our office?\nWoman: Yes, I saw the sign yesterday! It is right next to the subway entrance.\nMan: They are offering a free one-week trial for local office workers this month. I am going to sign up after work.\nWoman: That sounds great. Can I join you? I want to try their evening yoga class.",
+    "questionText": "Where is the new gym located?",
+    "options": [
+      "Inside their office building",
+      "Next to the subway entrance",
+      "Across from the city park",
+      "Behind a supermarket"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Phòng tập thể dục mới nằm ở đâu?\n(A) Bên trong tòa nhà văn phòng của họ\n(B) Ngay cạnh lối vào tàu điện ngầm\n(C) Đối diện công viên thành phố\n(D) Phía sau một siêu thị",
+    "explanation": "Julia nói 'It is right next to the subway entrance', khớp với phương án (B).",
+    "vocab": [
+      ["gym", "n", "phòng tập thể dục"],
+      ["entrance", "n", "lối vào"],
+      ["sign", "n", "biển hiệu"]
+    ]
+  },
+  {
+    "id": 60,
+    "part": 3,
+    "passageTitle": "Questions 59-61 refer to the following conversation:",
+    "audioScript": "Man: Hi, Julia. Have you heard about the new gym near our office?\nWoman: Yes, I saw the sign yesterday! It is right next to the subway entrance.\nMan: They are offering a free one-week trial for local office workers this month. I am going to sign up after work.\nWoman: That sounds great. Can I join you? I want to try their evening yoga class.",
+    "questionText": "What special offer does the gym have this month?",
+    "options": [
+      "A free water bottle",
+      "Half-price yoga mats",
+      "A free one-week trial",
+      "Free parking for members"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Tháng này phòng tập có ưu đãi đặc biệt gì?\n(A) Tặng bình nước miễn phí\n(B) Giảm nửa giá thảm tập yoga\n(C) Tập thử miễn phí một tuần\n(D) Miễn phí đỗ xe cho hội viên",
+    "explanation": "Người đàn ông cho biết 'They are offering a free one-week trial for local office workers this month', khớp với phương án (C).",
+    "vocab": [
+      ["offer", "v", "cung cấp, ưu đãi"],
+      ["trial", "n", "dùng thử, tập thử"],
+      ["sign up", "phr", "đăng ký"]
+    ]
+  },
+  {
+    "id": 61,
+    "part": 3,
+    "passageTitle": "Questions 59-61 refer to the following conversation:",
+    "audioScript": "Man: Hi, Julia. Have you heard about the new gym near our office?\nWoman: Yes, I saw the sign yesterday! It is right next to the subway entrance.\nMan: They are offering a free one-week trial for local office workers this month. I am going to sign up after work.\nWoman: That sounds great. Can I join you? I want to try their evening yoga class.",
+    "questionText": "What class does the woman want to try?",
+    "options": [
+      "A swimming class",
+      "An evening yoga class",
+      "A morning dance class",
+      "A boxing class"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người phụ nữ muốn thử lớp học nào?\n(A) Lớp bơi lội\n(B) Lớp yoga buổi tối\n(C) Lớp nhảy buổi sáng\n(D) Lớp đấm bốc",
+    "explanation": "Julia nói 'I want to try their evening yoga class', khớp hoàn toàn với phương án (B).",
+    "vocab": [
+      ["join", "v", "tham gia cùng"],
+      ["evening", "n", "buổi tối"],
+      ["try", "v", "thử"]
+    ]
+  },
+  {
+    "id": 62,
+    "part": 3,
+    "passageTitle": "Questions 62-64 refer to the following conversation:",
+    "audioScript": "Woman: Good afternoon, Dr. Patel's office. This is Maya speaking.\nMan: Hi Maya, this is Tom Wilson. I need to pick up a copy of my medical test results today.\nWoman: Sure, Mr. Wilson. We are open until five thirty this afternoon. Just bring a photo ID when you come.\nMan: Got it. I will stop by around four o'clock.",
+    "questionText": "Why is the man calling?",
+    "options": [
+      "To schedule a blood test",
+      "To ask about picking up test results",
+      "To cancel an afternoon checkup",
+      "To change his home address"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao người đàn ông lại gọi điện?\n(A) Để đặt lịch xét nghiệm máu\n(B) Để hỏi về việc đến lấy kết quả xét nghiệm\n(C) Để hủy buổi khám buổi chiều\n(D) Để thay đổi địa chỉ nhà",
+    "explanation": "Tom Wilson nói 'I need to pick up a copy of my medical test results today', khớp với phương án (B).",
+    "vocab": [
+      ["test results", "n", "kết quả xét nghiệm"],
+      ["medical", "adj", "thuộc về y tế"],
+      ["stop by", "phr", "ghé qua"]
+    ]
+  },
+  {
+    "id": 63,
+    "part": 3,
+    "passageTitle": "Questions 62-64 refer to the following conversation:",
+    "audioScript": "Woman: Good afternoon, Dr. Patel's office. This is Maya speaking.\nMan: Hi Maya, this is Tom Wilson. I need to pick up a copy of my medical test results today.\nWoman: Sure, Mr. Wilson. We are open until five thirty this afternoon. Just bring a photo ID when you come.\nMan: Got it. I will stop by around four o'clock.",
+    "questionText": "What is the man asked to bring?",
+    "options": [
+      "A photo ID",
+      "A medical bill",
+      "A notebook",
+      "An insurance form"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Người đàn ông được yêu cầu mang theo thứ gì?\n(A) Giấy tờ tùy thân có ảnh\n(B) Hóa đơn y tế\n(C) Một cuốn sổ tay\n(D) Mẫu đơn bảo hiểm",
+    "explanation": "Maya dặn 'Just bring a photo ID when you come', khớp với phương án (A).",
+    "vocab": [
+      ["photo ID", "n", "giấy tờ tùy thân có ảnh"],
+      ["bring", "v", "mang theo"],
+      ["open until", "phr", "mở cửa đến tận"]
+    ]
+  },
+  {
+    "id": 64,
+    "part": 3,
+    "passageTitle": "Questions 62-64 refer to the following conversation:",
+    "audioScript": "Woman: Good afternoon, Dr. Patel's office. This is Maya speaking.\nMan: Hi Maya, this is Tom Wilson. I need to pick up a copy of my medical test results today.\nWoman: Sure, Mr. Wilson. We are open until five thirty this afternoon. Just bring a photo ID when you come.\nMan: Got it. I will stop by around four o'clock.",
+    "questionText": "When will the man visit the office?",
+    "options": [
+      "At 2:00 P.M.",
+      "At 4:00 P.M.",
+      "At 5:30 P.M.",
+      "Tomorrow morning"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Khi nào người đàn ông sẽ đến phòng khám?\n(A) Lúc 2 giờ chiều.\n(B) Lúc 4 giờ chiều.\n(C) Lúc 5 giờ 30 chiều.\n(D) Sáng ngày mai.",
+    "explanation": "Người đàn ông nói 'I will stop by around four o'clock', khớp với phương án (B). 5:30 là giờ đóng cửa của phòng khám.",
+    "vocab": [
+      ["around", "prep", "khoảng chừng"],
+      ["got it", "phr", "tôi hiểu rồi"],
+      ["afternoon", "n", "buổi chiều"]
+    ]
+  },
+  {
+    "id": 65,
+    "part": 3,
+    "passageTitle": "Questions 65-67 refer to the following conversation with three speakers:",
+    "audioScript": "Woman: Hi Ben, hi Clara. Look at the printer in the corner. It stopped working again.\nMan: Let me check the screen. Oh, it says 'Paper Jam' on the display.\nWoman 2: I had the same problem yesterday. If you open the side door, you can pull the stuck paper out easily.\nMan: Thanks, Clara! I see the jammed sheet right here. Let me pull it out now.",
+    "questionText": "What is wrong with the printer?",
+    "options": [
+      "It is out of ink.",
+      "It is unplugged.",
+      "It has a paper jam.",
+      "It prints too slowly."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Máy in đang gặp trục trặc gì?\n(A) Nó bị hết mực.\n(B) Nó chưa được cắm điện.\n(C) Nó bị kẹt giấy.\n(D) Nó in quá chậm.",
+    "explanation": "Người đàn ông nhìn màn hình máy in và nói 'it says Paper Jam on the display', tức là máy bị kẹt giấy như ở (C).",
+    "vocab": [
+      ["paper jam", "n", "tình trạng kẹt giấy"],
+      ["display", "n", "màn hình hiển thị"],
+      ["stuck", "adj", "bị kẹt, mắc lại"]
+    ]
+  },
+  {
+    "id": 66,
+    "part": 3,
+    "passageTitle": "Questions 65-67 refer to the following conversation with three speakers:",
+    "audioScript": "Woman: Hi Ben, hi Clara. Look at the printer in the corner. It stopped working again.\nMan: Let me check the screen. Oh, it says 'Paper Jam' on the display.\nWoman 2: I had the same problem yesterday. If you open the side door, you can pull the stuck paper out easily.\nMan: Thanks, Clara! I see the jammed sheet right here. Let me pull it out now.",
+    "questionText": "How does Clara suggest fixing the problem?",
+    "options": [
+      "By restarting the computer",
+      "By opening the side door",
+      "By calling the IT department",
+      "By adding more paper"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Clara gợi ý sửa vấn đề bằng cách nào?\n(A) Khởi động lại máy tính\n(B) Mở cửa bên hông máy\n(C) Gọi bộ phận IT\n(D) Thêm giấy vào khay",
+    "explanation": "Clara hướng dẫn 'If you open the side door, you can pull the stuck paper out easily', khớp với phương án (B).",
+    "vocab": [
+      ["side door", "n", "cửa bên hông"],
+      ["pull out", "phr", "kéo ra"],
+      ["easily", "adv", "một cách dễ dàng"]
+    ]
+  },
+  {
+    "id": 67,
+    "part": 3,
+    "passageTitle": "Questions 65-67 refer to the following conversation with three speakers:",
+    "audioScript": "Woman: Hi Ben, hi Clara. Look at the printer in the corner. It stopped working again.\nMan: Let me check the screen. Oh, it says 'Paper Jam' on the display.\nWoman 2: I had the same problem yesterday. If you open the side door, you can pull the stuck paper out easily.\nMan: Thanks, Clara! I see the jammed sheet right here. Let me pull it out now.",
+    "questionText": "What will Ben probably do next?",
+    "options": [
+      "Order a new printer",
+      "Remove the stuck paper",
+      "Move the printer to another corner",
+      "Go to another floor to print"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Ben có thể sẽ làm gì tiếp theo?\n(A) Đặt mua máy in mới\n(B) Lấy tờ giấy bị kẹt ra\n(C) Di chuyển máy in sang góc khác\n(D) Lên tầng khác để in",
+    "explanation": "Ben nói 'I see the jammed sheet right here. Let me pull it out now', khớp với phương án (B).",
+    "vocab": [
+      ["remove", "v", "lấy ra, gỡ bỏ"],
+      ["corner", "n", "góc (phòng)"],
+      ["screen", "n", "màn hình"]
+    ]
+  },
+  {
+    "id": 68,
+    "part": 3,
+    "passageTitle": "Questions 68-70 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, how much are these winter jackets?\nWoman: They are normally eighty dollars, but today we are having a weekend sale. Everything on this rack is twenty percent off.\nMan: Oh, that is a good deal! Do you have this blue one in a medium size?\nWoman: Let me look. Yes, here is one medium in blue. The fitting rooms are right over there on the left.",
+    "questionText": "Where does this conversation take place?",
+    "options": [
+      "At a clothing store",
+      "At a laundry shop",
+      "At a shoe repair shop",
+      "At a sporting goods warehouse"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Cuộc hội thoại này diễn ra ở đâu?\n(A) Tại một cửa hàng quần áo\n(B) Tại một tiệm giặt là\n(C) Tại một tiệm sửa giày\n(D) Tại một kho hàng đồ thể thao",
+    "explanation": "Người đàn ông hỏi giá áo khoác mùa đông ('winter jackets') và người phụ nữ chỉ phòng thử đồ ('fitting rooms'), nên đây là cửa hàng quần áo như ở (A).",
+    "vocab": [
+      ["winter jacket", "n", "áo khoác mùa đông"],
+      ["rack", "n", "giá treo quần áo"],
+      ["fitting room", "n", "phòng thử đồ"]
+    ]
+  },
+  {
+    "id": 69,
+    "part": 3,
+    "passageTitle": "Questions 68-70 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, how much are these winter jackets?\nWoman: They are normally eighty dollars, but today we are having a weekend sale. Everything on this rack is twenty percent off.\nMan: Oh, that is a good deal! Do you have this blue one in a medium size?\nWoman: Let me look. Yes, here is one medium in blue. The fitting rooms are right over there on the left.",
+    "questionText": "What discount is offered today?",
+    "options": [
+      "Ten percent off",
+      "Twenty percent off",
+      "Thirty percent off",
+      "Fifty percent off"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Hôm nay có mức giảm giá nào?\n(A) Giảm 10%\n(B) Giảm 20%\n(C) Giảm 30%\n(D) Giảm 50%",
+    "explanation": "Nhân viên bán hàng nói 'Everything on this rack is twenty percent off', khớp với phương án (B).",
+    "vocab": [
+      ["discount", "n", "giảm giá"],
+      ["good deal", "n", "món hời, giá tốt"],
+      ["normally", "adv", "thông thường"]
+    ]
+  },
+  {
+    "id": 70,
+    "part": 3,
+    "passageTitle": "Questions 68-70 refer to the following conversation:",
+    "audioScript": "Man: Excuse me, how much are these winter jackets?\nWoman: They are normally eighty dollars, but today we are having a weekend sale. Everything on this rack is twenty percent off.\nMan: Oh, that is a good deal! Do you have this blue one in a medium size?\nWoman: Let me look. Yes, here is one medium in blue. The fitting rooms are right over there on the left.",
+    "questionText": "What size does the man want to try on?",
+    "options": [
+      "Small",
+      "Medium",
+      "Large",
+      "Extra large"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người đàn ông muốn thử cỡ nào?\n(A) Cỡ nhỏ (S)\n(B) Cỡ vừa (M)\n(C) Cỡ lớn (L)\n(D) Cỡ rất lớn (XL)",
+    "explanation": "Người đàn ông hỏi 'Do you have this blue one in a medium size?', khớp với phương án (B).",
+    "vocab": [
+      ["medium", "adj", "cỡ vừa"],
+      ["size", "n", "kích cỡ"],
+      ["on the left", "phr", "ở bên trái"]
+    ]
+  }
+]

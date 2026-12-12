@@ -1,0 +1,632 @@
+[
+  {
+    "id": 71,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Mr. Foster. This is Sam from Green Auto Service. I am calling to let you know that your car repair is finished. We replaced the old battery and checked all four tires as you requested. Your car is ready to be picked up any time today before six o'clock. Please bring your service ticket when you come to the front desk. Thank you!",
+    "questionText": "Who is calling Mr. Foster?",
+    "options": [
+      "A car salesperson",
+      "A worker at an auto repair shop",
+      "A tire delivery driver",
+      "A parking lot guard"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Ai đang gọi điện cho ông Foster?\n(A) Một nhân viên bán ô tô\n(B) Một nhân viên tại tiệm sửa xe ô tô\n(C) Một tài xế giao lốp xe\n(D) Một bảo vệ bãi đỗ xe",
+    "explanation": "Người gọi nói 'This is Sam from Green Auto Service' và báo xe đã sửa xong, nên anh ấy làm ở tiệm sửa xe như (B).",
+    "vocab": [
+      ["auto service", "n", "dịch vụ sửa chữa ô tô"],
+      ["battery", "n", "ắc quy, pin"],
+      ["replace", "v", "thay thế"]
+    ]
+  },
+  {
+    "id": 72,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Mr. Foster. This is Sam from Green Auto Service. I am calling to let you know that your car repair is finished. We replaced the old battery and checked all four tires as you requested. Your car is ready to be picked up any time today before six o'clock. Please bring your service ticket when you come to the front desk. Thank you!",
+    "questionText": "What work was done on Mr. Foster's car?",
+    "options": [
+      "The windows were washed.",
+      "The engine was painted.",
+      "The battery was replaced.",
+      "The seats were cleaned."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Xe của ông Foster đã được làm gì?\n(A) Cửa kính đã được rửa.\n(B) Động cơ đã được sơn.\n(C) Ắc quy đã được thay mới.\n(D) Ghế ngồi đã được làm sạch.",
+    "explanation": "Tin nhắn nêu rõ 'We replaced the old battery and checked all four tires', khớp với phương án (C).",
+    "vocab": [
+      ["request", "v", "yêu cầu"],
+      ["pick up", "phr", "đến lấy, nhận lại"],
+      ["service ticket", "n", "phiếu dịch vụ"]
+    ]
+  },
+  {
+    "id": 73,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Mr. Foster. This is Sam from Green Auto Service. I am calling to let you know that your car repair is finished. We replaced the old battery and checked all four tires as you requested. Your car is ready to be picked up any time today before six o'clock. Please bring your service ticket when you come to the front desk. Thank you!",
+    "questionText": "By what time today should Mr. Foster pick up his car?",
+    "options": [
+      "Before 4:00 P.M.",
+      "Before 5:00 P.M.",
+      "Before 6:00 P.M.",
+      "Before 7:00 P.M."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Hôm nay ông Foster nên đến lấy xe trước mấy giờ?\n(A) Trước 4:00 chiều\n(B) Trước 5:00 chiều\n(C) Trước 6:00 chiều\n(D) Trước 7:00 chiều",
+    "explanation": "Sam dặn 'Your car is ready to be picked up any time today before six o'clock', đúng với phương án (C).",
+    "vocab": [
+      ["finished", "adj", "đã hoàn thành"],
+      ["ready", "adj", "sẵn sàng"],
+      ["front desk", "n", "quầy lễ tân"]
+    ]
+  },
+  {
+    "id": 74,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following announcement:",
+    "audioScript": "Attention, FreshMart shoppers! For the next thirty minutes only, all fresh bread and cakes in our bakery section are twenty percent off. Our bakers just brought out warm loaves of French bread and chocolate muffins. Please visit the bakery counter at the back of the store before five o'clock to enjoy this special afternoon price. Thank you for shopping with us!",
+    "questionText": "Where is this announcement being made?",
+    "options": [
+      "In a supermarket",
+      "In a hotel lobby",
+      "At a train station",
+      "At a cooking school"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Thông báo này được phát ở đâu?\n(A) Trong một siêu thị\n(B) Tại sảnh khách sạn\n(C) Tại nhà ga xe lửa\n(D) Tại một trường dạy nấu ăn",
+    "explanation": "Thông báo gọi 'FreshMart shoppers' và nhắc đến quầy bánh ở phía sau cửa hàng ('at the back of the store'), nên đây là siêu thị như (A).",
+    "vocab": [
+      ["bakery section", "n", "khu vực bánh ngọt"],
+      ["loaf", "n", "ổ bánh mì (số nhiều: loaves)"],
+      ["discount / off", "phr", "giảm giá"]
+    ]
+  },
+  {
+    "id": 75,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following announcement:",
+    "audioScript": "Attention, FreshMart shoppers! For the next thirty minutes only, all fresh bread and cakes in our bakery section are twenty percent off. Our bakers just brought out warm loaves of French bread and chocolate muffins. Please visit the bakery counter at the back of the store before five o'clock to enjoy this special afternoon price. Thank you for shopping with us!",
+    "questionText": "What items are on sale?",
+    "options": [
+      "Fresh fruit and vegetables",
+      "Bread and cakes",
+      "Milk and cheese",
+      "Tea and coffee"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Những mặt hàng nào đang được giảm giá?\n(A) Trái cây và rau tươi\n(B) Bánh mì và bánh ngọt\n(C) Sữa và phô mai\n(D) Trà và cà phê",
+    "explanation": "Thông báo nói 'all fresh bread and cakes in our bakery section are twenty percent off', khớp với phương án (B).",
+    "vocab": [
+      ["fresh", "adj", "tươi, mới ra lò"],
+      ["muffin", "n", "bánh nướng nhỏ"],
+      ["special price", "n", "giá đặc biệt"]
+    ]
+  },
+  {
+    "id": 76,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following announcement:",
+    "audioScript": "Attention, FreshMart shoppers! For the next thirty minutes only, all fresh bread and cakes in our bakery section are twenty percent off. Our bakers just brought out warm loaves of French bread and chocolate muffins. Please visit the bakery counter at the back of the store before five o'clock to enjoy this special afternoon price. Thank you for shopping with us!",
+    "questionText": "How long does the special offer last?",
+    "options": [
+      "For 15 minutes",
+      "For 30 minutes",
+      "For 1 hour",
+      "All day"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Ưu đãi đặc biệt này kéo dài bao lâu?\n(A) Trong 15 phút\n(B) Trong 30 phút\n(C) Trong 1 giờ\n(D) Cả ngày",
+    "explanation": "Thông báo nêu rõ 'For the next thirty minutes only', trùng khớp với phương án (B).",
+    "vocab": [
+      ["attention", "n", "xin chú ý"],
+      ["baker", "n", "thợ làm bánh"],
+      ["enjoy", "v", "tận hưởng"]
+    ]
+  },
+  {
+    "id": 77,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following tour guide talk:",
+    "audioScript": "Welcome aboard our morning city bus tour! My name is Daniel, and I will be your guide today. Our first stop will be the City Art Museum, where we will spend one hour looking at famous paintings. After that, we will drive past the old clock tower and stop for lunch at Harbor Market. Please keep your seat belts fastened while the bus is moving.",
+    "questionText": "Who is Daniel?",
+    "options": [
+      "A museum security guard",
+      "A tour guide",
+      "A train conductor",
+      "A restaurant owner"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Daniel là ai?\n(A) Một nhân viên bảo vệ bảo tàng\n(B) Một hướng dẫn viên du lịch\n(C) Một người soát vé tàu\n(D) Một chủ nhà hàng",
+    "explanation": "Daniel giới thiệu 'Welcome aboard our morning city bus tour! My name is Daniel, and I will be your guide today', khớp với (B).",
+    "vocab": [
+      ["bus tour", "n", "chuyến tham quan bằng xe buýt"],
+      ["guide", "n", "hướng dẫn viên"],
+      ["seat belt", "n", "dây an toàn"]
+    ]
+  },
+  {
+    "id": 78,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following tour guide talk:",
+    "audioScript": "Welcome aboard our morning city bus tour! My name is Daniel, and I will be your guide today. Our first stop will be the City Art Museum, where we will spend one hour looking at famous paintings. After that, we will drive past the old clock tower and stop for lunch at Harbor Market. Please keep your seat belts fastened while the bus is moving.",
+    "questionText": "Where is the first stop on the tour?",
+    "options": [
+      "Harbor Market",
+      "The old clock tower",
+      "The City Art Museum",
+      "Central Park"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Điểm dừng đầu tiên của chuyến tham quan là ở đâu?\n(A) Chợ Harbor\n(B) Tháp đồng hồ cũ\n(C) Bảo tàng Nghệ thuật Thành phố\n(D) Công viên Trung tâm",
+    "explanation": "Daniel nói 'Our first stop will be the City Art Museum', đúng với phương án (C).",
+    "vocab": [
+      ["first stop", "n", "điểm dừng đầu tiên"],
+      ["painting", "n", "bức tranh"],
+      ["clock tower", "n", "tháp đồng hồ"]
+    ]
+  },
+  {
+    "id": 79,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following tour guide talk:",
+    "audioScript": "Welcome aboard our morning city bus tour! My name is Daniel, and I will be your guide today. Our first stop will be the City Art Museum, where we will spend one hour looking at famous paintings. After that, we will drive past the old clock tower and stop for lunch at Harbor Market. Please keep your seat belts fastened while the bus is moving.",
+    "questionText": "What are passengers asked to do while the bus is moving?",
+    "options": [
+      "Stay quiet",
+      "Take photos",
+      "Keep their seat belts fastened",
+      "Close the windows"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Hành khách được yêu cầu làm gì khi xe buýt đang chạy?\n(A) Giữ im lặng\n(B) Chụp ảnh\n(C) Thắt dây an toàn\n(D) Đóng cửa sổ",
+    "explanation": "Hướng dẫn viên nhắc 'Please keep your seat belts fastened while the bus is moving', khớp với phương án (C).",
+    "vocab": [
+      ["fasten", "v", "thắt chặt, cài chặt"],
+      ["drive past", "phr", "lái xe đi ngang qua"],
+      ["spend", "v", "dành (thời gian)"]
+    ]
+  },
+  {
+    "id": 80,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following radio report:",
+    "audioScript": "Good morning, listeners. This is your eight o'clock traffic and weather update on Radio 95. Light rain is falling across the downtown area this morning, so please drive carefully and allow extra time to reach your office. Also, one lane on the North Bridge is closed for road repairs until noon. Drivers are advised to use the West Tunnel instead.",
+    "questionText": "What is the weather like this morning?",
+    "options": [
+      "Sunny and warm",
+      "Snowy and windy",
+      "Lightly rainy",
+      "Very foggy"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Thời tiết sáng nay như thế nào?\n(A) Nắng và ấm áp\n(B) Có tuyết và gió lớn\n(C) Có mưa nhẹ\n(D) Rất nhiều sương mù",
+    "explanation": "Bản tin nói 'Light rain is falling across the downtown area this morning', đúng với phương án (C).",
+    "vocab": [
+      ["traffic update", "n", "bản tin cập nhật giao thông"],
+      ["light rain", "n", "mưa nhẹ"],
+      ["downtown", "n", "khu trung tâm thành phố"]
+    ]
+  },
+  {
+    "id": 81,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following radio report:",
+    "audioScript": "Good morning, listeners. This is your eight o'clock traffic and weather update on Radio 95. Light rain is falling across the downtown area this morning, so please drive carefully and allow extra time to reach your office. Also, one lane on the North Bridge is closed for road repairs until noon. Drivers are advised to use the West Tunnel instead.",
+    "questionText": "Why is one lane on the North Bridge closed?",
+    "options": [
+      "Because of a bicycle race",
+      "Because of road repairs",
+      "Because of a fallen tree",
+      "Because of a car accident"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao một làn đường trên cầu North lại bị đóng?\n(A) Vì một cuộc đua xe đạp\n(B) Vì sửa chữa đường\n(C) Vì có cây đổ\n(D) Vì một vụ tai nạn xe hơi",
+    "explanation": "Bản tin cho biết 'one lane on the North Bridge is closed for road repairs until noon', khớp với phương án (B).",
+    "vocab": [
+      ["lane", "n", "làn đường"],
+      ["road repair", "n", "sửa chữa đường bộ"],
+      ["noon", "n", "giữa trưa (12 giờ)"]
+    ]
+  },
+  {
+    "id": 82,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following radio report:",
+    "audioScript": "Good morning, listeners. This is your eight o'clock traffic and weather update on Radio 95. Light rain is falling across the downtown area this morning, so please drive carefully and allow extra time to reach your office. Also, one lane on the North Bridge is closed for road repairs until noon. Drivers are advised to use the West Tunnel instead.",
+    "questionText": "What route are drivers advised to take instead?",
+    "options": [
+      "The East Highway",
+      "The South Ferry",
+      "The West Tunnel",
+      "Oak Avenue"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Các tài xế được khuyên đi tuyến đường nào thay thế?\n(A) Đường cao tốc phía Đông\n(B) Phà phía Nam\n(C) Đường hầm phía Tây\n(D) Đại lộ Oak",
+    "explanation": "Người dẫn chương trình khuyên 'Drivers are advised to use the West Tunnel instead', đúng với phương án (C).",
+    "vocab": [
+      ["tunnel", "n", "đường hầm"],
+      ["advise", "v", "khuyên bảo"],
+      ["instead", "adv", "thay vào đó"]
+    ]
+  },
+  {
+    "id": 83,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following office announcement:",
+    "audioScript": "May I have your attention, please? This is a building management announcement. The main elevator near the front lobby will be closed for regular maintenance tomorrow from ten A.M. to two P.M. During those hours, please use the elevator at the east side of the building or take the stairs. We apologize for any inconvenience and thank you for your cooperation.",
+    "questionText": "What is the announcement mainly about?",
+    "options": [
+      "A fire safety drill",
+      "Elevator maintenance",
+      "A new security badge",
+      "Office cleaning hours"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Thông báo này chủ yếu nói về điều gì?\n(A) Một buổi diễn tập an toàn cháy nổ\n(B) Việc bảo trì thang máy\n(C) Một thẻ an ninh mới\n(D) Giờ dọn dẹp văn phòng",
+    "explanation": "Thông báo nói thang máy chính sẽ đóng để bảo trì định kỳ ('closed for regular maintenance'), khớp với phương án (B).",
+    "vocab": [
+      ["elevator", "n", "thang máy"],
+      ["maintenance", "n", "bảo trì"],
+      ["inconvenience", "n", "sự bất tiện"]
+    ]
+  },
+  {
+    "id": 84,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following office announcement:",
+    "audioScript": "May I have your attention, please? This is a building management announcement. The main elevator near the front lobby will be closed for regular maintenance tomorrow from ten A.M. to two P.M. During those hours, please use the elevator at the east side of the building or take the stairs. We apologize for any inconvenience and thank you for your cooperation.",
+    "questionText": "When will the main elevator be closed?",
+    "options": [
+      "Today from 9 A.M. to 12 P.M.",
+      "Tomorrow from 10 A.M. to 2 P.M.",
+      "Tomorrow from 1 P.M. to 5 P.M.",
+      "This Saturday all morning"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Khi nào thang máy chính sẽ đóng cửa?\n(A) Hôm nay từ 9 giờ sáng đến 12 giờ trưa\n(B) Ngày mai từ 10 giờ sáng đến 2 giờ chiều\n(C) Ngày mai từ 1 giờ chiều đến 5 giờ chiều\n(D) Sáng thứ Bảy tuần này",
+    "explanation": "Thông báo nêu rõ 'tomorrow from ten A.M. to two P.M.', đúng với phương án (B).",
+    "vocab": [
+      ["lobby", "n", "sảnh"],
+      ["apologize", "v", "xin lỗi"],
+      ["cooperation", "n", "sự hợp tác"]
+    ]
+  },
+  {
+    "id": 85,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following office announcement:",
+    "audioScript": "May I have your attention, please? This is a building management announcement. The main elevator near the front lobby will be closed for regular maintenance tomorrow from ten A.M. to two P.M. During those hours, please use the elevator at the east side of the building or take the stairs. We apologize for any inconvenience and thank you for your cooperation.",
+    "questionText": "Where is the other elevator located?",
+    "options": [
+      "At the east side of the building",
+      "Behind the parking garage",
+      "Next to the cafeteria",
+      "On the roof level"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Thang máy còn lại nằm ở đâu?\n(A) Ở phía đông của tòa nhà\n(B) Phía sau nhà để xe\n(C) Cạnh căng tin\n(D) Trên tầng mái",
+    "explanation": "Thông báo hướng dẫn 'use the elevator at the east side of the building', khớp với phương án (A).",
+    "vocab": [
+      ["east side", "n", "phía đông"],
+      ["stairs", "n", "cầu thang bộ"],
+      ["building", "n", "tòa nhà"]
+    ]
+  },
+  {
+    "id": 86,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following recorded message:",
+    "audioScript": "Thank you for calling the Riverdale History Museum. Our museum is open Tuesday through Sunday from nine A.M. to five P.M. We are closed on Mondays and major holidays. General admission is ten dollars for adults and five dollars for students with a school ID. Children under six enter for free. To speak with our visitor desk, please press zero.",
+    "questionText": "On which day is the museum closed?",
+    "options": [
+      "Monday",
+      "Tuesday",
+      "Saturday",
+      "Sunday"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Bảo tàng đóng cửa vào ngày nào?\n(A) Thứ Hai\n(B) Thứ Ba\n(C) Thứ Bảy\n(D) Chủ nhật",
+    "explanation": "Lời nhắn tự động nói rõ 'We are closed on Mondays', khớp với phương án (A).",
+    "vocab": [
+      ["history museum", "n", "bảo tàng lịch sử"],
+      ["admission", "n", "vé vào cửa"],
+      ["holiday", "n", "ngày lễ"]
+    ]
+  },
+  {
+    "id": 87,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following recorded message:",
+    "audioScript": "Thank you for calling the Riverdale History Museum. Our museum is open Tuesday through Sunday from nine A.M. to five P.M. We are closed on Mondays and major holidays. General admission is ten dollars for adults and five dollars for students with a school ID. Children under six enter for free. To speak with our visitor desk, please press zero.",
+    "questionText": "How much is a ticket for a student with a school ID?",
+    "options": [
+      "Free",
+      "Five dollars",
+      "Ten dollars",
+      "Fifteen dollars"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Giá vé cho học sinh/sinh viên có thẻ trường là bao nhiêu?\n(A) Miễn phí\n(B) Năm đô la\n(C) Mười đô la\n(D) Mười lăm đô la",
+    "explanation": "Lời nhắn nói 'five dollars for students with a school ID', đúng với phương án (B).",
+    "vocab": [
+      ["adult", "n", "người lớn"],
+      ["school ID", "n", "thẻ học sinh/sinh viên"],
+      ["enter", "v", "đi vào"]
+    ]
+  },
+  {
+    "id": 88,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following recorded message:",
+    "audioScript": "Thank you for calling the Riverdale History Museum. Our museum is open Tuesday through Sunday from nine A.M. to five P.M. We are closed on Mondays and major holidays. General admission is ten dollars for adults and five dollars for students with a school ID. Children under six enter for free. To speak with our visitor desk, please press zero.",
+    "questionText": "How can callers reach the visitor desk?",
+    "options": [
+      "By pressing zero",
+      "By pressing one",
+      "By visiting the website",
+      "By leaving a voice message"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Người gọi có thể liên hệ quầy hướng dẫn khách bằng cách nào?\n(A) Bằng cách nhấn phím 0\n(B) Bằng cách nhấn phím 1\n(C) Bằng cách truy cập trang web\n(D) Bằng cách để lại tin nhắn thoại",
+    "explanation": "Câu cuối cùng nói 'To speak with our visitor desk, please press zero', khớp với (A).",
+    "vocab": [
+      ["caller", "n", "người gọi điện"],
+      ["visitor desk", "n", "quầy hỗ trợ khách tham quan"],
+      ["press", "v", "nhấn, bấm (phím)"]
+    ]
+  },
+  {
+    "id": 89,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following airport announcement:",
+    "audioScript": "Good afternoon, passengers at Gate 14. SkyAir Flight 208 to Seattle is now ready to begin boarding. First, we invite families with young children and passengers needing extra assistance to come to the gate. Please have your boarding pass and passport ready for our gate agent to scan. General boarding for Group A will begin in five minutes.",
+    "questionText": "Where is the flight going?",
+    "options": [
+      "To Miami",
+      "To Seattle",
+      "To Denver",
+      "To Boston"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Chuyến bay này đi đâu?\n(A) Đến Miami\n(B) Đến Seattle\n(C) Đến Denver\n(D) Đến Boston",
+    "explanation": "Thông báo nói 'SkyAir Flight 208 to Seattle is now ready to begin boarding', đúng với phương án (B).",
+    "vocab": [
+      ["boarding", "n", "việc lên máy bay"],
+      ["assistance", "n", "sự hỗ trợ"],
+      ["boarding pass", "n", "thẻ lên máy bay"]
+    ]
+  },
+  {
+    "id": 90,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following airport announcement:",
+    "audioScript": "Good afternoon, passengers at Gate 14. SkyAir Flight 208 to Seattle is now ready to begin boarding. First, we invite families with young children and passengers needing extra assistance to come to the gate. Please have your boarding pass and passport ready for our gate agent to scan. General boarding for Group A will begin in five minutes.",
+    "questionText": "Who is invited to board first?",
+    "options": [
+      "Business-class travelers only",
+      "Passengers in Group B",
+      "Families with young children",
+      "Airline crew members"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Ai được mời lên máy bay trước tiên?\n(A) Chỉ hành khách hạng thương gia\n(B) Hành khách thuộc Nhóm B\n(C) Các gia đình có trẻ nhỏ\n(D) Thành viên phi hành đoàn",
+    "explanation": "Thông báo mời 'families with young children and passengers needing extra assistance' ra cổng trước, khớp với (C).",
+    "vocab": [
+      ["invite", "v", "mời"],
+      ["passport", "n", "hộ chiếu"],
+      ["scan", "v", "quét (mã)"]
+    ]
+  },
+  {
+    "id": 91,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following airport announcement:",
+    "audioScript": "Good afternoon, passengers at Gate 14. SkyAir Flight 208 to Seattle is now ready to begin boarding. First, we invite families with young children and passengers needing extra assistance to come to the gate. Please have your boarding pass and passport ready for our gate agent to scan. General boarding for Group A will begin in five minutes.",
+    "questionText": "What should passengers have ready at the gate?",
+    "options": [
+      "Their luggage tags",
+      "Their hotel confirmation",
+      "Their boarding pass and passport",
+      "Their credit card"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Hành khách cần chuẩn bị sẵn thứ gì tại cổng?\n(A) Thẻ hành lý\n(B) Xác nhận đặt phòng khách sạn\n(C) Thẻ lên máy bay và hộ chiếu\n(D) Thẻ tín dụng",
+    "explanation": "Nhân viên dặn 'Please have your boarding pass and passport ready', đúng với phương án (C).",
+    "vocab": [
+      ["gate agent", "n", "nhân viên tại cổng lên máy bay"],
+      ["passenger", "n", "hành khách"],
+      ["begin", "v", "bắt đầu"]
+    ]
+  },
+  {
+    "id": 92,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following talk:",
+    "audioScript": "Good morning, everyone, and welcome to our annual customer service workshop. On your desk, you will find a blue handbook and a pen. Our first session on polite phone skills will last until ten thirty. Then we will take a fifteen-minute coffee break in the hallway, where snacks and juice are waiting for you. Let's get started!",
+    "questionText": "What is the topic of the workshop?",
+    "options": [
+      "Computer software",
+      "Customer service",
+      "Office safety",
+      "Financial planning"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Chủ đề của buổi hội thảo là gì?\n(A) Phần mềm máy tính\n(B) Dịch vụ chăm sóc khách hàng\n(C) An toàn văn phòng\n(D) Lập kế hoạch tài chính",
+    "explanation": "Diễn giả chào mừng đến với 'annual customer service workshop', khớp với phương án (B).",
+    "vocab": [
+      ["annual", "adj", "hàng năm"],
+      ["customer service", "n", "dịch vụ khách hàng"],
+      ["handbook", "n", "sổ tay hướng dẫn"]
+    ]
+  },
+  {
+    "id": 93,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following talk:",
+    "audioScript": "Good morning, everyone, and welcome to our annual customer service workshop. On your desk, you will find a blue handbook and a pen. Our first session on polite phone skills will last until ten thirty. Then we will take a fifteen-minute coffee break in the hallway, where snacks and juice are waiting for you. Let's get started!",
+    "questionText": "What is on each participant's desk?",
+    "options": [
+      "A laptop and a mouse",
+      "A blue handbook and a pen",
+      "A name tag and a folder",
+      "A cup of hot coffee"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Trên bàn của mỗi người tham dự có gì?\n(A) Một máy tính xách tay và chuột\n(B) Một cuốn sổ tay màu xanh và một cây bút\n(C) Một bảng tên và một bìa hồ sơ\n(D) Một tách cà phê nóng",
+    "explanation": "Diễn giả nói 'On your desk, you will find a blue handbook and a pen', đúng với (B).",
+    "vocab": [
+      ["polite", "adj", "lịch sự"],
+      ["coffee break", "n", "giờ giải lao uống cà phê"],
+      ["hallway", "n", "hành lang"]
+    ]
+  },
+  {
+    "id": 94,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following talk:",
+    "audioScript": "Good morning, everyone, and welcome to our annual customer service workshop. On your desk, you will find a blue handbook and a pen. Our first session on polite phone skills will last until ten thirty. Then we will take a fifteen-minute coffee break in the hallway, where snacks and juice are waiting for you. Let's get started!",
+    "questionText": "How long is the coffee break?",
+    "options": [
+      "10 minutes",
+      "15 minutes",
+      "20 minutes",
+      "30 minutes"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Giờ giải lao kéo dài bao lâu?\n(A) 10 phút\n(B) 15 phút\n(C) 20 phút\n(D) 30 phút",
+    "explanation": "Diễn giả thông báo 'we will take a fifteen-minute coffee break', khớp với phương án (B).",
+    "vocab": [
+      ["snack", "n", "đồ ăn nhẹ"],
+      ["last", "v", "kéo dài"],
+      ["session", "n", "phiên, buổi"]
+    ]
+  },
+  {
+    "id": 95,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following voicemail message:",
+    "audioScript": "Hi, Ms. Carter. This is Emily from Rose Garden Florist. I am calling to confirm your flower order for your mother's birthday tomorrow. We will deliver the bouquet of pink roses to her home address between ten and eleven in the morning. If nobody is home at that time, please call us back at 555-0142 before five o'clock today.",
+    "questionText": "Why is Emily calling Ms. Carter?",
+    "options": [
+      "To apply for a part-time job",
+      "To confirm a flower delivery",
+      "To ask for a restaurant address",
+      "To apologize for a late order"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao Emily gọi điện cho cô Carter?\n(A) Để xin việc làm bán thời gian\n(B) Để xác nhận đơn giao hoa\n(C) Để hỏi địa chỉ một nhà hàng\n(D) Để xin lỗi vì giao hàng trễ",
+    "explanation": "Emily nói 'I am calling to confirm your flower order for your mother's birthday tomorrow', đúng với (B).",
+    "vocab": [
+      ["florist", "n", "cửa hàng hoa"],
+      ["confirm", "v", "xác nhận"],
+      ["bouquet", "n", "bó hoa"]
+    ]
+  },
+  {
+    "id": 96,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following voicemail message:",
+    "audioScript": "Hi, Ms. Carter. This is Emily from Rose Garden Florist. I am calling to confirm your flower order for your mother's birthday tomorrow. We will deliver the bouquet of pink roses to her home address between ten and eleven in the morning. If nobody is home at that time, please call us back at 555-0142 before five o'clock today.",
+    "questionText": "What kind of flowers did Ms. Carter order?",
+    "options": [
+      "White lilies",
+      "Yellow sunflowers",
+      "Pink roses",
+      "Red tulips"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Cô Carter đã đặt loại hoa nào?\n(A) Hoa ly trắng\n(B) Hoa hướng dương vàng\n(C) Hoa hồng phấn (màu hồng)\n(D) Hoa tulip đỏ",
+    "explanation": "Tin nhắn nhắc đến 'the bouquet of pink roses', khớp với phương án (C).",
+    "vocab": [
+      ["deliver", "v", "giao hàng"],
+      ["rose", "n", "hoa hồng"],
+      ["address", "n", "địa chỉ"]
+    ]
+  },
+  {
+    "id": 97,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following voicemail message:",
+    "audioScript": "Hi, Ms. Carter. This is Emily from Rose Garden Florist. I am calling to confirm your flower order for your mother's birthday tomorrow. We will deliver the bouquet of pink roses to her home address between ten and eleven in the morning. If nobody is home at that time, please call us back at 555-0142 before five o'clock today.",
+    "questionText": "When will the flowers be delivered?",
+    "options": [
+      "Today before 5 P.M.",
+      "Tomorrow between 10 and 11 A.M.",
+      "Tomorrow between 1 and 2 P.M.",
+      "This Saturday morning"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Hoa sẽ được giao khi nào?\n(A) Hôm nay trước 5 giờ chiều\n(B) Ngày mai trong khoảng từ 10 đến 11 giờ sáng\n(C) Ngày mai trong khoảng từ 1 đến 2 giờ chiều\n(D) Sáng thứ Bảy này",
+    "explanation": "Emily cho biết 'We will deliver... between ten and eleven in the morning' vào ngày mai, đúng với phương án (B).",
+    "vocab": [
+      ["call back", "phr", "gọi lại"],
+      ["nobody", "pron", "không ai cả"],
+      ["tomorrow", "adv", "ngày mai"]
+    ]
+  },
+  {
+    "id": 98,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following fitness center announcement:",
+    "audioScript": "Hello, members! Starting next Monday, we will offer a new beginner yoga class every Monday and Wednesday evening at six o'clock in Studio B. No special equipment is needed, because yoga mats are provided for free. Also, please remember to empty your locker before you leave the gym each evening. Sign up at the reception desk if you want to join!",
+    "questionText": "How often will the new yoga class be held?",
+    "options": [
+      "Once a week",
+      "Twice a week",
+      "Three times a week",
+      "Every day"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Lớp học yoga mới sẽ được tổ chức bao nhiêu lần một tuần?\n(A) Một lần một tuần\n(B) Hai lần một tuần\n(C) Ba lần một tuần\n(D) Hàng ngày",
+    "explanation": "Thông báo nói lớp học diễn ra vào 'every Monday and Wednesday evening', tức là hai lần một tuần như ở (B).",
+    "vocab": [
+      ["beginner", "n", "người mới bắt đầu"],
+      ["equipment", "n", "dụng cụ, thiết bị"],
+      ["yoga mat", "n", "thảm tập yoga"]
+    ]
+  },
+  {
+    "id": 99,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following fitness center announcement:",
+    "audioScript": "Hello, members! Starting next Monday, we will offer a new beginner yoga class every Monday and Wednesday evening at six o'clock in Studio B. No special equipment is needed, because yoga mats are provided for free. Also, please remember to empty your locker before you leave the gym each evening. Sign up at the reception desk if you want to join!",
+    "questionText": "Why is no special equipment needed?",
+    "options": [
+      "The class is held outdoors.",
+      "Yoga mats are provided for free.",
+      "Members only do stretching.",
+      "The studio has soft carpets."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao không cần mang dụng cụ đặc biệt?\n(A) Lớp học được tổ chức ngoài trời.\n(B) Thảm tập yoga được cung cấp miễn phí.\n(C) Học viên chỉ tập giãn cơ.\n(D) Phòng tập có thảm trải sàn êm.",
+    "explanation": "Thông báo giải thích 'because yoga mats are provided for free', khớp với phương án (B).",
+    "vocab": [
+      ["studio", "n", "phòng tập"],
+      ["member", "n", "thành viên, hội viên"],
+      ["join", "v", "tham gia"]
+    ]
+  },
+  {
+    "id": 100,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following fitness center announcement:",
+    "audioScript": "Hello, members! Starting next Monday, we will offer a new beginner yoga class every Monday and Wednesday evening at six o'clock in Studio B. No special equipment is needed, because yoga mats are provided for free. Also, please remember to empty your locker before you leave the gym each evening. Sign up at the reception desk if you want to join!",
+    "questionText": "What are members reminded to do before leaving each evening?",
+    "options": [
+      "Return their towels",
+      "Turn off the lights",
+      "Empty their lockers",
+      "Lock the studio door"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Các hội viên được nhắc nhở làm gì trước khi ra về mỗi tối?\n(A) Trả lại khăn tắm\n(B) Tắt đèn\n(C) Lấy hết đồ ra khỏi tủ khóa\n(D) Khóa cửa phòng tập",
+    "explanation": "Thông báo nhắc 'please remember to empty your locker before you leave the gym each evening', đúng với phương án (C).",
+    "vocab": [
+      ["empty", "v", "dọn trống, lấy hết đồ ra"],
+      ["locker", "n", "tủ khóa cá nhân"],
+      ["remember", "v", "nhớ"]
+    ]
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "passageTitle": "Questions 131-134 refer to the following e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">E-MAIL</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Store Sales Team<br>From: Kenji Sato, Store Manager<br>Subject: Updated Return Policy</p><p class=\"mt-2\">Dear team,</p><p class=\"mt-2\">Starting this Monday, we will follow a simpler process when customers bring back items. Buyers now have thirty days from the purchase date to request a refund or an exchange. However, every returned item must still be in good <strong>[131]</strong> with its price tag attached.</p><p class=\"mt-2\">Please check the customer's paper or digital receipt <strong>[132]</strong> you process any refund on the cash register. Also, remember to place all returned goods into the blue bin behind desk two so that stock clerks can <strong>[133]</strong> them back on the shelves later. <strong>[134]</strong></p><p class=\"mt-2\">Best regards,<br>Kenji Sato</p></div>",
+    "questions": [
+      {
+        "n": 131,
+        "q": "Select the best answer to complete blank [131].",
+        "options": ["condition", "direction", "position", "attention"],
+        "answer": "A",
+        "translation": "Tuy nhiên, mọi món hàng trả lại vẫn phải ở trong tình trạng tốt cùng với nhãn giá còn gắn nguyên vẹn.",
+        "explanation": "Cụm từ cố định 'in good condition' có nghĩa là 'trong tình trạng tốt/nguyên vẹn', phù hợp với quy định đổi trả hàng hóa.",
+        "vocab": [
+          ["purchase date", "n", "ngày mua hàng"],
+          ["price tag", "n", "nhãn giá"],
+          ["condition", "n", "tình trạng"]
+        ]
+      },
+      {
+        "n": 132,
+        "q": "Select the best answer to complete blank [132].",
+        "options": ["before", "during", "until", "between"],
+        "answer": "A",
+        "translation": "Vui lòng kiểm tra hóa đơn giấy hoặc hóa đơn điện tử của khách trước khi bạn xử lý bất kỳ khoản hoàn tiền nào trên máy tính tiền.",
+        "explanation": "Liên từ 'before' (trước khi) nối hai mệnh đề theo đúng trình tự: kiểm tra hóa đơn trước rồi mới hoàn tiền trên máy.",
+        "vocab": [
+          ["digital receipt", "n", "hóa đơn điện tử"],
+          ["process", "v", "xử lý"],
+          ["cash register", "n", "máy tính tiền"]
+        ]
+      },
+      {
+        "n": 133,
+        "q": "Select the best answer to complete blank [133].",
+        "options": ["put", "puts", "putting", "to put"],
+        "answer": "A",
+        "translation": "Ngoài ra, hãy nhớ đặt tất cả hàng trả lại vào thùng màu xanh phía sau quầy hai để nhân viên kho có thể xếp chúng lên kệ sau đó.",
+        "explanation": "Sau động từ khuyết thiếu 'can' luôn dùng động từ nguyên mẫu không 'to', nên chọn 'put'.",
+        "vocab": [
+          ["stock clerk", "n", "nhân viên kho/xếp hàng"],
+          ["shelf", "n", "kệ hàng"],
+          ["bin", "n", "thùng chứa"]
+        ]
+      },
+      {
+        "n": 134,
+        "q": "Which of the following sentences best fits in blank [134]?",
+        "options": [
+          "The store closes early on public holidays.",
+          "If an item is damaged, place a red sticker on the box instead.",
+          "Customers often ask about our winter shoe collection.",
+          "Please turn off all display lights before leaving."
+        ],
+        "answer": "B",
+        "translation": "Nếu một món hàng bị hỏng, hãy dán nhãn màu đỏ lên hộp thay vào đó.",
+        "explanation": "Câu trước hướng dẫn đặt hàng trả lại vào thùng màu xanh để xếp lại lên kệ; câu bổ sung 'Nếu món hàng bị hỏng, hãy dán nhãn màu đỏ lên hộp thay vào đó' nối tiếp hợp lý về cách phân loại hàng trả lại.",
+        "vocab": [
+          ["damaged", "adj", "bị hư hỏng"],
+          ["sticker", "n", "nhãn dán"],
+          ["instead", "adv", "thay vào đó"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 135-138 refer to the following notice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">HARBOR VIEW HOTEL &mdash; TRAINING NOTICE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Attention: All Front Desk and Housekeeping Staff</p><p class=\"mt-2\">Next month, our hotel will switch to a faster booking system called StayEasy. To make sure everyone is ready, we are holding two training sessions in the Oak Conference Room on May 12 and May 14. Every staff member is asked to attend <strong>[135]</strong> session.</p><p class=\"mt-2\">During the two-hour workshop, an instructor will show you how to check guests in, update room status, and print invoices. You do not need to bring your own laptop, <strong>[136]</strong> desktop computers are already set up in the room. Light snacks and coffee will also be <strong>[137]</strong> during the short break.</p><p class=\"mt-2\"><strong>[138]</strong> Thank you for helping us give our visitors great service.</p></div>",
+    "questions": [
+      {
+        "n": 135,
+        "q": "Select the best answer to complete blank [135].",
+        "options": ["one", "two", "both", "many"],
+        "answer": "A",
+        "translation": "Mỗi nhân viên được yêu cầu tham dự một buổi.",
+        "explanation": "Danh từ theo sau chỗ trống là 'session' ở dạng số ít, nên từ hạn định duy nhất phù hợp là 'one' (một buổi trong hai buổi). Các từ 'two', 'both', 'many' đều đi với danh từ số nhiều.",
+        "vocab": [
+          ["booking system", "n", "hệ thống đặt phòng"],
+          ["conference room", "n", "phòng hội nghị"],
+          ["attend", "v", "tham dự"]
+        ]
+      },
+      {
+        "n": 136,
+        "q": "Select the best answer to complete blank [136].",
+        "options": ["because", "although", "unless", "so"],
+        "answer": "A",
+        "translation": "Bạn không cần mang theo máy tính xách tay cá nhân, vì máy tính để bàn đã được lắp đặt sẵn trong phòng.",
+        "explanation": "Mệnh đề sau giải thích nguyên nhân cho mệnh đề trước (không cần mang laptop vì đã có máy tính để bàn), nên dùng liên từ 'because'.",
+        "vocab": [
+          ["check in", "v", "làm thủ tục nhận phòng"],
+          ["invoice", "n", "hóa đơn"],
+          ["set up", "v", "lắp đặt, chuẩn bị"]
+        ]
+      },
+      {
+        "n": 137,
+        "q": "Select the best answer to complete blank [137].",
+        "options": ["served", "serving", "serve", "serves"],
+        "answer": "A",
+        "translation": "Đồ ăn nhẹ và cà phê cũng sẽ được phục vụ trong giờ giải lao ngắn.",
+        "explanation": "Chủ ngữ 'Light snacks and coffee' là vật được phục vụ, kết hợp với 'will also be' tạo thành câu bị động thì tương lai đơn 'will also be served'.",
+        "vocab": [
+          ["light snack", "n", "đồ ăn nhẹ"],
+          ["short break", "n", "giờ nghỉ ngắn"],
+          ["serve", "v", "phục vụ"]
+        ]
+      },
+      {
+        "n": 138,
+        "q": "Which of the following sentences best fits in blank [138]?",
+        "options": [
+          "Please sign your name on the schedule at the staff lounge by Friday.",
+          "Our hotel restaurant serves dinner until ten o'clock every evening.",
+          "Several guests asked for extra blankets in their rooms last night.",
+          "The parking garage behind the hotel will be repainted next autumn."
+        ],
+        "answer": "A",
+        "translation": "Vui lòng ký tên của bạn vào lịch đăng ký tại phòng nghỉ nhân viên trước thứ Sáu. Cảm ơn bạn đã giúp chúng tôi mang lại dịch vụ tuyệt vời cho du khách.",
+        "explanation": "Đoạn kết của thông báo đào tạo cần một lời nhắc nhở hành động đăng ký buổi học trước khi nói lời cảm ơn, nên câu yêu cầu ký tên vào lịch tại phòng nghỉ nhân viên trước thứ Sáu là hợp mạch văn nhất.",
+        "vocab": [
+          ["staff lounge", "n", "phòng nghỉ nhân viên"],
+          ["schedule", "n", "lịch trình, bảng đăng ký"],
+          ["visitor", "n", "khách tham quan/lưu trú"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 139-142 refer to the following memo:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">OFFICE MEMO</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Parkside Building Tenants<br>From: Building Management<br>Date: August 3<br>Subject: Package Delivery Changes</p><p class=\"mt-2\">Because the number of office deliveries has increased lately, we are updating our mailroom rules. Beginning August 10, all courier drivers must drop off parcels at the ground-floor reception desk instead of taking them upstairs. We will send an automated text message to <strong>[139]</strong> company as soon as a package arrives.</p><p class=\"mt-2\">Staff members can pick up their boxes between 9:00 a.m. and 5:30 p.m. <strong>[140]</strong> weekdays. Please bring your building ID card to sign for your items. For large furniture or heavy equipment, drivers should still use the rear <strong>[141]</strong> dock behind the building. <strong>[142]</strong></p></div>",
+    "questions": [
+      {
+        "n": 139,
+        "q": "Select the best answer to complete blank [139].",
+        "options": ["each", "all", "many", "both"],
+        "answer": "A",
+        "translation": "Chúng tôi sẽ gửi tin nhắn tự động tới từng công ty ngay khi có bưu kiện đến.",
+        "explanation": "Danh từ 'company' đứng sau chỗ trống ở dạng số ít đếm được nên phải dùng từ hạn định đi với danh từ số ít là 'each'.",
+        "vocab": [
+          ["mailroom", "n", "phòng tiếp nhận thư từ/bưu kiện"],
+          ["drop off", "v", "giao, để lại"],
+          ["automated", "adj", "tự động"]
+        ]
+      },
+      {
+        "n": 140,
+        "q": "Select the best answer to complete blank [140].",
+        "options": ["on", "in", "at", "to"],
+        "answer": "A",
+        "translation": "Nhân viên có thể đến lấy hộp hàng từ 9:00 sáng đến 5:30 chiều vào các ngày trong tuần.",
+        "explanation": "Giới từ chỉ thời gian đi với 'weekdays' (các ngày trong tuần) là 'on' ('on weekdays').",
+        "vocab": [
+          ["pick up", "v", "nhận, lấy hàng"],
+          ["weekday", "n", "ngày trong tuần (thứ Hai–thứ Sáu)"],
+          ["sign for", "v", "ký nhận"]
+        ]
+      },
+      {
+        "n": 141,
+        "q": "Select the best answer to complete blank [141].",
+        "options": ["loading", "loaded", "loads", "loader"],
+        "answer": "A",
+        "translation": "Đối với nội thất lớn hoặc thiết bị nặng, tài xế vẫn nên sử dụng bến bốc dỡ hàng phía sau tòa nhà.",
+        "explanation": "Danh từ ghép chuyên ngành vận tải là 'loading dock' (khu vực/bến bốc dỡ hàng hóa), nên chọn 'loading'.",
+        "vocab": [
+          ["equipment", "n", "thiết bị"],
+          ["rear", "adj", "phía sau"],
+          ["loading dock", "n", "bến bốc dỡ hàng"]
+        ]
+      },
+      {
+        "n": 142,
+        "q": "Which of the following sentences best fits in blank [142]?",
+        "options": [
+          "Contact the reception desk one day ahead if you expect a large delivery.",
+          "The coffee shop next door opens at seven every morning.",
+          "All meeting rooms on the fourth floor have new whiteboards.",
+          "Tenants can pay their monthly rent by bank transfer."
+        ],
+        "answer": "A",
+        "translation": "Hãy liên hệ quầy lễ tân trước một ngày nếu bạn dự kiến nhận một lô hàng lớn.",
+        "explanation": "Câu trước vừa nhắc tới việc giao đồ nội thất lớn hoặc thiết bị nặng ở cửa sau, nên câu tiếp nối hợp lý nhất là dặn liên hệ quầy lễ tân trước một ngày nếu có đơn hàng lớn.",
+        "vocab": [
+          ["ahead", "adv", "trước"],
+          ["expect", "v", "dự kiến, mong đợi"],
+          ["tenant", "n", "người/đơn vị thuê văn phòng"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 143-146 refer to the following letter:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">SWIFTMOVE LOGISTICS</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">October 15<br>Ms. Laura Bennett<br>Bright Office Supplies<br>42 River Street</p><p class=\"mt-2\">Dear Ms. Bennett,</p><p class=\"mt-2\">Thank you for choosing SwiftMove Logistics as your shipping partner over the past two years. We appreciate your steady business and are happy to offer your company a ten percent discount on express <strong>[143]</strong> starting next month.</p><p class=\"mt-2\">To serve you even better, we have recently <strong>[144]</strong> twelve new electric vans to our local fleet. These quiet vehicles allow our drivers to reach downtown offices faster and more reliably.</p><p class=\"mt-2\">We would love to hear your thoughts about our service. Please take two minutes to fill out the short survey enclosed with this letter so that we can continue to <strong>[145]</strong> our work. <strong>[146]</strong></p><p class=\"mt-2\">Sincerely,<br>David Park, Customer Relations</p></div>",
+    "questions": [
+      {
+        "n": 143,
+        "q": "Select the best answer to complete blank [143].",
+        "options": ["deliveries", "delivers", "delivered", "delivering"],
+        "answer": "A",
+        "translation": "Chúng tôi trân trọng sự hợp tác ổn định của quý công ty và vui mừng tặng công ty bạn mức giảm giá mười phần trăm cho các chuyến giao hàng hỏa tốc bắt đầu từ tháng sau.",
+        "explanation": "Sau giới từ 'on' và tính từ 'express' (nhanh/hỏa tốc) cần một danh từ, nên chọn danh từ số nhiều 'deliveries' (các chuyến giao hàng).",
+        "vocab": [
+          ["partner", "n", "đối tác"],
+          ["appreciate", "v", "trân trọng, cảm kích"],
+          ["express", "adj", "hỏa tốc, nhanh"]
+        ]
+      },
+      {
+        "n": 144,
+        "q": "Select the best answer to complete blank [144].",
+        "options": ["added", "adding", "adds", "to add"],
+        "answer": "A",
+        "translation": "Để phục vụ bạn tốt hơn nữa, gần đây chúng tôi đã bổ sung mười hai xe tải điện mới vào đội xe nội thành.",
+        "explanation": "Trợ động từ 'have' kết hợp với 'recently' đòi hỏi phân từ hai (V3) để tạo thì hiện tại hoàn thành: 'have recently added'.",
+        "vocab": [
+          ["electric van", "n", "xe tải nhỏ chạy điện"],
+          ["fleet", "n", "đội xe"],
+          ["reliably", "adv", "đáng tin cậy"]
+        ]
+      },
+      {
+        "n": 145,
+        "q": "Select the best answer to complete blank [145].",
+        "options": ["improve", "improvement", "improved", "improving"],
+        "answer": "A",
+        "translation": "Vui lòng dành hai phút điền vào bản khảo sát ngắn kèm theo thư này để chúng tôi có thể tiếp tục cải thiện công việc của mình.",
+        "explanation": "Sau 'continue to' cần một động từ nguyên mẫu, nên chọn 'improve' (cải thiện).",
+        "vocab": [
+          ["survey", "n", "bản khảo sát"],
+          ["enclosed", "adj", "được gửi kèm theo"],
+          ["improve", "v", "cải thiện"]
+        ]
+      },
+      {
+        "n": 146,
+        "q": "Which of the following sentences best fits in blank [146]?",
+        "options": [
+          "Everyone who returns the form before November 1 will receive a free shipping voucher.",
+          "Our warehouse staff takes a lunch break at twelve thirty.",
+          "Your previous invoice was paid in full last Tuesday.",
+          "Several boxes were left outside the front gate by mistake."
+        ],
+        "answer": "A",
+        "translation": "Mọi người gửi lại phiếu khảo sát trước ngày 1 tháng 11 sẽ nhận được một phiếu giao hàng miễn phí.",
+        "explanation": "Câu ngay trước mời khách hàng điền vào bản khảo sát gửi kèm để cải thiện dịch vụ; câu ưu đãi tặng phiếu giao hàng miễn phí cho người gửi lại biểu mẫu trước ngày 1 tháng 11 là lời kêu gọi kết thúc hợp lý nhất.",
+        "vocab": [
+          ["voucher", "n", "phiếu quà tặng/giảm giá"],
+          ["return", "v", "gửi lại"],
+          ["free", "adj", "miễn phí"]
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "passageTitle": "Questions 176-180 refer to the following order summary and e-mail.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">OFFICEPLUS ONLINE &mdash; ORDER &amp; SUPPORT</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Order Summary</p><p class=\"mt-2\">Order Number: OP-7741<br>Customer: Kevin Morales<br>Order Date: April 2 | Delivered: April 5</p><p class=\"mt-2\">1x LED Desk Lamp (Silver) &ndash; $45.00<br>2x Wireless Mouse (Black) &ndash; $25.00 each<br>1x Laptop Stand (Gray) &ndash; $35.00<br>Standard Shipping: Free (for orders over $100)<br><strong>Total Paid: $130.00</strong></p><p class=\"mt-2\">Return Policy: Damaged or wrong items can be replaced or refunded within 30 days at no shipping cost.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: E-mail</p><p class=\"mt-2\"><strong>To:</strong> support@officeplus.com<br><strong>From:</strong> Kevin Morales &lt;k.morales@mail.com&gt;<br><strong>Date:</strong> April 6<br><strong>Subject:</strong> Problem with Order OP-7741</p><p class=\"mt-2\">Hello,</p><p class=\"mt-2\">My box arrived yesterday, and two items have problems. First, the LED Desk Lamp has a cracked base and does not turn on. I would like a replacement sent to my office as soon as possible.</p><p class=\"mt-2\">Second, I received two white mice instead of the black ones I ordered. Because I need them for a presentation tomorrow, I will keep the white ones, so please do not replace them. However, I would like a $10 store credit if possible.</p><p class=\"mt-2\">Thank you,<br>Kevin Morales</p></div>",
+    "questions": [
+      {
+        "n": 176,
+        "q": "Why did Mr. Morales receive free standard shipping?",
+        "options": [
+          "He is a VIP member of OfficePlus.",
+          "His order total was more than $100.",
+          "He chose to pick up the box at a store.",
+          "The delivery arrived later than promised."
+        ],
+        "answer": "B",
+        "translation": "Tại sao ông Morales được miễn phí giao hàng tiêu chuẩn?",
+        "explanation": "Bản tóm tắt đơn hàng ghi tổng tiền ông đã trả là 130 đô-la và chính sách giao hàng miễn phí áp dụng cho đơn hàng trên 100 đô-la ('for orders over $100').",
+        "vocab": [
+          ["standard shipping", "n", "giao hàng tiêu chuẩn"],
+          ["total", "n", "tổng số tiền"],
+          ["policy", "n", "chính sách"]
+        ]
+      },
+      {
+        "n": 177,
+        "q": "When did the package arrive?",
+        "options": [
+          "On April 2",
+          "On April 5",
+          "On April 6",
+          "On April 7"
+        ],
+        "answer": "B",
+        "translation": "Kiện hàng đã tới nơi vào ngày nào?",
+        "explanation": "Tài liệu 1 ghi ngày giao hàng là ngày 5 tháng 4 ('Delivered: April 5'), khớp với thư viết ngày 6 tháng 4 nói rằng hộp hàng đã tới vào hôm qua.",
+        "vocab": [
+          ["deliver", "v", "giao hàng"],
+          ["arrive", "v", "đến nơi"],
+          ["damaged", "adj", "bị hư hỏng"]
+        ]
+      },
+      {
+        "n": 178,
+        "q": "Which item from the order had NO problem?",
+        "options": [
+          "The LED Desk Lamp",
+          "The Wireless Mouse",
+          "The Laptop Stand",
+          "The shipping box"
+        ],
+        "answer": "C",
+        "translation": "Món hàng nào trong đơn hàng KHÔNG gặp vấn đề gì?",
+        "explanation": "Đối chiếu hai tài liệu: ông Morales đặt đèn bàn, hai chuột không dây và một giá đỡ laptop. Trong thư, ông chỉ phàn nàn về đèn bàn bị nứt đế và chuột giao nhầm màu; giá đỡ laptop không có vấn đề gì.",
+        "vocab": [
+          ["laptop stand", "n", "giá đỡ máy tính xách tay"],
+          ["cracked", "adj", "bị nứt"],
+          ["presentation", "n", "bài thuyết trình"]
+        ]
+      },
+      {
+        "n": 179,
+        "q": "What does Mr. Morales ask OfficePlus to send him for the broken lamp?",
+        "options": [
+          "A full cash refund",
+          "A new lamp",
+          "A $45 store credit",
+          "A repair kit"
+        ],
+        "answer": "B",
+        "translation": "Ông Morales yêu cầu OfficePlus gửi gì cho chiếc đèn bị hỏng?",
+        "explanation": "Ông viết rằng mình muốn được gửi một sản phẩm thay thế ('a replacement') tới văn phòng càng sớm càng tốt, tức là một chiếc đèn mới.",
+        "vocab": [
+          ["replacement", "n", "sản phẩm thay thế"],
+          ["store credit", "n", "tiền tích lũy mua hàng tại cửa hàng"],
+          ["base", "n", "phần đế"]
+        ]
+      },
+      {
+        "n": 180,
+        "q": "Why will Mr. Morales keep the white mice?",
+        "options": [
+          "They are cheaper than black mice.",
+          "He prefers the white color now.",
+          "He needs to use them in a meeting tomorrow.",
+          "Return shipping costs too much money."
+        ],
+        "answer": "C",
+        "translation": "Tại sao ông Morales sẽ giữ lại những con chuột màu trắng?",
+        "explanation": "Ông giải thích rằng mình cần chúng cho một bài thuyết trình vào ngày mai ('need them for a presentation tomorrow'), đồng nghĩa với việc cần dùng ngay trong buổi họp/trình bày ngày mai.",
+        "vocab": [
+          ["instead of", "prep", "thay vì"],
+          ["keep", "v", "giữ lại"],
+          ["box", "n", "hộp hàng"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 181-185 refer to the following fare guide and e-mail.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">NORTHSTAR AIRLINES &mdash; TICKET TYPES &amp; INQUIRY</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Fare Guide</p><p class=\"mt-2\"><strong>Basic Economy ($140):</strong> 1 small personal bag only (must fit under seat). Seat assigned at check-in. No flight changes allowed.</p><p class=\"mt-2\"><strong>Standard Economy ($185):</strong> 1 small personal bag + 1 overhead carry-on bag. Free standard seat selection. Flight changes allowed for a $35 fee.</p><p class=\"mt-2\"><strong>Flex Plus ($240):</strong> 1 small personal bag + 1 carry-on bag + 1 checked suitcase (up to 23 kg). Free seat selection anywhere in economy. Free flight changes up to 24 hours before departure.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: E-mail</p><p class=\"mt-2\"><strong>To:</strong> info@northstarair.com<br><strong>From:</strong> Hannah Bell &lt;h.bell@mail.com&gt;<br><strong>Subject:</strong> Ticket question for July trip</p><p class=\"mt-2\">Hello,</p><p class=\"mt-2\">I am planning to fly from Boston to Toronto on July 12 for a five-day business conference. I will bring a small backpack and one rolling bag that fits in the overhead bin. I do not need to check a heavy suitcase.</p><p class=\"mt-2\">However, I might have to move my return flight by one day if our meeting runs late, and I want to choose a window seat before arriving at the airport. Which ticket type should I buy?</p><p class=\"mt-2\">Best,<br>Hannah Bell</p></div>",
+    "questions": [
+      {
+        "n": 181,
+        "q": "What is the purpose of Ms. Bell’s e-mail?",
+        "options": [
+          "To change the date of an existing ticket",
+          "To ask which fare type best fits her needs",
+          "To complain about a missing rolling bag",
+          "To request a refund for a canceled conference"
+        ],
+        "answer": "B",
+        "translation": "Mục đích e-mail của cô Bell là gì?",
+        "explanation": "Cô Bell mô tả nhu cầu hành lý, chọn chỗ ngồi và khả năng đổi chuyến bay rồi hỏi trực tiếp rằng cô nên mua loại vé nào ('Which ticket type should I buy?').",
+        "vocab": [
+          ["fare", "n", "giá vé"],
+          ["carry-on bag", "n", "hành lý xách tay"],
+          ["overhead bin", "n", "ngăn chứa hành lý phía trên"]
+        ]
+      },
+      {
+        "n": 182,
+        "q": "Which ticket type allows a passenger to change a flight for free?",
+        "options": [
+          "Basic Economy",
+          "Standard Economy",
+          "Flex Plus",
+          "All three ticket types"
+        ],
+        "answer": "C",
+        "translation": "Loại vé nào cho phép hành khách đổi chuyến bay miễn phí?",
+        "explanation": "Theo hướng dẫn giá vé, chỉ có hạng 'Flex Plus' cho phép đổi chuyến bay miễn phí trước giờ khởi hành tối đa 24 giờ ('Free flight changes').",
+        "vocab": [
+          ["assign", "v", "chỉ định, phân bổ"],
+          ["seat selection", "n", "việc chọn chỗ ngồi"],
+          ["departure", "n", "giờ khởi hành"]
+        ]
+      },
+      {
+        "n": 183,
+        "q": "Why would Basic Economy NOT work for Ms. Bell?",
+        "options": [
+          "It does not fly to Toronto in July.",
+          "It does not include an overhead carry-on bag or seat choice.",
+          "It requires passengers to check a 23 kg suitcase.",
+          "It costs more than Standard Economy."
+        ],
+        "answer": "B",
+        "translation": "Tại sao vé Basic Economy KHÔNG phù hợp với cô Bell?",
+        "explanation": "Cô Bell cần mang túi xách tay để ở ngăn trên cao, muốn chọn ghế cửa sổ trước và có thể phải đổi ngày bay; trong khi vé Basic Economy chỉ cho một túi nhỏ dưới ghế, không được chọn chỗ trước và không được đổi chuyến.",
+        "vocab": [
+          ["conference", "n", "hội nghị"],
+          ["window seat", "n", "ghế cạnh cửa sổ"],
+          ["rolling bag", "n", "túi kéo có bánh xe"]
+        ]
+      },
+      {
+        "n": 184,
+        "q": "Based on both documents, how much will Ms. Bell pay if she buys Standard Economy and changes her flight once?",
+        "options": [
+          "$175",
+          "$185",
+          "$220",
+          "$240"
+        ],
+        "answer": "C",
+        "translation": "Dựa vào cả hai tài liệu, cô Bell sẽ trả bao nhiêu nếu mua vé Standard Economy và đổi chuyến bay một lần?",
+        "explanation": "Vé Standard Economy giá 185 đô-la và phí đổi chuyến bay là 35 đô-la. Tổng cộng: 185 + 35 = 220 đô-la.",
+        "vocab": [
+          ["fee", "n", "lệ phí"],
+          ["return flight", "n", "chuyến bay khứ hồi"],
+          ["backpack", "n", "ba lô"]
+        ]
+      },
+      {
+        "n": 185,
+        "q": "The word 'runs' in Document 2, paragraph 2, is closest in meaning to",
+        "options": [
+          "jogs",
+          "continues",
+          "prints",
+          "escapes"
+        ],
+        "answer": "B",
+        "translation": "Từ 'runs' trong Tài liệu 2, đoạn 2 gần nghĩa nhất với từ nào?",
+        "explanation": "Trong cụm 'if our meeting runs late' (nếu cuộc họp kéo dài muộn hơn dự kiến), động từ 'runs' có nghĩa là kéo dài hoặc tiếp diễn, gần nghĩa nhất với 'continues'.",
+        "vocab": [
+          ["run late", "v", "kéo dài muộn"],
+          ["checked suitcase", "n", "vali ký gửi"],
+          ["check-in", "n", "thủ tục lên máy bay"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 186-190 refer to the following membership table, e-mail, and confirmation.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">CITYWAVE FITNESS &mdash; MEMBERSHIP REGISTRATION</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Monthly Plans</p><p class=\"mt-2\"><strong>Basic ($35/month):</strong> Gym floor access (6 a.m. &ndash; 5 p.m. only). No group classes.<br><strong>Active ($55/month):</strong> All-day gym access + unlimited group classes + 1 free guest pass per month.<br><strong>Premium ($80/month):</strong> Everything in Active + swimming pool access + private locker &amp; free towel service.</p><p class=\"mt-2\">*All plans require a one-time $25 sign-up fee unless you choose a 12-month contract.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: E-mail</p><p class=\"mt-2\"><strong>To:</strong> join@citywavefit.com<br><strong>From:</strong> Lisa Wong &lt;lisa.wong@mail.com&gt;<br><strong>Subject:</strong> New membership question</p><p class=\"mt-2\">Hi team,</p><p class=\"mt-2\">I work until 6:00 p.m., so I need to work out in the evenings. I also love taking yoga and cycling classes. I do not swim, and I always bring my own towel, so I do not need a private locker either.</p><p class=\"mt-2\">I want to sign up for a 12-month contract starting May 1 so I can skip the sign-up fee. Please set up the best plan for me!</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 3: Welcome Confirmation</p><p class=\"mt-2\">Member: Lisa Wong | Plan: Active (12-month contract)<br>Monthly Rate: $55.00 | Sign-Up Fee: $0.00<br>Start Date: May 1<br>Note: Bring photo ID on your first visit to collect your member key card at Desk B. Evening cycling classes fill up fast, so book through our app.</p></div>",
+    "questions": [
+      {
+        "n": 186,
+        "q": "Why could Ms. Wong NOT choose the Basic plan?",
+        "options": [
+          "It does not allow evening workouts or group classes.",
+          "It costs more than $55 per month.",
+          "It requires a 24-month contract.",
+          "It does not include a key card."
+        ],
+        "answer": "A",
+        "translation": "Tại sao cô Wong KHÔNG thể chọn gói Basic?",
+        "explanation": "Trong thư, cô Wong nói mình làm việc tới 6 giờ chiều nên phải tập vào buổi tối và thích học lớp yoga, đạp xe; trong khi gói Basic chỉ cho tập từ 6 giờ sáng đến 5 giờ chiều và không có lớp nhóm.",
+        "vocab": [
+          ["work out", "v", "tập thể dục"],
+          ["unlimited", "adj", "không giới hạn"],
+          ["guest pass", "n", "vé mời khách"]
+        ]
+      },
+      {
+        "n": 187,
+        "q": "What is included in the Active plan that Ms. Wong receives?",
+        "options": [
+          "Swimming pool access",
+          "Free towel service",
+          "A private locker",
+          "One free guest pass every month"
+        ],
+        "answer": "D",
+        "translation": "Quyền lợi nào nằm trong gói Active mà cô Wong nhận được?",
+        "explanation": "Đối chiếu Tài liệu 1 và Tài liệu 3: cô Wong đăng ký gói Active, gói này bao gồm quyền tập cả ngày, lớp nhóm không giới hạn và 1 vé mời khách miễn phí mỗi tháng ('1 free guest pass per month'). Hồ bơi, tủ riêng và khăn tắm thuộc gói Premium.",
+        "vocab": [
+          ["access", "n", "quyền sử dụng"],
+          ["private", "adj", "riêng tư"],
+          ["contract", "n", "hợp đồng"]
+        ]
+      },
+      {
+        "n": 188,
+        "q": "Why was Ms. Wong’s sign-up fee $0.00?",
+        "options": [
+          "She used a friend’s guest pass.",
+          "She joined during a May holiday sale.",
+          "She agreed to a 12-month contract.",
+          "She already owns a member key card."
+        ],
+        "answer": "C",
+        "translation": "Tại sao phí đăng ký ban đầu của cô Wong là 0 đô-la?",
+        "explanation": "Tài liệu 1 ghi rõ mọi gói đều có phí đăng ký 25 đô-la trừ khi khách chọn hợp đồng 12 tháng, và Tài liệu 2 & 3 cho thấy cô chọn hợp đồng 12 tháng nên được miễn phí này.",
+        "vocab": [
+          ["sign-up fee", "n", "phí đăng ký"],
+          ["monthly rate", "n", "mức phí hằng tháng"],
+          ["confirm", "v", "xác nhận"]
+        ]
+      },
+      {
+        "n": 189,
+        "q": "What must Ms. Wong bring on her first visit to the gym?",
+        "options": [
+          "A printed contract",
+          "Photo identification",
+          "A $25 deposit",
+          "Her own lock"
+        ],
+        "answer": "B",
+        "translation": "Cô Wong phải mang theo gì trong lần đầu tiên đến phòng gym?",
+        "explanation": "Tài liệu 3 lưu ý: 'Bring photo ID on your first visit to collect your member key card at Desk B' (Mang theo giấy tờ tùy thân có ảnh để nhận thẻ khóa hội viên).",
+        "vocab": [
+          ["photo ID", "n", "giấy tờ tùy thân có ảnh"],
+          ["key card", "n", "thẻ khóa"],
+          ["first visit", "n", "lần đến đầu tiên"]
+        ]
+      },
+      {
+        "n": 190,
+        "q": "What is Ms. Wong advised to do if she wants to join an evening cycling class?",
+        "options": [
+          "Arrive at Desk B at 5:00 p.m.",
+          "Reserve a spot using the mobile app",
+          "Upgrade to the Premium plan",
+          "Send an e-mail to join@citywavefit.com"
+        ],
+        "answer": "B",
+        "translation": "Cô Wong được khuyên làm gì nếu muốn tham gia lớp đạp xe buổi tối?",
+        "explanation": "Câu cuối trong Tài liệu 3 khuyên các lớp đạp xe buổi tối rất nhanh hết chỗ nên hội viên hãy đặt trước qua ứng dụng ('book through our app').",
+        "vocab": [
+          ["fill up", "v", "kín chỗ, đầy"],
+          ["book", "v", "đặt chỗ"],
+          ["upgrade", "v", "nâng cấp"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 191-195 refer to the following credit card chart, application summary, and letter.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">CRESTBANK &mdash; CREDIT CARD SERVICES</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Card Comparison</p><p class=\"mt-2\"><strong>Everyday Cash Card:</strong> $0 annual fee | 1.5% cash back on all purchases | $50 bonus after spending $500 in 60 days.<br><strong>Travel Miles Card:</strong> $75 annual fee (waived in Year 1) | 2 miles per $1 on flights &amp; hotels | Free airport lounge visit twice a year.<br><strong>Student Starter Card:</strong> $0 annual fee | 1% cash back | Maximum credit limit of $1,000.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: Online Application</p><p class=\"mt-2\">Applicant: Daniel Cho | Occupation: Marketing Specialist<br>Selected Card: Travel Miles Card<br>Annual Income: $52,000 | Requested Limit: $5,000<br>Submitted: March 10</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 3: Approval Letter</p><p class=\"mt-2\">March 15<br>Dear Mr. Cho,</p><p class=\"mt-2\">Congratulations! Your application for the CrestBank Travel Miles Card has been approved with a credit limit of $4,500. Your physical card will arrive by mail in 5 to 7 business days.</p><p class=\"mt-2\">Remember to activate your card in the CrestBank mobile app before using it at stores or airports. Your $75 annual fee will not be charged until your second year.</p></div>",
+    "questions": [
+      {
+        "n": 191,
+        "q": "Which card has a maximum credit limit of $1,000?",
+        "options": [
+          "Everyday Cash Card",
+          "Travel Miles Card",
+          "Student Starter Card",
+          "All CrestBank cards"
+        ],
+        "answer": "C",
+        "translation": "Loại thẻ nào có hạn mức tín dụng tối đa là 1.000 đô-la?",
+        "explanation": "Bảng so sánh ở Tài liệu 1 cho thấy thẻ 'Student Starter Card' có hạn mức tín dụng tối đa 1.000 đô-la ('Maximum credit limit of $1,000').",
+        "vocab": [
+          ["credit limit", "n", "hạn mức tín dụng"],
+          ["annual fee", "n", "phí thường niên"],
+          ["comparison", "n", "bảng so sánh"]
+        ]
+      },
+      {
+        "n": 192,
+        "q": "What benefit can Mr. Cho enjoy with his approved card?",
+        "options": [
+          "A $50 cash bonus after spending $500",
+          "Two free airport lounge visits per year",
+          "1.5% cash back on all purchases",
+          "Zero annual fee forever"
+        ],
+        "answer": "B",
+        "translation": "Quyền lợi nào ông Cho được hưởng với chiếc thẻ đã được duyệt?",
+        "explanation": "Đối chiếu Tài liệu 1 và Tài liệu 3: ông Cho được duyệt thẻ 'Travel Miles Card', thẻ này tặng hai lần vào phòng chờ sân bay miễn phí mỗi năm ('Free airport lounge visit twice a year').",
+        "vocab": [
+          ["lounge", "n", "phòng chờ sân bay"],
+          ["miles", "n", "dặm bay tích lũy"],
+          ["benefit", "n", "quyền lợi"]
+        ]
+      },
+      {
+        "n": 193,
+        "q": "How does Mr. Cho’s approved credit limit compare to the amount he requested?",
+        "options": [
+          "It is $500 lower than what he asked for.",
+          "It is the exact amount he requested.",
+          "It is $1,000 higher than what he asked for.",
+          "It is $4,500 lower than what he asked for."
+        ],
+        "answer": "A",
+        "translation": "Hạn mức tín dụng được duyệt của ông Cho so với mức ông yêu cầu như thế nào?",
+        "explanation": "Trong đơn đăng ký (Tài liệu 2), ông Cho yêu cầu hạn mức 5.000 đô-la, nhưng trong thư chấp thuận (Tài liệu 3), ngân hàng cấp hạn mức 4.500 đô-la — thấp hơn 500 đô-la so với mức ông yêu cầu.",
+        "vocab": [
+          ["approve", "v", "phê duyệt, chấp thuận"],
+          ["request", "v", "yêu cầu"],
+          ["income", "n", "thu nhập"]
+        ]
+      },
+      {
+        "n": 194,
+        "q": "What must Mr. Cho do before using the new card?",
+        "options": [
+          "Pay a $75 annual fee",
+          "Visit a CrestBank branch",
+          "Activate it through the mobile app",
+          "Spend $500 within 60 days"
+        ],
+        "answer": "C",
+        "translation": "Ông Cho phải làm gì trước khi sử dụng thẻ mới?",
+        "explanation": "Thư chấp thuận (Tài liệu 3) nhắc: 'activate your card in the CrestBank mobile app before using it' (kích hoạt thẻ trong ứng dụng di động CrestBank trước khi dùng).",
+        "vocab": [
+          ["activate", "v", "kích hoạt"],
+          ["physical card", "n", "thẻ vật lý"],
+          ["charge", "v", "tính phí"]
+        ]
+      },
+      {
+        "n": 195,
+        "q": "The word 'waived' in Document 1 is closest in meaning to",
+        "options": [
+          "doubled",
+          "not charged",
+          "paid early",
+          "increased"
+        ],
+        "answer": "B",
+        "translation": "Từ 'waived' trong Tài liệu 1 gần nghĩa nhất với từ nào?",
+        "explanation": "Ở Tài liệu 1 ghi '$75 annual fee (waived in Year 1)' và Tài liệu 3 giải thích rõ 'Your $75 annual fee will not be charged until your second year', nên 'waived' có nghĩa là được miễn, không bị thu phí ('not charged').",
+        "vocab": [
+          ["waive", "v", "miễn (phí)"],
+          ["submit", "v", "nộp, gửi đi"],
+          ["occupation", "n", "nghề nghiệp"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 196-200 refer to the following price list, memo, and invoice.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">BRIGHTTECH SUPPLY &mdash; OFFICE EQUIPMENT ORDER</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Catalog Price List</p><p class=\"mt-2\">Item #BT-10: 24-inch HD Monitor &ndash; $190 each<br>Item #BT-22: Ergonomic Keyboard &amp; Mouse Set &ndash; $60 each<br>Item #BT-35: USB-C Docking Station &ndash; $85 each<br>Item #BT-40: Noise-Canceling Headset &ndash; $70 each</p><p class=\"mt-2\">*Business orders of 5 or more total units receive a 10% discount.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: Internal Memo</p><p class=\"mt-2\"><strong>To:</strong> Purchasing Department<br><strong>From:</strong> Elena Novak, Design Team Lead<br><strong>Date:</strong> August 18</p><p class=\"mt-2\">We have three new graphic designers joining our floor on September 1. Please order three 24-inch HD monitors and three keyboard and mouse sets from BrightTech Supply. Also, please add one headset for our meeting booth.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 3: BrightTech Invoice #8821</p><p class=\"mt-2\">Bill To: Apex Media Group | Date: August 19<br>3x Item #BT-10 ($190 each): $570.00<br>3x Item #BT-22 ($60 each): $180.00<br>1x Item #BT-40 ($70 each): $70.00<br>Subtotal: $820.00<br>10% Business Discount: -$82.00<br><strong>Final Total: $738.00</strong><br>Scheduled Delivery: August 27 (Morning)</p></div>",
+    "questions": [
+      {
+        "n": 196,
+        "q": "Which catalog item did Elena Novak NOT request?",
+        "options": [
+          "Item #BT-10",
+          "Item #BT-22",
+          "Item #BT-35",
+          "Item #BT-40"
+        ],
+        "answer": "C",
+        "translation": "Mã sản phẩm nào trong danh mục mà Elena Novak KHÔNG yêu cầu đặt mua?",
+        "explanation": "Đối chiếu danh mục (Tài liệu 1) và memo (Tài liệu 2): cô yêu cầu 3 màn hình 24-inch (#BT-10), 3 bộ bàn phím chuột (#BT-22) và 1 tai nghe (#BT-40). Mã #BT-35 (USB-C Docking Station) không có trong yêu cầu và hóa đơn.",
+        "vocab": [
+          ["catalog", "n", "danh mục sản phẩm"],
+          ["docking station", "n", "trạm kết nối đa cổng"],
+          ["headset", "n", "tai nghe có micro"]
+        ]
+      },
+      {
+        "n": 197,
+        "q": "Why did Apex Media Group receive a 10% discount?",
+        "options": [
+          "They paid the invoice on August 18.",
+          "They bought at least five items in one order.",
+          "They are a first-time BrightTech customer.",
+          "They ordered only monitors and keyboards."
+        ],
+        "answer": "B",
+        "translation": "Tại sao Apex Media Group được giảm giá 10%?",
+        "explanation": "Bảng giá (Tài liệu 1) quy định đơn hàng doanh nghiệp từ 5 sản phẩm trở lên được giảm 10%. Trên hóa đơn (Tài liệu 3), công ty đặt tổng cộng 7 sản phẩm (3 + 3 + 1) nên được hưởng mức giảm này.",
+        "vocab": [
+          ["discount", "n", "khoản giảm giá"],
+          ["unit", "n", "đơn vị sản phẩm"],
+          ["subtotal", "n", "tổng phụ trước giảm giá"]
+        ]
+      },
+      {
+        "n": 198,
+        "q": "Who will probably use the monitors and keyboard sets?",
+        "options": [
+          "The purchasing staff",
+          "Three newly hired graphic designers",
+          "BrightTech delivery drivers",
+          "Clients visiting the meeting booth"
+        ],
+        "answer": "B",
+        "translation": "Ai có thể sẽ sử dụng các màn hình và bộ bàn phím này?",
+        "explanation": "Trong memo (Tài liệu 2), Elena Novak giải thích rằng có ba nhà thiết kế đồ họa mới gia nhập tầng làm việc vào ngày 1 tháng 9 nên nhờ đặt 3 màn hình và 3 bộ bàn phím chuột cho họ.",
+        "vocab": [
+          ["graphic designer", "n", "nhà thiết kế đồ họa"],
+          ["purchasing", "n", "bộ phận mua sắm"],
+          ["booth", "n", "buồng họp nhỏ"]
+        ]
+      },
+      {
+        "n": 199,
+        "q": "What is the price of one Ergonomic Keyboard & Mouse Set before any discount?",
+        "options": [
+          "$60",
+          "$70",
+          "$82",
+          "$180"
+        ],
+        "answer": "A",
+        "translation": "Giá của một bộ bàn phím và chuột công thái học trước khi giảm giá là bao nhiêu?",
+        "explanation": "Tài liệu 1 và Tài liệu 3 đều ghi rõ Item #BT-22 (Ergonomic Keyboard & Mouse Set) có đơn giá 60 đô-la mỗi bộ ('$60 each').",
+        "vocab": [
+          ["ergonomic", "adj", "công thái học, hỗ trợ tư thế"],
+          ["invoice", "n", "hóa đơn"],
+          ["equipment", "n", "thiết bị"]
+        ]
+      },
+      {
+        "n": 200,
+        "q": "When will the equipment arrive at Apex Media Group?",
+        "options": [
+          "On August 18",
+          "On August 19",
+          "On August 27",
+          "On September 1"
+        ],
+        "answer": "C",
+        "translation": "Khi nào các thiết bị sẽ được giao tới Apex Media Group?",
+        "explanation": "Dòng cuối trên hóa đơn (Tài liệu 3) ghi lịch giao hàng dự kiến là sáng ngày 27 tháng 8 ('Scheduled Delivery: August 27 (Morning)'), kịp trước ngày 1 tháng 9 khi nhân viên mới nhận việc.",
+        "vocab": [
+          ["scheduled", "adj", "được lên lịch"],
+          ["final total", "n", "tổng tiền cuối cùng"],
+          ["department", "n", "phòng ban"]
+        ]
+      }
+    ]
+  }
+]

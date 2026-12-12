@@ -1,0 +1,392 @@
+[
+  {
+    "n": 101,
+    "q": "Our local bank _______ extra interest on savings accounts when customers keep money for twelve months.",
+    "options": ["offer", "offers", "offering", "offered"],
+    "answer": "B",
+    "translation": "Ngân hàng địa phương của chúng tôi trả thêm tiền lãi cho tài khoản tiết kiệm khi khách hàng giữ tiền trong mười hai tháng.",
+    "explanation": "Chủ ngữ số ít 'Our local bank' và câu diễn tả quy định thường xuyên nên dùng động từ chia ở thì hiện tại đơn thêm -s là 'offers'. Các dạng nguyên mẫu, V-ing hay quá khứ đều không phù hợp.",
+    "vocab": [
+      ["interest", "n", "tiền lãi"],
+      ["savings account", "n", "tài khoản tiết kiệm"],
+      ["customer", "n", "khách hàng"]
+    ]
+  },
+  {
+    "n": 102,
+    "q": "At the moment, the IT technician _______ new antivirus software on every laptop in the accounting office.",
+    "options": ["installs", "installed", "is installing", "will install"],
+    "answer": "C",
+    "translation": "Hiện tại, kỹ thuật viên công nghệ thông tin đang cài đặt phần mềm diệt vi-rút mới trên mọi máy tính xách tay ở phòng kế toán.",
+    "explanation": "Cụm từ 'At the moment' chỉ hành động đang diễn ra ngay lúc nói nên dùng thì hiện tại tiếp diễn 'is installing'. Các thì hiện tại đơn, quá khứ đơn và tương lai đơn không phù hợp.",
+    "vocab": [
+      ["technician", "n", "kỹ thuật viên"],
+      ["install", "v", "cài đặt"],
+      ["accounting", "n", "kế toán"]
+    ]
+  },
+  {
+    "n": 103,
+    "q": "Yesterday evening, Ms. Patel _______ two winter jackets from an online store using her gift card.",
+    "options": ["orders", "ordered", "is ordering", "will order"],
+    "answer": "B",
+    "translation": "Tối hôm qua, cô Patel đã đặt mua hai chiếc áo khoác mùa đông từ một cửa hàng trực tuyến bằng thẻ quà tặng của mình.",
+    "explanation": "Trạng từ thời gian 'Yesterday evening' xác định sự việc đã xảy ra và kết thúc trong quá khứ nên dùng thì quá khứ đơn 'ordered'.",
+    "vocab": [
+      ["online store", "n", "cửa hàng trực tuyến"],
+      ["gift card", "n", "thẻ quà tặng"],
+      ["order", "v", "đặt hàng"]
+    ]
+  },
+  {
+    "n": 104,
+    "q": "Mr. Kim _______ at the Peak Fitness Center every Tuesday and Thursday since he moved here in March.",
+    "options": ["trains", "trained", "has trained", "is training"],
+    "answer": "C",
+    "translation": "Ông Kim đã tập luyện tại Trung tâm Thể hình Peak vào mỗi thứ Ba và thứ Năm kể từ khi chuyển đến đây vào tháng Ba.",
+    "explanation": "Cấu trúc có 'since + mốc quá khứ' diễn tả hành động bắt đầu trong quá khứ và kéo dài đến hiện tại nên dùng thì hiện tại hoàn thành 'has trained'.",
+    "vocab": [
+      ["fitness center", "n", "trung tâm thể hình"],
+      ["train", "v", "tập luyện"],
+      ["move", "v", "chuyển đến"]
+    ]
+  },
+  {
+    "n": 105,
+    "q": "According to the airport screen, Flight 408 to Singapore _______ from Gate 14 in twenty minutes.",
+    "options": ["departed", "will depart", "has departed", "was departing"],
+    "answer": "B",
+    "translation": "Theo màn hình tại sân bay, Chuyến bay 408 đi Singapore sẽ khởi hành từ Cổng 14 sau hai mươi phút nữa.",
+    "explanation": "Cụm từ 'in twenty minutes' nói về thời điểm trong tương lai nên dùng thì tương lai đơn 'will depart'. Các thì quá khứ và hiện tại hoàn thành không khớp về thời gian.",
+    "vocab": [
+      ["screen", "n", "màn hình"],
+      ["depart", "v", "khởi hành"],
+      ["gate", "n", "cổng ra máy bay"]
+    ]
+  },
+  {
+    "n": 106,
+    "q": "All fragile packages _______ carefully in bubble wrap before they leave the warehouse for delivery.",
+    "options": ["pack", "packed", "are packed", "packing"],
+    "answer": "C",
+    "translation": "Tất cả các kiện hàng dễ vỡ đều được đóng gói cẩn thận bằng màng xốp hơi trước khi rời kho để giao đi.",
+    "explanation": "Chủ ngữ 'All fragile packages' là vật chịu tác động, không tự đóng gói được, nên dùng câu bị động hiện tại đơn với chủ ngữ số nhiều: 'are packed'.",
+    "vocab": [
+      ["fragile", "adj", "dễ vỡ"],
+      ["package", "n", "kiện hàng"],
+      ["warehouse", "n", "nhà kho"]
+    ]
+  },
+  {
+    "n": 107,
+    "q": "To open a checking account, applicants _______ bring a valid passport or national identity card.",
+    "options": ["must", "have", "ought", "able"],
+    "answer": "A",
+    "translation": "Để mở tài khoản thanh toán, người đăng ký phải mang theo hộ chiếu hoặc căn cước công dân còn hiệu lực.",
+    "explanation": "Sau chỗ trống là động từ nguyên mẫu không 'to' ('bring'), nên cần động từ khuyết thiếu 'must'. Các từ 'have', 'ought' phải đi với 'to', còn 'able' phải có 'be ... to'.",
+    "vocab": [
+      ["checking account", "n", "tài khoản thanh toán"],
+      ["applicant", "n", "người đăng ký"],
+      ["valid", "adj", "còn hiệu lực"]
+    ]
+  },
+  {
+    "n": 108,
+    "q": "The new running track at Westside Stadium is much _______ than the old gravel path.",
+    "options": ["smooth", "smoother", "smoothest", "smoothly"],
+    "answer": "B",
+    "translation": "Đường chạy mới tại Sân vận động Westside êm và bằng phẳng hơn nhiều so với lối đi sỏi cũ.",
+    "explanation": "Phía sau có từ 'than' và phía trước có 'much' nhấn mạnh nên dùng tính từ so sánh hơn 'smoother'.",
+    "vocab": [
+      ["running track", "n", "đường chạy"],
+      ["stadium", "n", "sân vận động"],
+      ["gravel", "n", "sỏi"]
+    ]
+  },
+  {
+    "n": 109,
+    "q": "Among the four travel agencies we called, Blue Sky Tours offered the _______ price for hotel rooms.",
+    "options": ["low", "lower", "lowest", "lowly"],
+    "answer": "C",
+    "translation": "Trong số bốn công ty du lịch mà chúng tôi đã gọi, Blue Sky Tours đưa ra mức giá thấp nhất cho phòng khách sạn.",
+    "explanation": "Có mạo từ 'the' và cụm so sánh trong nhóm 'Among the four...' nên dùng hình thức so sánh nhất 'lowest'.",
+    "vocab": [
+      ["travel agency", "n", "công ty du lịch"],
+      ["offer", "v", "đưa ra, chào giá"],
+      ["price", "n", "mức giá"]
+    ]
+  },
+  {
+    "n": 110,
+    "q": "The software engineer _______ designed our billing app won an award at the tech fair yesterday.",
+    "options": ["who", "which", "whose", "whom"],
+    "answer": "A",
+    "translation": "Kỹ sư phần mềm người đã thiết kế ứng dụng thanh toán của chúng tôi đã giành được một giải thưởng tại hội chợ công nghệ hôm qua.",
+    "explanation": "Danh từ đứng trước là người ('The software engineer') và làm chủ ngữ cho động từ 'designed' phía sau nên dùng đại từ quan hệ 'who'.",
+    "vocab": [
+      ["engineer", "n", "kỹ sư"],
+      ["billing", "n", "việc lập hóa đơn"],
+      ["award", "n", "giải thưởng"]
+    ]
+  },
+  {
+    "n": 111,
+    "q": "Ms. Tran bought the wireless printer online _______ it was thirty dollars cheaper than at the store.",
+    "options": ["although", "because", "unless", "until"],
+    "answer": "B",
+    "translation": "Cô Tran đã mua chiếc máy in không dây qua mạng vì nó rẻ hơn ba mươi đô-la so với mua tại cửa hàng.",
+    "explanation": "Mệnh đề sau nêu lý do cho việc mua máy in trực tuyến ở mệnh đề trước nên chọn liên từ chỉ nguyên nhân 'because'.",
+    "vocab": [
+      ["wireless", "adj", "không dây"],
+      ["printer", "n", "máy in"],
+      ["cheap", "adj", "rẻ"]
+    ]
+  },
+  {
+    "n": 112,
+    "q": "Please pay your credit card bill _______ the fifteenth of each month to avoid late fees.",
+    "options": ["by", "between", "among", "during"],
+    "answer": "A",
+    "translation": "Vui lòng thanh toán hóa đơn thẻ tín dụng của bạn trước ngày mười lăm hằng tháng để tránh phí trả chậm.",
+    "explanation": "Giới từ 'by' đứng trước mốc thời gian mang nghĩa 'trước hoặc chậm nhất vào lúc', phù hợp với hạn thanh toán hóa đơn. 'Between' cần hai mốc, 'during' đi với khoảng thời gian.",
+    "vocab": [
+      ["credit card", "n", "thẻ tín dụng"],
+      ["avoid", "v", "tránh"],
+      ["late fee", "n", "phí trả chậm"]
+    ]
+  },
+  {
+    "n": 113,
+    "q": "Passengers can pick up their checked bags at Baggage Claim 3 _______ the lower level.",
+    "options": ["on", "into", "across", "until"],
+    "answer": "A",
+    "translation": "Hành khách có thể nhận hành lý ký gửi tại Khu vực nhận hành lý số 3 ở tầng dưới.",
+    "explanation": "Với từ chỉ tầng nhà hoặc cấp độ mặt sàn ('level', 'floor'), tiếng Anh dùng giới từ 'on' ('on the lower level').",
+    "vocab": [
+      ["passenger", "n", "hành khách"],
+      ["checked bag", "n", "hành lý ký gửi"],
+      ["lower level", "n", "tầng dưới"]
+    ]
+  },
+  {
+    "n": 114,
+    "q": "We have _______ treadmills available in the morning, so members rarely wait more than five minutes.",
+    "options": ["much", "many", "a little", "every"],
+    "answer": "B",
+    "translation": "Chúng tôi có nhiều máy chạy bộ trống vào buổi sáng, vì vậy hội viên hiếm khi phải đợi quá năm phút.",
+    "explanation": "Danh từ 'treadmills' là danh từ đếm được số nhiều nên dùng lượng từ 'many'. 'Much' và 'a little' chỉ đi với danh từ không đếm được, còn 'every' đi với danh từ số ít.",
+    "vocab": [
+      ["treadmill", "n", "máy chạy bộ"],
+      ["available", "adj", "có sẵn, trống"],
+      ["rarely", "adv", "hiếm khi"]
+    ]
+  },
+  {
+    "n": 115,
+    "q": "Every staff member received _______ USB drive yesterday to store important project files safely.",
+    "options": ["a", "an", "many", "several"],
+    "answer": "A",
+    "translation": "Mỗi nhân viên đã nhận được một ổ USB vào hôm qua để lưu trữ an toàn các tệp dự án quan trọng.",
+    "explanation": "Danh từ đếm được số ít 'USB drive' bắt đầu bằng âm phụ âm /j/ ('juː-es-biː') nên dùng mạo từ 'a', không dùng 'an'. 'Many' và 'several' cần danh từ số nhiều.",
+    "vocab": [
+      ["store", "v", "lưu trữ"],
+      ["project", "n", "dự án"],
+      ["safely", "adv", "một cách an toàn"]
+    ]
+  },
+  {
+    "n": 116,
+    "q": "Many office workers enjoy _______ yoga classes after work to reduce stress and back pain.",
+    "options": ["take", "to take", "taking", "took"],
+    "answer": "C",
+    "translation": "Nhiều nhân viên văn phòng thích tham gia các lớp yoga sau giờ làm để giảm căng thẳng và đau lưng.",
+    "explanation": "Động từ 'enjoy' luôn đi kèm danh động từ (V-ing), nên phương án đúng là 'taking'.",
+    "vocab": [
+      ["reduce", "v", "giảm bớt"],
+      ["stress", "n", "căng thẳng"],
+      ["back pain", "n", "đau lưng"]
+    ]
+  },
+  {
+    "n": 117,
+    "q": "Our family plans _______ a coastal train from Lisbon to Porto during our summer vacation.",
+    "options": ["ride", "riding", "to ride", "rode"],
+    "answer": "C",
+    "translation": "Gia đình chúng tôi dự định đi một chuyến tàu ven biển từ Lisbon đến Porto trong kỳ nghỉ hè.",
+    "explanation": "Động từ 'plan' theo sau bởi động từ nguyên mẫu có 'to' ('plan to V'), vì vậy chọn 'to ride'.",
+    "vocab": [
+      ["coastal", "adj", "ven biển"],
+      ["plan", "v", "dự định"],
+      ["vacation", "n", "kỳ nghỉ"]
+    ]
+  },
+  {
+    "n": 118,
+    "q": "Customers must enter their secret password to confirm any money _______ on the banking website.",
+    "options": ["transfer", "transferable", "transferred", "transferring"],
+    "answer": "A",
+    "translation": "Khách hàng phải nhập mật khẩu bí mật để xác nhận mọi giao dịch chuyển tiền trên trang web ngân hàng.",
+    "explanation": "Sau cụm 'any money' cần một danh từ ghép tạo nghĩa 'giao dịch chuyển tiền', nên chọn danh từ 'transfer'.",
+    "vocab": [
+      ["password", "n", "mật khẩu"],
+      ["confirm", "v", "xác nhận"],
+      ["transfer", "n", "sự chuyển khoản"]
+    ]
+  },
+  {
+    "n": 119,
+    "q": "The updated video conferencing tool provides _______ sound quality even when the internet connection is weak.",
+    "options": ["clear", "clearly", "clarity", "clearness"],
+    "answer": "A",
+    "translation": "Công cụ họp trực tuyến được cập nhật mang lại chất lượng âm thanh rõ ràng ngay cả khi kết nối mạng yếu.",
+    "explanation": "Đứng trước cụm danh từ 'sound quality' để bổ nghĩa cần một tính từ, nên chọn 'clear'. 'Clearly' là trạng từ, còn 'clarity' và 'clearness' là danh từ.",
+    "vocab": [
+      ["video conferencing", "n", "họp trực tuyến qua video"],
+      ["quality", "n", "chất lượng"],
+      ["connection", "n", "kết nối"]
+    ]
+  },
+  {
+    "n": 120,
+    "q": "Shoppers can track their online orders _______ by typing the tracking number into the mobile app.",
+    "options": ["easy", "ease", "easily", "easier"],
+    "answer": "C",
+    "translation": "Người mua hàng có thể theo dõi đơn hàng trực tuyến một cách dễ dàng bằng cách nhập mã vận đơn vào ứng dụng di động.",
+    "explanation": "Cần một trạng từ để bổ nghĩa cho động từ 'track', nên chọn 'easily'. 'Easy' và 'easier' là tính từ, còn 'ease' là danh từ hoặc động từ.",
+    "vocab": [
+      ["shopper", "n", "người mua sắm"],
+      ["track", "v", "theo dõi"],
+      ["tracking number", "n", "mã vận đơn"]
+    ]
+  },
+  {
+    "n": 121,
+    "q": "Mrs. Sato forgot _______ bank card at the ATM, so the guard kept it at the reception desk.",
+    "options": ["she", "her", "hers", "herself"],
+    "answer": "B",
+    "translation": "Bà Sato để quên thẻ ngân hàng của bà ấy tại máy ATM, nên nhân viên bảo vệ đã giữ nó tại quầy lễ tân.",
+    "explanation": "Đứng trước cụm danh từ 'bank card' để chỉ sự sở hữu cần tính từ sở hữu 'her'. 'She' là đại từ chủ ngữ, 'hers' là đại từ sở hữu đứng độc lập, 'herself' là đại từ phản thân.",
+    "vocab": [
+      ["guard", "n", "nhân viên bảo vệ"],
+      ["reception desk", "n", "quầy lễ tân"],
+      ["forget", "v", "quên"]
+    ]
+  },
+  {
+    "n": 122,
+    "q": "The price of winter sports shoes on this shopping website _______ dropped by twenty percent today.",
+    "options": ["has", "have", "are", "were"],
+    "answer": "A",
+    "translation": "Giá giày thể thao mùa đông trên trang web mua sắm này hôm nay đã giảm hai mươi phần trăm.",
+    "explanation": "Chủ ngữ chính của câu là danh từ số ít 'The price' (không phải 'shoes'), đi với quá khứ phân từ 'dropped' ở thì hiện tại hoàn thành nên chọn trợ động từ số ít 'has'.",
+    "vocab": [
+      ["price", "n", "giá cả"],
+      ["drop", "v", "giảm xuống"],
+      ["percent", "n", "phần trăm"]
+    ]
+  },
+  {
+    "n": 123,
+    "q": "Before buying a house, Mr. Alvarez checked his monthly _______ to see how much he could save.",
+    "options": ["budget", "ticket", "luggage", "keyboard"],
+    "answer": "A",
+    "translation": "Trước khi mua nhà, ông Alvarez đã kiểm tra ngân sách hằng tháng của mình để xem có thể tiết kiệm được bao nhiêu.",
+    "explanation": "Trong ngữ cảnh tài chính cá nhân và tiết kiệm tiền mua nhà, từ phù hợp nhất là 'budget' (ngân sách). Các từ vé, hành lý và bàn phím đều không hợp nghĩa.",
+    "vocab": [
+      ["monthly", "adj", "hằng tháng"],
+      ["budget", "n", "ngân sách"],
+      ["save", "v", "tiết kiệm"]
+    ]
+  },
+  {
+    "n": 124,
+    "q": "Our e-commerce shop offers a full _______ if a customer returns an unopened item within fourteen days.",
+    "options": ["refund", "flight", "ladder", "stadium"],
+    "answer": "A",
+    "translation": "Cửa hàng thương mại điện tử của chúng tôi hoàn tiền đầy đủ nếu khách hàng trả lại sản phẩm chưa mở trong vòng mười bốn ngày.",
+    "explanation": "Khi khách hàng trả lại hàng trong thời hạn quy định, cửa hàng cung cấp 'refund' (khoản hoàn tiền). Các từ chuyến bay, cái thang và sân vận động không hợp ngữ cảnh.",
+    "vocab": [
+      ["refund", "n", "khoản hoàn tiền"],
+      ["unopened", "adj", "chưa mở hộp"],
+      ["return", "v", "trả lại"]
+    ]
+  },
+  {
+    "n": 125,
+    "q": "New gym members receive one free session with a personal _______ to learn how to use the machines.",
+    "options": ["trainer", "teller", "pilot", "cashier"],
+    "answer": "A",
+    "translation": "Hội viên phòng gym mới nhận được một buổi tập miễn phí với huấn luyện viên cá nhân để học cách sử dụng máy móc.",
+    "explanation": "Người hướng dẫn tập luyện tại phòng gym gọi là 'personal trainer' (huấn luyện viên cá nhân). Giao dịch viên ngân hàng, phi công và thu ngân không phù hợp.",
+    "vocab": [
+      ["member", "n", "hội viên"],
+      ["session", "n", "buổi tập"],
+      ["trainer", "n", "huấn luyện viên"]
+    ]
+  },
+  {
+    "n": 126,
+    "q": "Due to heavy snow, several afternoon flights experienced a two-hour _______ at Chicago Airport.",
+    "options": ["delay", "receipt", "discount", "backup"],
+    "answer": "A",
+    "translation": "Do tuyết rơi dày, một số chuyến bay buổi chiều đã bị trễ hai giờ tại Sân bay Chicago.",
+    "explanation": "Thời tiết xấu khiến chuyến bay bị 'delay' (chậm trễ, hoãn). Biên lai, giảm giá và bản sao lưu không hợp nghĩa.",
+    "vocab": [
+      ["heavy", "adj", "dày, lớn"],
+      ["experience", "v", "gặp phải"],
+      ["delay", "n", "sự chậm trễ"]
+    ]
+  },
+  {
+    "n": 127,
+    "q": "The system automatically creates a daily _______ of all company spreadsheets every night at midnight.",
+    "options": ["backup", "suitcase", "dumbbell", "branch"],
+    "answer": "A",
+    "translation": "Hệ thống tự động tạo một bản sao lưu hằng ngày cho tất cả bảng tính của công ty vào lúc nửa đêm mỗi tối.",
+    "explanation": "Trong công nghệ văn phòng, việc lưu trữ bản dự phòng cho tệp dữ liệu là 'backup' (bản sao lưu). Vali, tạ tay và chi nhánh không hợp nghĩa.",
+    "vocab": [
+      ["automatically", "adv", "một cách tự động"],
+      ["spreadsheet", "n", "bảng tính"],
+      ["backup", "n", "bản sao lưu"]
+    ]
+  },
+  {
+    "n": 128,
+    "q": "The hotel shuttle bus was full, _______ we took a taxi directly to the train station.",
+    "options": ["so", "because", "although", "unless"],
+    "answer": "A",
+    "translation": "Xe buýt đưa đón của khách sạn đã hết chỗ, vì vậy chúng tôi đã bắt taxi đi thẳng tới nhà ga.",
+    "explanation": "Mệnh đề trước nêu nguyên nhân (xe buýt đầy) và mệnh đề sau nêu kết quả (chúng tôi đi taxi), nên cần liên từ chỉ kết quả 'so'.",
+    "vocab": [
+      ["shuttle bus", "n", "xe buýt đưa đón"],
+      ["directly", "adv", "trực tiếp, thẳng"],
+      ["train station", "n", "nhà ga"]
+    ]
+  },
+  {
+    "n": 129,
+    "q": "The tennis racket _______ you ordered on Monday has arrived at our local pickup locker.",
+    "options": ["which", "who", "whose", "where"],
+    "answer": "A",
+    "translation": "Cây vợt tennis mà bạn đã đặt vào thứ Hai đã tới tủ nhận hàng tại khu vực của chúng tôi.",
+    "explanation": "Danh từ đứng trước là vật ('The tennis racket') làm tân ngữ cho động từ 'ordered' nên dùng đại từ quan hệ 'which'.",
+    "vocab": [
+      ["racket", "n", "cây vợt"],
+      ["arrive", "v", "đến nơi"],
+      ["locker", "n", "tủ khóa nhận hàng"]
+    ]
+  },
+  {
+    "n": 130,
+    "q": "All broken monitors on the third floor _______ replaced by the support team last Friday morning.",
+    "options": ["was", "were", "are", "have"],
+    "answer": "B",
+    "translation": "Tất cả các màn hình bị hỏng ở tầng ba đã được đội hỗ trợ thay thế vào sáng thứ Sáu tuần trước.",
+    "explanation": "Chủ ngữ số nhiều 'All broken monitors' kết hợp với mốc quá khứ 'last Friday morning' và câu bị động (+ 'replaced by') nên dùng trợ động từ quá khứ số nhiều 'were'.",
+    "vocab": [
+      ["monitor", "n", "màn hình máy tính"],
+      ["replace", "v", "thay thế"],
+      ["support team", "n", "đội hỗ trợ"]
+    ]
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "n": 101,
+    "q": "The night clerk at the hotel front desk _______ every room key card before midnight.",
+    "options": ["check", "checks", "checking", "checked"],
+    "answer": "B",
+    "translation": "Nhân viên trực đêm tại quầy lễ tân khách sạn kiểm tra mọi thẻ chìa khóa phòng trước nửa đêm.",
+    "explanation": "Chủ ngữ số ít 'The night clerk' diễn tả thói quen hàng ngày nên động từ chia ở thì hiện tại đơn thêm -s là 'checks'.",
+    "vocab": [
+      ["clerk", "n", "nhân viên lễ tân/văn phòng"],
+      ["front desk", "n", "quầy lễ tân"],
+      ["midnight", "n", "nửa đêm"]
+    ]
+  },
+  {
+    "n": 102,
+    "q": "Two warehouse workers _______ the heavy furniture boxes onto the delivery truck right now.",
+    "options": ["load", "loaded", "are loading", "will load"],
+    "answer": "C",
+    "translation": "Hai công nhân kho hiện đang chất các thùng nội thất nặng lên xe tải giao hàng.",
+    "explanation": "Cụm 'right now' chỉ hành động đang diễn ra tại thời điểm nói và chủ ngữ số nhiều 'Two warehouse workers' nên dùng thì hiện tại tiếp diễn 'are loading'.",
+    "vocab": [
+      ["warehouse", "n", "nhà kho"],
+      ["furniture", "n", "đồ nội thất"],
+      ["delivery truck", "n", "xe tải giao hàng"]
+    ]
+  },
+  {
+    "n": 103,
+    "q": "Last Saturday, our downtown clothing store _______ a special discount on all winter coats.",
+    "options": ["offers", "offered", "is offering", "has offered"],
+    "answer": "B",
+    "translation": "Thứ Bảy tuần trước, cửa hàng quần áo ở trung tâm của chúng tôi đã giảm giá đặc biệt cho tất cả áo khoác mùa đông.",
+    "explanation": "Mốc thời gian đã kết thúc trong quá khứ 'Last Saturday' đòi hỏi động từ chia ở thì quá khứ đơn 'offered'.",
+    "vocab": [
+      ["downtown", "adj", "ở khu trung tâm"],
+      ["discount", "n", "giảm giá"],
+      ["coat", "n", "áo khoác"]
+    ]
+  },
+  {
+    "n": 104,
+    "q": "All new sales clerks _______ the customer service training course since the beginning of this month.",
+    "options": ["complete", "completed", "have completed", "are completing"],
+    "answer": "C",
+    "translation": "Tất cả nhân viên bán hàng mới đã hoàn thành khóa đào tạo chăm sóc khách hàng kể từ đầu tháng này.",
+    "explanation": "Giới từ 'since' đi với mốc thời gian quá khứ kéo dài đến hiện tại nên dùng thì hiện tại hoàn thành 'have completed'.",
+    "vocab": [
+      ["sales clerk", "n", "nhân viên bán hàng"],
+      ["training course", "n", "khóa đào tạo"],
+      ["complete", "v", "hoàn thành"]
+    ]
+  },
+  {
+    "n": 105,
+    "q": "The courier company _______ a new tracking app for business customers early next year.",
+    "options": ["launches", "launched", "is launching", "will launch"],
+    "answer": "D",
+    "translation": "Công ty chuyển phát nhanh sẽ ra mắt một ứng dụng theo dõi mới cho khách hàng doanh nghiệp vào đầu năm sau.",
+    "explanation": "Cụm thời gian tương lai 'early next year' phù hợp với thì tương lai đơn 'will launch'.",
+    "vocab": [
+      ["courier", "n", "dịch vụ/nhân viên chuyển phát"],
+      ["launch", "v", "ra mắt"],
+      ["tracking", "n", "theo dõi đơn hàng"]
+    ]
+  },
+  {
+    "n": 106,
+    "q": "Fresh towels and clean sheets _______ to every guest room before three o'clock each afternoon.",
+    "options": ["bring", "are brought", "brought", "are bringing"],
+    "answer": "B",
+    "translation": "Khăn tắm sạch và ga trải giường mới được mang tới từng phòng khách trước ba giờ mỗi buổi chiều.",
+    "explanation": "Chủ ngữ 'Fresh towels and clean sheets' là vật chịu tác động, kết hợp 'each afternoon' chỉ lặp lại hàng ngày nên dùng bị động hiện tại đơn 'are brought'.",
+    "vocab": [
+      ["towel", "n", "khăn tắm"],
+      ["sheet", "n", "ga trải giường"],
+      ["guest room", "n", "phòng khách sạn"]
+    ]
+  },
+  {
+    "n": 107,
+    "q": "Every delivery driver _______ wear a bright safety vest inside the main loading area.",
+    "options": ["must", "have", "ought", "needs"],
+    "answer": "A",
+    "translation": "Mỗi tài xế giao hàng phải mặc áo bảo hộ phản quang bên trong khu vực bốc xếp chính.",
+    "explanation": "Sau chỗ trống là động từ nguyên mẫu không 'to' ('wear') và chủ ngữ số ít 'Every delivery driver', nên động từ khuyết thiếu phù hợp là 'must'. ('have'/'ought'/'needs' đều thiếu 'to' hoặc chia sai ngôi).",
+    "vocab": [
+      ["safety vest", "n", "áo bảo hộ"],
+      ["loading area", "n", "khu vực bốc xếp hàng"],
+      ["driver", "n", "tài xế"]
+    ]
+  },
+  {
+    "n": 108,
+    "q": "The new office printer works much _______ than the old machine on the third floor.",
+    "options": ["quiet", "quieter", "more quietly", "most quietly"],
+    "answer": "C",
+    "translation": "Máy in văn phòng mới hoạt động êm ái hơn nhiều so với máy cũ ở tầng ba.",
+    "explanation": "Cần trạng từ bổ nghĩa cho động từ 'works' ở dạng so sánh hơn (có 'than'), nên chọn 'more quietly'.",
+    "vocab": [
+      ["printer", "n", "máy in"],
+      ["quietly", "adv", "êm ái, yên tĩnh"],
+      ["machine", "n", "máy móc"]
+    ]
+  },
+  {
+    "n": 109,
+    "q": "Taking the highway bridge is the _______ way to reach the airport hotel during rush hour.",
+    "options": ["fast", "faster", "fastest", "fastly"],
+    "answer": "C",
+    "translation": "Đi qua cầu cao tốc là cách nhanh nhất để đến khách sạn sân bay vào giờ cao điểm.",
+    "explanation": "Mạo từ 'the' đứng trước chỗ trống dùng cho dạng so sánh nhất của tính từ ngắn 'fast', tạo thành 'the fastest way'.",
+    "vocab": [
+      ["highway", "n", "đường cao tốc"],
+      ["reach", "v", "đến nơi"],
+      ["rush hour", "n", "giờ cao điểm"]
+    ]
+  },
+  {
+    "n": 110,
+    "q": "The trainer _______ led yesterday's safety workshop has worked at our headquarters for ten years.",
+    "options": ["who", "which", "whom", "whose"],
+    "answer": "A",
+    "translation": "Người hướng dẫn đã chủ trì buổi tập huấn an toàn hôm qua đã làm việc tại trụ sở chính mười năm.",
+    "explanation": "Cần đại từ quan hệ thay cho danh từ chỉ người 'The trainer' và làm chủ ngữ cho động từ 'led', nên chọn 'who'.",
+    "vocab": [
+      ["trainer", "n", "người hướng dẫn, giảng viên"],
+      ["workshop", "n", "buổi hội thảo/tập huấn"],
+      ["headquarters", "n", "trụ sở chính"]
+    ]
+  },
+  {
+    "n": 111,
+    "q": "Please put the broken chairs in the storage room _______ stands behind the parking lot.",
+    "options": ["who", "where", "which", "whose"],
+    "answer": "C",
+    "translation": "Vui lòng đặt những chiếc ghế bị hỏng vào phòng kho nằm phía sau bãi đỗ xe.",
+    "explanation": "Chỗ trống cần đại từ quan hệ chỉ vật ('the storage room') và đóng vai trò chủ ngữ cho động từ 'stands', nên chọn 'which'.",
+    "vocab": [
+      ["broken", "adj", "bị hỏng"],
+      ["storage room", "n", "phòng kho"],
+      ["parking lot", "n", "bãi đỗ xe"]
+    ]
+  },
+  {
+    "n": 112,
+    "q": "_______ the store closed at nine, the cashiers stayed late to count the daily cash.",
+    "options": ["Because", "Although", "During", "Despite"],
+    "answer": "B",
+    "translation": "Mặc dù cửa hàng đóng cửa lúc chín giờ, các thu ngân vẫn ở lại muộn để kiểm đếm tiền mặt trong ngày.",
+    "explanation": "Hai mệnh đề mang nghĩa tương phản (cửa hàng đóng cửa nhưng nhân viên vẫn ở lại muộn) và theo sau là một mệnh đề hoàn chỉnh nên dùng liên từ 'Although'.",
+    "vocab": [
+      ["cashier", "n", "nhân viên thu ngân"],
+      ["count", "v", "đếm, kiểm đếm"],
+      ["daily", "adj", "hàng ngày"]
+    ]
+  },
+  {
+    "n": 113,
+    "q": "The hotel lobby was fully booked for a wedding, _______ we moved our meeting upstairs.",
+    "options": ["so", "but", "because", "while"],
+    "answer": "A",
+    "translation": "Sảnh khách sạn đã được đặt kín cho một đám cưới, vì vậy chúng tôi đã chuyển cuộc họp lên tầng trên.",
+    "explanation": "Mệnh đề sau nêu kết quả của mệnh đề trước nên cần liên từ chỉ hệ quả 'so'.",
+    "vocab": [
+      ["lobby", "n", "sảnh khách sạn"],
+      ["fully booked", "adj", "đặt kín chỗ"],
+      ["upstairs", "adv", "ở tầng trên"]
+    ]
+  },
+  {
+    "n": 114,
+    "q": "All staff members must submit their travel expense forms _______ Friday afternoon at the latest.",
+    "options": ["until", "by", "during", "since"],
+    "answer": "B",
+    "translation": "Tất cả nhân viên phải nộp biểu mẫu chi phí đi lại chậm nhất là vào chiều thứ Sáu.",
+    "explanation": "Giới từ 'by' dùng để chỉ hạn chót hoàn thành một việc ('chậm nhất vào...'), kết hợp tự nhiên với cụm 'at the latest'.",
+    "vocab": [
+      ["submit", "v", "nộp, gửi"],
+      ["expense", "n", "chi phí"],
+      ["at the latest", "adv", "chậm nhất là"]
+    ]
+  },
+  {
+    "n": 115,
+    "q": "The shuttle bus runs regularly _______ the train station and the Green Valley Hotel.",
+    "options": ["among", "between", "within", "across"],
+    "answer": "B",
+    "translation": "Xe buýt đưa đón chạy đều đặn giữa nhà ga xe lửa và Khách sạn Green Valley.",
+    "explanation": "Cụm cố định 'between X and Y' dùng để nối hai địa điểm cụ thể.",
+    "vocab": [
+      ["shuttle bus", "n", "xe buýt đưa đón"],
+      ["regularly", "adv", "đều đặn, thường xuyên"],
+      ["train station", "n", "nhà ga xe lửa"]
+    ]
+  },
+  {
+    "n": 116,
+    "q": "We do not have _______ time left before the morning shipment leaves for the port.",
+    "options": ["many", "few", "much", "several"],
+    "answer": "C",
+    "translation": "Chúng ta không còn nhiều thời gian trước khi lô hàng buổi sáng khởi hành ra cảng.",
+    "explanation": "Danh từ 'time' là danh từ không đếm được trong câu phủ định, nên đi với lượng từ 'much'. ('many', 'few', 'several' chỉ đi với danh từ đếm được số nhiều).",
+    "vocab": [
+      ["shipment", "n", "lô hàng"],
+      ["leave for", "v", "khởi hành đi đâu"],
+      ["port", "n", "cảng biển"]
+    ]
+  },
+  {
+    "n": 117,
+    "q": "Mr. Sato is looking for _______ experienced driver who knows every street in the city.",
+    "options": ["a", "an", "the", "some"],
+    "answer": "B",
+    "translation": "Ông Sato đang tìm một tài xế có kinh nghiệm, người thông thạo mọi con đường trong thành phố.",
+    "explanation": "Cần mạo từ không xác định cho danh từ đếm được số ít 'driver', và tính từ đứng ngay sau mạo từ là 'experienced' bắt đầu bằng nguyên âm nên dùng 'an'.",
+    "vocab": [
+      ["experienced", "adj", "có kinh nghiệm"],
+      ["street", "n", "con đường"],
+      ["look for", "v", "tìm kiếm"]
+    ]
+  },
+  {
+    "n": 118,
+    "q": "Our office manager suggested _______ the team meeting to Tuesday morning so everyone could attend.",
+    "options": ["move", "to move", "moving", "moved"],
+    "answer": "C",
+    "translation": "Quản lý văn phòng của chúng tôi đã đề xuất chuyển cuộc họp nhóm sang sáng thứ Ba để mọi người có thể tham dự.",
+    "explanation": "Động từ 'suggest' theo sau trực tiếp là danh động từ (V-ing), do đó chọn 'moving'.",
+    "vocab": [
+      ["suggest", "v", "đề xuất"],
+      ["office manager", "n", "quản lý văn phòng"],
+      ["attend", "v", "tham dự"]
+    ]
+  },
+  {
+    "n": 119,
+    "q": "The supermarket chain plans _______ three smaller branches near the new housing complex this autumn.",
+    "options": ["open", "opening", "opened", "to open"],
+    "answer": "D",
+    "translation": "Chuỗi siêu thị dự định mở ba chi nhánh nhỏ hơn gần khu nhà ở mới vào mùa thu này.",
+    "explanation": "Động từ 'plan' kết hợp với động từ nguyên mẫu có 'to' ('plan to do something'), nên chọn 'to open'.",
+    "vocab": [
+      ["supermarket chain", "n", "chuỗi siêu thị"],
+      ["branch", "n", "chi nhánh"],
+      ["housing complex", "n", "khu phức hợp nhà ở"]
+    ]
+  },
+  {
+    "n": 120,
+    "q": "Full _______ at tomorrow's computer software training session is required for every office assistant.",
+    "options": ["attend", "attending", "attendance", "attentive"],
+    "answer": "C",
+    "translation": "Sự có mặt đầy đủ tại buổi đào tạo phần mềm máy tính ngày mai là bắt buộc đối với mọi trợ lý văn phòng.",
+    "explanation": "Sau tính từ 'Full' cần một danh từ làm chủ ngữ của câu, nên chọn 'attendance' (sự tham dự/có mặt).",
+    "vocab": [
+      ["attendance", "n", "sự có mặt, tham dự"],
+      ["session", "n", "buổi họp/đào tạo"],
+      ["assistant", "n", "trợ lý"]
+    ]
+  },
+  {
+    "n": 121,
+    "q": "Customers praised the hotel staff for their _______ service during the busy holiday weekend.",
+    "options": ["polite", "politely", "politeness", "politer"],
+    "answer": "A",
+    "translation": "Khách hàng khen ngợi nhân viên khách sạn vì dịch vụ lịch sự của họ trong dịp cuối tuần nghỉ lễ đông đúc.",
+    "explanation": "Trước danh từ 'service' và sau tính từ sở hữu 'their' cần một tính từ mô tả, nên chọn 'polite'.",
+    "vocab": [
+      ["praise", "v", "khen ngợi"],
+      ["polite", "adj", "lịch sự"],
+      ["holiday weekend", "n", "cuối tuần nghỉ lễ"]
+    ]
+  },
+  {
+    "n": 122,
+    "q": "Please pack the glass bowls _______ in bubble wrap before placing them into the shipping carton.",
+    "options": ["care", "careful", "carefully", "carefulness"],
+    "answer": "C",
+    "translation": "Vui lòng bọc những chiếc bát thủy tinh thật cẩn thận bằng màng xốp hơi trước khi cho vào thùng vận chuyển.",
+    "explanation": "Cần một trạng từ bổ nghĩa cho động từ 'pack' (đóng gói như thế nào), nên chọn 'carefully'.",
+    "vocab": [
+      ["glass bowl", "n", "bát thủy tinh"],
+      ["bubble wrap", "n", "màng xốp chống sốc"],
+      ["carton", "n", "thùng các-tông"]
+    ]
+  },
+  {
+    "n": 123,
+    "q": "New employees can introduce _______ to the branch director during the welcome lunch at noon.",
+    "options": ["they", "them", "their", "themselves"],
+    "answer": "D",
+    "translation": "Nhân viên mới có thể tự giới thiệu bản thân với giám đốc chi nhánh trong bữa trưa chào mừng lúc 12 giờ.",
+    "explanation": "Chủ ngữ 'New employees' và đối tượng được giới thiệu là cùng một nhóm người nên dùng đại từ phản thân 'themselves'.",
+    "vocab": [
+      ["introduce", "v", "giới thiệu"],
+      ["director", "n", "giám đốc"],
+      ["noon", "n", "buổi trưa"]
+    ]
+  },
+  {
+    "n": 124,
+    "q": "Each of the department stores _______ a full inventory check at the end of June.",
+    "options": ["conduct", "conducts", "are conducting", "have conducted"],
+    "answer": "B",
+    "translation": "Mỗi cửa hàng bách hóa tiến hành một đợt kiểm kê hàng hóa toàn diện vào cuối tháng Sáu.",
+    "explanation": "Cụm chủ ngữ bắt đầu bằng 'Each of + danh từ số nhiều' luôn đi với động từ chia ở ngôi thứ ba số ít, nên chọn 'conducts'.",
+    "vocab": [
+      ["department store", "n", "cửa hàng bách hóa"],
+      ["conduct", "v", "tiến hành"],
+      ["inventory check", "n", "kiểm kê hàng tồn kho"]
+    ]
+  },
+  {
+    "n": 125,
+    "q": "All online orders placed before four o'clock _______ on the very same business day.",
+    "options": ["will ship", "will be shipped", "have shipped", "shipped"],
+    "answer": "B",
+    "translation": "Tất cả đơn hàng trực tuyến đặt trước bốn giờ sẽ được gửi đi ngay trong cùng ngày làm việc.",
+    "explanation": "Chủ ngữ 'All online orders' là vật được gửi đi nên dùng thể bị động tương lai 'will be shipped'.",
+    "vocab": [
+      ["place an order", "v", "đặt hàng"],
+      ["ship", "v", "gửi hàng, vận chuyển"],
+      ["business day", "n", "ngày làm việc"]
+    ]
+  },
+  {
+    "n": 126,
+    "q": "Remember to _______ your room reservation at least one day ahead if your flight changes.",
+    "options": ["confirm", "produce", "borrow", "paint"],
+    "answer": "A",
+    "translation": "Hãy nhớ xác nhận việc đặt phòng của bạn trước ít nhất một ngày nếu chuyến bay của bạn thay đổi.",
+    "explanation": "Xét về ngữ nghĩa, động từ phù hợp nhất đi với 'room reservation' (đặt phòng) trong ngữ cảnh thay đổi lịch là 'confirm' (xác nhận).",
+    "vocab": [
+      ["reservation", "n", "sự đặt phòng/đặt chỗ"],
+      ["ahead", "adv", "trước"],
+      ["confirm", "v", "xác nhận"]
+    ]
+  },
+  {
+    "n": 127,
+    "q": "Customers must keep the paper _______ in order to exchange any damaged item within two weeks.",
+    "options": ["recipe", "receipt", "ticket", "envelope"],
+    "answer": "B",
+    "translation": "Khách hàng phải giữ lại hóa đơn giấy để đổi bất kỳ món đồ bị hỏng nào trong vòng hai tuần.",
+    "explanation": "Trong hoạt động mua bán đổi trả hàng, chứng từ thanh toán cần giữ lại là 'receipt' (hóa đơn bán lẻ). ('recipe' là công thức nấu ăn).",
+    "vocab": [
+      ["receipt", "n", "hóa đơn, biên lai"],
+      ["exchange", "v", "đổi hàng"],
+      ["damaged", "adj", "bị hư hỏng"]
+    ]
+  },
+  {
+    "n": 128,
+    "q": "Attendance at the fire drill is _______ for every worker in the building, including part-time staff.",
+    "options": ["mandatory", "empty", "nervous", "helpful"],
+    "answer": "A",
+    "translation": "Việc tham gia buổi diễn tập phòng cháy là bắt buộc đối với mọi nhân viên trong tòa nhà, bao gồm cả nhân viên bán thời gian.",
+    "explanation": "Tính từ 'mandatory' (bắt buộc) phù hợp với quy định an toàn áp dụng cho cả nhân viên bán thời gian.",
+    "vocab": [
+      ["fire drill", "n", "diễn tập phòng cháy chữa cháy"],
+      ["mandatory", "adj", "bắt buộc"],
+      ["part-time", "adj", "bán thời gian"]
+    ]
+  },
+  {
+    "n": 129,
+    "q": "Ms. Tan is responsible _______ ordering pens, notebooks, and copy paper for the entire office.",
+    "options": ["with", "for", "at", "about"],
+    "answer": "B",
+    "translation": "Cô Tan chịu trách nhiệm đặt mua bút, sổ tay và giấy photo cho toàn bộ văn phòng.",
+    "explanation": "Cấu trúc tính từ đi với giới từ cố định: 'be responsible for + V-ing/N' (chịu trách nhiệm về việc gì).",
+    "vocab": [
+      ["responsible", "adj", "chịu trách nhiệm"],
+      ["copy paper", "n", "giấy in/photo"],
+      ["entire", "adj", "toàn bộ"]
+    ]
+  },
+  {
+    "n": 130,
+    "q": "_______ heavy fog near the bridge, the morning delivery van arrived thirty minutes late.",
+    "options": ["Because", "Because of", "Although", "Instead"],
+    "answer": "B",
+    "translation": "Do sương mù dày đặc gần cây cầu, xe giao hàng buổi sáng đã đến muộn ba mươi phút.",
+    "explanation": "Theo sau chỗ trống là một cụm danh từ ('heavy fog near the bridge') chứ không phải mệnh đề, và mang nghĩa nguyên nhân, nên dùng giới từ ghép 'Because of'.",
+    "vocab": [
+      ["fog", "n", "sương mù"],
+      ["delivery van", "n", "xe tải nhỏ giao hàng"],
+      ["arrive", "v", "đến nơi"]
+    ]
+  }
+]

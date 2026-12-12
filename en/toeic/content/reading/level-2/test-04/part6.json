@@ -1,0 +1,314 @@
+[
+  {
+    "passageTitle": "Questions 131-134 refer to the following e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">MAPLEWOOD CLINIC &mdash; PATIENT NOTICE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Registered Patients<br>From: Maplewood Family Clinic<br>Subject: Faster morning check-in</p><p class=\"mt-2\">Dear Patients,</p><p class=\"mt-2\">Starting next Monday, our clinic will place two digital check-in tablets near the front entrance. These screens will help you confirm your name and appointment time <strong>[131]</strong> waiting in a long line at the desk.</p><p class=\"mt-2\">Our reception staff will still be ready to assist anyone who <strong>[132]</strong> extra help. Please bring your clinic card and photo ID to every visit.</p><p class=\"mt-2\">In addition, our blood test room now <strong>[133]</strong> at 7:30 a.m. instead of 8:00 a.m. <strong>[134]</strong></p><p class=\"mt-2\">Thank you for choosing Maplewood Clinic.</p></div>",
+    "questions": [
+      {
+        "n": 131,
+        "q": "Select the best answer to complete blank [131].",
+        "options": [
+          "without",
+          "until",
+          "during",
+          "between"
+        ],
+        "answer": "A",
+        "translation": "Những màn hình này sẽ giúp bạn xác nhận tên và giờ hẹn mà không cần xếp hàng dài tại quầy.",
+        "explanation": "Giới từ 'without' đi với V-ing ('without waiting') mang nghĩa 'mà không phải chờ đợi', phù hợp với mục đích giúp làm thủ tục nhanh hơn.",
+        "vocab": [
+          ["confirm", "v", "xác nhận"],
+          ["tablet", "n", "máy tính bảng"],
+          ["entrance", "n", "lối vào"]
+        ]
+      },
+      {
+        "n": 132,
+        "q": "Select the best answer to complete blank [132].",
+        "options": [
+          "need",
+          "needs",
+          "needing",
+          "to need"
+        ],
+        "answer": "B",
+        "translation": "Nhân viên lễ tân của chúng tôi vẫn sẵn sàng hỗ trợ bất kỳ ai cần giúp đỡ thêm.",
+        "explanation": "Đại từ bất định 'anyone' đóng vai trò chủ ngữ số ít trong mệnh đề quan hệ ('who needs'), nên động từ hiện tại đơn phải thêm -s là 'needs'.",
+        "vocab": [
+          ["reception", "n", "lễ tân"],
+          ["assist", "v", "hỗ trợ"],
+          ["extra", "adj", "thêm, bổ sung"]
+        ]
+      },
+      {
+        "n": 133,
+        "q": "Select the best answer to complete blank [133].",
+        "options": [
+          "opens",
+          "open",
+          "opened",
+          "opening"
+        ],
+        "answer": "A",
+        "translation": "Ngoài ra, phòng xét nghiệm máu của chúng tôi hiện mở cửa lúc 7:30 sáng thay vì 8:00 sáng.",
+        "explanation": "Trạng từ 'now' diễn tả lịch làm việc hiện tại của phòng xét nghiệm, chủ ngữ 'our blood test room' là số ít nên chia hiện tại đơn 'opens'.",
+        "vocab": [
+          ["blood test", "n", "xét nghiệm máu"],
+          ["instead of", "prep", "thay vì"],
+          ["visit", "n", "lượt khám, chuyến thăm"]
+        ]
+      },
+      {
+        "n": 134,
+        "q": "Which of the following sentences best fits in blank [134]?",
+        "options": [
+          "This earlier hour makes it easier for workers to finish tests before their jobs.",
+          "The clinic pharmacy moved to the third floor three years ago.",
+          "Last winter, many local schools closed because of heavy snow.",
+          "Patients can buy healthy snacks at the grocery store across the street."
+        ],
+        "answer": "A",
+        "translation": "Khung giờ sớm hơn này giúp những người đi làm dễ dàng hoàn thành xét nghiệm trước giờ làm việc.",
+        "explanation": "Câu đứng trước nói phòng xét nghiệm máu mở cửa sớm hơn (7:30 sáng thay vì 8:00 sáng), vì vậy câu nêu lợi ích của giờ mở cửa sớm hơn này là liên kết logic nhất.",
+        "vocab": [
+          ["earlier", "adj", "sớm hơn"],
+          ["worker", "n", "người đi làm"],
+          ["finish", "v", "hoàn thành"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 135-138 refer to the following notice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">OAKRIDGE CITY LIBRARY &mdash; SUMMER UPDATE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Welcome to summer reading season at Oakridge City Library. From June 1 to August 31, the main building will remain open <strong>[135]</strong> 9:00 p.m. on Tuesdays and Thursdays. This change gives families more time to read together after dinner.</p><p class=\"mt-2\">We have also added fifty comfortable chairs in the quiet study area on the second floor. Please remember <strong>[136]</strong> your library card when checking out books or using our public computers.</p><p class=\"mt-2\">If the library is closed, you may place borrowed items in the blue return box outside the east gate. <strong>[137]</strong> staff empty the box every morning at 8:00 a.m. <strong>[138]</strong></p></div>",
+    "questions": [
+      {
+        "n": 135,
+        "q": "Select the best answer to complete blank [135].",
+        "options": [
+          "until",
+          "since",
+          "among",
+          "during"
+        ],
+        "answer": "A",
+        "translation": "Từ ngày 1 tháng 6 đến ngày 31 tháng 8, tòa nhà chính sẽ mở cửa đến 9 giờ tối vào các ngày thứ Ba và thứ Năm.",
+        "explanation": "Giới từ 'until' đứng trước mốc thời gian '9:00 p.m.' để chỉ giờ đóng cửa (mở cửa cho đến 9 giờ tối).",
+        "vocab": [
+          ["remain", "v", "duy trì, vẫn"],
+          ["season", "n", "mùa"],
+          ["study area", "n", "khu vực học tập"]
+        ]
+      },
+      {
+        "n": 136,
+        "q": "Select the best answer to complete blank [136].",
+        "options": [
+          "bring",
+          "bringing",
+          "to bring",
+          "brought"
+        ],
+        "answer": "C",
+        "translation": "Xin hãy nhớ mang theo thẻ thư viện khi mượn sách hoặc sử dụng máy tính công cộng.",
+        "explanation": "Cấu trúc 'remember + to V' dùng để nhắc nhở ai nhớ thực hiện một việc cần làm trong tương lai hoặc theo quy định ('remember to bring').",
+        "vocab": [
+          ["check out", "v", "mượn (sách)"],
+          ["public", "adj", "công cộng"],
+          ["remember", "v", "nhớ"]
+        ]
+      },
+      {
+        "n": 137,
+        "q": "Select the best answer to complete blank [137].",
+        "options": [
+          "Library",
+          "Librarian",
+          "Libraries",
+          "Library's"
+        ],
+        "answer": "A",
+        "translation": "Nhân viên thư viện dọn sạch hộp trả sách vào mỗi buổi sáng lúc 8:00 giờ.",
+        "explanation": "Danh từ 'Library' đứng trước danh từ 'staff' tạo thành cụm danh từ ghép 'Library staff' (nhân viên thư viện) để làm chủ ngữ cho động từ số nhiều 'empty'.",
+        "vocab": [
+          ["borrowed", "adj", "đã mượn"],
+          ["return box", "n", "hộp trả sách"],
+          ["empty", "v", "lấy hết ra, dọn trống"]
+        ]
+      },
+      {
+        "n": 138,
+        "q": "Which of the following sentences best fits in blank [138]?",
+        "options": [
+          "However, please do not put wet books or laptops inside that outdoor box.",
+          "The city bus stop in front of the park has a new roof.",
+          "Several restaurants near the train station serve hot soup at lunch.",
+          "Our history section is located right next to the music room."
+        ],
+        "answer": "A",
+        "translation": "Tuy nhiên, xin vui lòng không bỏ sách bị ướt hoặc máy tính xách tay vào chiếc hộp ngoài trời đó.",
+        "explanation": "Đoạn cuối đang hướng dẫn cách dùng chiếc hộp trả sách màu xanh bên ngoài cổng đông ('the blue return box outside the east gate'), nên lời nhắc không bỏ sách ướt vào chiếc hộp ngoài trời đó nối tiếp mạch ý chặt chẽ nhất.",
+        "vocab": [
+          ["wet", "adj", "ướt"],
+          ["outdoor", "adj", "ngoài trời"],
+          ["gate", "n", "cổng"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 139-142 refer to the following memo:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">BUILDING MAINTENANCE MEMO</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: All Office Tenants, Harbor Tower<br>From: Building Operations Team<br>Date: April 10<br>Re: Air conditioning inspection</p><p class=\"mt-2\">This Saturday, technicians will clean and inspect the cooling units on every floor of Harbor Tower. The work will start at 8:00 a.m. and <strong>[139]</strong> around 2:00 p.m.</p><p class=\"mt-2\"><strong>[140]</strong> the inspection, the air conditioning will be turned off for about two hours on each floor. If your staff plan to work this weekend, please let <strong>[141]</strong> know by Thursday afternoon.</p><p class=\"mt-2\">Portable fans will be available at the security desk upon request. We apologize for any inconvenience and appreciate your cooperation. <strong>[142]</strong></p></div>",
+    "questions": [
+      {
+        "n": 139,
+        "q": "Select the best answer to complete blank [139].",
+        "options": [
+          "finish",
+          "finished",
+          "finishing",
+          "will finish"
+        ],
+        "answer": "A",
+        "translation": "Công việc sẽ bắt đầu lúc 8:00 sáng và kết thúc vào khoảng 2:00 chiều.",
+        "explanation": "Liên từ 'and' nối hai động từ chia cùng với trợ động từ 'will' đứng trước ('will start ... and finish'). Động từ sau 'will' giữ nguyên mẫu không chia.",
+        "vocab": [
+          ["inspect", "v", "kiểm tra"],
+          ["cooling unit", "n", "máy làm mát, điều hòa"],
+          ["tenant", "n", "người thuê văn phòng"]
+        ]
+      },
+      {
+        "n": 140,
+        "q": "Select the best answer to complete blank [140].",
+        "options": [
+          "During",
+          "While",
+          "Although",
+          "Because"
+        ],
+        "answer": "A",
+        "translation": "Trong suốt quá trình kiểm tra, điều hòa sẽ bị tắt khoảng hai giờ ở mỗi tầng.",
+        "explanation": "Phía sau chỗ trống là cụm danh từ 'the inspection', nên cần giới từ 'During' (trong suốt). Các từ 'While', 'Although', 'Because' là liên từ cần theo sau bởi một mệnh đề.",
+        "vocab": [
+          ["turn off", "v", "tắt"],
+          ["floor", "n", "tầng lầu"],
+          ["each", "det", "mỗi"]
+        ]
+      },
+      {
+        "n": 141,
+        "q": "Select the best answer to complete blank [141].",
+        "options": [
+          "we",
+          "us",
+          "our",
+          "ours"
+        ],
+        "answer": "B",
+        "translation": "Nếu nhân viên của quý vị dự định làm việc vào cuối tuần này, xin vui lòng báo cho chúng tôi biết trước chiều thứ Năm.",
+        "explanation": "Sau động từ 'let' ('let ... know') cần một đại từ tân ngữ thay thế cho nhóm vận hành tòa nhà, vì vậy chọn 'us'.",
+        "vocab": [
+          ["weekend", "n", "cuối tuần"],
+          ["staff", "n", "nhân viên"],
+          ["plan", "v", "dự định"]
+        ]
+      },
+      {
+        "n": 142,
+        "q": "Which of the following sentences best fits in blank [142]?",
+        "options": [
+          "Clean filters will keep all offices cooler and fresher throughout the summer.",
+          "The parking garage on Pine Street sells monthly passes to visitors.",
+          "Our café on the ground floor serves fresh coffee every weekday.",
+          "Please submit your annual vacation requests to your department head."
+        ],
+        "answer": "A",
+        "translation": "Các bộ lọc sạch sẽ giúp tất cả văn phòng mát mẻ và thoáng sạch hơn trong suốt mùa hè.",
+        "explanation": "Thông báo nói về việc vệ sinh và kiểm tra hệ thống điều hòa không khí, do đó câu giải thích lợi ích của bộ lọc sạch đối với các văn phòng vào mùa hè là phần kết hợp lý nhất.",
+        "vocab": [
+          ["filter", "n", "bộ lọc"],
+          ["fresher", "adj", "trong lành hơn"],
+          ["cooperation", "n", "sự hợp tác"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 143-146 refer to the following invitation:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">HARBOR BISTRO &mdash; GRAND OPENING DINNER</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Dear Neighbors,</p><p class=\"mt-2\">We are excited to invite you to the opening night of Harbor Bistro on Friday, May 16, from 6:00 p.m. to 9:30 p.m. Our restaurant is located at 42 Bay Street, right across from the city park.</p><p class=\"mt-2\">Guests <strong>[143]</strong> attend on opening night will enjoy free sample dishes prepared by Chef Marco Rossi. We use <strong>[144]</strong> vegetables and fresh seafood in every recipe.</p><p class=\"mt-2\">Live acoustic music will play in the garden patio all evening. Since seats are limited, please call 555-0184 or visit our website to book a table <strong>[145]</strong>. <strong>[146]</strong></p></div>",
+    "questions": [
+      {
+        "n": 143,
+        "q": "Select the best answer to complete blank [143].",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "answer": "A",
+        "translation": "Những vị khách tham dự vào đêm khai trương sẽ được thưởng thức các món ăn thử miễn phí do đầu bếp Marco Rossi chế biến.",
+        "explanation": "Danh từ đứng trước là danh từ chỉ người 'Guests' và chỗ trống làm chủ ngữ cho động từ 'attend', nên chọn đại từ quan hệ 'who'.",
+        "vocab": [
+          ["opening night", "n", "đêm khai trương"],
+          ["sample", "n", "mẫu dùng thử"],
+          ["prepare", "v", "chuẩn bị, chế biến"]
+        ]
+      },
+      {
+        "n": 144,
+        "q": "Select the best answer to complete blank [144].",
+        "options": [
+          "local",
+          "locally",
+          "locate",
+          "location"
+        ],
+        "answer": "A",
+        "translation": "Chúng tôi sử dụng rau củ địa phương và hải sản tươi sống trong mọi công thức nấu ăn.",
+        "explanation": "Chỗ trống đứng trước danh từ 'vegetables' để bổ nghĩa cho danh từ này nên cần một tính từ: 'local' (thuộc địa phương).",
+        "vocab": [
+          ["local", "adj", "địa phương"],
+          ["seafood", "n", "hải sản"],
+          ["recipe", "n", "công thức nấu ăn"]
+        ]
+      },
+      {
+        "n": 145,
+        "q": "Select the best answer to complete blank [145].",
+        "options": [
+          "early",
+          "hardly",
+          "nearly",
+          "heavily"
+        ],
+        "answer": "A",
+        "translation": "Vì chỗ ngồi có hạn, vui lòng gọi 555-0184 hoặc truy cập trang web của chúng tôi để đặt bàn sớm.",
+        "explanation": "Ngữ cảnh chỗ ngồi có hạn ('Since seats are limited') nên trạng từ hợp nghĩa nhất bổ nghĩa cho 'book a table' là 'early' (sớm). Các trạng từ 'hardly' (hầu như không), 'nearly' (gần như), 'heavily' (nặng nề) không phù hợp.",
+        "vocab": [
+          ["limited", "adj", "có hạn"],
+          ["book", "v", "đặt trước"],
+          ["patio", "n", "sân hiên"]
+        ]
+      },
+      {
+        "n": 146,
+        "q": "Which of the following sentences best fits in blank [146]?",
+        "options": [
+          "Reservations will close once all twenty tables in the dining room are filled.",
+          "The library reading club meets every Tuesday morning in Room 4.",
+          "Our building electrician repaired the main hallway lights yesterday.",
+          "Patients should bring a list of current medicines to their appointment."
+        ],
+        "answer": "A",
+        "translation": "Việc đặt bàn sẽ đóng lại ngay khi tất cả hai mươi bàn trong phòng ăn đã kín chỗ.",
+        "explanation": "Câu trước vừa nhắc khách đặt bàn sớm vì chỗ ngồi có hạn, nên thông tin về việc ngừng nhận đặt bàn khi đủ hai mươi bàn là nối tiếp trực tiếp và hợp lý nhất.",
+        "vocab": [
+          ["reservation", "n", "việc đặt chỗ"],
+          ["fill", "v", "lấp đầy, kín chỗ"],
+          ["dining room", "n", "phòng ăn"]
+        ]
+      }
+    ]
+  }
+]

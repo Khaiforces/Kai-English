@@ -1,0 +1,482 @@
+[
+  {
+    "passageTitle": "Questions 176-180 refer to the following order form and e-mail.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">SILVER SPOON KITCHEN &mdash; CATERING ORDER</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Order Form</p><p class=\"mt-2\"><strong>Client:</strong> Oakwood Library (Staff Appreciation Lunch)<br><strong>Contact:</strong> Mark Reed (555-0148)<br><strong>Order #:</strong> SS-412 | <strong>Delivery Date:</strong> May 22 at 11:45 a.m.<br><strong>Drop-off Point:</strong> 14 Library Lane, Side Door B</p><p class=\"mt-2\">- 25 Grilled Chicken Wraps ($10 each): $250<br>- 10 Garden Veggie Bowls ($9 each): $90<br><strong>Total: $340</strong> (Payable upon delivery)</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: E-mail</p><p class=\"mt-2\"><strong>To:</strong> mreed@oakwoodlibrary.org<br><strong>From:</strong> Hannah Brooks, Silver Spoon Kitchen<br><strong>Date:</strong> May 21<br><strong>Subject:</strong> Delivery update for Order #SS-412</p><p class=\"mt-2\">Dear Mark,</p><p class=\"mt-2\">Everything for your lunch order is ready to prepare tomorrow morning. However, the city is repaving the street behind your building this week, so our van cannot reach Side Door B. Would it be possible for your staff to meet our driver at the main front entrance on Maple Avenue at 11:45 a.m.?</p><p class=\"mt-2\">Also, because of this short notice, we are adding a tray of twenty chocolate brownies to your order at no extra cost. Please reply by 5:00 p.m. today so I can tell our driver.</p><p class=\"mt-2\">Best,<br>Hannah Brooks</p></div>",
+    "questions": [
+      {
+        "n": 176,
+        "q": "What is the purpose of Hannah Brooks's e-mail?",
+        "options": [
+          "To request a change in the delivery location",
+          "To cancel the order for Garden Veggie Bowls",
+          "To ask for payment before May 22",
+          "To confirm a new time for the lunch"
+        ],
+        "answer": "A",
+        "translation": "Mục đích e-mail của Hannah Brooks là gì?",
+        "explanation": "Trong e-mail, Hannah cho biết xe giao hàng không thể vào cửa phụ Side Door B do đường đang sửa nên đề nghị gặp tài xế ở cổng chính trên đường Maple Avenue, tức là đề nghị đổi địa điểm giao nhận.",
+        "vocab": [
+          ["catering", "n", "dịch vụ cung cấp đồ ăn"],
+          ["repave", "v", "trải nhựa lại (đường)"],
+          ["entrance", "n", "lối vào"]
+        ]
+      },
+      {
+        "n": 177,
+        "q": "Why can the delivery van NOT use Side Door B?",
+        "options": [
+          "The library door is locked before noon.",
+          "Road construction is taking place behind the building.",
+          "The van is too tall for the parking garage.",
+          "Another catering company is parked there."
+        ],
+        "answer": "B",
+        "translation": "Tại sao xe giao hàng KHÔNG thể đi vào cửa phụ Side Door B?",
+        "explanation": "E-mail giải thích thành phố đang trải nhựa lại con đường phía sau tòa nhà trong tuần này nên xe tải nhỏ không thể tiếp cận Side Door B.",
+        "vocab": [
+          ["van", "n", "xe tải nhỏ"],
+          ["reach", "v", "tiếp cận, đến được"],
+          ["short notice", "n", "thông báo gấp"]
+        ]
+      },
+      {
+        "n": 178,
+        "q": "How much will Mark Reed pay when the food arrives?",
+        "options": [
+          "$250",
+          "$320",
+          "$340",
+          "$360"
+        ],
+        "answer": "C",
+        "translation": "Mark Reed sẽ phải trả bao nhiêu tiền khi đồ ăn được giao đến?",
+        "explanation": "Đơn hàng ghi tổng tiền là 340 đô la thanh toán khi nhận hàng. Trong e-mail, khay bánh brownie được tặng thêm miễn phí ('at no extra cost'), nên số tiền phải trả vẫn là 340 đô la.",
+        "vocab": [
+          ["payable", "adj", "phải thanh toán"],
+          ["tray", "n", "khay"],
+          ["at no extra cost", "prep", "không tính thêm phí"]
+        ]
+      },
+      {
+        "n": 179,
+        "q": "What is indicated about the Oakwood Library event?",
+        "options": [
+          "It is being held to thank library employees.",
+          "It will take place outdoors on Maple Avenue.",
+          "At least fifty people are invited.",
+          "It was postponed until next week."
+        ],
+        "answer": "A",
+        "translation": "Điều gì được suy ra về sự kiện của Thư viện Oakwood?",
+        "explanation": "Phiếu đặt hàng ghi tên khách hàng là 'Oakwood Library (Staff Appreciation Lunch)' — bữa trưa tri ân nhân viên thư viện.",
+        "vocab": [
+          ["appreciation", "n", "sự tri ân, cảm kích"],
+          ["staff", "n", "nhân viên"],
+          ["reply", "v", "trả lời"]
+        ]
+      },
+      {
+        "n": 180,
+        "q": "The word \"reach\" in Document 2 is closest in meaning to",
+        "options": [
+          "clean",
+          "get to",
+          "open",
+          "pay for"
+        ],
+        "answer": "B",
+        "translation": "Từ \"reach\" trong Tài liệu 2 gần nghĩa nhất với từ nào?",
+        "explanation": "Trong câu 'our van cannot reach Side Door B' (xe của chúng tôi không thể đi tới cửa phụ Side Door B), 'reach' đồng nghĩa với 'get to' (đến được).",
+        "vocab": [
+          ["driver", "n", "tài xế"],
+          ["drop-off point", "n", "điểm giao nhận hàng"],
+          ["prepare", "v", "chuẩn bị"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 181-185 refer to the following flyer and text message chain.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">ELMWOOD PUBLIC LIBRARY &mdash; MAY WORKSHOPS</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Workshop Flyer</p><p class=\"mt-2\">Join our friendly weekend classes! All workshops are free for library card holders and $10 for guests.</p><p class=\"mt-2\"><strong>1. Smartphone Photos</strong> &mdash; Saturday, May 10 (9:30 a.m.&ndash;11:00 a.m.), Room 2A.<br><strong>2. Laptop Basics for Seniors</strong> &mdash; Saturday, May 10 (1:30 p.m.&ndash;3:00 p.m.), Computer Lab. *Please bring your own laptop.<br><strong>3. Healthy Meal Planning</strong> &mdash; Sunday, May 11 (2:00 p.m.&ndash;3:30 p.m.), Room 1C.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: Text Messages</p><p class=\"mt-2\"><strong>Grace (10:15 a.m.):</strong> Hi Kevin! Are you going to the library workshops this weekend?<br><strong>Kevin (10:18 a.m.):</strong> Yes, I want to join the Healthy Meal Planning class on Sunday. I don't have a library card yet, though.<br><strong>Grace (10:20 a.m.):</strong> No problem! I'm busy on Saturday morning at the dentist until 11:30, so I'll go to the afternoon computer class with my brother's laptop. Let's meet on Sunday too!<br><strong>Kevin (10:22 a.m.):</strong> Sounds great! See you Sunday at 1:45 p.m. near Room 1C.</p></div>",
+    "questions": [
+      {
+        "n": 181,
+        "q": "Which workshop will Grace attend on Saturday?",
+        "options": [
+          "Smartphone Photos",
+          "Laptop Basics for Seniors",
+          "Healthy Meal Planning",
+          "Library Card Orientation"
+        ],
+        "answer": "B",
+        "translation": "Grace sẽ tham dự buổi hội thảo nào vào thứ Bảy?",
+        "explanation": "Grace nhắn rằng cô ấy bận đi nha sĩ sáng thứ Bảy đến 11:30 nên sẽ tham gia lớp máy tính buổi chiều cùng chiếc laptop của anh trai. Đối chiếu tờ rơi, lớp máy tính chiều thứ Bảy là 'Laptop Basics for Seniors'.",
+        "vocab": [
+          ["workshop", "n", "buổi hội thảo, lớp thực hành"],
+          ["senior", "n", "người cao tuổi"],
+          ["weekend", "n", "cuối tuần"]
+        ]
+      },
+      {
+        "n": 182,
+        "q": "How much will Kevin pay for his Sunday workshop?",
+        "options": [
+          "Nothing",
+          "$10",
+          "$15",
+          "$20"
+        ],
+        "answer": "B",
+        "translation": "Kevin sẽ phải trả bao nhiêu cho buổi học ngày Chủ Nhật?",
+        "explanation": "Tờ rơi ghi mọi lớp học đều miễn phí cho người có thẻ thư viện và thu 10 đô la đối với khách chưa có thẻ. Kevin nói mình chưa có thẻ thư viện nên anh phải trả 10 đô la.",
+        "vocab": [
+          ["card holder", "n", "người có thẻ"],
+          ["fee", "n", "phí tham dự"],
+          ["join", "v", "tham gia"]
+        ]
+      },
+      {
+        "n": 183,
+        "q": "Why can Grace NOT attend the Smartphone Photos class?",
+        "options": [
+          "She does not own a smartphone.",
+          "The class is already full.",
+          "She has a dental appointment that morning.",
+          "The room is closed for repairs."
+        ],
+        "answer": "C",
+        "translation": "Tại sao Grace KHÔNG thể tham dự lớp chụp ảnh bằng điện thoại thông minh?",
+        "explanation": "Lớp Smartphone Photos diễn ra từ 9:30 đến 11:00 sáng thứ Bảy, trong khi Grace nhắn cô bận ở phòng khám nha khoa vào sáng thứ Bảy đến 11:30.",
+        "vocab": [
+          ["dentist", "n", "nha sĩ"],
+          ["busy", "adj", "bận rộn"],
+          ["afternoon", "n", "buổi chiều"]
+        ]
+      },
+      {
+        "n": 184,
+        "q": "What can be inferred about Grace's Saturday afternoon class?",
+        "options": [
+          "She is borrowing a device for it.",
+          "Kevin will teach the class with her.",
+          "It is held in Room 2A.",
+          "It ends at 11:00 a.m."
+        ],
+        "answer": "A",
+        "translation": "Có thể suy ra điều gì về lớp học chiều thứ Bảy của Grace?",
+        "explanation": "Grace nhắn cô sẽ đi học lớp máy tính buổi chiều với chiếc máy tính xách tay của anh trai ('my brother's laptop'), nghĩa là cô mượn thiết bị để đi học.",
+        "vocab": [
+          ["device", "n", "thiết bị"],
+          ["borrow", "v", "mượn"],
+          ["lab", "n", "phòng thực hành"]
+        ]
+      },
+      {
+        "n": 185,
+        "q": "When does Kevin plan to meet Grace on Sunday?",
+        "options": [
+          "At 10:15 a.m.",
+          "At 1:30 p.m.",
+          "Fifteen minutes before the class starts",
+          "After the workshop finishes at 3:30 p.m."
+        ],
+        "answer": "C",
+        "translation": "Kevin dự định gặp Grace vào lúc nào ngày Chủ Nhật?",
+        "explanation": "Lớp Healthy Meal Planning bắt đầu lúc 2:00 chiều Chủ Nhật và Kevin hẹn gặp Grace lúc 1:45 chiều, tức là sớm hơn 15 phút trước giờ học.",
+        "vocab": [
+          ["plan", "v", "dự định"],
+          ["near", "prep", "gần"],
+          ["meal", "n", "bữa ăn"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 186-190 refer to the following price guide, e-mail, and work report.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">SUMMIT OFFICE BUILDING &mdash; REPAIR SERVICE</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Tenant Repair Fee Guide</p><p class=\"mt-2\">Standard labor is <strong>free</strong> for tenants with a two-year lease; tenants pay only for replacement parts.<br>- Sink faucet repair: $15 part<br>- Window lock repair: $20 part<br>- Air filter change: $25 part<br>- Ceiling light replacement: $12 part</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: E-mail</p><p class=\"mt-2\"><strong>To:</strong> maintenance@summitbuilding.com<br><strong>From:</strong> Dr. Lisa Wong, Suite 302 (Wellness Clinic)<br><strong>Subject:</strong> Repairs needed in Suite 302</p><p class=\"mt-2\">Hello,</p><p class=\"mt-2\">Two items in our clinic need attention. First, the sink faucet in Exam Room 1 is dripping. Second, the window lock in the waiting room will not close tightly. Since our clinic closes on Wednesday afternoons, could a technician visit this Wednesday after 1:00 p.m.? We signed a two-year lease last January.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 3: Technician Work Report</p><p class=\"mt-2\"><strong>Location:</strong> Suite 302 | <strong>Technician:</strong> Ray Cruz | <strong>Time:</strong> Wednesday, 2:30 p.m.<br><strong>Completed:</strong> Replaced worn washer on Exam Room 1 faucet; installed new lock on waiting room window. All tested and working well.<br><strong>Note:</strong> Hallway ceiling light outside Suite 302 was flickering. Left note for electrical team to replace it on Thursday morning.</p></div>",
+    "questions": [
+      {
+        "n": 186,
+        "q": "Why did Dr. Wong ask for a visit on Wednesday afternoon?",
+        "options": [
+          "Repair parts are cheaper on Wednesdays.",
+          "Her clinic does not see patients then.",
+          "Technician Ray Cruz only works on Wednesdays.",
+          "Her two-year lease starts on Wednesday."
+        ],
+        "answer": "B",
+        "translation": "Tại sao bác sĩ Wong đề nghị thợ đến vào chiều thứ Tư?",
+        "explanation": "Trong e-mail, bác sĩ Wong viết rằng phòng khám của cô đóng cửa vào các buổi chiều thứ Tư ('closes on Wednesday afternoons'), nên muốn kỹ thuật viên đến sau 1:00 chiều thứ Tư.",
+        "vocab": [
+          ["faucet", "n", "vòi nước"],
+          ["drip", "v", "nhỏ giọt"],
+          ["lease", "n", "hợp đồng thuê nhà"]
+        ]
+      },
+      {
+        "n": 187,
+        "q": "How much will Wellness Clinic be charged for Wednesday's repairs?",
+        "options": [
+          "$15",
+          "$20",
+          "$35",
+          "$47"
+        ],
+        "answer": "C",
+        "translation": "Phòng khám Wellness Clinic sẽ phải trả bao nhiêu cho lần sửa chữa hôm thứ Tư?",
+        "explanation": "Bác sĩ Wong có hợp đồng thuê hai năm nên tiền công miễn phí, chỉ trả tiền linh kiện. Thợ đã sửa vòi nước ($15) và khóa cửa sổ ($20), tổng cộng là 35 đô la.",
+        "vocab": [
+          ["replacement", "n", "sự thay thế"],
+          ["part", "n", "linh kiện, bộ phận"],
+          ["labor", "n", "tiền công"]
+        ]
+      },
+      {
+        "n": 188,
+        "q": "Which repair was NOT completed by Ray Cruz on Wednesday?",
+        "options": [
+          "Fixing the faucet in Exam Room 1",
+          "Replacing the waiting room window lock",
+          "Changing the hallway ceiling light",
+          "Testing the repaired window lock"
+        ],
+        "answer": "C",
+        "translation": "Việc sửa chữa nào KHÔNG được Ray Cruz hoàn thành vào thứ Tư?",
+        "explanation": "Báo cáo công việc ghi Ray đã sửa xong vòi nước và lắp khóa cửa sổ mới, còn đèn trần hành lang bị nhấp nháy được để lại lời nhắn cho đội điện thay vào sáng thứ Năm.",
+        "vocab": [
+          ["flicker", "v", "nhấp nháy"],
+          ["hallway", "n", "hành lang"],
+          ["install", "v", "lắp đặt"]
+        ]
+      },
+      {
+        "n": 189,
+        "q": "The word \"tightly\" in Document 2 is closest in meaning to",
+        "options": [
+          "loudly",
+          "firmly",
+          "quickly",
+          "brightly"
+        ],
+        "answer": "B",
+        "translation": "Từ \"tightly\" trong Tài liệu 2 gần nghĩa nhất với từ nào?",
+        "explanation": "Cụm 'will not close tightly' nói về khóa cửa sổ không đóng chặt/chắc được, nên 'tightly' gần nghĩa nhất với 'firmly' (chặt chẽ, chắc chắn).",
+        "vocab": [
+          ["tightly", "adv", "chặt chẽ, khít"],
+          ["waiting room", "n", "phòng chờ"],
+          ["washer", "n", "vòng đệm"]
+        ]
+      },
+      {
+        "n": 190,
+        "q": "What will probably happen on Thursday morning?",
+        "options": [
+          "Dr. Wong will renew her lease.",
+          "The air filter in Suite 302 will be changed.",
+          "An electrician will fix a light outside Suite 302.",
+          "Ray Cruz will return to check the sink faucet."
+        ],
+        "answer": "C",
+        "translation": "Điều gì có khả năng sẽ xảy ra vào sáng thứ Năm?",
+        "explanation": "Trong mục ghi chú của báo cáo, Ray để lại lời nhắn cho đội điện thay thế chiếc đèn trần hành lang ngoài Phòng 302 vào sáng thứ Năm.",
+        "vocab": [
+          ["electrical", "adj", "thuộc về điện"],
+          ["note", "n", "ghi chú, lời nhắn"],
+          ["tenant", "n", "người thuê"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 191-195 refer to the following clinic guide, registration form, and e-mail.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">GREENWAY HEALTH CLINIC &mdash; ANNUAL CHECKUPS</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Checkup Packages (Open Tue&ndash;Sat, 7:30 a.m.&ndash;4:00 p.m.)</p><p class=\"mt-2\">- <strong>Basic Care ($75):</strong> Blood pressure check, vision test, doctor consultation.<br>- <strong>Plus Care ($120):</strong> Includes Basic Care plus blood sugar &amp; cholesterol lab tests. *Do not eat for 8 hours before arrival.<br>- <strong>Senior Care ($150):</strong> Includes Plus Care plus heart check. *Recommended for ages 60+.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: Online Registration Form</p><p class=\"mt-2\"><strong>Patient Name:</strong> Arthur Chen | <strong>Age:</strong> 48<br><strong>Selected Package:</strong> Plus Care<br><strong>Preferred Date &amp; Time:</strong> Friday, May 23 at 8:30 a.m.<br><strong>Special Note:</strong> I am allergic to latex gloves. Also, I need a printed receipt for my employer.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 3: E-mail</p><p class=\"mt-2\"><strong>To:</strong> achen@mail.com | <strong>From:</strong> Maya Lin, Nurse Coordinator<br><strong>Subject:</strong> Appointment Confirmed &mdash; May 23</p><p class=\"mt-2\">Dear Mr. Chen,</p><p class=\"mt-2\">Your Plus Care visit is confirmed for Friday, May 23, at 8:30 a.m. in Exam Room 4. We have placed non-latex gloves in your room as requested.</p><p class=\"mt-2\">Remember not to eat anything after midnight on Thursday, though plain water is fine. Because our billing counter opens at 9:00 a.m., you may stop by the front desk after your lab test to pick up your printed receipt.</p></div>",
+    "questions": [
+      {
+        "n": 191,
+        "q": "How much does Arthur Chen's selected checkup package cost?",
+        "options": [
+          "$75",
+          "$120",
+          "$150",
+          "$195"
+        ],
+        "answer": "B",
+        "translation": "Gói khám sức khỏe mà Arthur Chen chọn có giá bao nhiêu?",
+        "explanation": "Đơn đăng ký cho thấy Arthur Chen chọn gói 'Plus Care'. Theo bảng giá ở Tài liệu 1, gói Plus Care có giá 120 đô la.",
+        "vocab": [
+          ["package", "n", "gói dịch vụ"],
+          ["blood pressure", "n", "huyết áp"],
+          ["consultation", "n", "buổi tư vấn, khám"]
+        ]
+      },
+      {
+        "n": 192,
+        "q": "Why should Mr. Chen avoid eating breakfast on May 23?",
+        "options": [
+          "The clinic café is closed on Fridays.",
+          "His package includes blood lab tests.",
+          "The doctor arrives after 9:00 a.m.",
+          "He is allergic to certain foods."
+        ],
+        "answer": "B",
+        "translation": "Tại sao ông Chen không nên ăn sáng vào ngày 23 tháng 5?",
+        "explanation": "Tài liệu 1 ghi gói Plus Care bao gồm xét nghiệm đường huyết và cholesterol, kèm yêu cầu không ăn trong 8 giờ trước khi đến, nên ông phải nhịn ăn sáng.",
+        "vocab": [
+          ["blood sugar", "n", "đường huyết"],
+          ["plain water", "n", "nước lọc"],
+          ["midnight", "n", "nửa đêm"]
+        ]
+      },
+      {
+        "n": 193,
+        "q": "What is NOT included in the Plus Care package?",
+        "options": [
+          "A vision test",
+          "A cholesterol test",
+          "A doctor consultation",
+          "A heart check"
+        ],
+        "answer": "D",
+        "translation": "Dịch vụ nào KHÔNG có trong gói Plus Care?",
+        "explanation": "Bảng gói khám cho biết gói Plus Care gồm Basic Care (huyết áp, mắt, bác sĩ tư vấn) cộng thêm xét nghiệm đường huyết và cholesterol; phần kiểm tra tim ('heart check') chỉ có ở gói Senior Care.",
+        "vocab": [
+          ["vision", "n", "thị lực"],
+          ["recommend", "v", "khuyên dùng"],
+          ["receipt", "n", "hóa đơn, biên lai"]
+        ]
+      },
+      {
+        "n": 194,
+        "q": "How did the clinic respond to Mr. Chen's special note?",
+        "options": [
+          "It prepared latex-free gloves in Exam Room 4.",
+          "It moved his visit to Saturday morning.",
+          "It mailed his receipt to his employer.",
+          "It changed his package to Senior Care."
+        ],
+        "answer": "A",
+        "translation": "Phòng khám đã phản hồi ghi chú đặc biệt của ông Chen như thế nào?",
+        "explanation": "Ông Chen ghi chú mình bị dị ứng găng tay cao su (latex) và e-mail xác nhận phòng khám đã đặt sẵn găng tay không chứa cao su ('non-latex gloves') trong Phòng khám số 4.",
+        "vocab": [
+          ["allergic", "adj", "bị dị ứng"],
+          ["employer", "n", "người sử dụng lao động, công ty"],
+          ["confirm", "v", "xác nhận"]
+        ]
+      },
+      {
+        "n": 195,
+        "q": "What can be inferred about Mr. Chen's appointment?",
+        "options": [
+          "He cannot get his printed receipt before 9:00 a.m.",
+          "He is over sixty years old.",
+          "He must arrive at 7:30 a.m. for registration.",
+          "He will not be allowed to drink water."
+        ],
+        "answer": "A",
+        "translation": "Có thể suy ra điều gì về buổi hẹn của ông Chen?",
+        "explanation": "Giờ hẹn của ông là 8:30 sáng nhưng quầy thu ngân chỉ mở cửa lúc 9:00 sáng, nên ông không thể lấy biên lai in trước 9:00 sáng mà phải ghé quầy lễ tân sau khi xét nghiệm xong.",
+        "vocab": [
+          ["billing counter", "n", "quầy thanh toán"],
+          ["stop by", "v", "ghé qua"],
+          ["arrival", "n", "lúc đến nơi"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 196-200 refer to the following notice, setup chart, and e-mail.",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">LAKEVIEW PAVILION &mdash; COMMUNITY VOLUNTEER DINNER</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 1: Event Venue Notice</p><p class=\"mt-2\"><strong>Date:</strong> Saturday, June 14 | <strong>Event Hours:</strong> 6:30 p.m.&ndash;9:30 p.m.<br><strong>Venue Rules:</strong> Maximum 120 guests in the Main Hall. Free coat check is provided near the lobby. Due to city noise rules, all music on the outdoor terrace must stop at 9:00 p.m. Outside beverages are not allowed.</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 2: Banquet Setup Chart</p><p class=\"mt-2\">- <strong>Zone A (Stage):</strong> 2 wireless microphones, 1 projector &amp; screen<br>- <strong>Zone B (Dining):</strong> 12 round tables (10 seats each)<br>- <strong>Zone C (Dessert Bar):</strong> Coffee urns, fruit platters, lemon cake<br>- <strong>Hallway Table:</strong> Printed name badges and thank-you gift bags</p><hr class=\"my-2 border-neutral-300\"><p class=\"font-bold mb-1\">Document 3: E-mail</p><p class=\"mt-2\"><strong>To:</strong> bmartin@cityvolunteers.org | <strong>From:</strong> Claire Dunn, Coordinator<br><strong>Subject:</strong> Setup help for Saturday dinner</p><p class=\"mt-2\">Hi Ben,</p><p class=\"mt-2\">Thanks for helping set up the dinner on June 14. Please arrive at 5:00 p.m. to arrange the name badges and gift bags before guests enter. Also, could you test the wireless microphones on stage with our technician at 5:30 p.m.?</p><p class=\"mt-2\">So far, 115 guests have confirmed, so we have five open seats in Zone B. Finally, please remind our guitar duo that they must finish playing on the outdoor terrace before 9:00 p.m.</p></div>",
+    "questions": [
+      {
+        "n": 196,
+        "q": "Where will Ben Martin put the thank-you gift bags?",
+        "options": [
+          "On the stage in Zone A",
+          "At each round table in Zone B",
+          "Near the dessert bar in Zone C",
+          "On the table in the hallway"
+        ],
+        "answer": "D",
+        "translation": "Ben Martin sẽ đặt các túi quà cảm ơn ở đâu?",
+        "explanation": "E-mail nhờ Ben sắp xếp bảng tên và túi quà, còn biểu đồ bố trí ở Tài liệu 2 ghi rõ bảng tên in sẵn và túi quà cảm ơn được đặt tại bàn ở hành lang ('Hallway Table').",
+        "vocab": [
+          ["name badge", "n", "bảng tên"],
+          ["arrange", "v", "sắp xếp"],
+          ["venue", "n", "địa điểm tổ chức"]
+        ]
+      },
+      {
+        "n": 197,
+        "q": "Why must the guitar players stop at 9:00 p.m.?",
+        "options": [
+          "The dessert bar closes at 9:00 p.m.",
+          "Local noise regulations require it.",
+          "Guests have to leave the Main Hall at 9:00 p.m.",
+          "The wireless microphones run out of power."
+        ],
+        "answer": "B",
+        "translation": "Tại sao hai nghệ sĩ guitar phải ngừng biểu diễn lúc 9:00 tối?",
+        "explanation": "Thông báo địa điểm ở Tài liệu 1 nêu do quy định về tiếng ồn của thành phố ('city noise rules'), mọi hoạt động âm nhạc ngoài sân hiên phải dừng lúc 9:00 tối.",
+        "vocab": [
+          ["terrace", "n", "sân hiên ngoài trời"],
+          ["regulation", "n", "quy định"],
+          ["duo", "n", "bộ đôi (biểu diễn)"]
+        ]
+      },
+      {
+        "n": 198,
+        "q": "How many total seats are set up in Zone B?",
+        "options": [
+          "100",
+          "115",
+          "120",
+          "130"
+        ],
+        "answer": "C",
+        "translation": "Có tổng cộng bao nhiêu chỗ ngồi được bố trí ở Khu B?",
+        "explanation": "Biểu đồ ghi Khu B có 12 bàn tròn, mỗi bàn 10 ghế, tức 120 chỗ ngồi (trùng khớp với thông tin còn 5 ghế trống khi 115 khách xác nhận tham dự).",
+        "vocab": [
+          ["banquet", "n", "tiệc lớn"],
+          ["platter", "n", "đĩa lớn bày đồ ăn"],
+          ["projector", "n", "máy chiếu"]
+        ]
+      },
+      {
+        "n": 199,
+        "q": "What is NOT permitted at Lakeview Pavilion during the event?",
+        "options": [
+          "Using the coat check near the lobby",
+          "Serving coffee and lemon cake",
+          "Bringing drinks from outside",
+          "Testing microphones before 6:00 p.m."
+        ],
+        "answer": "C",
+        "translation": "Điều gì KHÔNG được phép tại Lakeview Pavilion trong suốt sự kiện?",
+        "explanation": "Quy định địa điểm ở Tài liệu 1 ghi rõ không được mang đồ uống từ bên ngoài vào ('Outside beverages are not allowed').",
+        "vocab": [
+          ["beverage", "n", "đồ uống"],
+          ["coat check", "n", "quầy gửi áo khoác"],
+          ["wireless", "adj", "không dây"]
+        ]
+      },
+      {
+        "n": 200,
+        "q": "What will Ben do at 5:30 p.m. on June 14?",
+        "options": [
+          "Greet guests at the lobby coat check",
+          "Check the audio equipment in Zone A",
+          "Serve fruit platters at the dessert bar",
+          "Move extra chairs into Zone B"
+        ],
+        "answer": "B",
+        "translation": "Ben sẽ làm gì lúc 5:30 chiều ngày 14 tháng 6?",
+        "explanation": "Claire nhờ Ben thử các micro không dây trên sân khấu cùng kỹ thuật viên lúc 5:30 chiều; theo biểu đồ ở Tài liệu 2, sân khấu nằm ở Khu A.",
+        "vocab": [
+          ["coordinator", "n", "điều phối viên"],
+          ["stage", "n", "sân khấu"],
+          ["confirm", "v", "xác nhận"]
+        ]
+      }
+    ]
+  }
+]

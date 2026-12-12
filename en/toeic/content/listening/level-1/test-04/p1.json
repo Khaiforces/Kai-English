@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "imageType": "woman_typing_laptop",
+    "imageCaption": "Một người phụ nữ đang gõ máy tính xách tay trên bàn làm việc, bên cạnh có tách cà phê và cuốn sổ mở.",
+    "imageUrl": "listening/images/lv1-test-04/part1/q1.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A woman is typing on a laptop at a desk.",
+      "A woman is pouring coffee into a mug.",
+      "A notebook is being placed inside a drawer.",
+      "Two coworkers are talking near a bookshelf."
+    ],
+    "correct": "A",
+    "translation": "(A) Một người phụ nữ đang gõ máy tính xách tay tại bàn làm việc.\n(B) Một người phụ nữ đang rót cà phê vào cốc.\n(C) Một cuốn sổ đang được đặt vào trong ngăn kéo.\n(D) Hai đồng nghiệp đang nói chuyện gần giá sách.",
+    "explanation": "Phương án (A) mô tả chính xác hình ảnh người phụ nữ đang gõ máy tính xách tay trên bàn làm việc. Các phương án (B), (C), (D) nói về rót cà phê, cất sổ vào ngăn kéo và hai người nói chuyện đều không đúng với bức ảnh.",
+    "vocab": [
+      ["type", "v", "gõ (bàn phím)"],
+      ["laptop", "n", "máy tính xách tay"],
+      ["drawer", "n", "ngăn kéo"]
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "imageType": "kitchen_staff_cooking",
+    "imageCaption": "Hai nhân viên bếp đang làm việc trong một nhà bếp lớn có nhiều nồi và đĩa thức ăn trên quầy.",
+    "imageUrl": "listening/images/lv1-test-04/part1/q2.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Customers are ordering food at a counter.",
+      "Two kitchen workers are preparing meals.",
+      "A waiter is wiping a dining table.",
+      "Empty plates are being packed into boxes."
+    ],
+    "correct": "B",
+    "translation": "(A) Khách hàng đang gọi món tại quầy.\n(B) Hai nhân viên bếp đang chuẩn bị các bữa ăn.\n(C) Một nhân viên phục vụ đang lau bàn ăn.\n(D) Những chiếc đĩa trống đang được đóng vào hộp.",
+    "explanation": "Phương án (B) mô tả đúng cảnh hai nhân viên bếp đang làm việc trong nhà bếp lớn. Các phương án (A), (C), (D) nói về khách gọi món, lau bàn ăn và đóng hộp đĩa trống đều sai.",
+    "vocab": [
+      ["prepare", "v", "chuẩn bị"],
+      ["meal", "n", "bữa ăn"],
+      ["counter", "n", "quầy"]
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "imageType": "grocery_fruit_display",
+    "imageCaption": "Trái cây và rau củ tươi như chuối, xoài, lê được bày bán trong các khay gỗ ở cửa hàng tạp hóa, không có người.",
+    "imageUrl": "listening/images/lv1-test-04/part1/q3.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A shopper is weighing bananas on a scale.",
+      "Wooden crates are stacked outside a bakery.",
+      "Fresh fruit is displayed in wooden trays.",
+      "A clerk is sweeping the floor of a store."
+    ],
+    "correct": "C",
+    "translation": "(A) Một người mua hàng đang cân chuối trên bàn cân.\n(B) Các thùng gỗ được xếp chồng bên ngoài tiệm bánh.\n(C) Trái cây tươi được trưng bày trong các khay gỗ.\n(D) Một nhân viên đang quét sàn cửa hàng.",
+    "explanation": "Phương án (C) mô tả chính xác cảnh trái cây tươi được bày bán trong các khay gỗ. Bức ảnh không có người nên các phương án (A) và (D) sai; (B) nói về tiệm bánh cũng không đúng.",
+    "vocab": [
+      ["display", "v", "trưng bày"],
+      ["wooden", "adj", "bằng gỗ"],
+      ["tray", "n", "khay, mâm"]
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "imageType": "family_sofa_reading",
+    "imageCaption": "Một người phụ nữ và hai em nhỏ đang ngồi cùng nhau trên ghế sofa trước giá sách có khung ảnh.",
+    "imageUrl": "listening/images/lv1-test-04/part1/q4.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A woman is standing alone by a window.",
+      "Some books are lying scattered on the carpet.",
+      "Children are playing soccer in a yard.",
+      "A woman and two children are sitting on a sofa."
+    ],
+    "correct": "D",
+    "translation": "(A) Một người phụ nữ đang đứng một mình cạnh cửa sổ.\n(B) Một vài cuốn sách nằm rải rác trên tấm thảm.\n(C) Bọn trẻ đang chơi bóng đá ngoài sân.\n(D) Một người phụ nữ và hai em nhỏ đang ngồi trên ghế sofa.",
+    "explanation": "Phương án (D) mô tả đúng hình ảnh người phụ nữ và hai em nhỏ ngồi cùng nhau trên ghế sofa trước giá sách. Các phương án (A), (B), (C) đều không khớp với nội dung bức ảnh.",
+    "vocab": [
+      ["sofa", "n", "ghế sô-pha"],
+      ["carpet", "n", "tấm thảm"],
+      ["yard", "n", "sân"]
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "imageType": "driver_delivery_van",
+    "imageCaption": "Một người đàn ông đeo khẩu trang đang ngồi sau vô lăng lái chiếc xe tải giao hàng.",
+    "imageUrl": "listening/images/lv1-test-04/part1/q5.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A man is driving a delivery vehicle.",
+      "A mechanic is repairing a car engine.",
+      "Packages are being unloaded onto a sidewalk.",
+      "A driver is standing next to an open trunk."
+    ],
+    "correct": "A",
+    "translation": "(A) Một người đàn ông đang lái xe giao hàng.\n(B) Một thợ máy đang sửa động cơ ô tô.\n(C) Các kiện hàng đang được dỡ xuống vỉa hè.\n(D) Một tài xế đang đứng cạnh cốp xe đang mở.",
+    "explanation": "Phương án (A) mô tả đúng hình ảnh người đàn ông ngồi sau vô lăng lái xe giao hàng. Các phương án (B), (C), (D) nói về sửa động cơ, dỡ hàng xuống vỉa hè và đứng cạnh cốp xe đều sai.",
+    "vocab": [
+      ["delivery", "n", "sự giao hàng"],
+      ["vehicle", "n", "xe cộ, phương tiện"],
+      ["unload", "v", "dỡ hàng xuống"]
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "imageType": "empty_meeting_room",
+    "imageCaption": "Một phòng họp trống có chiếc bàn dài, các ghế màu đen xếp hai bên và ba cửa sổ lớn, không có người.",
+    "imageUrl": "listening/images/lv1-test-04/part1/q6.jpg",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Office staff are attending a morning meeting.",
+      "Black chairs are arranged around a long table.",
+      "A speaker is writing on a whiteboard.",
+      "Curtains have been pulled closed over the windows."
+    ],
+    "correct": "B",
+    "translation": "(A) Nhân viên văn phòng đang tham dự một cuộc họp buổi sáng.\n(B) Những chiếc ghế màu đen được xếp quanh một chiếc bàn dài.\n(C) Một diễn giả đang viết lên bảng trắng.\n(D) Rèm cửa đã được kéo che kín các cửa sổ.",
+    "explanation": "Phương án (B) mô tả đúng căn phòng họp trống với các ghế màu đen xếp quanh chiếc bàn dài. Phòng họp không có người nên (A) và (C) sai; (D) sai vì cửa sổ lớn không bị kéo rèm che kín.",
+    "vocab": [
+      ["arrange", "v", "sắp xếp"],
+      ["meeting room", "n", "phòng họp"],
+      ["attend", "v", "tham dự"]
+    ]
+  }
+]

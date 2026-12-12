@@ -1,0 +1,542 @@
+[
+  {
+    "n": 101,
+    "q": "Dr. Patel _______ every patient's medical chart before starting the morning appointments at the clinic.",
+    "options": [
+      "review",
+      "reviews",
+      "reviewed",
+      "reviewing"
+    ],
+    "answer": "B",
+    "translation": "Bác sĩ Patel xem lại hồ sơ bệnh án của mỗi bệnh nhân trước khi bắt đầu các cuộc hẹn buổi sáng tại phòng khám.",
+    "explanation": "Chủ ngữ số ít 'Dr. Patel' kết hợp với thói quen lặp lại hằng ngày ('before starting the morning appointments') nên động từ chia ở thì hiện tại đơn thêm -s: 'reviews'.",
+    "vocab": [
+      ["patient", "n", "bệnh nhân"],
+      ["medical chart", "n", "hồ sơ bệnh án"],
+      ["appointment", "n", "cuộc hẹn"]
+    ]
+  },
+  {
+    "n": 102,
+    "q": "At the moment, the head chef _______ a new vegetable soup for the autumn menu.",
+    "options": [
+      "test",
+      "tested",
+      "is testing",
+      "will test"
+    ],
+    "answer": "C",
+    "translation": "Ngay lúc này, bếp trưởng đang thử nghiệm một món súp rau củ mới cho thực đơn mùa thu.",
+    "explanation": "Cụm từ 'At the moment' chỉ hành động đang diễn ra ngay tại thời điểm nói, vì vậy dùng thì hiện tại tiếp diễn 'is testing'.",
+    "vocab": [
+      ["head chef", "n", "bếp trưởng"],
+      ["vegetable", "n", "rau củ"],
+      ["menu", "n", "thực đơn"]
+    ]
+  },
+  {
+    "n": 103,
+    "q": "Last Tuesday, the public library _______ more than two hundred new history books from a local donor.",
+    "options": [
+      "receive",
+      "receives",
+      "received",
+      "has received"
+    ],
+    "answer": "C",
+    "translation": "Thứ Ba tuần trước, thư viện công cộng đã nhận hơn hai trăm cuốn sách lịch sử mới từ một nhà tài trợ địa phương.",
+    "explanation": "Mốc thời gian xác định trong quá khứ 'Last Tuesday' đòi hỏi động từ chia ở thì quá khứ đơn: 'received'.",
+    "vocab": [
+      ["public library", "n", "thư viện công cộng"],
+      ["history", "n", "lịch sử"],
+      ["donor", "n", "nhà tài trợ"]
+    ]
+  },
+  {
+    "n": 104,
+    "q": "The maintenance crew _______ the broken light switches on the fourth floor since early morning.",
+    "options": [
+      "repairs",
+      "repaired",
+      "has repaired",
+      "will repair"
+    ],
+    "answer": "C",
+    "translation": "Đội bảo trì đã sửa các công tắc đèn bị hỏng trên tầng bốn từ sáng sớm.",
+    "explanation": "Cụm 'since early morning' chỉ sự việc bắt đầu từ quá khứ và kéo dài đến hiện tại, nên dùng thì hiện tại hoàn thành 'has repaired' với chủ ngữ tập thể số ít 'The maintenance crew'.",
+    "vocab": [
+      ["maintenance", "n", "bảo trì"],
+      ["crew", "n", "đội, nhóm nhân viên"],
+      ["switch", "n", "công tắc"]
+    ]
+  },
+  {
+    "n": 105,
+    "q": "Next Saturday, the community center _______ a local food fair in the outdoor courtyard.",
+    "options": [
+      "hosts",
+      "hosted",
+      "will host",
+      "has hosted"
+    ],
+    "answer": "C",
+    "translation": "Thứ Bảy tới, trung tâm cộng đồng sẽ tổ chức một hội chợ ẩm thực địa phương ở sân ngoài trời.",
+    "explanation": "Cụm từ chỉ thời gian tương lai 'Next Saturday' đi với thì tương lai đơn 'will host'.",
+    "vocab": [
+      ["community center", "n", "trung tâm cộng đồng"],
+      ["host", "v", "tổ chức, đăng cai"],
+      ["courtyard", "n", "sân trong"]
+    ]
+  },
+  {
+    "n": 106,
+    "q": "All medical instruments in the dental room _______ carefully after each patient visit.",
+    "options": [
+      "clean",
+      "cleaned",
+      "are cleaned",
+      "are cleaning"
+    ],
+    "answer": "C",
+    "translation": "Tất cả dụng cụ y tế trong phòng nha khoa đều được vệ sinh cẩn thận sau mỗi lượt khám của bệnh nhân.",
+    "explanation": "Chủ ngữ chỉ vật số nhiều 'All medical instruments' chịu tác động của hành động lau rửa, kết hợp với tần suất 'after each patient visit' nên dùng bị động hiện tại đơn 'are cleaned'.",
+    "vocab": [
+      ["instrument", "n", "dụng cụ"],
+      ["dental", "adj", "thuộc nha khoa"],
+      ["carefully", "adv", "cẩn thận"]
+    ]
+  },
+  {
+    "n": 107,
+    "q": "The main water pipe in the basement _______ by two skilled plumbers yesterday afternoon.",
+    "options": [
+      "fixed",
+      "was fixed",
+      "is fixed",
+      "fixes"
+    ],
+    "answer": "B",
+    "translation": "Đường ống nước chính dưới tầng hầm đã được hai thợ sửa ống nước lành nghề sửa chữa vào chiều hôm qua.",
+    "explanation": "Chủ ngữ 'The main water pipe' chịu tác động (có 'by two skilled plumbers') và có mốc 'yesterday afternoon' nên dùng bị động quá khứ đơn 'was fixed'.",
+    "vocab": [
+      ["pipe", "n", "đường ống"],
+      ["basement", "n", "tầng hầm"],
+      ["plumber", "n", "thợ sửa ống nước"]
+    ]
+  },
+  {
+    "n": 108,
+    "q": "Visitors _______ speak quietly in the reading room so other guests can study without noise.",
+    "options": [
+      "must",
+      "might",
+      "would",
+      "could not"
+    ],
+    "answer": "A",
+    "translation": "Khách đến thư viện phải nói chuyện nhỏ nhẹ trong phòng đọc để những người khác có thể học tập mà không bị ồn.",
+    "explanation": "Câu diễn tả nội quy bắt buộc tại phòng đọc thư viện nên dùng động từ khuyết thiếu 'must' (phải).",
+    "vocab": [
+      ["visitor", "n", "khách tham quan"],
+      ["quietly", "adv", "nhỏ nhẹ, yên tĩnh"],
+      ["noise", "n", "tiếng ồn"]
+    ]
+  },
+  {
+    "n": 109,
+    "q": "Customers with food allergies _______ inform their server before ordering any dish from the menu.",
+    "options": [
+      "should",
+      "could not",
+      "used to",
+      "had better not"
+    ],
+    "answer": "A",
+    "translation": "Khách hàng bị dị ứng thực phẩm nên thông báo cho nhân viên phục vụ trước khi gọi bất kỳ món nào trong thực đơn.",
+    "explanation": "Câu đưa ra lời khuyên cần thiết để đảm bảo an toàn cho khách hàng nên dùng động từ khuyết thiếu 'should' (nên).",
+    "vocab": [
+      ["allergy", "n", "dị ứng"],
+      ["inform", "v", "thông báo"],
+      ["server", "n", "nhân viên phục vụ"]
+    ]
+  },
+  {
+    "n": 110,
+    "q": "The new banquet hall is much _______ than the small dining room on the second floor.",
+    "options": [
+      "spacious",
+      "more spacious",
+      "most spacious",
+      "spaciously"
+    ],
+    "answer": "B",
+    "translation": "Phòng tiệc mới rộng rãi hơn nhiều so với phòng ăn nhỏ trên tầng hai.",
+    "explanation": "Trong câu có từ 'than' dùng để so sánh giữa hai phòng, và 'spacious' là tính từ dài nên dùng dạng so sánh hơn 'more spacious'.",
+    "vocab": [
+      ["banquet hall", "n", "phòng tiệc"],
+      ["spacious", "adj", "rộng rãi"],
+      ["dining room", "n", "phòng ăn"]
+    ]
+  },
+  {
+    "n": 111,
+    "q": "Among all the desserts on our café menu, the lemon cake is the _______ choice for guests.",
+    "options": [
+      "popular",
+      "more popular",
+      "most popular",
+      "popularly"
+    ],
+    "answer": "C",
+    "translation": "Trong số tất cả các món tráng miệng trên thực đơn quán cà phê của chúng tôi, bánh chanh là lựa chọn phổ biến nhất đối với khách hàng.",
+    "explanation": "Cụm 'Among all the desserts' và mạo từ 'the' phía trước chỗ trống báo hiệu cấu trúc so sánh nhất với tính từ dài: 'most popular'.",
+    "vocab": [
+      ["dessert", "n", "món tráng miệng"],
+      ["popular", "adj", "phổ biến, được ưa chuộng"],
+      ["choice", "n", "sự lựa chọn"]
+    ]
+  },
+  {
+    "n": 112,
+    "q": "The nurse _______ greeted me at the clinic desk gave me clear directions to the lab.",
+    "options": [
+      "who",
+      "which",
+      "whose",
+      "where"
+    ],
+    "answer": "A",
+    "translation": "Cô y tá người đã chào đón tôi tại quầy phòng khám đã chỉ đường rõ ràng đến phòng xét nghiệm.",
+    "explanation": "Chỗ trống đứng sau danh từ chỉ người 'The nurse' và làm chủ ngữ cho động từ 'greeted', vì vậy dùng đại từ quan hệ 'who'.",
+    "vocab": [
+      ["nurse", "n", "y tá"],
+      ["greet", "v", "chào đón"],
+      ["direction", "n", "chỉ dẫn, phương hướng"]
+    ]
+  },
+  {
+    "n": 113,
+    "q": "Please return any library magazine _______ has a yellow sticker on the front cover.",
+    "options": [
+      "who",
+      "that",
+      "where",
+      "whom"
+    ],
+    "answer": "B",
+    "translation": "Vui lòng trả lại bất kỳ cuốn tạp chí thư viện nào có nhãn dán màu vàng trên bìa trước.",
+    "explanation": "Danh từ đứng trước 'any library magazine' là vật, chỗ trống làm chủ ngữ cho động từ 'has', nên chọn đại từ quan hệ 'that'.",
+    "vocab": [
+      ["magazine", "n", "tạp chí"],
+      ["sticker", "n", "nhãn dán"],
+      ["cover", "n", "bìa sách/báo"]
+    ]
+  },
+  {
+    "n": 114,
+    "q": "The main elevator is closed today _______ technicians are replacing the old cables inside the shaft.",
+    "options": [
+      "because",
+      "although",
+      "but",
+      "so"
+    ],
+    "answer": "A",
+    "translation": "Thang máy chính hôm nay đóng cửa vì các kỹ thuật viên đang thay dây cáp cũ bên trong giếng thang.",
+    "explanation": "Mệnh đề sau nêu lý do giải thích cho việc thang máy đóng cửa ở mệnh đề trước nên dùng liên từ chỉ nguyên nhân 'because'.",
+    "vocab": [
+      ["elevator", "n", "thang máy"],
+      ["technician", "n", "kỹ thuật viên"],
+      ["replace", "v", "thay thế"]
+    ]
+  },
+  {
+    "n": 115,
+    "q": "_______ light rain started just before noon, over eighty guests attended the outdoor garden concert.",
+    "options": [
+      "Although",
+      "Because",
+      "During",
+      "Therefore"
+    ],
+    "answer": "A",
+    "translation": "Mặc dù mưa nhẹ bắt đầu ngay trước buổi trưa, hơn tám mươi vị khách vẫn đến dự buổi hòa nhạc ngoài vườn.",
+    "explanation": "Hai mệnh đề có nghĩa tương phản nhau (trời mưa nhưng khách vẫn đến đông) và theo sau là một mệnh đề đầy đủ nên chọn liên từ 'Although'.",
+    "vocab": [
+      ["noon", "n", "buổi trưa"],
+      ["attend", "v", "tham dự"],
+      ["outdoor", "adj", "ngoài trời"]
+    ]
+  },
+  {
+    "n": 116,
+    "q": "The city library stays open _______ eight o'clock on Wednesday and Friday evenings for working adults.",
+    "options": [
+      "until",
+      "during",
+      "between",
+      "among"
+    ],
+    "answer": "A",
+    "translation": "Thư viện thành phố mở cửa đến tám giờ tối thứ Tư và thứ Sáu để phục vụ người lớn đi làm.",
+    "explanation": "Giới từ 'until' dùng trước một mốc thời gian để diễn tả hành động kéo dài cho tới thời điểm đó ('mở cửa cho đến 8 giờ').",
+    "vocab": [
+      ["stay open", "v", "vẫn mở cửa"],
+      ["evening", "n", "buổi tối"],
+      ["adult", "n", "người lớn"]
+    ]
+  },
+  {
+    "n": 117,
+    "q": "All new patients are asked to arrive fifteen minutes _______ their scheduled clinic appointment.",
+    "options": [
+      "before",
+      "since",
+      "between",
+      "among"
+    ],
+    "answer": "A",
+    "translation": "Tất cả bệnh nhân mới được yêu cầu đến trước giờ hẹn khám đã đặt mười lăm phút.",
+    "explanation": "Cụm từ 'fifteen minutes before their scheduled clinic appointment' mang nghĩa đến trước giờ hẹn 15 phút, nên chọn giới từ 'before'.",
+    "vocab": [
+      ["arrive", "v", "đến nơi"],
+      ["scheduled", "adj", "đã được lên lịch"],
+      ["clinic", "n", "phòng khám"]
+    ]
+  },
+  {
+    "n": 118,
+    "q": "There is only a _______ olive oil left in the kitchen bottle, so please buy more.",
+    "options": [
+      "little",
+      "few",
+      "many",
+      "several"
+    ],
+    "answer": "A",
+    "translation": "Chỉ còn một ít dầu ô liu trong chai ở bếp, vì vậy hãy mua thêm nhé.",
+    "explanation": "'Olive oil' là danh từ không đếm được nên đi với lượng từ 'a little'. Các từ 'few', 'many', 'several' chỉ dùng với danh từ đếm được số nhiều.",
+    "vocab": [
+      ["olive oil", "n", "dầu ô liu"],
+      ["bottle", "n", "cái chai"],
+      ["left", "adj", "còn lại"]
+    ]
+  },
+  {
+    "n": 119,
+    "q": "Only a _______ seats remain empty in the back row of the conference hall tonight.",
+    "options": [
+      "few",
+      "little",
+      "much",
+      "less"
+    ],
+    "answer": "A",
+    "translation": "Chỉ còn một vài ghế trống ở hàng cuối của hội trường tối nay.",
+    "explanation": "'Seats' là danh từ đếm được số nhiều nên đi với 'a few'. Các lựa chọn 'little', 'much', 'less' dùng cho danh từ không đếm được.",
+    "vocab": [
+      ["seat", "n", "chỗ ngồi"],
+      ["empty", "adj", "trống"],
+      ["conference hall", "n", "hội trường"]
+    ]
+  },
+  {
+    "n": 120,
+    "q": "The downtown restaurant recently hired _______ experienced pastry chef from a famous hotel in Lyon.",
+    "options": [
+      "an",
+      "a",
+      "some",
+      "many"
+    ],
+    "answer": "A",
+    "translation": "Nhà hàng ở trung tâm thành phố gần đây đã tuyển một đầu bếp bánh ngọt giàu kinh nghiệm từ một khách sạn nổi tiếng ở Lyon.",
+    "explanation": "Danh từ số ít đếm được 'pastry chef' đứng sau tính từ bắt đầu bằng nguyên âm 'experienced', vì vậy phải dùng mạo từ 'an'.",
+    "vocab": [
+      ["hire", "v", "tuyển dụng"],
+      ["experienced", "adj", "giàu kinh nghiệm"],
+      ["pastry chef", "n", "đầu bếp làm bánh"]
+    ]
+  },
+  {
+    "n": 121,
+    "q": "The building manager suggested _______ the hallway walls with light gray paint this summer.",
+    "options": [
+      "paint",
+      "painting",
+      "to paint",
+      "painted"
+    ],
+    "answer": "B",
+    "translation": "Người quản lý tòa nhà đã đề xuất sơn tường hành lang bằng màu xám nhạt vào mùa hè này.",
+    "explanation": "Động từ 'suggest' đi kèm với danh động từ (V-ing): 'suggest + V-ing', nên chọn 'painting'.",
+    "vocab": [
+      ["manager", "n", "người quản lý"],
+      ["suggest", "v", "đề xuất"],
+      ["hallway", "n", "hành lang"]
+    ]
+  },
+  {
+    "n": 122,
+    "q": "Our event committee plans _______ fifty round tables for the charity dinner next month.",
+    "options": [
+      "rent",
+      "renting",
+      "to rent",
+      "rented"
+    ],
+    "answer": "C",
+    "translation": "Ban tổ chức sự kiện của chúng tôi dự định thuê năm mươi chiếc bàn tròn cho bữa tối từ thiện vào tháng tới.",
+    "explanation": "Động từ 'plan' kết hợp với động từ nguyên mẫu có 'to' ('plan + to V'), vì vậy chọn 'to rent'.",
+    "vocab": [
+      ["committee", "n", "ủy ban, ban tổ chức"],
+      ["rent", "v", "thuê"],
+      ["charity", "n", "từ thiện"]
+    ]
+  },
+  {
+    "n": 123,
+    "q": "The doctor gave clear _______ on how to take the medicine twice a day.",
+    "options": [
+      "instruct",
+      "instructions",
+      "instructive",
+      "instructed"
+    ],
+    "answer": "B",
+    "translation": "Bác sĩ đã đưa ra những hướng dẫn rõ ràng về cách uống thuốc hai lần mỗi ngày.",
+    "explanation": "Sau tính từ 'clear' và làm tân ngữ cho động từ 'gave' cần một danh từ, nên chọn danh từ số nhiều 'instructions' (những lời hướng dẫn).",
+    "vocab": [
+      ["clear", "adj", "rõ ràng"],
+      ["instruction", "n", "hướng dẫn"],
+      ["medicine", "n", "thuốc"]
+    ]
+  },
+  {
+    "n": 124,
+    "q": "The restaurant dining room has a _______ atmosphere with warm lamps and soft background music.",
+    "options": [
+      "comfort",
+      "comfortable",
+      "comfortably",
+      "comforted"
+    ],
+    "answer": "B",
+    "translation": "Phòng ăn của nhà hàng có bầu không khí dễ chịu với ánh đèn ấm áp và nhạc nền nhẹ nhàng.",
+    "explanation": "Chỗ trống đứng trước danh từ 'atmosphere' để bổ nghĩa cho danh từ đó nên cần một tính từ: 'comfortable'.",
+    "vocab": [
+      ["atmosphere", "n", "bầu không khí"],
+      ["warm", "adj", "ấm áp"],
+      ["background", "n", "nền"]
+    ]
+  },
+  {
+    "n": 125,
+    "q": "The repair worker checked the heating system _______ to find the source of the leak.",
+    "options": [
+      "careful",
+      "carefully",
+      "care",
+      "carefulness"
+    ],
+    "answer": "B",
+    "translation": "Thợ sửa chữa đã kiểm tra hệ thống sưởi một cách cẩn thận để tìm ra nguồn gốc của chỗ rò rỉ.",
+    "explanation": "Cần một trạng từ để bổ nghĩa cho động từ 'checked' (kiểm tra như thế nào), vì vậy chọn 'carefully'.",
+    "vocab": [
+      ["heating system", "n", "hệ thống sưởi"],
+      ["source", "n", "nguồn gốc"],
+      ["leak", "n", "chỗ rò rỉ"]
+    ]
+  },
+  {
+    "n": 126,
+    "q": "Library visitors should store _______ personal bags and coats inside the lockers near the entrance.",
+    "options": [
+      "they",
+      "them",
+      "their",
+      "theirs"
+    ],
+    "answer": "C",
+    "translation": "Khách đến thư viện nên cất túi xách cá nhân và áo khoác của họ vào tủ khóa gần lối vào.",
+    "explanation": "Đứng trước cụm danh từ 'personal bags and coats' cần tính từ sở hữu tương ứng với chủ ngữ số nhiều 'Library visitors', nên chọn 'their'.",
+    "vocab": [
+      ["store", "v", "cất giữ"],
+      ["locker", "n", "tủ khóa"],
+      ["entrance", "n", "lối vào"]
+    ]
+  },
+  {
+    "n": 127,
+    "q": "Each ticket for the summer jazz festival _______ a free drink and a snack box.",
+    "options": [
+      "include",
+      "includes",
+      "including",
+      "are including"
+    ],
+    "answer": "B",
+    "translation": "Mỗi vé tham dự lễ hội nhạc jazz mùa hè bao gồm một đồ uống miễn phí và một hộp đồ ăn nhẹ.",
+    "explanation": "Cụm chủ ngữ bắt đầu bằng 'Each + danh từ số ít' ('Each ticket') luôn đi với động từ chia số ít, nên chọn 'includes'.",
+    "vocab": [
+      ["festival", "n", "lễ hội"],
+      ["include", "v", "bao gồm"],
+      ["snack", "n", "đồ ăn nhẹ"]
+    ]
+  },
+  {
+    "n": 128,
+    "q": "The list of library borrowing rules _______ posted on the wall next to the main desk.",
+    "options": [
+      "is",
+      "are",
+      "were",
+      "be"
+    ],
+    "answer": "A",
+    "translation": "Danh sách các quy định mượn sách của thư viện được dán trên tường ngay cạnh quầy chính.",
+    "explanation": "Danh từ trung tâm của chủ ngữ là danh từ số ít 'The list' (không phải 'rules'), diễn tả trạng thái hiện tại nên động từ to be chia số ít là 'is'.",
+    "vocab": [
+      ["borrowing", "n", "việc mượn"],
+      ["rule", "n", "quy định"],
+      ["post", "v", "dán, niêm yết"]
+    ]
+  },
+  {
+    "n": 129,
+    "q": "Please _______ a table by the window if you plan to dine with six people.",
+    "options": [
+      "reserve",
+      "repair",
+      "borrow",
+      "attend"
+    ],
+    "answer": "A",
+    "translation": "Vui lòng đặt trước một bàn cạnh cửa sổ nếu bạn dự định dùng bữa cùng sáu người.",
+    "explanation": "Về nghĩa, động từ phù hợp với tân ngữ 'a table' (một cái bàn ở nhà hàng) là 'reserve' (đặt trước), còn 'repair' (sửa), 'borrow' (mượn), 'attend' (tham dự) không hợp ngữ cảnh.",
+    "vocab": [
+      ["reserve", "v", "đặt trước"],
+      ["dine", "v", "dùng bữa"],
+      ["window", "n", "cửa sổ"]
+    ]
+  },
+  {
+    "n": 130,
+    "q": "After taking the new medicine for three days, Mr. Gomez felt a big _______ in his knee.",
+    "options": [
+      "improvement",
+      "invitation",
+      "equipment",
+      "entrance"
+    ],
+    "answer": "A",
+    "translation": "Sau khi uống loại thuốc mới được ba ngày, ông Gomez cảm thấy đầu gối của mình có sự cải thiện rõ rệt.",
+    "explanation": "Ngữ cảnh sau khi uống thuốc cảm thấy đỡ hơn nên danh từ hợp nghĩa nhất là 'improvement' (sự cải thiện). Các từ 'invitation' (lời mời), 'equipment' (thiết bị), 'entrance' (lối vào) không phù hợp.",
+    "vocab": [
+      ["medicine", "n", "thuốc"],
+      ["improvement", "n", "sự cải thiện"],
+      ["knee", "n", "đầu gối"]
+    ]
+  }
+]

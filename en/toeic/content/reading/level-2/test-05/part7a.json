@@ -1,0 +1,584 @@
+[
+  {
+    "passageTitle": "Questions 147-148 refer to the following e-mail:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">E-MAIL: FLIGHT SCHEDULE UPDATE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: Sarah Jenkins &lt;s.jenkins@mail.com&gt;<br>From: ClearSky Airlines<br>Subject: Update for Flight CS-312</p><p class=\"mt-2\">Dear Ms. Jenkins,</p><p class=\"mt-2\">Please note a change for your flight from Seattle to Denver tomorrow, May 14. Flight CS-312 will now depart at 2:45 p.m. instead of 2:00 p.m. because the incoming plane is arriving late.</p><p class=\"mt-2\">In addition, your boarding gate has changed from Gate B6 to Gate B11. Boarding will begin at 2:10 p.m. Passengers who have already checked in online do not need a new boarding pass.</p><p class=\"mt-2\">Thank you for flying with ClearSky Airlines.</p></div>",
+    "questions": [
+      {
+        "n": 147,
+        "q": "Why is ClearSky Airlines sending this e-mail?",
+        "options": [
+          "To confirm a hotel reservation in Denver",
+          "To inform a passenger about flight changes",
+          "To offer a discount on a future flight",
+          "To ask a traveler to print a new ticket"
+        ],
+        "answer": "B",
+        "translation": "Tại sao hãng hàng không ClearSky Airlines gửi e-mail này?",
+        "explanation": "E-mail thông báo giờ khởi hành của chuyến bay CS-312 bị lùi từ 2:00 chiều sang 2:45 chiều và cổng lên máy bay đổi từ B6 sang B11, tức là báo cho hành khách biết về các thay đổi của chuyến bay.",
+        "vocab": [
+          ["incoming", "adj", "đang bay tới"],
+          ["boarding gate", "n", "cổng lên máy bay"],
+          ["boarding pass", "n", "thẻ lên máy bay"]
+        ]
+      },
+      {
+        "n": 148,
+        "q": "What is stated about passengers who checked in online?",
+        "options": [
+          "They should arrive at Gate B6 by 2:00 p.m.",
+          "They can keep using their current boarding pass.",
+          "They must visit the ticket counter in Seattle.",
+          "They will receive a free meal on the plane."
+        ],
+        "answer": "B",
+        "translation": "Điều gì được nêu về những hành khách đã làm thủ tục trực tuyến?",
+        "explanation": "Thư viết rõ hành khách đã làm thủ tục trực tuyến không cần thẻ lên máy bay mới ('do not need a new boarding pass'), nghĩa là họ vẫn có thể tiếp tục dùng thẻ hiện tại.",
+        "vocab": [
+          ["check in", "v", "làm thủ tục chuyến bay"],
+          ["instead of", "prep", "thay vì"],
+          ["depart", "v", "khởi hành"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 149-151 refer to the following advertisement:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">SUMMIT BANK &mdash; SMART SAVER CARD</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Looking for an easy way to grow your daily savings? Open a Summit Bank Smart Saver debit card before August 31 and enjoy great rewards.</p><p class=\"mt-2\">&bull; Earn 2% cash back on grocery and pharmacy purchases.<br>&bull; Pay zero monthly account fees when you deposit at least $500 per month.<br>&bull; Withdraw cash for free at over 1,200 partner ATMs nationwide.</p><p class=\"mt-2\">Apply online in under ten minutes or visit any Summit Bank branch with one piece of photo ID. New cardholders also receive a $25 welcome bonus after their first purchase.</p></div>",
+    "questions": [
+      {
+        "n": 149,
+        "q": "What is being advertised?",
+        "options": [
+          "A grocery delivery service",
+          "A bank debit card",
+          "A home mortgage loan",
+          "A mobile phone plan"
+        ],
+        "answer": "B",
+        "translation": "Sản phẩm nào đang được quảng cáo?",
+        "explanation": "Quảng cáo giới thiệu 'Summit Bank Smart Saver debit card', tức là một loại thẻ ghi nợ ngân hàng.",
+        "vocab": [
+          ["debit card", "n", "thẻ ghi nợ"],
+          ["cash back", "n", "hoàn tiền"],
+          ["withdraw", "v", "rút tiền"]
+        ]
+      },
+      {
+        "n": 150,
+        "q": "How can a customer avoid paying a monthly account fee?",
+        "options": [
+          "By shopping only at partner pharmacies",
+          "By keeping the card for two years",
+          "By adding at least $500 each month",
+          "By visiting a bank branch every week"
+        ],
+        "answer": "C",
+        "translation": "Khách hàng có thể tránh phí tài khoản hằng tháng bằng cách nào?",
+        "explanation": "Quảng cáo ghi rõ phí tài khoản hằng tháng bằng 0 khi khách hàng nạp ít nhất 500 đô-la mỗi tháng ('deposit at least $500 per month').",
+        "vocab": [
+          ["monthly fee", "n", "phí hằng tháng"],
+          ["deposit", "v", "nạp tiền, gửi tiền"],
+          ["nationwide", "adv", "trên toàn quốc"]
+        ]
+      },
+      {
+        "n": 151,
+        "q": "What do new cardholders receive after buying something for the first time?",
+        "options": [
+          "Free cash withdrawals abroad",
+          "A $25 welcome bonus",
+          "A free photo ID card",
+          "5% cash back on travel"
+        ],
+        "answer": "B",
+        "translation": "Chủ thẻ mới nhận được gì sau lần mua sắm đầu tiên?",
+        "explanation": "Câu cuối cho biết chủ thẻ mới nhận được khoản thưởng chào mừng 25 đô-la ('a $25 welcome bonus') sau giao dịch mua hàng đầu tiên.",
+        "vocab": [
+          ["cardholder", "n", "chủ thẻ"],
+          ["welcome bonus", "n", "tiền thưởng chào mừng"],
+          ["purchase", "n", "lần mua hàng"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 152-154 refer to the following text message chain:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">TEXT MESSAGES</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\"><strong>Leo (10:12 a.m.):</strong> Hi Maya, did you order the wireless keyboards for the new desks yet?</p><p class=\"mt-2\"><strong>Maya (10:15 a.m.):</strong> Not yet. The model we liked on TechMart is sold out in black. Only white is left.</p><p class=\"mt-2\"><strong>Leo (10:17 a.m.):</strong> White is fine, or we can check OfficeBay. Wait—TechMart gives free shipping if we spend $100.</p><p class=\"mt-2\"><strong>Maya (10:19 a.m.):</strong> Two white keyboards cost $90. What if I add a $15 mouse pad to reach $100?</p><p class=\"mt-2\"><strong>Leo (10:21 a.m.):</strong> Good idea! Please buy them now so they arrive before Friday.</p></div>",
+    "questions": [
+      {
+        "n": 152,
+        "q": "Why has Maya NOT placed the order yet?",
+        "options": [
+          "The company credit card is not working.",
+          "The black keyboards are out of stock.",
+          "TechMart raised its shipping price.",
+          "Leo asked her to wait until Friday."
+        ],
+        "answer": "B",
+        "translation": "Tại sao Maya vẫn chưa đặt hàng?",
+        "explanation": "Maya nói mẫu bàn phím màu đen họ thích trên TechMart đã bán hết ('sold out in black'), chỉ còn màu trắng.",
+        "vocab": [
+          ["sold out", "adj", "hết hàng"],
+          ["mouse pad", "n", "tấm lót chuột"],
+          ["free shipping", "n", "miễn phí vận chuyển"]
+        ]
+      },
+      {
+        "n": 153,
+        "q": "Why does Maya suggest adding a mouse pad to the order?",
+        "options": [
+          "To replace a broken one on Leo’s desk",
+          "To qualify for free delivery",
+          "To get a discount on OfficeBay",
+          "To test a new wireless mouse"
+        ],
+        "answer": "B",
+        "translation": "Tại sao Maya đề xuất thêm một tấm lót chuột vào đơn hàng?",
+        "explanation": "Hai chiếc bàn phím giá 90 đô-la, chưa đủ mức 100 đô-la để được miễn phí vận chuyển trên TechMart, nên Maya thêm tấm lót chuột 15 đô-la để đủ điều kiện giao hàng miễn phí.",
+        "vocab": [
+          ["reach", "v", "đạt tới"],
+          ["model", "n", "mẫu mã"],
+          ["add", "v", "thêm vào"]
+        ]
+      },
+      {
+        "n": 154,
+        "q": "What will Maya probably do next?",
+        "options": [
+          "Visit a local electronics shop",
+          "Order two white keyboards and a mouse pad",
+          "Ask OfficeBay for a lower price",
+          "Cancel the order for the new desks"
+        ],
+        "answer": "B",
+        "translation": "Maya có thể sẽ làm gì tiếp theo?",
+        "explanation": "Leo đồng ý với đề xuất của Maya và bảo cô đặt mua ngay ('Please buy them now'), nên Maya sẽ đặt hai bàn phím màu trắng cùng tấm lót chuột trên TechMart.",
+        "vocab": [
+          ["place an order", "v", "đặt hàng"],
+          ["electronics", "n", "đồ điện tử"],
+          ["arrive", "v", "đến nơi"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 155-157 refer to the following schedule:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">RIVERPARK SPORTS CENTER &mdash; SATURDAY SCHEDULE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\"><strong>8:00 a.m. &ndash; 9:00 a.m.:</strong> Morning Swim &ndash; Indoor Pool (Coach Ben) &ndash; Open to all levels</p><p class=\"mt-2\"><strong>9:30 a.m. &ndash; 10:30 a.m.:</strong> Beginner Tennis &ndash; Court 2 (Coach Nina) &ndash; Rackets provided</p><p class=\"mt-2\"><strong>11:00 a.m. &ndash; 12:00 p.m.:</strong> Strength Training &ndash; Weight Room (Coach Ben) &ndash; Bring a towel</p><p class=\"mt-2\"><strong>2:00 p.m. &ndash; 3:00 p.m.:</strong> Evening Stretch &amp; Yoga &ndash; Studio B (Coach Sara) &ndash; Mats included</p><p class=\"mt-2\">Note: Court 1 is closed this Saturday for floor painting. All classes are free for monthly members; guests pay $12 per class.</p></div>",
+    "questions": [
+      {
+        "n": 155,
+        "q": "Which class is taught by Coach Nina?",
+        "options": [
+          "Morning Swim",
+          "Beginner Tennis",
+          "Strength Training",
+          "Evening Stretch & Yoga"
+        ],
+        "answer": "B",
+        "translation": "Lớp học nào do Huấn luyện viên Nina giảng dạy?",
+        "explanation": "Lịch trình ghi rõ lớp 'Beginner Tennis' lúc 9:30–10:30 sáng tại Sân 2 do Coach Nina hướng dẫn.",
+        "vocab": [
+          ["coach", "n", "huấn luyện viên"],
+          ["court", "n", "sân chơi thể thao"],
+          ["strength", "n", "sức mạnh, thể lực"]
+        ]
+      },
+      {
+        "n": 156,
+        "q": "What should people bring to the 11:00 a.m. class?",
+        "options": [
+          "A tennis racket",
+          "A yoga mat",
+          "A towel",
+          "Swimming goggles"
+        ],
+        "answer": "C",
+        "translation": "Người tham gia lớp lúc 11 giờ sáng nên mang theo gì?",
+        "explanation": "Mục lớp Strength Training lúc 11:00 a.m. có ghi chú 'Bring a towel' (Mang theo khăn tắm).",
+        "vocab": [
+          ["weight room", "n", "phòng tập tạ"],
+          ["mat", "n", "thảm tập"],
+          ["towel", "n", "khăn tắm"]
+        ]
+      },
+      {
+        "n": 157,
+        "q": "Why is Court 1 unavailable this Saturday?",
+        "options": [
+          "A private tournament is being held there.",
+          "The floor is being painted.",
+          "No coach is working in the afternoon.",
+          "The lights are being replaced."
+        ],
+        "answer": "B",
+        "translation": "Tại sao Sân số 1 không thể sử dụng vào thứ Bảy này?",
+        "explanation": "Phần ghi chú cuối lịch trình cho biết 'Court 1 is closed this Saturday for floor painting' (Sân 1 đóng cửa để sơn lại mặt sàn).",
+        "vocab": [
+          ["unavailable", "adj", "không sẵn sàng, đóng cửa"],
+          ["floor", "n", "mặt sàn"],
+          ["guest", "n", "khách vãng lai"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 158-160 refer to the following receipt:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">SOUNDWAVE STORE &mdash; ONLINE ORDER RECEIPT</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Order #SW-4902 | Date: September 3<br>Customer: David Park | Shipping: Express (2 business days)</p><p class=\"mt-2\">1x SportRun Wireless Earbuds &ndash; Blue &ndash; $68.00<br>1x Silicone Running Armband &ndash; $14.00<br>Shipping Fee: $6.00<br>Promo Code (RUN10): -$8.20<br><strong>Total Paid: $79.80</strong></p><p class=\"mt-2\">Your earbuds include a one-year manufacturer warranty. Keep this receipt to request repairs or replacement. Need to change your delivery address? Contact support@soundwavestore.com within two hours of placing your order.</p></div>",
+    "questions": [
+      {
+        "n": 158,
+        "q": "How much did Mr. Park save by using a promo code?",
+        "options": [
+          "$6.00",
+          "$8.20",
+          "$14.00",
+          "$68.00"
+        ],
+        "answer": "B",
+        "translation": "Ông Park đã tiết kiệm được bao nhiêu khi sử dụng mã khuyến mãi?",
+        "explanation": "Dòng 'Promo Code (RUN10): -$8.20' trên hóa đơn cho biết số tiền được giảm là 8,20 đô-la.",
+        "vocab": [
+          ["receipt", "n", "biên lai, hóa đơn"],
+          ["promo code", "n", "mã khuyến mãi"],
+          ["earbuds", "n", "tai nghe nhét tai"]
+        ]
+      },
+      {
+        "n": 159,
+        "q": "Why is Mr. Park advised to save this receipt?",
+        "options": [
+          "To receive a free armband next month",
+          "To get faster shipping on future orders",
+          "To use the one-year product warranty",
+          "To get a refund on the shipping fee"
+        ],
+        "answer": "C",
+        "translation": "Tại sao ông Park được khuyên giữ lại biên lai này?",
+        "explanation": "Hóa đơn nêu tai nghe đi kèm bảo hành một năm của nhà sản xuất và khách hàng cần giữ biên lai để yêu cầu sửa chữa hoặc đổi mới ('to request repairs or replacement').",
+        "vocab": [
+          ["warranty", "n", "bảo hành"],
+          ["manufacturer", "n", "nhà sản xuất"],
+          ["replacement", "n", "sự thay thế"]
+        ]
+      },
+      {
+        "n": 160,
+        "q": "What should Mr. Park do if he wants to change his shipping address?",
+        "options": [
+          "Call the delivery driver directly",
+          "E-mail customer support within two hours",
+          "Cancel the order and buy at a store",
+          "Enter a new promo code online"
+        ],
+        "answer": "B",
+        "translation": "Ông Park nên làm gì nếu muốn thay đổi địa chỉ giao hàng?",
+        "explanation": "Dòng cuối hướng dẫn khách hàng liên hệ qua địa chỉ email support@soundwavestore.com trong vòng hai giờ sau khi đặt hàng để đổi địa chỉ giao hàng.",
+        "vocab": [
+          ["delivery address", "n", "địa chỉ giao hàng"],
+          ["express", "adj", "chuyển phát nhanh"],
+          ["support", "n", "bộ phận hỗ trợ"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 161-163 refer to the following notice:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">METRO AIRPORT SHUTTLE &mdash; PASSENGER NOTICE</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Welcome aboard the Metro Airport Express Bus! Buses run between Downtown Central Station and Terminal 1 and Terminal 2 every twenty minutes from 5:00 a.m. until 11:40 p.m.</p><p class=\"mt-2\">Each passenger may bring up to two large suitcases and one small carry-on bag at no extra charge. Please place heavy suitcases in the lower luggage compartment before boarding.</p><p class=\"mt-2\">Tickets cost $9 one-way or $16 round-trip and can be purchased with a bank card from the driver or at the station kiosk. Cash is not accepted on the bus.</p></div>",
+    "questions": [
+      {
+        "n": 161,
+        "q": "How often does the shuttle bus run?",
+        "options": [
+          "Every ten minutes",
+          "Every twenty minutes",
+          "Once every hour",
+          "Twice a day"
+        ],
+        "answer": "B",
+        "translation": "Xe buýt đưa đón sân bay chạy với tần suất bao lâu một chuyến?",
+        "explanation": "Đoạn đầu thông báo xe buýt chạy giữa ga trung tâm và hai nhà ga sân bay mỗi 20 phút một chuyến ('every twenty minutes').",
+        "vocab": [
+          ["terminal", "n", "nhà ga sân bay"],
+          ["compartment", "n", "khoang chứa đồ"],
+          ["round-trip", "adj", "khứ hồi"]
+        ]
+      },
+      {
+        "n": 162,
+        "q": "Where should passengers put heavy suitcases?",
+        "options": [
+          "Under their seat",
+          "Near the driver’s door",
+          "In the lower luggage area",
+          "At the station kiosk"
+        ],
+        "answer": "C",
+        "translation": "Hành khách nên đặt vali nặng ở đâu?",
+        "explanation": "Thông báo yêu cầu đặt vali nặng vào khoang hành lý bên dưới ('the lower luggage compartment') trước khi lên xe.",
+        "vocab": [
+          ["suitcase", "n", "vali"],
+          ["carry-on bag", "n", "hành lý xách tay"],
+          ["kiosk", "n", "quầy bán vé tự động"]
+        ]
+      },
+      {
+        "n": 163,
+        "q": "What is NOT accepted when buying a bus ticket?",
+        "options": [
+          "A debit card",
+          "A credit card",
+          "Cash",
+          "A round-trip ticket"
+        ],
+        "answer": "C",
+        "translation": "Hình thức nào KHÔNG được chấp nhận khi mua vé xe buýt?",
+        "explanation": "Câu cuối cùng ghi rõ tiền mặt không được chấp nhận trên xe buýt ('Cash is not accepted on the bus').",
+        "vocab": [
+          ["one-way", "adj", "một chiều"],
+          ["accept", "v", "chấp nhận"],
+          ["bank card", "n", "thẻ ngân hàng"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 164-166 refer to the following memo:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">MEMORANDUM &mdash; ACCOUNT SECURITY</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">To: All Employees<br>From: Omar Hassan, Network Security<br>Date: November 4</p><p class=\"mt-2\">To protect company data, all staff must turn on two-step sign-in for their work e-mail accounts by November 15. After that date, accounts without two-step sign-in will be locked automatically.</p><p class=\"mt-2\">Setting it up takes only three minutes. Open the Security Settings page on the company intranet, enter your mobile phone number, and type the six-digit code sent to your phone.</p><p class=\"mt-2\">Do not share your password or security codes with anyone, including coworkers. If you get a new phone, contact Room 204 for help.</p></div>",
+    "questions": [
+      {
+        "n": 164,
+        "q": "What will happen after November 15 if an employee does not turn on two-step sign-in?",
+        "options": [
+          "Their work phone will be disconnected.",
+          "Their e-mail account will be locked.",
+          "They will need to change their password daily.",
+          "They will have to work in Room 204."
+        ],
+        "answer": "B",
+        "translation": "Điều gì sẽ xảy ra sau ngày 15 tháng 11 nếu nhân viên chưa bật đăng nhập hai bước?",
+        "explanation": "Thông báo nêu sau ngày 15 tháng 11, các tài khoản email chưa bật đăng nhập hai bước sẽ tự động bị khóa ('will be locked automatically').",
+        "vocab": [
+          ["security", "n", "bảo mật, an ninh"],
+          ["intranet", "n", "mạng nội bộ"],
+          ["automatically", "adv", "một cách tự động"]
+        ]
+      },
+      {
+        "n": 165,
+        "q": "What do employees need to set up two-step sign-in?",
+        "options": [
+          "A new laptop",
+          "A mobile phone",
+          "A manager’s signature",
+          "A six-letter password"
+        ],
+        "answer": "B",
+        "translation": "Nhân viên cần gì để thiết lập đăng nhập hai bước?",
+        "explanation": "Nhân viên cần nhập số điện thoại di động của mình rồi nhập mã 6 chữ số được gửi tới điện thoại đó.",
+        "vocab": [
+          ["digit", "n", "chữ số"],
+          ["protect", "v", "bảo vệ"],
+          ["sign-in", "n", "việc đăng nhập"]
+        ]
+      },
+      {
+        "n": 166,
+        "q": "The word 'share' in paragraph 3 is closest in meaning to",
+        "options": [
+          "divide",
+          "tell",
+          "sell",
+          "delete"
+        ],
+        "answer": "B",
+        "translation": "Từ 'share' trong đoạn 3 gần nghĩa nhất với từ nào?",
+        "explanation": "Trong cụm 'Do not share your password or security codes with anyone', từ 'share' mang nghĩa không nói hoặc tiết lộ cho người khác biết, gần nghĩa nhất với 'tell'.",
+        "vocab": [
+          ["share", "v", "chia sẻ, tiết lộ"],
+          ["coworker", "n", "đồng nghiệp"],
+          ["code", "n", "mã số"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 167-169 refer to the following product review:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">APP REVIEW: PENNYWISE BUDGET TRACKER</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Reviewed by Carlos Vega &ndash; 4.5 / 5 Stars</p><p class=\"mt-2\">I started using PennyWise three months ago to control my monthly spending, and it has really helped me save money. The app connects safely to my bank account and puts my expenses into clear groups such as food, rent, and travel.</p><p class=\"mt-2\">My favorite feature is the weekly alert that warns me when I am close to my restaurant budget. The free version works well for basic tracking, though you must pay $4 a month to export reports to Excel. Overall, it is great for beginners.</p></div>",
+    "questions": [
+      {
+        "n": 167,
+        "q": "Why did Carlos Vega start using PennyWise?",
+        "options": [
+          "To find cheaper flights online",
+          "To manage his monthly spending",
+          "To open a new savings account",
+          "To sell used items on the internet"
+        ],
+        "answer": "B",
+        "translation": "Tại sao Carlos Vega bắt đầu sử dụng ứng dụng PennyWise?",
+        "explanation": "Anh ấy viết rằng mình bắt đầu dùng PennyWise ba tháng trước để kiểm soát chi tiêu hằng tháng ('to control my monthly spending'), đồng nghĩa với quản lý chi tiêu.",
+        "vocab": [
+          ["expense", "n", "khoản chi phí"],
+          ["alert", "n", "thông báo cảnh báo"],
+          ["export", "v", "xuất dữ liệu"]
+        ]
+      },
+      {
+        "n": 168,
+        "q": "What feature does Mr. Vega like most about the app?",
+        "options": [
+          "Exporting data to Excel",
+          "Comparing bank loan rates",
+          "Receiving weekly warnings about restaurant spending",
+          "Paying his rent automatically"
+        ],
+        "answer": "C",
+        "translation": "Ông Vega thích tính năng nào nhất ở ứng dụng này?",
+        "explanation": "Anh ấy nói tính năng yêu thích nhất là thông báo hằng tuần cảnh báo khi sắp chạm ngưỡng ngân sách ăn nhà hàng ('the weekly alert that warns me when I am close to my restaurant budget').",
+        "vocab": [
+          ["feature", "n", "tính năng"],
+          ["warn", "v", "cảnh báo"],
+          ["spending", "n", "chi tiêu"]
+        ]
+      },
+      {
+        "n": 169,
+        "q": "What requires a $4 monthly payment?",
+        "options": [
+          "Connecting a bank account",
+          "Setting a food budget",
+          "Sending reports to Excel",
+          "Receiving weekly alerts"
+        ],
+        "answer": "C",
+        "translation": "Tính năng nào yêu cầu trả phí 4 đô-la mỗi tháng?",
+        "explanation": "Bài đánh giá nêu bản miễn phí dùng ổn cho việc theo dõi cơ bản, nhưng bạn phải trả 4 đô-la một tháng để xuất báo cáo sang Excel ('export reports to Excel').",
+        "vocab": [
+          ["version", "n", "phiên bản"],
+          ["basic", "adj", "cơ bản"],
+          ["beginner", "n", "người mới bắt đầu"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 170-172 refer to the following flyer:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">OAKWOOD CITY 5K CHARITY RUN</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">Join runners and walkers of all ages on Sunday, October 19, at Oakwood Park! All money raised will support local school sports programs.</p><p class=\"mt-2\"><strong>Start Time:</strong> 8:30 a.m. near the East Gate<br><strong>Entry Fee:</strong> $25 if you register by October 10; $32 after October 10</p><p class=\"mt-2\">Every participant receives an official event T-shirt, a water bottle, and free bananas after crossing the finish line. Prizes will be given to the top three runners in each age group. Sign up at www.oakwood5k.org.</p></div>",
+    "questions": [
+      {
+        "n": 170,
+        "q": "Who will benefit from the money raised at the event?",
+        "options": [
+          "Professional tennis players",
+          "Local school sports programs",
+          "City bus drivers",
+          "Park maintenance workers"
+        ],
+        "answer": "B",
+        "translation": "Ai sẽ hưởng lợi từ số tiền quyên góp được tại sự kiện?",
+        "explanation": "Tờ rơi nêu rõ toàn bộ số tiền quyên góp được sẽ hỗ trợ các chương trình thể thao tại trường học địa phương ('local school sports programs').",
+        "vocab": [
+          ["charity", "n", "từ thiện"],
+          ["raise", "v", "quyên góp"],
+          ["participant", "n", "người tham gia"]
+        ]
+      },
+      {
+        "n": 171,
+        "q": "How much does registration cost on October 14?",
+        "options": [
+          "$10",
+          "$19",
+          "$25",
+          "$32"
+        ],
+        "answer": "D",
+        "translation": "Phí đăng ký vào ngày 14 tháng 10 là bao nhiêu?",
+        "explanation": "Phí là 25 đô-la nếu đăng ký trước hoặc đúng ngày 10 tháng 10, và là 32 đô-la sau ngày 10 tháng 10 ('after October 10'). Ngày 14 nằm sau mốc này nên phí là 32 đô-la.",
+        "vocab": [
+          ["entry fee", "n", "lệ phí tham gia"],
+          ["register", "v", "đăng ký"],
+          ["finish line", "n", "vạch đích"]
+        ]
+      },
+      {
+        "n": 172,
+        "q": "Which of the following is NOT given to every participant?",
+        "options": [
+          "A T-shirt",
+          "A water bottle",
+          "A prize medal",
+          "Bananas"
+        ],
+        "answer": "C",
+        "translation": "Thứ nào sau đây KHÔNG được trao cho tất cả mọi người tham gia?",
+        "explanation": "Mọi người tham gia đều nhận được áo thun, bình nước và chuối miễn phí; còn giải thưởng ('Prizes') chỉ trao cho ba người chạy nhanh nhất ở mỗi nhóm tuổi.",
+        "vocab": [
+          ["prize", "n", "giải thưởng"],
+          ["age group", "n", "nhóm tuổi"],
+          ["official", "adj", "chính thức"]
+        ]
+      }
+    ]
+  },
+  {
+    "passageTitle": "Questions 173-175 refer to the following article:",
+    "passageHtml": "<div class=\"border-2 border-neutral-800 bg-white p-4 sm:p-5 text-sm leading-relaxed text-neutral-900 shadow-sm mb-3\"><p class=\"font-bold text-center text-base\">LOCAL NEWS: PAGEONE ADDS PICKUP LOCKERS</p><hr class=\"my-2 border-neutral-300\"><p class=\"mt-2\">PageOne Books, a popular online bookstore, has placed bright yellow pickup lockers at twelve train stations across the city. Customers who buy books on PageOne’s website can now choose locker delivery instead of home shipping.</p><p class=\"mt-2\">Once an order is placed in a locker, the shopper receives an e-mail with a six-digit pickup code. Lockers are open twenty-four hours a day, so busy commuters can collect their packages on their way home from work. Company manager Helen Cho said the lockers cut delivery delays and save shipping costs.</p></div>",
+    "questions": [
+      {
+        "n": 173,
+        "q": "Where has PageOne Books installed its new pickup lockers?",
+        "options": [
+          "Inside public libraries",
+          "At twelve train stations",
+          "Next to local post offices",
+          "Inside coffee shops"
+        ],
+        "answer": "B",
+        "translation": "PageOne Books đã lắp đặt các tủ nhận hàng mới ở đâu?",
+        "explanation": "Bài báo cho biết PageOne Books đã đặt các tủ nhận hàng màu vàng tại mười hai nhà ga tàu hỏa khắp thành phố ('at twelve train stations').",
+        "vocab": [
+          ["bookstore", "n", "hiệu sách"],
+          ["commuter", "n", "người đi làm hằng ngày"],
+          ["collect", "v", "lấy, nhận"]
+        ]
+      },
+      {
+        "n": 174,
+        "q": "How do customers open a locker to get their books?",
+        "options": [
+          "By showing a train ticket",
+          "By using a code sent by e-mail",
+          "By calling Helen Cho",
+          "By paying a small locker fee"
+        ],
+        "answer": "B",
+        "translation": "Khách hàng mở tủ khóa để lấy sách bằng cách nào?",
+        "explanation": "Khi đơn hàng được bỏ vào tủ, người mua sẽ nhận một e-mail kèm mã nhận hàng gồm sáu chữ số ('an e-mail with a six-digit pickup code').",
+        "vocab": [
+          ["instead of", "prep", "thay vì"],
+          ["cut", "v", "cắt giảm"],
+          ["cost", "n", "chi phí"]
+        ]
+      },
+      {
+        "n": 175,
+        "q": "What is one advantage of the lockers mentioned by Helen Cho?",
+        "options": [
+          "They sell used books at lower prices.",
+          "They reduce shipping delays.",
+          "They accept cash payments.",
+          "They are larger than home mailboxes."
+        ],
+        "answer": "B",
+        "translation": "Một lợi ích của tủ nhận hàng được Helen Cho nhắc tới là gì?",
+        "explanation": "Quản lý công ty Helen Cho cho biết các tủ nhận hàng giúp giảm chậm trễ trong giao hàng ('cut delivery delays') và tiết kiệm chi phí vận chuyển.",
+        "vocab": [
+          ["advantage", "n", "lợi ích, ưu điểm"],
+          ["reduce", "v", "giảm bớt"],
+          ["delivery", "n", "việc giao hàng"]
+        ]
+      }
+    ]
+  }
+]
