@@ -1,0 +1,477 @@
+[
+  {
+    "id": 7,
+    "part": 2,
+    "questionScript": "Where should I store the calibrated pipettes after sterilizing them?",
+    "questionVi": "Tôi nên cất các ống hút định lượng đã hiệu chuẩn ở đâu sau khi khử trùng xong?",
+    "options": [
+      "Inside the labeled cabinet above the centrifuge.",
+      "Yes, they were sterilized earlier this morning.",
+      "Please calibrate the scale before weighing the powder."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Tôi nên cất các ống hút định lượng đã hiệu chuẩn ở đâu sau khi khử trùng xong?\n(A) Bên trong chiếc tủ có dán nhãn phía trên máy ly tâm.\n(B) Vâng, chúng đã được khử trùng vào sáng nay rồi.\n(C) Vui lòng hiệu chuẩn chiếc cân trước khi cân bột.",
+    "explanation": "Câu hỏi 'Where' hỏi vị trí cất giữ dụng cụ, nên phương án (A) chỉ ra vị trí cụ thể trong tủ dán nhãn phía trên máy ly tâm là chính xác. Phương án (B) mắc bẫy 'Yes' với câu hỏi Wh- và lặp từ 'sterilized'. Phương án (C) lặp lại động từ 'calibrate' ở một mệnh lệnh không liên quan.",
+    "vocab": [
+      ["calibrate", "v", "hiệu chuẩn thiết bị"],
+      ["sterilize", "v", "khử trùng, tiệt trùng"],
+      ["centrifuge", "n", "máy ly tâm"]
+    ]
+  },
+  {
+    "id": 8,
+    "part": 2,
+    "questionScript": "Who is presenting the third-quarter portfolio review to the board?",
+    "questionVi": "Ai sẽ trình bày báo cáo đánh giá danh mục đầu tư quý ba trước hội đồng quản trị?",
+    "options": [
+      "Our senior equity analyst is flying in from Chicago to lead it.",
+      "The quarterly report was printed on recycled paper.",
+      "We moved the boardroom chairs near the window."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Ai sẽ trình bày báo cáo đánh giá danh mục đầu tư quý ba trước hội đồng quản trị?\n(A) Chuyên viên phân tích cổ phần cấp cao của chúng ta đang bay từ Chicago tới để chủ trì.\n(B) Báo cáo hàng quý đã được in trên giấy tái chế.\n(C) Chúng tôi đã chuyển ghế phòng họp lại gần cửa sổ.",
+    "explanation": "Câu hỏi 'Who' được đáp lại chính xác bằng chức danh người phụ trách ở phương án (A), dùng 'lead it' thay cho 'present'. Phương án (B) đánh bẫy liên tưởng 'third-quarter' với 'quarterly report'. Phương án (C) lặp từ 'board' trong 'boardroom'.",
+    "vocab": [
+      ["portfolio review", "n", "đánh giá danh mục đầu tư"],
+      ["equity analyst", "n", "chuyên viên phân tích cổ phần"],
+      ["boardroom", "n", "phòng họp hội đồng quản trị"]
+    ]
+  },
+  {
+    "id": 9,
+    "part": 2,
+    "questionScript": "Have the customs documents for the Tokyo airfreight batch been cleared yet?",
+    "questionVi": "Chứng từ hải quan cho lô hàng vận chuyển đường hàng không đi Tokyo đã được thông quan chưa?",
+    "options": [
+      "The flight crew cleared the cabin before landing.",
+      "Let me check the brokerage portal—I'll know in a second.",
+      "At gate sixteen on the international concourse."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Chứng từ hải quan cho lô hàng vận chuyển đường hàng không đi Tokyo đã được thông quan chưa?\n(A) Phi hành đoàn đã dọn sạch khoang máy bay trước khi hạ cánh.\n(B) Để tôi kiểm tra cổng thông tin môi giới hải quan—tôi sẽ biết ngay thôi.\n(C) Tại cửa số mười sáu ở khu sảnh quốc tế.",
+    "explanation": "Phương án (B) là câu trả lời gián tiếp điển hình của Level 4: chưa trả lời ngay 'có/chưa' mà cho biết sẽ kiểm tra hệ thống để xác nhận ngay. Phương án (A) bẫy đa nghĩa động từ 'clear' (thông quan vs dọn dẹp khoang). Phương án (C) trả lời địa điểm như thể câu hỏi là 'Where'.",
+    "vocab": [
+      ["customs clearance", "n", "thủ tục thông quan hải quan"],
+      ["airfreight", "n", "hàng hóa vận chuyển đường hàng không"],
+      ["brokerage portal", "n", "cổng thông tin đại lý môi giới"]
+    ]
+  },
+  {
+    "id": 10,
+    "part": 2,
+    "questionScript": "Why was the rare-manuscript reading room locked so early today?",
+    "questionVi": "Tại sao phòng đọc bản thảo quý hiếm hôm nay lại bị khóa sớm như vậy?",
+    "options": [
+      "The humidity control unit started leaking onto a display case.",
+      "You can read the biography section on the second floor.",
+      "Only registered fellows may borrow rare editions."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Tại sao phòng đọc bản thảo quý hiếm hôm nay lại bị khóa sớm như vậy?\n(A) Thiết bị kiểm soát độ ẩm bắt đầu bị rò rỉ xuống một tủ trưng bày.\n(B) Bạn có thể đọc khu vực tiểu sử ở tầng hai.\n(C) Chỉ các nghiên cứu sinh đã đăng ký mới được mượn ấn bản quý hiếm.",
+    "explanation": "Phương án (A) đưa ra lý do trực tiếp nhưng không dùng từ 'because'—thiết bị điều chỉnh độ ẩm rò nước khiến phòng phải đóng cửa sớm. Phương án (B) bẫy lặp từ 'read' / 'reading'. Phương án (C) lặp từ 'rare' nhưng trả lời về quy định mượn sách.",
+    "vocab": [
+      ["manuscript", "n", "bản thảo viết tay"],
+      ["humidity control", "n", "hệ thống kiểm soát độ ẩm"],
+      ["fellow", "n", "nghiên cứu sinh, hội viên học thuật"]
+    ]
+  },
+  {
+    "id": 11,
+    "part": 2,
+    "questionScript": "Would you prefer to mount the exhibition banners before lunch or wait until the lighting rig is tested?",
+    "questionVi": "Bạn muốn treo các băng rôn triển lãm trước bữa trưa hay đợi đến khi giàn đèn được kiểm tra xong?",
+    "options": [
+      "Let's hold off until the electricians finish checking the overhead tracks.",
+      "The cafeteria is serving grilled salmon until two o'clock.",
+      "Yes, the banner dimensions matched our invoice."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Bạn muốn treo các băng rôn triển lãm trước bữa trưa hay đợi đến khi giàn đèn được kiểm tra xong?\n(A) Hãy đợi đến khi thợ điện kiểm tra xong hệ thống ray đèn trên cao đã.\n(B) Nhà ăn phục vụ món cá hồi nướng cho đến hai giờ chiều.\n(C) Vâng, kích thước băng rôn khớp với hóa đơn của chúng ta.",
+    "explanation": "Với câu hỏi lựa chọn (A or B), phương án (A) chọn vế thứ hai bằng cách paraphrase 'wait until the lighting rig is tested' thành 'hold off until the electricians finish checking the overhead tracks'. Phương án (B) bẫy từ 'lunch'. Phương án (C) dùng 'Yes' sai cho câu hỏi lựa chọn.",
+    "vocab": [
+      ["hold off", "phr", "hoãn lại, chờ đợi"],
+      ["lighting rig", "n", "giàn đèn chiếu sáng"],
+      ["overhead track", "n", "thanh ray đèn treo trần"]
+    ]
+  },
+  {
+    "id": 12,
+    "part": 2,
+    "questionScript": "How soon can the assembly plant ship the replacement turbine blades?",
+    "questionVi": "Nhà máy lắp ráp có thể giao các cánh tuabin thay thế sớm nhất là khi nào?",
+    "options": [
+      "Two technicians assembled the prototype in under an hour.",
+      "Not before Friday, since the protective coating needs time to cure.",
+      "By cargo vessel across the northern channel."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Nhà máy lắp ráp có thể giao các cánh tuabin thay thế sớm nhất là khi nào?\n(A) Hai kỹ thuật viên đã lắp ráp mẫu thử trong chưa đầy một giờ.\n(B) Không thể trước thứ Sáu, vì lớp phủ bảo vệ cần thời gian để khô cứng.\n(C) Bằng tàu chở hàng băng qua eo biển phía bắc.",
+    "explanation": "Câu hỏi 'How soon' hỏi về mốc thời gian sớm nhất; phương án (B) trả lời rõ mốc thời gian ('Not before Friday') kèm nguyên nhân kỹ thuật hợp lý. Phương án (A) bẫy cặp từ 'assembly/assembled'. Phương án (C) trả lời phương thức vận chuyển như thể câu hỏi là 'How'.",
+    "vocab": [
+      ["turbine blade", "n", "cánh tuabin"],
+      ["protective coating", "n", "lớp phủ bảo vệ"],
+      ["cure", "v", "làm khô cứng, đóng rắn (sơn/keo)"]
+    ]
+  },
+  {
+    "id": 13,
+    "part": 2,
+    "questionScript": "Didn't the internal audit team flag those discrepancies in the travel ledger last month?",
+    "questionVi": "Đội kiểm toán nội bộ đã đánh dấu những sai lệch đó trong sổ cái công tác tháng trước rồi phải không?",
+    "options": [
+      "No, the conference flag was hung above the main entrance.",
+      "They did, and accounting issued a corrected statement yesterday.",
+      "Our monthly travel allowance covers economy airfare only."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Đội kiểm toán nội bộ đã đánh dấu những sai lệch đó trong sổ cái công tác tháng trước rồi phải không?\n(A) Không, lá cờ hội nghị đã được treo phía trên lối vào chính.\n(B) Họ đã đánh dấu rồi, và bộ phận kế toán đã phát hành bản sao kê chỉnh sửa hôm qua.\n(C) Phụ cấp đi lại hàng tháng của chúng ta chỉ chi trả vé máy bay hạng phổ thông.",
+    "explanation": "Với câu hỏi phủ định, phương án (B) xác nhận đúng bằng trợ động từ 'They did' và bổ sung bước xử lý tiếp theo của kế toán. Phương án (A) bẫy đa nghĩa từ 'flag' (đánh dấu cảnh báo vs lá cờ). Phương án (C) bẫy lặp từ 'travel' và 'month/monthly'.",
+    "vocab": [
+      ["discrepancy", "n", "sự sai lệch, không nhất quán"],
+      ["ledger", "n", "sổ cái kế toán"],
+      ["corrected statement", "n", "bảng sao kê đã chỉnh sửa"]
+    ]
+  },
+  {
+    "id": 14,
+    "part": 2,
+    "questionScript": "I'm having trouble connecting the spectrometer to the lab's wireless network.",
+    "questionVi": "Tôi đang gặp trục trặc khi kết nối máy quang phổ vào mạng không dây của phòng thí nghiệm.",
+    "options": [
+      "Have you tried plugging it directly into the Ethernet port?",
+      "The spectrum of light shifts slightly under blue filters.",
+      "Network news broadcasts the science segment at eight."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Tôi đang gặp trục trặc khi kết nối máy quang phổ vào mạng không dây của phòng thí nghiệm.\n(A) Bạn đã thử cắm trực tiếp nó vào cổng mạng dây Ethernet chưa?\n(B) Quang phổ ánh sáng dịch chuyển nhẹ dưới các bộ lọc màu xanh.\n(C) Kênh tin tức truyền hình phát chuyên mục khoa học lúc tám giờ.",
+    "explanation": "Trước câu trần thuật nêu vấn đề kỹ thuật, phương án (A) đưa ra giải pháp khắc phục thiết thực dạng câu hỏi gợi ý ('Have you tried...?'). Phương án (B) bẫy gần âm giữa 'spectrometer' (máy quang phổ) và 'spectrum' (quang phổ). Phương án (C) bẫy từ 'network' với nghĩa kênh truyền hình.",
+    "vocab": [
+      ["spectrometer", "n", "máy quang phổ"],
+      ["wireless network", "n", "mạng không dây"],
+      ["Ethernet port", "n", "cổng kết nối mạng có dây"]
+    ]
+  },
+  {
+    "id": 15,
+    "part": 2,
+    "questionScript": "Which runway is the delayed cargo flight from Frankfurt assigned to?",
+    "questionVi": "Chuyến bay chở hàng bị trễ từ Frankfurt được phân bổ hạ cánh xuống đường băng nào vậy?",
+    "options": [
+      "Air traffic control just switched it to Runway Four.",
+      "She runs a logistics firm near the Frankfurt harbor.",
+      "The cargo was wrapped in waterproof plastic sheeting."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Chuyến bay chở hàng bị trễ từ Frankfurt được phân bổ hạ cánh xuống đường băng nào vậy?\n(A) Đài kiểm soát không lưu vừa chuyển nó sang Đường băng số Bốn.\n(B) Cô ấy điều hành một công ty hậu cần gần cảng Frankfurt.\n(C) Lô hàng đã được bọc bằng tấm nhựa chống thấm nước.",
+    "explanation": "Câu hỏi 'Which runway' được trả lời trực tiếp ở phương án (A) khi nêu tên đài kiểm soát không lưu vừa chuyển sang đường băng số 4. Phương án (B) bẫy gần âm 'runway' và 'runs', đồng thời lặp 'Frankfurt'. Phương án (C) lặp từ 'cargo' nhưng mô tả cách đóng gói.",
+    "vocab": [
+      ["runway", "n", "đường băng sân bay"],
+      ["air traffic control", "n", "kiểm soát không lưu"],
+      ["logistics firm", "n", "công ty hậu cần"]
+    ]
+  },
+  {
+    "id": 16,
+    "part": 2,
+    "questionScript": "You don't happen to have the key to the archive vault, do you?",
+    "questionVi": "Bạn không tình cờ giữ chìa khóa hầm lưu trữ tài liệu đấy chứ?",
+    "options": [
+      "Actually, Ms. Cho took it to pull some 1998 tax files.",
+      "The key point of his keynote was market volatility.",
+      "Lock the main door whenever you leave after six."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Bạn không tình cờ giữ chìa khóa hầm lưu trữ tài liệu đấy chứ?\n(A) Thực ra cô Cho đã cầm nó đi để rút một số hồ sơ thuế năm 1998.\n(B) Điểm mấu chốt trong bài diễn thuyết chính của ông ấy là biến động thị trường.\n(C) Hãy khóa cửa chính bất cứ khi nào bạn rời đi sau sáu giờ.",
+    "explanation": "Với câu hỏi đuôi mang tính dò hỏi, phương án (A) phản hồi tự nhiên bằng thông tin thực tế rằng cô Cho đang giữ chìa khóa đó (ngụ ý người trả lời không có). Phương án (B) bẫy đa nghĩa từ 'key' (chìa khóa vs điểm then chốt). Phương án (C) liên tưởng sai sang hành động khóa cửa.",
+    "vocab": [
+      ["archive vault", "n", "hầm lưu trữ hồ sơ"],
+      ["pull files", "phr", "rút hồ sơ ra kiểm tra"],
+      ["volatility", "n", "sự biến động (tài chính)"]
+    ]
+  },
+  {
+    "id": 17,
+    "part": 2,
+    "questionScript": "When are the acoustic panels supposed to be installed in the exhibition hall?",
+    "questionVi": "Khi nào thì các tấm tiêu âm dự kiến được lắp đặt trong hội trường triển lãm?",
+    "options": [
+      "The panel discussion begins in the west wing.",
+      "The contractor promised to wrap up the ceiling work by Wednesday.",
+      "Because the sound system echoed during rehearsals."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Khi nào thì các tấm tiêu âm dự kiến được lắp đặt trong hội trường triển lãm?\n(A) Phiên thảo luận hội đồng sẽ bắt đầu ở cánh phía tây.\n(B) Nhà thầu đã hứa hoàn tất công việc trên trần trước thứ Tư.\n(C) Bởi vì hệ thống âm thanh bị vang tiếng trong các buổi tổng duyệt.",
+    "explanation": "Câu hỏi 'When' được trả lời gián tiếp ở phương án (B) với thời hạn cụ thể 'by Wednesday' và paraphrase việc lắp đặt trên trần thành 'ceiling work'. Phương án (A) bẫy đồng âm từ 'panel' (tấm tiêu âm vs ban hội thảo). Phương án (C) trả lời 'Because' cho câu hỏi 'When'.",
+    "vocab": [
+      ["acoustic panel", "n", "tấm tiêu âm"],
+      ["wrap up", "phr", "hoàn tất, khép lại"],
+      ["rehearsal", "n", "buổi tổng duyệt"]
+    ]
+  },
+  {
+    "id": 18,
+    "part": 2,
+    "questionScript": "Should we issue a press release about the factory expansion this afternoon?",
+    "questionVi": "Chúng ta có nên phát hành thông cáo báo chí về việc mở rộng nhà máy chiều nay không?",
+    "options": [
+      "Wait until the municipal zoning board signs the final permit.",
+      "The printing press requires routine lubrication every morning.",
+      "Yes, the factory gate was widened for delivery trucks."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Chúng ta có nên phát hành thông cáo báo chí về việc mở rộng nhà máy chiều nay không?\n(A) Hãy đợi đến khi hội đồng quy hoạch thành phố ký giấy phép cuối cùng đã.\n(B) Máy in cần được bôi trơn định kỳ vào mỗi buổi sáng.\n(C) Vâng, cổng nhà máy đã được mở rộng cho xe tải giao hàng.",
+    "explanation": "Phương án (A) trả lời gián tiếp mang hàm ý 'Không nên phát hành ngay chiều nay' vì cần chờ cơ quan quy hoạch ký giấy phép trước. Phương án (B) bẫy từ 'press' (báo chí vs máy in). Phương án (C) bẫy từ 'factory' và nghĩa vật lý của 'expansion/widened'.",
+    "vocab": [
+      ["press release", "n", "thông cáo báo chí"],
+      ["zoning board", "n", "hội đồng quy hoạch phân khu"],
+      ["lubrication", "n", "việc bôi trơn máy móc"]
+    ]
+  },
+  {
+    "id": 19,
+    "part": 2,
+    "questionScript": "How did the quality assurance team detect that microscopic crack in the turbine casing?",
+    "questionVi": "Đội đảm bảo chất lượng đã phát hiện vết nứt siêu nhỏ trên vỏ tuabin bằng cách nào?",
+    "options": [
+      "They scanned every unit with an ultrasonic probe.",
+      "The detective interviewed two witnesses at the gate.",
+      "That quality policy applies to overseas vendors as well."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Đội đảm bảo chất lượng đã phát hiện vết nứt siêu nhỏ trên vỏ tuabin bằng cách nào?\n(A) Họ đã quét từng bộ phận bằng đầu dò siêu âm.\n(B) Thám tử đã phỏng vấn hai nhân chứng tại cổng.\n(C) Chính sách chất lượng đó cũng áp dụng cho các nhà cung cấp nước ngoài.",
+    "explanation": "Câu hỏi 'How' hỏi về phương pháp kỹ thuật, nên phương án (A) nêu rõ cách thực hiện ('scanned... with an ultrasonic probe') là đáp án đúng. Phương án (B) bẫy gần âm giữa 'detect' (phát hiện) và 'detective' (thám tử). Phương án (C) lặp lại từ 'quality'.",
+    "vocab": [
+      ["microscopic", "adj", "siêu nhỏ, hiển vi"],
+      ["ultrasonic probe", "n", "đầu dò siêu âm"],
+      ["turbine casing", "n", "vỏ bọc tuabin"]
+    ]
+  },
+  {
+    "id": 20,
+    "part": 2,
+    "questionScript": "What is the current interest rate on our commercial equipment loan?",
+    "questionVi": "Lãi suất hiện tại đối với khoản vay thiết bị thương mại của chúng ta là bao nhiêu?",
+    "options": [
+      "Let me pull up the amended bank agreement in my inbox.",
+      "I'm quite interested in upgrading the warehouse forklifts.",
+      "The commercial aired twice during last night's broadcast."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Lãi suất hiện tại đối với khoản vay thiết bị thương mại của chúng ta là bao nhiêu?\n(A) Để tôi mở lại thỏa thuận ngân hàng đã sửa đổi trong hộp thư đến của tôi.\n(B) Tôi khá quan tâm đến việc nâng cấp xe nâng trong kho.\n(C) Đoạn quảng cáo thương mại đã phát sóng hai lần trong chương trình tối qua.",
+    "explanation": "Phương án (A) là câu trả lời gián tiếp: người nghe chưa nhớ chính xác con số lãi suất nên đề nghị mở hợp đồng ngân hàng sửa đổi để tra cứu. Phương án (B) bẫy cụm từ 'interest/interested'. Phương án (C) bẫy nghĩa danh từ của 'commercial' (quảng cáo truyền hình).",
+    "vocab": [
+      ["interest rate", "n", "lãi suất"],
+      ["amended", "adj", "đã được sửa đổi, bổ sung"],
+      ["forklift", "n", "xe nâng hàng"]
+    ]
+  },
+  {
+    "id": 21,
+    "part": 2,
+    "questionScript": "Could you ask the caterer to label all gluten-free dishes at the reception?",
+    "questionVi": "Bạn có thể nhờ bên cung cấp tiệc dán nhãn tất cả các món không chứa gluten tại tiệc chiêu đãi được không?",
+    "options": [
+      "Sure, I'll call their coordinator right after this briefing.",
+      "Yes, the reception desk closes at five thirty sharp.",
+      "A clear plastic label peeled off the chemical bottle."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Bạn có thể nhờ bên cung cấp tiệc dán nhãn tất cả các món không chứa gluten tại tiệc chiêu đãi được không?\n(A) Chắc chắn rồi, tôi sẽ gọi cho điều phối viên của họ ngay sau buổi họp nhanh này.\n(B) Vâng, bàn lễ tân đóng cửa đúng năm giờ ba mươi.\n(C) Một nhãn nhựa trong suốt đã bong ra khỏi chai hóa chất.",
+    "explanation": "Câu yêu cầu lịch sự 'Could you...' được đồng ý ngay ở phương án (A) kèm thời điểm thực hiện cụ thể. Phương án (B) bẫy đa nghĩa từ 'reception' (tiệc chiêu đãi vs quầy lễ tân). Phương án (C) lặp từ 'label' ở ngữ cảnh phòng thí nghiệm không liên quan.",
+    "vocab": [
+      ["caterer", "n", "đơn vị cung cấp dịch vụ ăn uống"],
+      ["reception", "n", "tiệc chiêu đãi"],
+      ["briefing", "n", "buổi họp giao ban ngắn"]
+    ]
+  },
+  {
+    "id": 22,
+    "part": 2,
+    "questionScript": "Why hasn't the automated conveyor line resumed running after the power test?",
+    "questionVi": "Tại sao dây chuyền băng tải tự động vẫn chưa chạy lại sau bài kiểm tra nguồn điện?",
+    "options": [
+      "Please send your updated resume to human resources.",
+      "A safety interlock on the third sensor hasn't been reset.",
+      "The power cord reaches across the packaging station."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Tại sao dây chuyền băng tải tự động vẫn chưa chạy lại sau bài kiểm tra nguồn điện?\n(A) Vui lòng gửi hồ sơ xin việc cập nhật của bạn cho phòng nhân sự.\n(B) Một khóa liên động an toàn trên cảm biến thứ ba vẫn chưa được đặt lại.\n(C) Dây nguồn kéo dài vắt ngang qua trạm đóng gói.",
+    "explanation": "Phương án (B) giải thích nguyên nhân kỹ thuật trực tiếp khiến dây chuyền chưa chạy lại. Phương án (A) đánh bẫy đồng âm khác nghĩa giữa động từ 'resume' (tiếp tục hoạt động) và danh từ 'resume' (sơ yếu lý lịch). Phương án (C) lặp lại từ 'power'.",
+    "vocab": [
+      ["resume", "v", "tiếp tục chạy lại, khôi phục"],
+      ["safety interlock", "n", "khóa liên động an toàn"],
+      ["packaging station", "n", "trạm đóng gói"]
+    ]
+  },
+  {
+    "id": 23,
+    "part": 2,
+    "questionScript": "Where can visitors pick up an audio tour headset for the sculpture gallery?",
+    "questionVi": "Khách tham quan có thể nhận tai nghe thuyết minh tự động cho phòng trưng bày điêu khắc ở đâu?",
+    "options": [
+      "Free of charge with any general admission ticket.",
+      "At the coat-check counter just inside the atrium.",
+      "The bronze sculpture weighs over four hundred kilograms."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Khách tham quan có thể nhận tai nghe thuyết minh tự động cho phòng trưng bày điêu khắc ở đâu?\n(A) Miễn phí khi có bất kỳ vé vào cửa phổ thông nào.\n(B) Tại quầy gửi áo khoác ngay bên trong sảnh thông tầng.\n(C) Bức tượng điêu khắc bằng đồng nặng hơn bốn trăm ki-lô-gam.",
+    "explanation": "Câu hỏi 'Where' cần địa điểm cụ thể, và phương án (B) chỉ rõ 'At the coat-check counter just inside the atrium'. Phương án (A) trả lời về chi phí thay vì nơi nhận. Phương án (C) lặp từ 'sculpture' nhưng nói về trọng lượng tác phẩm.",
+    "vocab": [
+      ["coat-check counter", "n", "quầy gửi áo khoác, đồ đạc"],
+      ["atrium", "n", "sảnh lớn thông tầng"],
+      ["general admission", "n", "vé vào cửa phổ thông"]
+    ]
+  },
+  {
+    "id": 24,
+    "part": 2,
+    "questionScript": "The quarterly dividend forecast looks noticeably higher than last spring's estimate, doesn't it?",
+    "questionVi": "Dự báo cổ tức hàng quý trông cao hơn hẳn so với ước tính mùa xuân năm ngoái, đúng không?",
+    "options": [
+      "Yes, strong European demand lifted our operating margin.",
+      "Forecasts call for scattered showers through Saturday evening.",
+      "Spring hinges are stored in aisle twelve."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Dự báo cổ tức hàng quý trông cao hơn hẳn so với ước tính mùa xuân năm ngoái, đúng không?\n(A) Đúng vậy, nhu cầu mạnh từ châu Âu đã kéo biên lợi nhuận hoạt động của chúng ta lên.\n(B) Dự báo thời tiết cho biết có mưa rào rải rác đến tối thứ Bảy.\n(C) Bản lề lò xo được cất ở lối đi số mười hai.",
+    "explanation": "Phương án (A) đồng tình với nhận định tài chính và giải thích nguyên nhân nhờ nhu cầu thị trường châu Âu tăng cao. Phương án (B) bẫy đa nghĩa từ 'forecast' (dự báo tài chính vs dự báo thời tiết). Phương án (C) bẫy đa nghĩa từ 'spring' (mùa xuân vs lò xo).",
+    "vocab": [
+      ["dividend", "n", "cổ tức"],
+      ["operating margin", "n", "biên lợi nhuận hoạt động"],
+      ["scattered showers", "n", "mưa rào rải rác"]
+    ]
+  },
+  {
+    "id": 25,
+    "part": 2,
+    "questionScript": "Who is responsible for calibrating the air-velocity meters before the wind-tunnel trial?",
+    "questionVi": "Ai chịu trách nhiệm hiệu chuẩn các máy đo tốc độ gió trước buổi thử nghiệm hầm gió?",
+    "options": [
+      "Didn't the aviation lab assign that task to Marcus?",
+      "The trial run lasted approximately forty minutes.",
+      "Please close the ventilation louvers behind you."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Ai chịu trách nhiệm hiệu chuẩn các máy đo tốc độ gió trước buổi thử nghiệm hầm gió?\n(A) Chẳng phải phòng thí nghiệm hàng không đã giao việc đó cho Marcus rồi sao?\n(B) Lần chạy thử kéo dài khoảng bốn mươi phút.\n(C) Vui lòng đóng các cửa chớp thông gió phía sau bạn.",
+    "explanation": "Đây là kiểu trả lời 'trả lời câu hỏi bằng một câu hỏi ngược' rất phổ biến ở TOEIC Part 2 trình độ cao: phương án (A) nêu đích danh Marcus là người được giao nhiệm vụ. Phương án (B) lặp lại từ 'trial' và trả lời thời lượng. Phương án (C) liên tưởng sai 'wind/air' sang thông gió.",
+    "vocab": [
+      ["air-velocity meter", "n", "máy đo vận tốc gió"],
+      ["wind-tunnel", "n", "hầm gió thử nghiệm khí động học"],
+      ["louver", "n", "cửa chớp thông gió"]
+    ]
+  },
+  {
+    "id": 26,
+    "part": 2,
+    "questionScript": "Would you like me to transfer the microfilm reels to the downtown branch today?",
+    "questionVi": "Bạn có muốn tôi chuyển các cuộn vi phim sang chi nhánh trung tâm thành phố hôm nay không?",
+    "options": [
+      "Actually, a courier van is already scheduled for noon.",
+      "The movie reel snapped halfway through the screening.",
+      "You can transfer funds through our mobile banking app."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Bạn có muốn tôi chuyển các cuộn vi phim sang chi nhánh trung tâm thành phố hôm nay không?\n(A) Thực ra đã có một xe giao nhận được lên lịch chạy vào buổi trưa rồi.\n(B) Cuộn phim chiếu rạp đã bị đứt giữa chừng buổi chiếu.\n(C) Bạn có thể chuyển tiền qua ứng dụng ngân hàng di động của chúng tôi.",
+    "explanation": "Trước lời đề nghị giúp đỡ, phương án (A) từ chối khéo một cách gián tiếp khi báo rằng đã có xe chuyển phát được sắp xếp vào buổi trưa. Phương án (B) bẫy từ 'reel' (cuộn vi phim lưu trữ vs cuộn phim rạp). Phương án (C) bẫy đa nghĩa động từ 'transfer' (vận chuyển tài liệu vs chuyển khoản).",
+    "vocab": [
+      ["microfilm reel", "n", "cuộn vi phim lưu trữ"],
+      ["courier van", "n", "xe tải chuyển phát nhanh"],
+      ["snap", "v", "đứt phựt, gãy đột ngột"]
+    ]
+  },
+  {
+    "id": 27,
+    "part": 2,
+    "questionScript": "Why are so many passengers queuing near the baggage-claim carousel?",
+    "questionVi": "Tại sao có nhiều hành khách xếp hàng gần băng chuyền trả hành lý vậy?",
+    "options": [
+      "Two international arrivals are unloading on the same belt.",
+      "You can claim your mileage points online after landing.",
+      "The antique carousel in the city park opens at ten."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Tại sao có nhiều hành khách xếp hàng gần băng chuyền trả hành lý vậy?\n(A) Hai chuyến bay quốc tế đến cùng lúc đang dỡ hành lý lên chung một băng chuyền.\n(B) Bạn có thể nhận điểm dặm bay trực tuyến sau khi hạ cánh.\n(C) Vòng quay ngựa gỗ cổ trong công viên thành phố mở cửa lúc mười giờ.",
+    "explanation": "Phương án (A) giải thích hợp lý lý do đông người vì hai chuyến bay quốc tế dùng chung một băng chuyền hành lý. Phương án (B) bẫy từ 'claim' (nhận hành lý vs nhận điểm thưởng). Phương án (C) bẫy đa nghĩa từ 'carousel' (băng chuyền hành lý vs vòng quay ngựa gỗ).",
+    "vocab": [
+      ["queue", "v", "xếp hàng chờ đợi"],
+      ["baggage-claim carousel", "n", "băng chuyền trả hành lý"],
+      ["unload", "v", "dỡ hàng xuống"]
+    ]
+  },
+  {
+    "id": 28,
+    "part": 2,
+    "questionScript": "Let's finalize the booth floor plan before the trade-show organizers lock the portal.",
+    "questionVi": "Chúng ta hãy chốt sơ đồ mặt bằng gian hàng trước khi ban tổ chức hội chợ khóa cổng đăng ký.",
+    "options": [
+      "I still need confirmation on whether the demo kiosk fits.",
+      "The wooden floor was waxed over the weekend.",
+      "Please lock the storage closet when you leave."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Chúng ta hãy chốt sơ đồ mặt bằng gian hàng trước khi ban tổ chức hội chợ khóa cổng đăng ký.\n(A) Tôi vẫn cần xác nhận xem ki-ốt trình diễn có đặt vừa hay không.\n(B) Sàn gỗ đã được đánh bóng sáp vào cuối tuần rồi.\n(C) Vui lòng khóa tủ chứa đồ khi bạn ra về.",
+    "explanation": "Trước đề xuất hành động ngay, phương án (A) đưa ra lý do trì hoãn hợp lý: cần xác nhận kích thước ki-ốt trình diễn đặt có vừa không rồi mới chốt mặt bằng được. Phương án (B) bẫy từ 'floor' (mặt bằng vs sàn nhà). Phương án (C) lặp động từ 'lock' ở nghĩa thông thường.",
+    "vocab": [
+      ["floor plan", "n", "sơ đồ mặt bằng"],
+      ["demo kiosk", "n", "ki-ốt trưng bày/trình diễn sản phẩm"],
+      ["portal", "n", "cổng thông tin điện tử"]
+    ]
+  },
+  {
+    "id": 29,
+    "part": 2,
+    "questionScript": "How often should the chemical fume hoods be inspected for airflow compliance?",
+    "questionVi": "Các tủ hút khí độc hóa chất cần được kiểm tra mức độ đạt chuẩn lưu lượng gió bao lâu một lần?",
+    "options": [
+      "Regulations mandate a certified check every six months.",
+      "The technician wore a hooded jacket in the rain.",
+      "Airflow was slightly stronger near the balcony window."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Các tủ hút khí độc hóa chất cần được kiểm tra mức độ đạt chuẩn lưu lượng gió bao lâu một lần?\n(A) Quy định bắt buộc phải kiểm định có chứng nhận mỗi sáu tháng một lần.\n(B) Kỹ thuật viên đã mặc áo khoác có mũ trùm dưới trời mưa.\n(C) Luồng gió mạnh hơn một chút ở gần cửa sổ ban công.",
+    "explanation": "Câu hỏi tần suất 'How often' được trả lời trực tiếp bằng chu kỳ 'every six months' trong phương án (A). Phương án (B) bẫy đồng âm 'hood/hooded' (tủ hút khí vs áo có mũ trùm). Phương án (C) lặp từ 'airflow' nhưng sai bối cảnh.",
+    "vocab": [
+      ["fume hood", "n", "tủ hút khí độc phòng thí nghiệm"],
+      ["mandate", "v", "quy định bắt buộc"],
+      ["airflow compliance", "n", "sự tuân thủ chuẩn lưu lượng gió"]
+    ]
+  },
+  {
+    "id": 30,
+    "part": 2,
+    "questionScript": "Are the municipal bond yields expected to drop after tomorrow's central bank announcement?",
+    "questionVi": "Lợi suất trái phiếu đô thị có dự kiến sẽ giảm sau thông báo ngày mai của ngân hàng trung ương không?",
+    "options": [
+      "Most analysts anticipate they will hold steady through December.",
+      "Yield signs were installed along the hospital access road.",
+      "He dropped the binder on the reception counter."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Lợi suất trái phiếu đô thị có dự kiến sẽ giảm sau thông báo ngày mai của ngân hàng trung ương không?\n(A) Hầu hết giới phân tích dự báo chúng sẽ giữ ổn định cho đến hết tháng Mười Hai.\n(B) Biển báo nhường đường đã được lắp đặt dọc đường vào bệnh viện.\n(C) Anh ấy đã làm rơi bìa kẹp tài liệu xuống quầy lễ tân.",
+    "explanation": "Phương án (A) trả lời gián tiếp cho câu hỏi Yes/No về xu hướng tài chính: thay vì nói 'No', câu đáp cho biết lợi suất được dự báo 'hold steady' (giữ ổn định). Phương án (B) bẫy đa nghĩa từ 'yield' (lợi suất trái phiếu vs biển báo nhường đường). Phương án (C) bẫy từ 'drop' (giảm vs làm rơi).",
+    "vocab": [
+      ["municipal bond", "n", "trái phiếu đô thị"],
+      ["yield", "n", "lợi suất đầu tư"],
+      ["hold steady", "phr", "giữ ổn định, không đổi"]
+    ]
+  },
+  {
+    "id": 31,
+    "part": 2,
+    "questionScript": "Who can authorize a temporary badge for the visiting aerospace auditor?",
+    "questionVi": "Ai có thể cấp phép thẻ ra vào tạm thời cho kiểm toán viên hàng không vũ trụ đang tới thăm?",
+    "options": [
+      "Only the facility security director has clearance to issue one.",
+      "The auditory test takes place in the soundproof booth.",
+      "Our flight departed forty minutes ahead of schedule."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Ai có thể cấp phép thẻ ra vào tạm thời cho kiểm toán viên hàng không vũ trụ đang tới thăm?\n(A) Chỉ giám đốc an ninh cơ sở mới có thẩm quyền cấp thẻ đó.\n(B) Bài kiểm tra thính lực diễn ra trong buồng cách âm.\n(C) Chuyến bay của chúng tôi đã khởi hành sớm hơn lịch trình bốn mươi phút.",
+    "explanation": "Câu hỏi 'Who' được đáp lại chính xác bằng chức danh 'the facility security director' ở phương án (A), kèm paraphrase 'issue one' thay cho 'authorize a temporary badge'. Phương án (B) bẫy gần âm giữa 'auditor' (kiểm toán viên) và 'auditory' (thuộc thính giác). Phương án (C) liên tưởng sai từ 'aerospace' sang chuyến bay.",
+    "vocab": [
+      ["aerospace", "adj/n", "hàng không vũ trụ"],
+      ["clearance", "n", "thẩm quyền, giấy phép an ninh"],
+      ["auditory", "adj", "thuộc về thính giác"]
+    ]
+  }
+]

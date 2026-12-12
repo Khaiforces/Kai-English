@@ -1,15 +1,346 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" class="scroll-smooth">
 <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="refresh" content="0; url=/en/toeic/" />
-    <title>Witkivo — Đang chuyển hướng...</title>
-    <link rel="canonical" href="https://witkivo.com/en/toeic/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script>
-        window.location.replace('/en/toeic/' + window.location.search + window.location.hash);
+        if (window.location.hash && window.location.hash.indexOf('access_token=') !== -1) {
+            window.location.replace('/en/toeic/' + window.location.search + window.location.hash);
+        }
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-21BYWY6KH2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-21BYWY6KH2');
+    </script>
+    <title>Witkivo - Nền tảng Luyện Thi &amp; Tự Học Ngoại Ngữ Đa Ngôn Ngữ</title>
+    <meta name="description" content="Chọn ngôn ngữ bạn muốn chinh phục trên Witkivo: Tiếng Anh (TOEIC, IELTS, Tiếng Anh THPT, Giao tiếp), Tiếng Trung, Tiếng Hàn, Tiếng Nhật, Tiếng Pháp, Tiếng Tây Ban Nha và Tiếng Đức." />
+    <link rel="canonical" href="https://witkivo.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://witkivo.com/" />
+    <meta property="og:title" content="Witkivo - Nền tảng Luyện Thi &amp; Tự Học Ngoại Ngữ Đa Ngôn Ngữ" />
+    <meta property="og:description" content="Chọn ngôn ngữ bạn muốn chinh phục trên Witkivo: Tiếng Anh, Tiếng Trung, Tiếng Hàn, Tiếng Nhật, Tiếng Pháp, Tiếng Tây Ban Nha và Tiếng Đức." />
+    <meta property="og:image" content="https://witkivo.com/assets/images/brand/logo-og.jpg?v=20261211" />
+    <link rel="icon" href="/favicon.ico?v=20261211" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/brand/favicon-48.png?v=20261211" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/brand/favicon-192.png?v=20261211" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/brand/apple-touch-icon.png?v=20261211" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
     </script>
 </head>
-<body>
-    <p>Đang chuyển hướng tới <a href="/en/toeic/">Witkivo TOEIC</a>...</p>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-brand-600 selection:text-white min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+            <a href="/" class="flex items-center gap-2.5 group shrink-0">
+                <img src="/assets/images/brand/icon.png?v=20261211" alt="Witkivo Logo" class="w-10 h-10 rounded-xl shadow-md shadow-brand-500/20 group-hover:scale-105 transition object-cover" />
+                <div>
+                    <div class="flex items-center gap-1.5">
+                        <span class="font-extrabold text-xl tracking-tight text-slate-900">Wit<span class="text-brand-600">kivo</span></span>
+                        <span class="text-[10px] font-bold bg-emerald-100 text-emerald-700 px-1.5 py-0.5 rounded-md border border-emerald-200">4.0 AI</span>
+                    </div>
+                    <p class="text-[11px] text-slate-500 -mt-1 hidden sm:block">Học ngoại ngữ thông minh</p>
+                </div>
+            </a>
+
+            <a href="/en/toeic/" class="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-bold shadow-sm shadow-brand-600/20 transition flex items-center gap-2">
+                <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                <span>Vào học TOEIC</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="flex-1">
+        <!-- HERO -->
+        <section class="relative overflow-hidden bg-gradient-to-b from-brand-50/90 via-white to-slate-50 border-b border-slate-200/80 py-10 sm:py-14">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brand-200 shadow-sm text-xs sm:text-sm font-bold text-brand-700 mb-5">
+                    <i class="fa-solid fa-globe text-brand-600" aria-hidden="true"></i>
+                    <span>Witkivo • Nền tảng tự học đa ngôn ngữ miễn phí</span>
+                </div>
+                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight text-slate-900">
+                    Chọn ngôn ngữ bạn muốn
+                    <span class="block text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-indigo-600">chinh phục hôm nay</span>
+                </h1>
+                <p class="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
+                    Bấm vào ngôn ngữ để xem các chương trình luyện thi và giao tiếp phù hợp với mục tiêu của bạn.
+                </p>
+            </div>
+        </section>
+
+        <!-- LANGUAGE GRID (7 LANGUAGES - MINIMAL TITLE CARDS) -->
+        <section aria-labelledby="language-list-heading" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-7">
+                <h2 id="language-list-heading" class="text-xl sm:text-2xl font-extrabold text-slate-900">Danh sách ngôn ngữ</h2>
+                <span class="text-xs font-semibold text-slate-500">Bấm chọn ngôn ngữ để mở lộ trình học</span>
+            </div>
+
+            <div id="language-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 py-10 border-t border-slate-800 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2.5">
+                <img src="/assets/images/brand/icon.png?v=20261211" alt="Witkivo Logo" class="w-8 h-8 rounded-xl object-cover" />
+                <span class="font-extrabold text-lg text-white">Wit<span class="text-brand-400">kivo</span></span>
+            </div>
+            <p class="text-xs text-slate-400 text-center">
+                © 2026 Witkivo · <a href="/privacy.html" class="hover:text-white underline underline-offset-2 transition">Chính sách quyền riêng tư</a>
+            </p>
+            <a href="https://www.facebook.com/profile.php?id=61597052332019" target="_blank" rel="noopener noreferrer" aria-label="Fanpage Facebook Witkivo" title="Fanpage Facebook Witkivo" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-brand-600 text-slate-300 flex items-center justify-center transition">
+                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- COURSE SELECTION MODAL -->
+    <div id="lang-modal" role="dialog" aria-modal="true" aria-labelledby="lang-modal-title" class="hidden fixed inset-0 z-50 items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl shadow-2xl border border-slate-200 w-full max-w-xl overflow-hidden">
+            <div class="px-6 py-5 border-b border-slate-100 flex items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                    <div id="lang-modal-badge" class="w-11 h-11 rounded-2xl flex flex-col items-center justify-center font-extrabold shrink-0"></div>
+                    <div>
+                        <h3 id="lang-modal-title" class="text-lg sm:text-xl font-extrabold text-slate-900"></h3>
+                        <p id="lang-modal-sub" class="text-xs font-semibold text-slate-400"></p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeLanguageModal()" aria-label="Đóng hộp thoại" class="w-9 h-9 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div id="lang-modal-courses" class="p-6 space-y-3 max-h-[70vh] overflow-y-auto"></div>
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div id="home-toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-[60] max-w-sm pointer-events-none opacity-0 translate-y-2 transition-all duration-200">
+        <div class="bg-slate-900 text-white text-xs sm:text-sm font-semibold px-4 py-3 rounded-xl shadow-xl border border-slate-700 flex items-start gap-2.5">
+            <i class="fa-solid fa-circle-info text-brand-400 mt-0.5 shrink-0" aria-hidden="true"></i>
+            <span id="home-toast-text"></span>
+        </div>
+    </div>
+
+    <script>
+        const LANGUAGES = [
+            {
+                id: 'en',
+                name: 'Tiếng Anh',
+                nativeName: 'English',
+                symbol: 'EN',
+                subSymbol: 'Aa',
+                badgeClass: 'bg-gradient-to-br from-brand-600 to-indigo-600 text-white shadow-sm',
+                cardBorder: 'border-brand-300 hover:border-brand-500 shadow-sm shadow-brand-500/10',
+                available: true,
+                courses: [
+                    { name: 'TOEIC', desc: 'Luyện thi 4 kỹ năng, đề thi thử 200 câu, Nghe chép chính tả, Từ vựng & Ngữ pháp.', url: '/en/toeic/' },
+                    { name: 'IELTS', desc: 'Lộ trình 4 kỹ năng Listening, Reading, Writing & Speaking chuẩn học thuật.' },
+                    { name: 'Tiếng Anh THPT', desc: 'Ôn thi tốt nghiệp THPT, bám sát cấu trúc đề và trọng tâm ngữ pháp.' },
+                    { name: 'Tiếng Anh Giao tiếp', desc: 'Phản xạ nghe nói theo tình huống đời sống và môi trường công sở.' }
+                ]
+            },
+            {
+                id: 'zh',
+                name: 'Tiếng Trung',
+                nativeName: '中文',
+                symbol: '中',
+                subSymbol: 'ZH',
+                badgeClass: 'bg-rose-50 border border-rose-200 text-rose-600',
+                cardBorder: 'border-slate-200 hover:border-rose-300',
+                courses: [
+                    { name: 'HSK 1–6', desc: 'Từ vựng, chữ Hán và luyện đề chuẩn HSK các cấp độ.' },
+                    { name: 'Tiếng Trung Giao tiếp', desc: 'Phát âm Pinyin và mẫu câu giao tiếp thực tế hằng ngày.' }
+                ]
+            },
+            {
+                id: 'ko',
+                name: 'Tiếng Hàn',
+                nativeName: '한국어',
+                symbol: '한',
+                subSymbol: 'KO',
+                badgeClass: 'bg-sky-50 border border-sky-200 text-sky-600',
+                cardBorder: 'border-slate-200 hover:border-sky-300',
+                courses: [
+                    { name: 'TOPIK I–II', desc: 'Ôn luyện ngữ pháp, đọc hiểu và nghe hiểu chuẩn kỳ thi TOPIK.' },
+                    { name: 'Tiếng Hàn Giao tiếp', desc: 'Bảng chữ Hangul và hội thoại thông dụng trong đời sống, công việc.' }
+                ]
+            },
+            {
+                id: 'ja',
+                name: 'Tiếng Nhật',
+                nativeName: '日本語',
+                symbol: 'あ',
+                subSymbol: 'JA',
+                badgeClass: 'bg-pink-50 border border-pink-200 text-pink-600',
+                cardBorder: 'border-slate-200 hover:border-pink-300',
+                courses: [
+                    { name: 'JLPT N5–N1', desc: 'Hệ thống Kanji, từ vựng, ngữ pháp và luyện nghe theo cấp độ JLPT.' },
+                    { name: 'Tiếng Nhật Giao tiếp', desc: 'Hiragana, Katakana và phản xạ giao tiếp chuẩn ngữ điệu.' }
+                ]
+            },
+            {
+                id: 'fr',
+                name: 'Tiếng Pháp',
+                nativeName: 'Français',
+                symbol: 'FR',
+                subSymbol: 'Éè',
+                badgeClass: 'bg-indigo-50 border border-indigo-200 text-indigo-600',
+                cardBorder: 'border-slate-200 hover:border-indigo-300',
+                courses: [
+                    { name: 'DELF / DALF', desc: 'Luyện thi chứng chỉ tiếng Pháp từ A1 đến C2.' },
+                    { name: 'Tiếng Pháp Giao tiếp', desc: 'Luyện phát âm chuẩn và cấu trúc giao tiếp thường nhật.' }
+                ]
+            },
+            {
+                id: 'es',
+                name: 'Tiếng Tây Ban Nha',
+                nativeName: 'Español',
+                symbol: 'ES',
+                subSymbol: 'Ññ',
+                badgeClass: 'bg-amber-50 border border-amber-200 text-amber-600',
+                cardBorder: 'border-slate-200 hover:border-amber-300',
+                courses: [
+                    { name: 'DELE A1–C2', desc: 'Ôn tập từ vựng, chia động từ và luyện đề chứng chỉ DELE.' },
+                    { name: 'Tiếng Tây Ban Nha Giao tiếp', desc: 'Hội thoại tự nhiên cho du lịch, học tập và làm việc.' }
+                ]
+            },
+            {
+                id: 'de',
+                name: 'Tiếng Đức',
+                nativeName: 'Deutsch',
+                symbol: 'DE',
+                subSymbol: 'Äö',
+                badgeClass: 'bg-emerald-50 border border-emerald-200 text-emerald-700',
+                cardBorder: 'border-slate-200 hover:border-emerald-300',
+                courses: [
+                    { name: 'Goethe / TestDaF', desc: 'Luyện thi chứng chỉ tiếng Đức A1–C1 phục vụ du học và làm việc.' },
+                    { name: 'Tiếng Đức Giao tiếp', desc: 'Nắm vững giống danh từ, trật tự câu và giao tiếp cơ bản.' }
+                ]
+            }
+        ];
+
+        function renderLanguages() {
+            const grid = document.getElementById('language-grid');
+            if (!grid) return;
+            grid.innerHTML = LANGUAGES.map(lang => `
+                <button type="button" onclick="openLanguageModal('${lang.id}')" class="group text-left bg-white rounded-2xl p-5 border-2 ${lang.cardBorder} hover:shadow-lg hover:-translate-y-0.5 transition-all flex items-center justify-between gap-4">
+                    <div class="flex items-center gap-4 min-w-0">
+                        <div class="w-12 h-12 rounded-2xl ${lang.badgeClass} flex flex-col items-center justify-center shrink-0">
+                            <span class="text-base font-extrabold leading-none">${lang.symbol}</span>
+                            <span class="text-[10px] font-bold opacity-85 mt-0.5">${lang.subSymbol}</span>
+                        </div>
+                        <div class="min-w-0">
+                            <h3 class="text-base sm:text-lg font-extrabold text-slate-900 group-hover:text-brand-600 transition truncate">${lang.name}</h3>
+                            <p class="text-xs font-semibold text-slate-400 truncate">${lang.nativeName}</p>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-chevron-right text-slate-400 group-hover:text-brand-600 group-hover:translate-x-0.5 transition shrink-0" aria-hidden="true"></i>
+                </button>
+            `).join('');
+        }
+
+        function openLanguageModal(langId) {
+            const lang = LANGUAGES.find(l => l.id === langId);
+            if (!lang) return;
+            const modal = document.getElementById('lang-modal');
+            const badge = document.getElementById('lang-modal-badge');
+            const title = document.getElementById('lang-modal-title');
+            const sub = document.getElementById('lang-modal-sub');
+            const list = document.getElementById('lang-modal-courses');
+
+            badge.className = 'w-11 h-11 rounded-2xl flex flex-col items-center justify-center font-extrabold shrink-0 ' + lang.badgeClass;
+            badge.innerHTML = `<span class="text-sm font-extrabold leading-none">${lang.symbol}</span><span class="text-[9px] font-bold opacity-85 mt-0.5">${lang.subSymbol}</span>`;
+            title.textContent = lang.name;
+            sub.textContent = lang.nativeName + ' · Chọn chương trình học';
+
+            list.innerHTML = lang.courses.map(c => {
+                if (c.url) {
+                    return `
+                        <a href="${c.url}" class="group block rounded-2xl p-4 border-2 border-brand-200 bg-brand-50/40 hover:bg-brand-50 hover:border-brand-400 transition">
+                            <div class="flex items-center justify-between gap-3">
+                                <div class="flex items-center gap-2.5">
+                                    <span class="text-base font-extrabold text-slate-900 group-hover:text-brand-700">${c.name}</span>
+                                    <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-[10px] font-extrabold border border-emerald-200">Đang mở • Miễn phí</span>
+                                </div>
+                                <span class="text-xs font-extrabold text-brand-600 flex items-center gap-1 shrink-0">
+                                    Vào học <i class="fa-solid fa-arrow-right group-hover:translate-x-0.5 transition-transform" aria-hidden="true"></i>
+                                </span>
+                            </div>
+                            <p class="mt-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed">${c.desc}</p>
+                        </a>
+                    `;
+                }
+                return `
+                    <button type="button" onclick="showComingSoon('${lang.name} - ${c.name}')" class="w-full text-left rounded-2xl p-4 border border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50 transition">
+                        <div class="flex items-center justify-between gap-3">
+                            <span class="text-base font-extrabold text-slate-900">${c.name}</span>
+                            <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[10px] font-bold border border-slate-200 shrink-0">Sắp ra mắt</span>
+                        </div>
+                        <p class="mt-1.5 text-xs sm:text-sm text-slate-500 leading-relaxed">${c.desc}</p>
+                    </button>
+                `;
+            }).join('');
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeLanguageModal() {
+            const modal = document.getElementById('lang-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        document.getElementById('lang-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'lang-modal') closeLanguageModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLanguageModal();
+        });
+
+        let toastTimer = null;
+        function showComingSoon(courseName) {
+            const toast = document.getElementById('home-toast');
+            const text = document.getElementById('home-toast-text');
+            if (!toast || !text) return;
+            text.textContent = courseName + ' đang được phát triển. Bạn có thể trải nghiệm khóa Tiếng Anh (TOEIC) miễn phí ngay hôm nay!';
+            toast.classList.remove('opacity-0', 'translate-y-2');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-2');
+            }, 3500);
+        }
+
+        renderLanguages();
+    </script>
 </body>
 </html>

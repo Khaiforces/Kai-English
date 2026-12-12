@@ -1,6 +1,6 @@
 # Bộ 3 đề TOEIC tự soạn (600 câu) + audio neural TTS + ảnh Part 1
 
-Cập nhật: 12/12/2026 — **Đã chuyển toàn bộ phần TOEIC vào `en/toeic/`** (giữ `assets/images/brand/`, `favicon.ico`, `privacy.html`, `server.js`, `tools/` ở root; root `index.html` chuyển hướng sang `/en/toeic/`).
+Cập nhật: 12/12/2026 — **Đã chuyển toàn bộ phần TOEIC vào `en/toeic/`** (trang chủ `index.html` là trang chọn 7 ngôn ngữ; giữ `assets/images/brand/`, `favicon.ico`, `privacy.html`, `server.js`, `tools/` ở root). **Đã hoàn thành thêm Luyện nghe Level 4 Test 03, Test 04, Test 05** (300 câu, 18 ảnh Part 1 `960×720` grayscale, 534 MP3 neural TTS tại `en/toeic/listening/audio/lv4-test-0{3,4,5}/`, gắn vào `en/toeic/index.html`).
 
 ## Thành phẩm
 

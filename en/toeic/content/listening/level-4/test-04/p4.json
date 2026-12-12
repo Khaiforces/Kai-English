@@ -1,0 +1,632 @@
+[
+  {
+    "id": 71,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Dr. Takahashi. This is Daniel Park from Precision Optics Lab Services calling about the mass spectrometer at Aldergrove Biotech. Our field engineer reviewed your diagnostic logs this morning and confirmed that the vacuum pump assembly needs a full factory rebuild rather than an on-site seal replacement. Unfortunately, that overhaul will take up to ten business days at our central facility. Because I know your toxicology team runs daily solvent screening, I've arranged to ship a calibrated loaner unit by overnight freight at no additional charge under your service agreement. Before I dispatch the courier, please reply to the confirmation email I just sent with the loading dock hours for your West Annex building.",
+    "questionText": "Why is the speaker calling Dr. Takahashi?",
+    "options": [
+      "To schedule an initial diagnostic inspection of a spectrometer",
+      "To explain a repair delay and arrange a temporary replacement",
+      "To request payment for an overdue service agreement",
+      "To notify her that her rebuilt vacuum pump has shipped"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin chào Tiến sĩ Takahashi. Tôi là Daniel Park gọi từ Precision Optics Lab Services liên quan đến máy quang phổ khối tại Aldergrove Biotech. Kỹ sư hiện trường của chúng tôi đã xem nhật ký chẩn đoán của cô sáng nay và xác nhận cụm bơm chân không cần được đại tu toàn bộ tại nhà máy thay vì thay gioăng tại chỗ. Đáng tiếc là quá trình đại tu đó sẽ mất tới mười ngày làm việc tại cơ sở trung tâm của chúng tôi. Vì tôi biết nhóm độc chất học của cô chạy sàng lọc dung môi hằng ngày, tôi đã sắp xếp gửi một máy cho mượn đã hiệu chuẩn qua vận chuyển đêm hoàn toàn miễn phí theo hợp đồng dịch vụ của cô. Trước khi tôi điều xe giao nhận, vui lòng trả lời email xác nhận tôi vừa gửi kèm khung giờ hoạt động bến bốc hàng của tòa nhà West Annex bên cô.\n\nCâu hỏi: Tại sao người nói gọi điện cho Tiến sĩ Takahashi?\n(A) Để đặt lịch kiểm tra chẩn đoán ban đầu cho máy quang phổ\n(B) Để giải thích về việc sửa chữa kéo dài và sắp xếp thiết bị thay thế tạm thời\n(C) Để yêu cầu thanh toán cho một hợp đồng dịch vụ quá hạn\n(D) Để thông báo rằng bơm chân không đã đại tu của cô đã được gửi đi",
+    "explanation": "Người gọi thông báo máy cần đại tu tới 10 ngày làm việc tại nhà máy (repair delay) và đề nghị gửi một máy hiệu chuẩn dùng tạm miễn phí (temporary replacement), khớp với (B). (A) sai vì kỹ sư đã xem nhật ký chẩn đoán rồi; (C) sai vì máy dùng tạm miễn phí theo hợp đồng dịch vụ; (D) sai vì chưa sửa xong.",
+    "vocab": [
+      ["mass spectrometer", "n", "máy quang phổ khối"],
+      ["overhaul", "n", "việc đại tu, sửa chữa toàn diện"],
+      ["toxicology", "n", "độc chất học"]
+    ]
+  },
+  {
+    "id": 72,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Dr. Takahashi. This is Daniel Park from Precision Optics Lab Services calling about the mass spectrometer at Aldergrove Biotech. Our field engineer reviewed your diagnostic logs this morning and confirmed that the vacuum pump assembly needs a full factory rebuild rather than an on-site seal replacement. Unfortunately, that overhaul will take up to ten business days at our central facility. Because I know your toxicology team runs daily solvent screening, I've arranged to ship a calibrated loaner unit by overnight freight at no additional charge under your service agreement. Before I dispatch the courier, please reply to the confirmation email I just sent with the loading dock hours for your West Annex building.",
+    "questionText": "What did the field engineer determine about the equipment?",
+    "options": [
+      "It requires extensive repair work off-site.",
+      "Its diagnostic software needs a security update.",
+      "It was damaged during recent solvent screening.",
+      "Its rubber seals can be replaced immediately on-site."
+    ],
+    "correct": "A",
+    "translation": "Bản dịch bài nói:\nXin chào Tiến sĩ Takahashi. Tôi là Daniel Park gọi từ Precision Optics Lab Services liên quan đến máy quang phổ khối tại Aldergrove Biotech. Kỹ sư hiện trường của chúng tôi đã xem nhật ký chẩn đoán của cô sáng nay và xác nhận cụm bơm chân không cần được đại tu toàn bộ tại nhà máy thay vì thay gioăng tại chỗ. Đáng tiếc là quá trình đại tu đó sẽ mất tới mười ngày làm việc tại cơ sở trung tâm của chúng tôi. Vì tôi biết nhóm độc chất học của cô chạy sàng lọc dung môi hằng ngày, tôi đã sắp xếp gửi một máy cho mượn đã hiệu chuẩn qua vận chuyển đêm hoàn toàn miễn phí theo hợp đồng dịch vụ của cô. Trước khi tôi điều xe giao nhận, vui lòng trả lời email xác nhận tôi vừa gửi kèm khung giờ hoạt động bến bốc hàng của tòa nhà West Annex bên cô.\n\nCâu hỏi: Kỹ sư hiện trường đã kết luận điều gì về thiết bị?\n(A) Nó cần được sửa chữa chuyên sâu bên ngoài cơ sở.\n(B) Phần mềm chẩn đoán của nó cần bản cập nhật bảo mật.\n(C) Nó bị hỏng trong quá trình sàng lọc dung môi gần đây.\n(D) Gioăng cao su của nó có thể thay ngay tại chỗ.",
+    "explanation": "Kỹ sư xác nhận cụm bơm chân không 'needs a full factory rebuild rather than an on-site seal replacement' (cần đại tu toàn bộ tại nhà máy thay vì thay gioăng tại chỗ), được paraphrase thành 'extensive repair work off-site' ở (A). (D) trái ngược hoàn toàn với bài nói.",
+    "vocab": [
+      ["diagnostic log", "n", "nhật ký dữ liệu chẩn đoán"],
+      ["on-site", "adj/adv", "ngay tại chỗ, tại hiện trường"],
+      ["solvent screening", "n", "sàng lọc dung môi"]
+    ]
+  },
+  {
+    "id": 73,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Dr. Takahashi. This is Daniel Park from Precision Optics Lab Services calling about the mass spectrometer at Aldergrove Biotech. Our field engineer reviewed your diagnostic logs this morning and confirmed that the vacuum pump assembly needs a full factory rebuild rather than an on-site seal replacement. Unfortunately, that overhaul will take up to ten business days at our central facility. Because I know your toxicology team runs daily solvent screening, I've arranged to ship a calibrated loaner unit by overnight freight at no additional charge under your service agreement. Before I dispatch the courier, please reply to the confirmation email I just sent with the loading dock hours for your West Annex building.",
+    "questionText": "What is Dr. Takahashi asked to provide via email?",
+    "options": [
+      "A signed waiver for overnight shipping insurance",
+      "The operating schedule of her building's delivery dock",
+      "A list of solvents used in daily toxicology tests",
+      "Authorization to charge her department's budget"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin chào Tiến sĩ Takahashi. Tôi là Daniel Park gọi từ Precision Optics Lab Services liên quan đến máy quang phổ khối tại Aldergrove Biotech. Kỹ sư hiện trường của chúng tôi đã xem nhật ký chẩn đoán của cô sáng nay và xác nhận cụm bơm chân không cần được đại tu toàn bộ tại nhà máy thay vì thay gioăng tại chỗ. Đáng tiếc là quá trình đại tu đó sẽ mất tới mười ngày làm việc tại cơ sở trung tâm của chúng tôi. Vì tôi biết nhóm độc chất học của cô chạy sàng lọc dung môi hằng ngày, tôi đã sắp xếp gửi một máy cho mượn đã hiệu chuẩn qua vận chuyển đêm hoàn toàn miễn phí theo hợp đồng dịch vụ của cô. Trước khi tôi điều xe giao nhận, vui lòng trả lời email xác nhận tôi vừa gửi kèm khung giờ hoạt động bến bốc hàng của tòa nhà West Annex bên cô.\n\nCâu hỏi: Tiến sĩ Takahashi được yêu cầu cung cấp thông tin gì qua email?\n(A) Giấy miễn trừ đã ký cho bảo hiểm vận chuyển qua đêm\n(B) Lịch hoạt động bến nhận hàng của tòa nhà bên cô\n(C) Danh sách dung môi dùng trong các xét nghiệm độc chất hằng ngày\n(D) Giấy ủy quyền trừ tiền ngân sách phòng ban của cô",
+    "explanation": "Ở câu cuối, người nói dặn 'please reply to the confirmation email I just sent with the loading dock hours for your West Annex building', khớp với 'The operating schedule of her building's delivery dock' ở (B).",
+    "vocab": [
+      ["overnight freight", "n", "vận chuyển hàng hóa qua đêm"],
+      ["loading dock", "n", "bến bốc dỡ hàng hóa"],
+      ["service agreement", "n", "hợp đồng bảo trì/dịch vụ"]
+    ]
+  },
+  {
+    "id": 74,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following airport announcement:",
+    "audioScript": "May I have your attention, please, passengers booked on Meridian Air Flight 604 to Montreal. Because an incoming aircraft required an unscheduled tire inspection, your departure has been relocated from Gate 14 to Gate 22 at the far end of Concourse West. Boarding will begin in twenty minutes, starting with business-class travelers and loyalty members in Priority Group 1. As today's flight is completely full, passengers carrying large wheeled bags are encouraged to check them free of charge right at the Gate 22 podium so our cabin crew can close the overhead bins on schedule. Please have your boarding pass and government-issued photo identification ready before joining the queue.",
+    "questionText": "Why was the departure gate changed for Flight 604?",
+    "options": [
+      "Strong crosswinds closed Concourse West.",
+      "An arriving airplane needed an unscheduled maintenance check.",
+      "Security screening at Gate 14 caused long lines.",
+      "A larger jet was substituted to accommodate extra passengers."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin quý khách đặt vé trên Chuyến bay 604 của hãng Meridian Air đi Montreal vui lòng chú ý. Vì một máy bay vừa hạ cánh cần kiểm tra lốp đột xuất, chuyến khởi hành của quý khách đã được chuyển từ Cửa 14 sang Cửa 22 ở cuối sảnh Concourse West. Việc lên máy bay sẽ bắt đầu sau hai mươi phút nữa, khởi đầu với hành khách hạng thương gia và hội viên thân thiết thuộc Nhóm ưu tiên 1. Do chuyến bay hôm nay đã kín chỗ hoàn toàn, những hành khách mang túi kéo cỡ lớn được khuyến khích ký gửi miễn phí ngay tại quầy Cửa 22 để tiếp viên có thể đóng khoang hành lý phía trên đúng giờ. Vui lòng chuẩn bị sẵn thẻ lên máy bay và giấy tờ tùy thân có ảnh trước khi xếp hàng.\n\nCâu hỏi: Tại sao cửa khởi hành của Chuyến bay 604 lại bị thay đổi?\n(A) Gió ngang mạnh đã làm đóng cửa sảnh Concourse West.\n(B) Một máy bay đến cần được kiểm tra bảo dưỡng đột xuất.\n(C) Kiểm tra an ninh tại Cửa 14 gây ra hàng dài chờ đợi.\n(D) Một máy bay lớn hơn được thay thế để chở thêm khách.",
+    "explanation": "Thông báo nêu rõ lý do đổi cửa từ Cửa 14 sang Cửa 22 là 'an incoming aircraft required an unscheduled tire inspection' (một máy bay đến cần kiểm tra lốp ngoài kế hoạch), được paraphrase thành (B). (A), (C), (D) không được đề cập.",
+    "vocab": [
+      ["relocate", "v", "dời sang vị trí khác"],
+      ["unscheduled", "adj", "đột xuất, ngoài lịch trình"],
+      ["overhead bin", "n", "khoang để hành lý phía trên ghế máy bay"]
+    ]
+  },
+  {
+    "id": 75,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following airport announcement:",
+    "audioScript": "May I have your attention, please, passengers booked on Meridian Air Flight 604 to Montreal. Because an incoming aircraft required an unscheduled tire inspection, your departure has been relocated from Gate 14 to Gate 22 at the far end of Concourse West. Boarding will begin in twenty minutes, starting with business-class travelers and loyalty members in Priority Group 1. As today's flight is completely full, passengers carrying large wheeled bags are encouraged to check them free of charge right at the Gate 22 podium so our cabin crew can close the overhead bins on schedule. Please have your boarding pass and government-issued photo identification ready before joining the queue.",
+    "questionText": "What are travelers with large carry-on bags invited to do?",
+    "options": [
+      "Store them beneath the seats in front of them",
+      "Pay a reduced luggage fee at the ticket counter",
+      "Check them at the gate without paying an extra fee",
+      "Board ahead of Priority Group 1 passengers"
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nXin quý khách đặt vé trên Chuyến bay 604 của hãng Meridian Air đi Montreal vui lòng chú ý. Vì một máy bay vừa hạ cánh cần kiểm tra lốp đột xuất, chuyến khởi hành của quý khách đã được chuyển từ Cửa 14 sang Cửa 22 ở cuối sảnh Concourse West. Việc lên máy bay sẽ bắt đầu sau hai mươi phút nữa, khởi đầu với hành khách hạng thương gia và hội viên thân thiết thuộc Nhóm ưu tiên 1. Do chuyến bay hôm nay đã kín chỗ hoàn toàn, những hành khách mang túi kéo cỡ lớn được khuyến khích ký gửi miễn phí ngay tại quầy Cửa 22 để tiếp viên có thể đóng khoang hành lý phía trên đúng giờ. Vui lòng chuẩn bị sẵn thẻ lên máy bay và giấy tờ tùy thân có ảnh trước khi xếp hàng.\n\nCâu hỏi: Hành khách mang hành lý xách tay cỡ lớn được khuyến khích làm gì?\n(A) Cất chúng bên dưới ghế ngồi phía trước\n(B) Trả mức phí hành lý giảm giá tại quầy vé\n(C) Ký gửi chúng ngay tại cửa lên máy bay mà không mất thêm phí\n(D) Lên máy bay trước hành khách Nhóm ưu tiên 1",
+    "explanation": "Thông báo khuyến khích hành khách mang túi kéo cỡ lớn 'check them free of charge right at the Gate 22 podium' (ký gửi miễn phí ngay tại bục Cửa 22), khớp với (C). (B) sai vì hoàn toàn miễn phí.",
+    "vocab": [
+      ["podium", "n", "quầy/bục làm thủ tục tại cửa lên máy bay"],
+      ["free of charge", "phr", "hoàn toàn miễn phí"],
+      ["loyalty member", "n", "hội viên khách hàng thân thiết"]
+    ]
+  },
+  {
+    "id": 76,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following airport announcement:",
+    "audioScript": "May I have your attention, please, passengers booked on Meridian Air Flight 604 to Montreal. Because an incoming aircraft required an unscheduled tire inspection, your departure has been relocated from Gate 14 to Gate 22 at the far end of Concourse West. Boarding will begin in twenty minutes, starting with business-class travelers and loyalty members in Priority Group 1. As today's flight is completely full, passengers carrying large wheeled bags are encouraged to check them free of charge right at the Gate 22 podium so our cabin crew can close the overhead bins on schedule. Please have your boarding pass and government-issued photo identification ready before joining the queue.",
+    "questionText": "What should passengers prepare before lining up to board?",
+    "options": [
+      "A customs declaration form for Montreal",
+      "Their boarding pass and official photo ID",
+      "A printed receipt for checked suitcases",
+      "A priority upgrade voucher"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin quý khách đặt vé trên Chuyến bay 604 của hãng Meridian Air đi Montreal vui lòng chú ý. Vì một máy bay vừa hạ cánh cần kiểm tra lốp đột xuất, chuyến khởi hành của quý khách đã được chuyển từ Cửa 14 sang Cửa 22 ở cuối sảnh Concourse West. Việc lên máy bay sẽ bắt đầu sau hai mươi phút nữa, khởi đầu với hành khách hạng thương gia và hội viên thân thiết thuộc Nhóm ưu tiên 1. Do chuyến bay hôm nay đã kín chỗ hoàn toàn, những hành khách mang túi kéo cỡ lớn được khuyến khích ký gửi miễn phí ngay tại quầy Cửa 22 để tiếp viên có thể đóng khoang hành lý phía trên đúng giờ. Vui lòng chuẩn bị sẵn thẻ lên máy bay và giấy tờ tùy thân có ảnh trước khi xếp hàng.\n\nCâu hỏi: Hành khách nên chuẩn bị gì trước khi xếp hàng lên máy bay?\n(A) Tờ khai hải quan cho chặng Montreal\n(B) Thẻ lên máy bay và giấy tờ tùy thân có ảnh chính thức\n(C) Biên lai in sẵn cho hành lý ký gửi\n(D) Phiếu nâng hạng ưu tiên",
+    "explanation": "Câu cuối cùng dặn 'Please have your boarding pass and government-issued photo identification ready before joining the queue', khớp với (B).",
+    "vocab": [
+      ["boarding pass", "n", "thẻ lên máy bay"],
+      ["identification", "n", "giấy tờ tùy thân"],
+      ["on schedule", "phr", "đúng lịch trình"]
+    ]
+  },
+  {
+    "id": 77,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following factory briefing:",
+    "audioScript": "Good morning, everyone on the custom millwork floor. Before we power up the routing machines for the morning shift, I want to walk through two updates from yesterday's plant safety audit. First, our new cyclone dust-collection system is now tied into every table saw and planer in Bay 3, so please verify that the blast gate beside your workstation is slid open before making any cuts. Second, starting today, all operators handling rough-sawn walnut planks must wear cut-resistant gloves alongside standard eye and hearing protection. Fresh pairs in all sizes have been stocked inside the supply locker by the freight elevator. Let's keep zero lost-time incidents this quarter.",
+    "questionText": "Who is the intended audience for this briefing?",
+    "options": [
+      "Plant safety auditors from headquarters",
+      "Woodworking machine operators in a factory",
+      "Warehouse drivers operating freight elevators",
+      "Sales representatives for custom furniture"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng toàn thể anh chị em tại phân xưởng gia công gỗ theo yêu cầu. Trước khi bật máy phay cho ca sáng, tôi muốn điểm qua hai cập nhật từ đợt kiểm tra an toàn nhà máy hôm qua. Thứ nhất, hệ thống hút bụi xoáy mới của chúng ta hiện đã kết nối tới từng máy cưa bàn và máy bào tại Khoang 3, vì vậy vui lòng kiểm tra cửa van hút bụi cạnh vị trí làm việc đã được kéo mở trước khi thực hiện bất kỳ đường cắt nào. Thứ hai, bắt đầu từ hôm nay, tất cả công nhân vận hành xử lý ván gỗ óc chó xẻ thô phải đeo găng tay chống cắt cùng với kính bảo hộ và chụp tai chống ồn tiêu chuẩn. Găng tay mới đủ kích cỡ đã được bổ sung vào tủ vật tư cạnh thang máy chở hàng. Hãy giữ vững thành tích không có tai nạn mất ngày công nào trong quý này nhé.\n\nCâu hỏi: Đối tượng người nghe của buổi phổ biến ngắn này là ai?\n(A) Các thanh tra an toàn nhà máy từ trụ sở chính\n(B) Công nhân vận hành máy gia công gỗ trong nhà máy\n(C) Tài xế kho vận hành thang máy chở hàng\n(D) Nhân viên kinh doanh đồ nội thất đặt riêng",
+    "explanation": "Người nói gọi người nghe là 'everyone on the custom millwork floor' và nhắc đến máy phay ('routing machines'), máy cưa bàn ('table saw'), máy bào ('planer') và xử lý ván gỗ óc chó, chứng tỏ đây là công nhân vận hành máy chế biến gỗ, khớp với (B).",
+    "vocab": [
+      ["millwork", "n", "gia công sản phẩm gỗ xây dựng/nội thất"],
+      ["dust-collection system", "n", "hệ thống hút bụi công nghiệp"],
+      ["cut-resistant", "adj", "chống cắt, chống đứt tay"]
+    ]
+  },
+  {
+    "id": 78,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following factory briefing:",
+    "audioScript": "Good morning, everyone on the custom millwork floor. Before we power up the routing machines for the morning shift, I want to walk through two updates from yesterday's plant safety audit. First, our new cyclone dust-collection system is now tied into every table saw and planer in Bay 3, so please verify that the blast gate beside your workstation is slid open before making any cuts. Second, starting today, all operators handling rough-sawn walnut planks must wear cut-resistant gloves alongside standard eye and hearing protection. Fresh pairs in all sizes have been stocked inside the supply locker by the freight elevator. Let's keep zero lost-time incidents this quarter.",
+    "questionText": "What should workers check before cutting wood in Bay 3?",
+    "options": [
+      "That the blast gate at their station is open",
+      "That the freight elevator doors are locked",
+      "That the walnut planks are free of moisture",
+      "That the planer blades have been sharpened"
+    ],
+    "correct": "A",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng toàn thể anh chị em tại phân xưởng gia công gỗ theo yêu cầu. Trước khi bật máy phay cho ca sáng, tôi muốn điểm qua hai cập nhật từ đợt kiểm tra an toàn nhà máy hôm qua. Thứ nhất, hệ thống hút bụi xoáy mới của chúng ta hiện đã kết nối tới từng máy cưa bàn và máy bào tại Khoang 3, vì vậy vui lòng kiểm tra cửa van hút bụi cạnh vị trí làm việc đã được kéo mở trước khi thực hiện bất kỳ đường cắt nào. Thứ hai, bắt đầu từ hôm nay, tất cả công nhân vận hành xử lý ván gỗ óc chó xẻ thô phải đeo găng tay chống cắt cùng với kính bảo hộ và chụp tai chống ồn tiêu chuẩn. Găng tay mới đủ kích cỡ đã được bổ sung vào tủ vật tư cạnh thang máy chở hàng. Hãy giữ vững thành tích không có tai nạn mất ngày công nào trong quý này nhé.\n\nCâu hỏi: Công nhân cần kiểm tra điều gì trước khi cắt gỗ tại Khoang 3?\n(A) Rằng cửa van hút bụi tại vị trí làm việc đã mở\n(B) Rằng cửa thang máy chở hàng đã được khóa\n(C) Rằng các tấm ván gỗ óc chó không còn ẩm\n(D) Rằng lưỡi máy bào đã được mài sắc",
+    "explanation": "Người nói dặn rõ 'please verify that the blast gate beside your workstation is slid open before making any cuts', khớp với (A).",
+    "vocab": [
+      ["blast gate", "n", "cửa van chặn/mở ống hút bụi"],
+      ["planer", "n", "máy bào gỗ"],
+      ["workstation", "n", "vị trí/bàn làm việc"]
+    ]
+  },
+  {
+    "id": 79,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following factory briefing:",
+    "audioScript": "Good morning, everyone on the custom millwork floor. Before we power up the routing machines for the morning shift, I want to walk through two updates from yesterday's plant safety audit. First, our new cyclone dust-collection system is now tied into every table saw and planer in Bay 3, so please verify that the blast gate beside your workstation is slid open before making any cuts. Second, starting today, all operators handling rough-sawn walnut planks must wear cut-resistant gloves alongside standard eye and hearing protection. Fresh pairs in all sizes have been stocked inside the supply locker by the freight elevator. Let's keep zero lost-time incidents this quarter.",
+    "questionText": "Where can employees find the newly stocked safety gloves?",
+    "options": [
+      "At the plant safety audit office",
+      "Inside a storage locker near the freight elevator",
+      "On top of the routing machines in Bay 3",
+      "At the main security check-in desk"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng toàn thể anh chị em tại phân xưởng gia công gỗ theo yêu cầu. Trước khi bật máy phay cho ca sáng, tôi muốn điểm qua hai cập nhật từ đợt kiểm tra an toàn nhà máy hôm qua. Thứ nhất, hệ thống hút bụi xoáy mới của chúng ta hiện đã kết nối tới từng máy cưa bàn và máy bào tại Khoang 3, vì vậy vui lòng kiểm tra cửa van hút bụi cạnh vị trí làm việc đã được kéo mở trước khi thực hiện bất kỳ đường cắt nào. Thứ hai, bắt đầu từ hôm nay, tất cả công nhân vận hành xử lý ván gỗ óc chó xẻ thô phải đeo găng tay chống cắt cùng với kính bảo hộ và chụp tai chống ồn tiêu chuẩn. Găng tay mới đủ kích cỡ đã được bổ sung vào tủ vật tư cạnh thang máy chở hàng. Hãy giữ vững thành tích không có tai nạn mất ngày công nào trong quý này nhé.\n\nCâu hỏi: Nhân viên có thể tìm thấy găng tay bảo hộ mới bổ sung ở đâu?\n(A) Tại văn phòng kiểm tra an toàn nhà máy\n(B) Bên trong tủ vật tư gần thang máy chở hàng\n(C) Trên nóc các máy phay tại Khoang 3\n(D) Tại bàn đăng ký an ninh chính",
+    "explanation": "Người nói cho biết 'Fresh pairs in all sizes have been stocked inside the supply locker by the freight elevator', khớp với (B).",
+    "vocab": [
+      ["rough-sawn", "adj", "xẻ thô (gỗ chưa bào nhẵn)"],
+      ["supply locker", "n", "tủ đựng vật tư bảo hộ"],
+      ["lost-time incident", "n", "tai nạn lao động gây nghỉ việc"]
+    ]
+  },
+  {
+    "id": 80,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide talk:",
+    "audioScript": "Welcome, researchers, to the Whitmore Civic Library's Special Collections Wing. I'm glad you've joined today's orientation before requesting archival materials. Because many of our botanical atlases and civic ledgers date back to the 1780s, please leave backpacks, water bottles, and ink pens inside the complimentary lockers outside the glass doors—only laptops, tablets, and pencils are permitted at the reading tables. When you submit a call slip at the reference counter, our archivists retrieve items from the climate-controlled vault every half hour on the hour and half-hour. Feel free to photograph non-fragile pages without flash, and please place volumes on the foam book cradles provided rather than flattening spines onto the desks.",
+    "questionText": "Who is the speaker addressing?",
+    "options": [
+      "Library volunteers learning how to shelve new arrivals",
+      "Researchers attending an orientation for an archive room",
+      "Contractors installing climate-control vents in a vault",
+      "Donors touring a newly renovated children's reading hall"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào mừng các nhà nghiên cứu đến với Khu Bộ sưu tập Đặc biệt của Thư viện Công dân Whitmore. Tôi rất vui khi quý vị tham gia buổi định hướng hôm nay trước khi yêu cầu mượn tài liệu lưu trữ. Vì nhiều tập bản đồ thực vật học và sổ sách công dân của chúng tôi có niên đại từ thập niên 1780, vui lòng để lại ba lô, chai nước và bút mực trong tủ khóa miễn phí bên ngoài cửa kính—chỉ máy tính xách tay, máy tính bảng và bút chì được phép mang vào bàn đọc. Khi quý vị nộp phiếu gọi tài liệu tại quầy tra cứu, các chuyên viên lưu trữ sẽ lấy tài liệu từ hầm kiểm soát khí hậu mỗi nửa tiếng vào đúng đầu giờ và rưỡi giờ. Quý vị thoải mái chụp ảnh các trang không dễ rách mà không bật đèn flash, và vui lòng đặt sách lên giá đỡ bằng mút xốp được cung cấp sẵn thay vì ép phẳng gáy sách xuống mặt bàn.\n\nCâu hỏi: Người nói đang phát biểu trước đối tượng nào?\n(A) Tình nguyện viên thư viện học cách xếp sách mới nhập\n(B) Các nhà nghiên cứu tham dự buổi định hướng cho phòng lưu trữ\n(C) Nhà thầu lắp đặt cửa gió kiểm soát khí hậu trong hầm\n(D) Nhà tài trợ tham quan phòng đọc thiếu nhi mới cải tạo",
+    "explanation": "Người nói mở đầu bằng 'Welcome, researchers, to the Whitmore Civic Library's Special Collections Wing. I'm glad you've joined today's orientation before requesting archival materials', khớp với (B).",
+    "vocab": [
+      ["archival material", "n", "tài liệu lưu trữ cổ/quý"],
+      ["call slip", "n", "phiếu yêu cầu rút tài liệu lưu trữ"],
+      ["book cradle", "n", "giá đỡ sách chuyên dụng bảo vệ gáy sách"]
+    ]
+  },
+  {
+    "id": 81,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide talk:",
+    "audioScript": "Welcome, researchers, to the Whitmore Civic Library's Special Collections Wing. I'm glad you've joined today's orientation before requesting archival materials. Because many of our botanical atlases and civic ledgers date back to the 1780s, please leave backpacks, water bottles, and ink pens inside the complimentary lockers outside the glass doors—only laptops, tablets, and pencils are permitted at the reading tables. When you submit a call slip at the reference counter, our archivists retrieve items from the climate-controlled vault every half hour on the hour and half-hour. Feel free to photograph non-fragile pages without flash, and please place volumes on the foam book cradles provided rather than flattening spines onto the desks.",
+    "questionText": "Which item is allowed inside the reading room?",
+    "options": [
+      "A reusable water bottle",
+      "A fountain ink pen",
+      "A laptop computer",
+      "A small canvas backpack"
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nChào mừng các nhà nghiên cứu đến với Khu Bộ sưu tập Đặc biệt của Thư viện Công dân Whitmore. Tôi rất vui khi quý vị tham gia buổi định hướng hôm nay trước khi yêu cầu mượn tài liệu lưu trữ. Vì nhiều tập bản đồ thực vật học và sổ sách công dân của chúng tôi có niên đại từ thập niên 1780, vui lòng để lại ba lô, chai nước và bút mực trong tủ khóa miễn phí bên ngoài cửa kính—chỉ máy tính xách tay, máy tính bảng và bút chì được phép mang vào bàn đọc. Khi quý vị nộp phiếu gọi tài liệu tại quầy tra cứu, các chuyên viên lưu trữ sẽ lấy tài liệu từ hầm kiểm soát khí hậu mỗi nửa tiếng vào đúng đầu giờ và rưỡi giờ. Quý vị thoải mái chụp ảnh các trang không dễ rách mà không bật đèn flash, và vui lòng đặt sách lên giá đỡ bằng mút xốp được cung cấp sẵn thay vì ép phẳng gáy sách xuống mặt bàn.\n\nCâu hỏi: Vật dụng nào được phép mang vào bên trong phòng đọc?\n(A) Chai nước tái sử dụng\n(B) Bút máy mực nước\n(C) Máy tính xách tay\n(D) Ba lô vải nhỏ",
+    "explanation": "Người nói nêu rõ 'only laptops, tablets, and pencils are permitted at the reading tables', còn ba lô, chai nước và bút mực phải cất ở tủ bên ngoài, khớp với (C).",
+    "vocab": [
+      ["complimentary", "adj", "miễn phí"],
+      ["permit", "v", "cho phép"],
+      ["archivist", "n", "chuyên viên lưu trữ tài liệu"]
+    ]
+  },
+  {
+    "id": 82,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide talk:",
+    "audioScript": "Welcome, researchers, to the Whitmore Civic Library's Special Collections Wing. I'm glad you've joined today's orientation before requesting archival materials. Because many of our botanical atlases and civic ledgers date back to the 1780s, please leave backpacks, water bottles, and ink pens inside the complimentary lockers outside the glass doors—only laptops, tablets, and pencils are permitted at the reading tables. When you submit a call slip at the reference counter, our archivists retrieve items from the climate-controlled vault every half hour on the hour and half-hour. Feel free to photograph non-fragile pages without flash, and please place volumes on the foam book cradles provided rather than flattening spines onto the desks.",
+    "questionText": "Why should visitors use the foam book cradles?",
+    "options": [
+      "To improve lighting for flash photography",
+      "To avoid damaging the bindings of old books",
+      "To keep call slips organized beside each volume",
+      "To protect wooden tables from ink stains"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào mừng các nhà nghiên cứu đến với Khu Bộ sưu tập Đặc biệt của Thư viện Công dân Whitmore. Tôi rất vui khi quý vị tham gia buổi định hướng hôm nay trước khi yêu cầu mượn tài liệu lưu trữ. Vì nhiều tập bản đồ thực vật học và sổ sách công dân của chúng tôi có niên đại từ thập niên 1780, vui lòng để lại ba lô, chai nước và bút mực trong tủ khóa miễn phí bên ngoài cửa kính—chỉ máy tính xách tay, máy tính bảng và bút chì được phép mang vào bàn đọc. Khi quý vị nộp phiếu gọi tài liệu tại quầy tra cứu, các chuyên viên lưu trữ sẽ lấy tài liệu từ hầm kiểm soát khí hậu mỗi nửa tiếng vào đúng đầu giờ và rưỡi giờ. Quý vị thoải mái chụp ảnh các trang không dễ rách mà không bật đèn flash, và vui lòng đặt sách lên giá đỡ bằng mút xốp được cung cấp sẵn thay vì ép phẳng gáy sách xuống mặt bàn.\n\nCâu hỏi: Tại sao khách tham quan nên sử dụng giá đỡ sách bằng mút xốp?\n(A) Để tăng độ sáng khi chụp ảnh có đèn flash\n(B) Để tránh làm hỏng phần gáy của những cuốn sách cổ\n(C) Để giữ phiếu gọi sách gọn gàng bên cạnh mỗi tập sách\n(D) Để bảo vệ bàn gỗ khỏi vết mực",
+    "explanation": "Người nói yêu cầu đặt sách lên giá đỡ mút xốp 'rather than flattening spines onto the desks' (thay vì ép phẳng gáy sách lên mặt bàn), tức là nhằm bảo vệ gáy sách cổ không bị hư hại, khớp với (B). (A) sai vì cấm dùng đèn flash.",
+    "vocab": [
+      ["fragile", "adj", "mỏng manh, dễ hư hỏng"],
+      ["spine", "n", "gáy sách"],
+      ["retrieve", "v", "lấy ra, truy xuất lại"]
+    ]
+  },
+  {
+    "id": 83,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following exhibition announcement:",
+    "audioScript": "Good afternoon, attendees and exhibitors at the Northwood Robotics & Automation Expo. Please note an important schedule adjustment for this afternoon's program. Due to an unexpected flight cancellation out of Seattle, keynote speaker Dr. Helena Vargas will not arrive in time for her one-thirty lecture on warehouse drone navigation. That session has been moved to four o'clock in Main Auditorium 2. Filling the one-thirty slot instead is an interactive panel on battery thermal management in Seminar Room 4. Meanwhile, remember that our complimentary espresso bar near Booth 110 remains open until five, and badge-scanning kiosks at each doorway will automatically enter you into this evening's hardware raffle.",
+    "questionText": "What caused the change in this afternoon's conference schedule?",
+    "options": [
+      "Audio equipment in Main Auditorium 2 malfunctioned.",
+      "A keynote speaker experienced air-travel disruption.",
+      "Too many attendees registered for Seminar Room 4.",
+      "Exhibitors requested extra time for drone demonstrations."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin chào buổi chiều quý đại biểu và các đơn vị triển lãm tại Hội chợ Robot & Tự động hóa Northwood. Vui lòng lưu ý một điều chỉnh lịch trình quan trọng cho chương trình chiều nay. Do một chuyến bay từ Seattle bị hủy đột xuất, diễn giả chính Tiến sĩ Helena Vargas sẽ không kịp có mặt cho bài thuyết trình lúc một giờ ba mươi về điều hướng drone trong kho hàng. Phiên đó đã được chuyển sang bốn giờ chiều tại Hội trường chính số 2. Thay vào khung giờ một giờ ba mươi sẽ là tọa đàm tương tác về quản lý nhiệt pin tại Phòng hội thảo số 4. Trong lúc đó, xin nhớ quầy espresso miễn phí gần Gian hàng 110 vẫn mở cửa đến năm giờ, và các ki-ốt quét thẻ tại mỗi cửa ra vào sẽ tự động đưa bạn vào danh sách bốc thăm trúng thưởng phần cứng tối nay.\n\nCâu hỏi: Điều gì đã gây ra sự thay đổi trong lịch trình hội nghị chiều nay?\n(A) Thiết bị âm thanh tại Hội trường chính số 2 gặp sự cố.\n(B) Một diễn giả chính gặp trục trặc chuyến bay.\n(C) Quá nhiều người tham dự đăng ký vào Phòng hội thảo số 4.\n(D) Các đơn vị triển lãm yêu cầu thêm thời gian trình diễn drone.",
+    "explanation": "Thông báo giải thích lý do là 'Due to an unexpected flight cancellation out of Seattle, keynote speaker Dr. Helena Vargas will not arrive in time' (do hủy chuyến bay đột xuất từ Seattle nên diễn giả chính không tới kịp), được paraphrase thành (B).",
+    "vocab": [
+      ["keynote speaker", "n", "diễn giả chính của hội nghị"],
+      ["thermal management", "n", "quản lý nhiệt"],
+      ["raffle", "n", "chương trình bốc thăm trúng thưởng"]
+    ]
+  },
+  {
+    "id": 84,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following exhibition announcement:",
+    "audioScript": "Good afternoon, attendees and exhibitors at the Northwood Robotics & Automation Expo. Please note an important schedule adjustment for this afternoon's program. Due to an unexpected flight cancellation out of Seattle, keynote speaker Dr. Helena Vargas will not arrive in time for her one-thirty lecture on warehouse drone navigation. That session has been moved to four o'clock in Main Auditorium 2. Filling the one-thirty slot instead is an interactive panel on battery thermal management in Seminar Room 4. Meanwhile, remember that our complimentary espresso bar near Booth 110 remains open until five, and badge-scanning kiosks at each doorway will automatically enter you into this evening's hardware raffle.",
+    "questionText": "What will take place at one-thirty in Seminar Room 4?",
+    "options": [
+      "A lecture on warehouse drone navigation",
+      "A discussion on controlling battery heat",
+      "An awards ceremony for top exhibitors",
+      "A live drawing for the hardware raffle"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin chào buổi chiều quý đại biểu và các đơn vị triển lãm tại Hội chợ Robot & Tự động hóa Northwood. Vui lòng lưu ý một điều chỉnh lịch trình quan trọng cho chương trình chiều nay. Do một chuyến bay từ Seattle bị hủy đột xuất, diễn giả chính Tiến sĩ Helena Vargas sẽ không kịp có mặt cho bài thuyết trình lúc một giờ ba mươi về điều hướng drone trong kho hàng. Phiên đó đã được chuyển sang bốn giờ chiều tại Hội trường chính số 2. Thay vào khung giờ một giờ ba mươi sẽ là tọa đàm tương tác về quản lý nhiệt pin tại Phòng hội thảo số 4. Trong lúc đó, xin nhớ quầy espresso miễn phí gần Gian hàng 110 vẫn mở cửa đến năm giờ, và các ki-ốt quét thẻ tại mỗi cửa ra vào sẽ tự động đưa bạn vào danh sách bốc thăm trúng thưởng phần cứng tối nay.\n\nCâu hỏi: Hoạt động nào sẽ diễn ra lúc một giờ ba mươi tại Phòng hội thảo số 4?\n(A) Bài thuyết trình về điều hướng drone trong kho\n(B) Buổi thảo luận về kiểm soát nhiệt độ pin\n(C) Lễ trao giải cho các đơn vị triển lãm xuất sắc\n(D) Lễ bốc thăm trực tiếp cho phần thưởng phần cứng",
+    "explanation": "Khung giờ 1:30 được lấp bằng 'an interactive panel on battery thermal management in Seminar Room 4', được diễn đạt lại thành 'A discussion on controlling battery heat' ở (B). (A) đã bị dời sang 4:00 chiều.",
+    "vocab": [
+      ["interactive panel", "n", "phiên tọa đàm tương tác"],
+      ["slot", "n", "khung giờ trong chương trình"],
+      ["navigation", "n", "điều hướng, dẫn đường"]
+    ]
+  },
+  {
+    "id": 85,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following exhibition announcement:",
+    "audioScript": "Good afternoon, attendees and exhibitors at the Northwood Robotics & Automation Expo. Please note an important schedule adjustment for this afternoon's program. Due to an unexpected flight cancellation out of Seattle, keynote speaker Dr. Helena Vargas will not arrive in time for her one-thirty lecture on warehouse drone navigation. That session has been moved to four o'clock in Main Auditorium 2. Filling the one-thirty slot instead is an interactive panel on battery thermal management in Seminar Room 4. Meanwhile, remember that our complimentary espresso bar near Booth 110 remains open until five, and badge-scanning kiosks at each doorway will automatically enter you into this evening's hardware raffle.",
+    "questionText": "How can attendees participate in tonight's raffle?",
+    "options": [
+      "By purchasing a beverage near Booth 110",
+      "By filling out a paper ticket at the registration desk",
+      "By scanning their event badges at room entrances",
+      "By submitting questions during the four o'clock lecture"
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nXin chào buổi chiều quý đại biểu và các đơn vị triển lãm tại Hội chợ Robot & Tự động hóa Northwood. Vui lòng lưu ý một điều chỉnh lịch trình quan trọng cho chương trình chiều nay. Do một chuyến bay từ Seattle bị hủy đột xuất, diễn giả chính Tiến sĩ Helena Vargas sẽ không kịp có mặt cho bài thuyết trình lúc một giờ ba mươi về điều hướng drone trong kho hàng. Phiên đó đã được chuyển sang bốn giờ chiều tại Hội trường chính số 2. Thay vào khung giờ một giờ ba mươi sẽ là tọa đàm tương tác về quản lý nhiệt pin tại Phòng hội thảo số 4. Trong lúc đó, xin nhớ quầy espresso miễn phí gần Gian hàng 110 vẫn mở cửa đến năm giờ, và các ki-ốt quét thẻ tại mỗi cửa ra vào sẽ tự động đưa bạn vào danh sách bốc thăm trúng thưởng phần cứng tối nay.\n\nCâu hỏi: Người tham dự có thể tham gia chương trình bốc thăm tối nay bằng cách nào?\n(A) Bằng cách mua đồ uống gần Gian hàng 110\n(B) Bằng cách điền phiếu giấy tại bàn đăng ký\n(C) Bằng cách quét thẻ tham dự sự kiện tại cửa các phòng\n(D) Bằng cách gửi câu hỏi trong bài giảng lúc bốn giờ",
+    "explanation": "Thông báo nói 'badge-scanning kiosks at each doorway will automatically enter you into this evening's hardware raffle', khớp với (C). (A) sai vì quầy cà phê espresso miễn phí và không liên quan tới bốc thăm.",
+    "vocab": [
+      ["badge-scanning kiosk", "n", "ki-ốt quét thẻ đại biểu"],
+      ["doorway", "n", "lối cửa ra vào"],
+      ["attendee", "n", "người tham dự sự kiện"]
+    ]
+  },
+  {
+    "id": 86,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following financial briefing:",
+    "audioScript": "Thank you for joining Harborview Asset Management's third-quarter fixed-income webinar. Before we open the line for analyst questions, let's examine how regional energy bonds performed between July and September. While short-term treasury yields fluctuated sharply, high-grade utility bonds held steady thanks to long-term municipal power contracts. Still, one figure on Slide 14 surprised several clients: our cash reserve climbed to fourteen percent of total assets. I know some of you are wondering why we didn't deploy that capital immediately into five-year notes. With central bank policymakers meeting next Thursday, locking into fixed coupons today could easily look shortsighted a week from now. Instead, we'll rebalance incrementally once rate guidance becomes clearer.",
+    "questionText": "What type of investments performed steadily during the third quarter?",
+    "options": [
+      "Short-term government treasury bills",
+      "High-grade utility company bonds",
+      "International currency futures",
+      "Five-year technology startup notes"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCảm ơn quý vị đã tham gia hội thảo trực tuyến quý ba về thu nhập cố định của Harborview Asset Management. Trước khi mở đường dây cho câu hỏi từ các nhà phân tích, hãy xem xét diễn biến của trái phiếu năng lượng khu vực từ tháng Bảy đến tháng Chín. Trong khi lợi suất trái phiếu kho bạc ngắn hạn biến động mạnh, trái phiếu doanh nghiệp tiện ích hạng cao vẫn giữ vững ổn định nhờ các hợp đồng điện lực đô thị dài hạn. Tuy nhiên, một con số trên Trang 14 khiến nhiều khách hàng ngạc nhiên: dự trữ tiền mặt của chúng tôi tăng lên mười bốn phần trăm tổng tài sản. Tôi biết một số vị đang thắc mắc tại sao chúng tôi không rót ngay số vốn đó vào kỳ phiếu năm năm. Với việc các nhà hoạch định chính sách ngân hàng trung ương họp vào thứ Năm tới, việc khóa chặt lãi suất cố định hôm nay có thể dễ dàng trở nên thiển cận chỉ một tuần nữa. Thay vào đó, chúng tôi sẽ tái cân bằng từng bước khi định hướng lãi suất rõ ràng hơn.\n\nCâu hỏi: Loại hình đầu tư nào đã duy trì ổn định trong quý ba?\n(A) Tín phiếu kho bạc chính phủ ngắn hạn\n(B) Trái phiếu công ty tiện ích xếp hạng cao\n(C) Hợp đồng tương lai tiền tệ quốc tế\n(D) Kỳ phiếu năm năm của công ty khởi nghiệp công nghệ",
+    "explanation": "Người nói khẳng định 'high-grade utility bonds held steady thanks to long-term municipal power contracts' (trái phiếu tiện ích hạng cao giữ ổn định), khớp với (B). (A) sai vì lợi suất kho bạc ngắn hạn biến động mạnh ('fluctuated sharply').",
+    "vocab": [
+      ["fixed-income", "adj/n", "thu nhập cố định (trái phiếu/tiền gửi)"],
+      ["utility bond", "n", "trái phiếu ngành tiện ích (điện/nước)"],
+      ["cash reserve", "n", "quỹ dự trữ tiền mặt"]
+    ]
+  },
+  {
+    "id": 87,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following financial briefing:",
+    "audioScript": "Thank you for joining Harborview Asset Management's third-quarter fixed-income webinar. Before we open the line for analyst questions, let's examine how regional energy bonds performed between July and September. While short-term treasury yields fluctuated sharply, high-grade utility bonds held steady thanks to long-term municipal power contracts. Still, one figure on Slide 14 surprised several clients: our cash reserve climbed to fourteen percent of total assets. I know some of you are wondering why we didn't deploy that capital immediately into five-year notes. With central bank policymakers meeting next Thursday, locking into fixed coupons today could easily look shortsighted a week from now. Instead, we'll rebalance incrementally once rate guidance becomes clearer.",
+    "questionText": "What does the speaker imply when he says, \"locking into fixed coupons today could easily look shortsighted a week from now\"?",
+    "options": [
+      "Interest rates might rise after next week's central bank meeting.",
+      "The firm plans to discontinue fixed-income webinars next month.",
+      "Clients have withdrawn fourteen percent of their assets.",
+      "Five-year notes are no longer sold by regional banks."
+    ],
+    "correct": "A",
+    "translation": "Bản dịch bài nói:\nCảm ơn quý vị đã tham gia hội thảo trực tuyến quý ba về thu nhập cố định của Harborview Asset Management. Trước khi mở đường dây cho câu hỏi từ các nhà phân tích, hãy xem xét diễn biến của trái phiếu năng lượng khu vực từ tháng Bảy đến tháng Chín. Trong khi lợi suất trái phiếu kho bạc ngắn hạn biến động mạnh, trái phiếu doanh nghiệp tiện ích hạng cao vẫn giữ vững ổn định nhờ các hợp đồng điện lực đô thị dài hạn. Tuy nhiên, một con số trên Trang 14 khiến nhiều khách hàng ngạc nhiên: dự trữ tiền mặt của chúng tôi tăng lên mười bốn phần trăm tổng tài sản. Tôi biết một số vị đang thắc mắc tại sao chúng tôi không rót ngay số vốn đó vào kỳ phiếu năm năm. Với việc các nhà hoạch định chính sách ngân hàng trung ương họp vào thứ Năm tới, việc khóa chặt lãi suất cố định hôm nay có thể dễ dàng trở nên thiển cận chỉ một tuần nữa. Thay vào đó, chúng tôi sẽ tái cân bằng từng bước khi định hướng lãi suất rõ ràng hơn.\n\nCâu hỏi: Người nói ngụ ý gì khi nói \"việc khóa chặt lãi suất cố định hôm nay có thể dễ dàng trở nên thiển cận chỉ một tuần nữa\"?\n(A) Lãi suất có thể tăng sau cuộc họp ngân hàng trung ương tuần tới.\n(B) Công ty dự định ngừng các hội thảo thu nhập cố định vào tháng tới.\n(C) Khách hàng đã rút mười bốn phần trăm tổng tài sản của họ.\n(D) Kỳ phiếu năm năm không còn được các ngân hàng khu vực phát hành.",
+    "explanation": "Câu nói này giải thích lý do giữ 14% tiền mặt thay vì mua ngay kỳ phiếu 5 năm trước cuộc họp ngân hàng trung ương tuần tới: nếu lãi suất thay đổi/tăng lên sau cuộc họp, việc khóa mức lãi cố định hiện tại sẽ bị hớ (thiển cận), khớp với (A).",
+    "vocab": [
+      ["deploy capital", "phr", "giải ngân/phân bổ vốn đầu tư"],
+      ["shortsighted", "adj", "thiển cận, thiếu tầm nhìn dài hạn"],
+      ["rebalance", "v", "tái cân bằng danh mục đầu tư"]
+    ]
+  },
+  {
+    "id": 88,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following financial briefing:",
+    "audioScript": "Thank you for joining Harborview Asset Management's third-quarter fixed-income webinar. Before we open the line for analyst questions, let's examine how regional energy bonds performed between July and September. While short-term treasury yields fluctuated sharply, high-grade utility bonds held steady thanks to long-term municipal power contracts. Still, one figure on Slide 14 surprised several clients: our cash reserve climbed to fourteen percent of total assets. I know some of you are wondering why we didn't deploy that capital immediately into five-year notes. With central bank policymakers meeting next Thursday, locking into fixed coupons today could easily look shortsighted a week from now. Instead, we'll rebalance incrementally once rate guidance becomes clearer.",
+    "questionText": "What will probably happen next in the webinar?",
+    "options": [
+      "Analysts will ask the speaker questions.",
+      "The speaker will review Slide 1 in greater detail.",
+      "Clients will vote on a municipal power contract.",
+      "Policymakers will announce new interest rates."
+    ],
+    "correct": "A",
+    "translation": "Bản dịch bài nói:\nCảm ơn quý vị đã tham gia hội thảo trực tuyến quý ba về thu nhập cố định của Harborview Asset Management. Trước khi mở đường dây cho câu hỏi từ các nhà phân tích, hãy xem xét diễn biến của trái phiếu năng lượng khu vực từ tháng Bảy đến tháng Chín. Trong khi lợi suất trái phiếu kho bạc ngắn hạn biến động mạnh, trái phiếu doanh nghiệp tiện ích hạng cao vẫn giữ vững ổn định nhờ các hợp đồng điện lực đô thị dài hạn. Tuy nhiên, một con số trên Trang 14 khiến nhiều khách hàng ngạc nhiên: dự trữ tiền mặt của chúng tôi tăng lên mười bốn phần trăm tổng tài sản. Tôi biết một số vị đang thắc mắc tại sao chúng tôi không rót ngay số vốn đó vào kỳ phiếu năm năm. Với việc các nhà hoạch định chính sách ngân hàng trung ương họp vào thứ Năm tới, việc khóa chặt lãi suất cố định hôm nay có thể dễ dàng trở nên thiển cận chỉ một tuần nữa. Thay vào đó, chúng tôi sẽ tái cân bằng từng bước khi định hướng lãi suất rõ ràng hơn.\n\nCâu hỏi: Điều gì nhiều khả năng sẽ diễn ra tiếp theo trong hội thảo trực tuyến?\n(A) Các nhà phân tích sẽ đặt câu hỏi cho diễn giả.\n(B) Diễn giả sẽ xem lại Trang 1 chi tiết hơn.\n(C) Khách hàng sẽ bỏ phiếu cho một hợp đồng điện lực đô thị.\n(D) Các nhà hoạch định chính sách sẽ công bố mức lãi suất mới.",
+    "explanation": "Ở câu thứ hai, diễn giả nói 'Before we open the line for analyst questions, let's examine...' (trước khi mở đường dây cho câu hỏi của các nhà phân tích, hãy cùng xem xét...), ngụ ý ngay sau phần trình bày này sẽ là phần hỏi đáp với các nhà phân tích, khớp với (A).",
+    "vocab": [
+      ["incrementally", "adv", "từng bước, dần dần"],
+      ["rate guidance", "n", "định hướng chính sách lãi suất"],
+      ["coupon", "n", "lãi suất danh nghĩa của trái phiếu"]
+    ]
+  },
+  {
+    "id": 89,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following radio broadcast:",
+    "audioScript": "In local business news, AeroTech Composites announced this morning that it will construct a third assembly hangar adjacent to the Cedarbrook Regional Airport. The eighty-million-dollar facility will manufacture lightweight carbon-fiber wing panels for regional commuter aircraft, creating roughly two hundred forty skilled positions over the next eighteen months. Groundbreaking is scheduled for early November once municipal stormwater permits are finalized. To ensure a steady pipeline of certified technicians, AeroTech has partnered with Cedarbrook Technical College to launch a paid sixteen-week composite-molding apprenticeship beginning in January. Residents interested in applying can attend an informational open house at the college's engineering hall next Tuesday evening.",
+    "questionText": "What is the news report mainly about?",
+    "options": [
+      "A merger between two regional commuter airlines",
+      "An aerospace manufacturer's local facility expansion",
+      "New stormwater regulations passed by Cedarbrook City Council",
+      "A reduction in flights at Cedarbrook Regional Airport"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nTrong bản tin kinh doanh địa phương, sáng nay AeroTech Composites thông báo sẽ xây dựng nhà chứa lắp ráp thứ ba nằm sát Sân bay Khu vực Cedarbrook. Cơ sở trị giá tám mươi triệu đô la này sẽ sản xuất các tấm cánh máy bay bằng sợi carbon trọng lượng nhẹ cho dòng máy bay chở khách chặng ngắn, tạo ra khoảng hai trăm bốn mươi việc làm có tay nghề trong mười tám tháng tới. Lễ động thổ dự kiến diễn ra vào đầu tháng Mười Một sau khi giấy phép thoát nước mưa đô thị được hoàn tất. Để bảo đảm nguồn kỹ thuật viên có chứng chỉ ổn định, AeroTech đã hợp tác với Trường Cao đẳng Kỹ thuật Cedarbrook mở khóa học nghề đúc vật liệu composite có hưởng lương kéo dài mười sáu tuần bắt đầu vào tháng Giêng. Người dân quan tâm đăng ký có thể tham dự buổi giới thiệu thông tin tại hội trường kỹ thuật của trường vào tối thứ Ba tuần tới.\n\nCâu hỏi: Bản tin chủ yếu nói về điều gì?\n(A) Vụ sáp nhập giữa hai hãng hàng không chặng ngắn khu vực\n(B) Việc mở rộng cơ sở tại địa phương của một hãng sản xuất hàng không vũ trụ\n(C) Quy định thoát nước mưa mới do Hội đồng Thành phố Cedarbrook thông qua\n(D) Việc cắt giảm chuyến bay tại Sân bay Khu vực Cedarbrook",
+    "explanation": "Bản tin đưa tin AeroTech Composites xây nhà xưởng lắp ráp thứ ba cạnh sân bay Cedarbrook, tạo 240 việc làm và mở chương trình đào tạo nghề, khớp với (B).",
+    "vocab": [
+      ["hangar", "n", "nhà chứa/xưởng lắp ráp máy bay"],
+      ["commuter aircraft", "n", "máy bay chở khách chặng ngắn"],
+      ["groundbreaking", "n", "lễ động thổ khởi công"]
+    ]
+  },
+  {
+    "id": 90,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following radio broadcast:",
+    "audioScript": "In local business news, AeroTech Composites announced this morning that it will construct a third assembly hangar adjacent to the Cedarbrook Regional Airport. The eighty-million-dollar facility will manufacture lightweight carbon-fiber wing panels for regional commuter aircraft, creating roughly two hundred forty skilled positions over the next eighteen months. Groundbreaking is scheduled for early November once municipal stormwater permits are finalized. To ensure a steady pipeline of certified technicians, AeroTech has partnered with Cedarbrook Technical College to launch a paid sixteen-week composite-molding apprenticeship beginning in January. Residents interested in applying can attend an informational open house at the college's engineering hall next Tuesday evening.",
+    "questionText": "What is AeroTech Composites partnering with Cedarbrook Technical College to offer?",
+    "options": [
+      "Free flights for engineering students",
+      "A four-year aerospace degree program",
+      "A paid sixteen-week technical apprenticeship",
+      "Summer internships in airport traffic control"
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nTrong bản tin kinh doanh địa phương, sáng nay AeroTech Composites thông báo sẽ xây dựng nhà chứa lắp ráp thứ ba nằm sát Sân bay Khu vực Cedarbrook. Cơ sở trị giá tám mươi triệu đô la này sẽ sản xuất các tấm cánh máy bay bằng sợi carbon trọng lượng nhẹ cho dòng máy bay chở khách chặng ngắn, tạo ra khoảng hai trăm bốn mươi việc làm có tay nghề trong mười tám tháng tới. Lễ động thổ dự kiến diễn ra vào đầu tháng Mười Một sau khi giấy phép thoát nước mưa đô thị được hoàn tất. Để bảo đảm nguồn kỹ thuật viên có chứng chỉ ổn định, AeroTech đã hợp tác với Trường Cao đẳng Kỹ thuật Cedarbrook mở khóa học nghề đúc vật liệu composite có hưởng lương kéo dài mười sáu tuần bắt đầu vào tháng Giêng. Người dân quan tâm đăng ký có thể tham dự buổi giới thiệu thông tin tại hội trường kỹ thuật của trường vào tối thứ Ba tuần tới.\n\nCâu hỏi: AeroTech Composites đang hợp tác với Trường Cao đẳng Kỹ thuật Cedarbrook để cung cấp chương trình gì?\n(A) Các chuyến bay miễn phí cho sinh viên kỹ thuật\n(B) Chương trình cử nhân hàng không vũ trụ bốn năm\n(C) Khóa học nghề kỹ thuật kéo dài mười sáu tuần có trả lương\n(D) Kỳ thực tập mùa hè về kiểm soát không lưu sân bay",
+    "explanation": "Bản tin nêu rõ 'AeroTech has partnered with Cedarbrook Technical College to launch a paid sixteen-week composite-molding apprenticeship', khớp với (C).",
+    "vocab": [
+      ["apprenticeship", "n", "chương trình học nghề thực hành"],
+      ["pipeline", "n", "nguồn cung ứng nhân lực kế cận"],
+      ["adjacent to", "phr", "nằm liền kề với"]
+    ]
+  },
+  {
+    "id": 91,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following radio broadcast:",
+    "audioScript": "In local business news, AeroTech Composites announced this morning that it will construct a third assembly hangar adjacent to the Cedarbrook Regional Airport. The eighty-million-dollar facility will manufacture lightweight carbon-fiber wing panels for regional commuter aircraft, creating roughly two hundred forty skilled positions over the next eighteen months. Groundbreaking is scheduled for early November once municipal stormwater permits are finalized. To ensure a steady pipeline of certified technicians, AeroTech has partnered with Cedarbrook Technical College to launch a paid sixteen-week composite-molding apprenticeship beginning in January. Residents interested in applying can attend an informational open house at the college's engineering hall next Tuesday evening.",
+    "questionText": "What is scheduled for next Tuesday evening?",
+    "options": [
+      "The groundbreaking ceremony at the airport",
+      "An informational session for prospective applicants",
+      "The first shipment of carbon-fiber wing panels",
+      "A municipal vote on stormwater permits"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nTrong bản tin kinh doanh địa phương, sáng nay AeroTech Composites thông báo sẽ xây dựng nhà chứa lắp ráp thứ ba nằm sát Sân bay Khu vực Cedarbrook. Cơ sở trị giá tám mươi triệu đô la này sẽ sản xuất các tấm cánh máy bay bằng sợi carbon trọng lượng nhẹ cho dòng máy bay chở khách chặng ngắn, tạo ra khoảng hai trăm bốn mươi việc làm có tay nghề trong mười tám tháng tới. Lễ động thổ dự kiến diễn ra vào đầu tháng Mười Một sau khi giấy phép thoát nước mưa đô thị được hoàn tất. Để bảo đảm nguồn kỹ thuật viên có chứng chỉ ổn định, AeroTech đã hợp tác với Trường Cao đẳng Kỹ thuật Cedarbrook mở khóa học nghề đúc vật liệu composite có hưởng lương kéo dài mười sáu tuần bắt đầu vào tháng Giêng. Người dân quan tâm đăng ký có thể tham dự buổi giới thiệu thông tin tại hội trường kỹ thuật của trường vào tối thứ Ba tuần tới.\n\nCâu hỏi: Sự kiện nào được lên lịch vào tối thứ Ba tuần tới?\n(A) Lễ động thổ tại sân bay\n(B) Buổi giới thiệu thông tin cho các ứng viên tiềm năng\n(C) Chuyến giao hàng đầu tiên các tấm cánh sợi carbon\n(D) Cuộc bỏ phiếu cấp thành phố về giấy phép thoát nước mưa",
+    "explanation": "Câu cuối cho biết người dân muốn nộp đơn có thể tham dự 'an informational open house at the college's engineering hall next Tuesday evening', khớp với (B). (A) diễn ra vào đầu tháng Mười Một.",
+    "vocab": [
+      ["open house", "n", "buổi mở cửa giới thiệu thông tin"],
+      ["prospective", "adj", "tiềm năng, có ý định tham gia"],
+      ["stormwater permit", "n", "giấy phép hệ thống thoát nước mưa"]
+    ]
+  },
+  {
+    "id": 92,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following recorded message:",
+    "audioScript": "Thank you for calling Crestline Commercial Bank's Treasury Support Line. Please listen carefully, as our menu options have recently changed. If you are calling to verify an incoming international wire transfer or confirm same-day settlement cutoff times, press 1. Note that domestic wire instructions submitted after three-thirty Eastern Time will process on the next banking business day. To report a lost corporate purchasing card or request a temporary spending-limit adjustment, press 2 to reach fraud and card services. For assistance enrolling new accounting staff in our online dual-authorization portal, press 3. Or stay on the line to speak with your assigned relationship manager during regular hours, Monday through Friday, eight to six.",
+    "questionText": "What happens to domestic wire orders submitted at four o'clock Eastern Time?",
+    "options": [
+      "They incur an expedited processing surcharge.",
+      "They are processed on the following business day.",
+      "They require approval from a fraud specialist.",
+      "They are automatically canceled by the portal."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCảm ơn quý khách đã gọi tới Đường dây Hỗ trợ Kho bạc của Ngân hàng Thương mại Crestline. Xin vui lòng lắng nghe kỹ vì các tùy chọn danh mục của chúng tôi vừa thay đổi gần đây. Nếu quý khách gọi để xác minh lệnh chuyển tiền quốc tế đến hoặc xác nhận giờ chốt thanh toán trong ngày, nhấn phím 1. Xin lưu ý rằng các lệnh chuyển tiền nội địa gửi sau ba giờ ba mươi theo giờ miền Đông sẽ được xử lý vào ngày làm việc ngân hàng tiếp theo. Để báo mất thẻ mua sắm doanh nghiệp hoặc yêu cầu điều chỉnh hạn mức chi tiêu tạm thời, nhấn phím 2 để gặp bộ phận thẻ và chống gian lận. Để được hỗ trợ đăng ký nhân viên kế toán mới vào cổng phê duyệt kép trực tuyến, nhấn phím 3. Hoặc giữ máy để trao đổi với chuyên viên quản lý khách hàng phụ trách trong giờ hành chính, từ thứ Hai đến thứ Sáu, tám giờ sáng đến sáu giờ chiều.\n\nCâu hỏi: Chuyện gì xảy ra với các lệnh chuyển tiền nội địa gửi lúc bốn giờ chiều theo giờ miền Đông?\n(A) Chúng phải chịu phụ phí xử lý nhanh.\n(B) Chúng được xử lý vào ngày làm việc tiếp theo.\n(C) Chúng cần sự phê duyệt từ chuyên viên chống gian lận.\n(D) Chúng tự động bị hủy bởi cổng thông tin.",
+    "explanation": "Thông báo lưu ý 'domestic wire instructions submitted after three-thirty Eastern Time will process on the next banking business day'. Vì 4:00 muộn hơn 3:30, lệnh sẽ được xử lý vào ngày làm việc kế tiếp, khớp với (B).",
+    "vocab": [
+      ["wire transfer", "n", "lệnh chuyển tiền điện tử liên ngân hàng"],
+      ["settlement cutoff", "n", "giờ chốt thanh toán trong ngày"],
+      ["dual-authorization", "n", "quy trình phê duyệt kép hai lớp"]
+    ]
+  },
+  {
+    "id": 93,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following recorded message:",
+    "audioScript": "Thank you for calling Crestline Commercial Bank's Treasury Support Line. Please listen carefully, as our menu options have recently changed. If you are calling to verify an incoming international wire transfer or confirm same-day settlement cutoff times, press 1. Note that domestic wire instructions submitted after three-thirty Eastern Time will process on the next banking business day. To report a lost corporate purchasing card or request a temporary spending-limit adjustment, press 2 to reach fraud and card services. For assistance enrolling new accounting staff in our online dual-authorization portal, press 3. Or stay on the line to speak with your assigned relationship manager during regular hours, Monday through Friday, eight to six.",
+    "questionText": "Why would a caller press 2?",
+    "options": [
+      "To check the status of an international wire",
+      "To add a new accountant to the online portal",
+      "To raise a corporate card's spending limit",
+      "To schedule an appointment with a branch manager"
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nCảm ơn quý khách đã gọi tới Đường dây Hỗ trợ Kho bạc của Ngân hàng Thương mại Crestline. Xin vui lòng lắng nghe kỹ vì các tùy chọn danh mục của chúng tôi vừa thay đổi gần đây. Nếu quý khách gọi để xác minh lệnh chuyển tiền quốc tế đến hoặc xác nhận giờ chốt thanh toán trong ngày, nhấn phím 1. Xin lưu ý rằng các lệnh chuyển tiền nội địa gửi sau ba giờ ba mươi theo giờ miền Đông sẽ được xử lý vào ngày làm việc ngân hàng tiếp theo. Để báo mất thẻ mua sắm doanh nghiệp hoặc yêu cầu điều chỉnh hạn mức chi tiêu tạm thời, nhấn phím 2 để gặp bộ phận thẻ và chống gian lận. Để được hỗ trợ đăng ký nhân viên kế toán mới vào cổng phê duyệt kép trực tuyến, nhấn phím 3. Hoặc giữ máy để trao đổi với chuyên viên quản lý khách hàng phụ trách trong giờ hành chính, từ thứ Hai đến thứ Sáu, tám giờ sáng đến sáu giờ chiều.\n\nCâu hỏi: Người gọi sẽ nhấn phím 2 vì lý do gì?\n(A) Để kiểm tra trạng thái một giao dịch chuyển tiền quốc tế\n(B) Để thêm một kế toán viên mới vào cổng trực tuyến\n(C) Để nâng hạn mức chi tiêu cho thẻ doanh nghiệp\n(D) Để đặt lịch hẹn với giám đốc chi nhánh",
+    "explanation": "Thông báo hướng dẫn nhấn phím 2 để báo mất thẻ mua sắm doanh nghiệp hoặc yêu cầu điều chỉnh tạm thời hạn mức chi tiêu ('request a temporary spending-limit adjustment'), khớp với (C). (A) là phím 1; (B) là phím 3.",
+    "vocab": [
+      ["purchasing card", "n", "thẻ chi tiêu/mua sắm doanh nghiệp"],
+      ["spending limit", "n", "hạn mức chi tiêu"],
+      ["relationship manager", "n", "chuyên viên quản lý khách hàng doanh nghiệp"]
+    ]
+  },
+  {
+    "id": 94,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following recorded message:",
+    "audioScript": "Thank you for calling Crestline Commercial Bank's Treasury Support Line. Please listen carefully, as our menu options have recently changed. If you are calling to verify an incoming international wire transfer or confirm same-day settlement cutoff times, press 1. Note that domestic wire instructions submitted after three-thirty Eastern Time will process on the next banking business day. To report a lost corporate purchasing card or request a temporary spending-limit adjustment, press 2 to reach fraud and card services. For assistance enrolling new accounting staff in our online dual-authorization portal, press 3. Or stay on the line to speak with your assigned relationship manager during regular hours, Monday through Friday, eight to six.",
+    "questionText": "What should a caller do to reach an assigned relationship manager?",
+    "options": [
+      "Press 3 during regular business hours",
+      "Wait on the line without pressing any keys",
+      "Leave a voice message after six o'clock",
+      "Submit an inquiry through the card services desk"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCảm ơn quý khách đã gọi tới Đường dây Hỗ trợ Kho bạc của Ngân hàng Thương mại Crestline. Xin vui lòng lắng nghe kỹ vì các tùy chọn danh mục của chúng tôi vừa thay đổi gần đây. Nếu quý khách gọi để xác minh lệnh chuyển tiền quốc tế đến hoặc xác nhận giờ chốt thanh toán trong ngày, nhấn phím 1. Xin lưu ý rằng các lệnh chuyển tiền nội địa gửi sau ba giờ ba mươi theo giờ miền Đông sẽ được xử lý vào ngày làm việc ngân hàng tiếp theo. Để báo mất thẻ mua sắm doanh nghiệp hoặc yêu cầu điều chỉnh hạn mức chi tiêu tạm thời, nhấn phím 2 để gặp bộ phận thẻ và chống gian lận. Để được hỗ trợ đăng ký nhân viên kế toán mới vào cổng phê duyệt kép trực tuyến, nhấn phím 3. Hoặc giữ máy để trao đổi với chuyên viên quản lý khách hàng phụ trách trong giờ hành chính, từ thứ Hai đến thứ Sáu, tám giờ sáng đến sáu giờ chiều.\n\nCâu hỏi: Người gọi nên làm gì để liên hệ với chuyên viên quản lý khách hàng phụ trách?\n(A) Nhấn phím 3 trong giờ làm việc hành chính\n(B) Chờ trên đường dây mà không cần bấm phím nào\n(C) Để lại tin nhắn thoại sau sáu giờ chiều\n(D) Gửi yêu cầu thông qua bàn dịch vụ thẻ",
+    "explanation": "Câu cuối nói rõ 'Or stay on the line to speak with your assigned relationship manager during regular hours' (hoặc giữ máy để nói chuyện với chuyên viên phụ trách), khớp với (B).",
+    "vocab": [
+      ["stay on the line", "phr", "giữ máy chờ trên đường dây"],
+      ["enroll", "v", "đăng ký tham gia/cấp quyền"],
+      ["treasury", "n", "quản lý ngân quỹ doanh nghiệp"]
+    ]
+  },
+  {
+    "id": 95,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following staff meeting excerpt:",
+    "audioScript": "Thanks for gathering quickly before the afternoon dispatch shift, everyone. Last week's cold-chain compliance audit at our pharmaceutical distribution center went very well overall, with zero temperature excursions in our refrigerated vans. However, inspectors flagged one gap in our packing procedure: several insulated shipping boxes left Dock 2 without a secondary tamper-evident seal around the lid latch. To eliminate manual errors, we're rolling out updated barcode prompts on your wrist scanners starting Monday. The scanner will now require a photo confirmation of both the cold-pack placement and the outer lid seal before printing a shipping label. Please stop by the training bench after today's shift for a five-minute walkthrough.",
+    "questionText": "What did last week's compliance audit find?",
+    "options": [
+      "Refrigerated delivery vans failed to maintain target temperatures.",
+      "Wrist scanners frequently lost wireless connection at Dock 2.",
+      "Some shipping containers were missing a required outer seal.",
+      "Shipping labels were printed with incorrect pharmacy addresses."
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nCảm ơn mọi người đã tập trung nhanh trước ca xuất hàng buổi chiều. Đợt kiểm toán tuân thủ chuỗi lạnh tuần trước tại trung tâm phân phối dược phẩm của chúng ta nhìn chung diễn ra rất tốt, không có sự cố vượt ngưỡng nhiệt độ nào ở các xe tải lạnh. Tuy nhiên, thanh tra đã đánh dấu một lỗ hổng trong quy trình đóng gói: một số thùng giữ nhiệt đã rời Cửa xuất hàng 2 mà thiếu niêm phong chống can thiệp thứ hai quanh chốt nắp. Để loại bỏ lỗi thủ công, chúng ta sẽ triển khai các bước nhắc mã vạch mới trên máy quét đeo cổ tay từ thứ Hai. Máy quét giờ sẽ yêu cầu xác nhận bằng ảnh cả vị trí túi giữ lạnh lẫn niêm phong nắp ngoài trước khi in nhãn vận chuyển. Vui lòng ghé qua bàn đào tạo sau ca hôm nay để được hướng dẫn năm phút.\n\nCâu hỏi: Đợt kiểm toán tuân thủ tuần trước đã phát hiện điều gì?\n(A) Xe giao hàng lạnh không duy trì được nhiệt độ mục tiêu.\n(B) Máy quét đeo tay thường xuyên mất kết nối không dây tại Cửa 2.\n(C) Một số thùng hàng xuất đi bị thiếu niêm phong bên ngoài theo quy định.\n(D) Nhãn vận chuyển bị in sai địa chỉ hiệu thuốc.",
+    "explanation": "Người nói nêu rõ 'several insulated shipping boxes left Dock 2 without a secondary tamper-evident seal around the lid latch' (một số thùng giữ nhiệt rời Cửa 2 mà thiếu tem niêm phong thứ hai quanh chốt nắp), khớp với (C). (A) sai vì xe tải lạnh đạt chuẩn 100% ('zero temperature excursions').",
+    "vocab": [
+      ["cold-chain", "n", "chuỗi cung ứng bảo quản lạnh"],
+      ["temperature excursion", "n", "sự cố nhiệt độ vượt ngưỡng cho phép"],
+      ["tamper-evident seal", "n", "niêm phong cảnh báo mở trộm/can thiệp"]
+    ]
+  },
+  {
+    "id": 96,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following staff meeting excerpt:",
+    "audioScript": "Thanks for gathering quickly before the afternoon dispatch shift, everyone. Last week's cold-chain compliance audit at our pharmaceutical distribution center went very well overall, with zero temperature excursions in our refrigerated vans. However, inspectors flagged one gap in our packing procedure: several insulated shipping boxes left Dock 2 without a secondary tamper-evident seal around the lid latch. To eliminate manual errors, we're rolling out updated barcode prompts on your wrist scanners starting Monday. The scanner will now require a photo confirmation of both the cold-pack placement and the outer lid seal before printing a shipping label. Please stop by the training bench after today's shift for a five-minute walkthrough.",
+    "questionText": "How will the updated wrist scanners prevent packing errors?",
+    "options": [
+      "By sounding an alarm if a van door stays open",
+      "By requiring photo verification before printing labels",
+      "By automatically ordering extra insulated boxes",
+      "By locking Dock 2 until a supervisor arrives"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCảm ơn mọi người đã tập trung nhanh trước ca xuất hàng buổi chiều. Đợt kiểm toán tuân thủ chuỗi lạnh tuần trước tại trung tâm phân phối dược phẩm của chúng ta nhìn chung diễn ra rất tốt, không có sự cố vượt ngưỡng nhiệt độ nào ở các xe tải lạnh. Tuy nhiên, thanh tra đã đánh dấu một lỗ hổng trong quy trình đóng gói: một số thùng giữ nhiệt đã rời Cửa xuất hàng 2 mà thiếu niêm phong chống can thiệp thứ hai quanh chốt nắp. Để loại bỏ lỗi thủ công, chúng ta sẽ triển khai các bước nhắc mã vạch mới trên máy quét đeo cổ tay từ thứ Hai. Máy quét giờ sẽ yêu cầu xác nhận bằng ảnh cả vị trí túi giữ lạnh lẫn niêm phong nắp ngoài trước khi in nhãn vận chuyển. Vui lòng ghé qua bàn đào tạo sau ca hôm nay để được hướng dẫn năm phút.\n\nCâu hỏi: Máy quét đeo tay cập nhật sẽ ngăn chặn lỗi đóng gói bằng cách nào?\n(A) Bằng cách phát chuông báo nếu cửa xe tải mở quá lâu\n(B) Bằng cách yêu cầu xác nhận bằng ảnh trước khi in nhãn\n(C) Bằng cách tự động đặt thêm thùng cách nhiệt\n(D) Bằng cách khóa Cửa 2 cho đến khi giám sát viên tới",
+    "explanation": "Người nói giải thích 'The scanner will now require a photo confirmation of both the cold-pack placement and the outer lid seal before printing a shipping label', khớp với (B).",
+    "vocab": [
+      ["wrist scanner", "n", "máy quét mã vạch đeo cổ tay"],
+      ["insulated", "adj", "cách nhiệt, giữ nhiệt"],
+      ["walkthrough", "n", "buổi hướng dẫn thực hành từng bước"]
+    ]
+  },
+  {
+    "id": 97,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following staff meeting excerpt:",
+    "audioScript": "Thanks for gathering quickly before the afternoon dispatch shift, everyone. Last week's cold-chain compliance audit at our pharmaceutical distribution center went very well overall, with zero temperature excursions in our refrigerated vans. However, inspectors flagged one gap in our packing procedure: several insulated shipping boxes left Dock 2 without a secondary tamper-evident seal around the lid latch. To eliminate manual errors, we're rolling out updated barcode prompts on your wrist scanners starting Monday. The scanner will now require a photo confirmation of both the cold-pack placement and the outer lid seal before printing a shipping label. Please stop by the training bench after today's shift for a five-minute walkthrough.",
+    "questionText": "What are employees asked to do after today's shift?",
+    "options": [
+      "Return their current wrist scanners for battery replacement",
+      "Attend a brief demonstration at the training bench",
+      "Re-seal the boxes currently staged at Dock 2",
+      "Read the audit report on the company intranet"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCảm ơn mọi người đã tập trung nhanh trước ca xuất hàng buổi chiều. Đợt kiểm toán tuân thủ chuỗi lạnh tuần trước tại trung tâm phân phối dược phẩm của chúng ta nhìn chung diễn ra rất tốt, không có sự cố vượt ngưỡng nhiệt độ nào ở các xe tải lạnh. Tuy nhiên, thanh tra đã đánh dấu một lỗ hổng trong quy trình đóng gói: một số thùng giữ nhiệt đã rời Cửa xuất hàng 2 mà thiếu niêm phong chống can thiệp thứ hai quanh chốt nắp. Để loại bỏ lỗi thủ công, chúng ta sẽ triển khai các bước nhắc mã vạch mới trên máy quét đeo cổ tay từ thứ Hai. Máy quét giờ sẽ yêu cầu xác nhận bằng ảnh cả vị trí túi giữ lạnh lẫn niêm phong nắp ngoài trước khi in nhãn vận chuyển. Vui lòng ghé qua bàn đào tạo sau ca hôm nay để được hướng dẫn năm phút.\n\nCâu hỏi: Nhân viên được yêu cầu làm gì sau ca làm việc hôm nay?\n(A) Nộp lại máy quét đeo tay hiện tại để thay pin\n(B) Tham dự buổi hướng dẫn ngắn tại bàn đào tạo\n(C) Dán lại niêm phong cho các thùng đang tập kết tại Cửa 2\n(D) Đọc báo cáo kiểm toán trên mạng nội bộ công ty",
+    "explanation": "Ở câu cuối, người nói dặn 'Please stop by the training bench after today's shift for a five-minute walkthrough' (hãy ghé bàn đào tạo sau ca hôm nay để xem hướng dẫn 5 phút), khớp với (B).",
+    "vocab": [
+      ["dispatch shift", "n", "ca xuất kho/điều vận hàng"],
+      ["lid latch", "n", "chốt khóa nắp thùng"],
+      ["prompt", "n", "lời nhắc thao tác trên màn hình"]
+    ]
+  },
+  {
+    "id": 98,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following speech:",
+    "audioScript": "Good evening, delegates, and welcome to the opening gala of the Global Maritime & Trade Finance Symposium. Tonight it is my privilege to introduce our keynote speaker, Ms. Sophia Lindqvist, Chief Economist at NordPort Capital. Over the past two decades, Ms. Lindqvist has advised container-shipping alliances and port authorities across four continents on decarbonization financing and currency-risk hedging. Her widely cited research last year demonstrated how automated berth scheduling can cut port-waiting fuel waste by nearly eighteen percent. Tonight she will share fresh findings from her upcoming book on resilient supply-chain credit—and as a reminder, signed copies will be available in the Grand Foyer immediately following her remarks.",
+    "questionText": "What is Ms. Lindqvist's current position?",
+    "options": [
+      "Director of a municipal port authority",
+      "Chief Economist at a financial firm",
+      "Executive producer of a trade symposium",
+      "Lead engineer for automated shipping vessels"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin chào buổi tối quý đại biểu và chào mừng đến với tiệc khai mạc Hội nghị Chuyên đề Tài chính Hàng hải & Thương mại Toàn cầu. Tối nay tôi rất vinh dự được giới thiệu diễn giả chính của chúng ta, bà Sophia Lindqvist, Nhà kinh tế trưởng tại NordPort Capital. Trong hai thập kỷ qua, bà Lindqvist đã cố vấn cho các liên minh vận tải container và cảng vụ trên khắp bốn châu lục về tài trợ khử carbon và phòng ngừa rủi ro tỷ giá. Nghiên cứu được trích dẫn rộng rãi của bà năm ngoái đã chứng minh cách lập lịch cầu bến tự động có thể cắt giảm lượng nhiên liệu lãng phí khi tàu chờ cập cảng tới gần mười tám phần trăm. Tối nay bà sẽ chia sẻ những phát hiện mới từ cuốn sách sắp xuất bản về tín dụng chuỗi cung ứng bền vững—và xin nhắc lại, sách có chữ ký của tác giả sẽ được bày bán tại Tiền sảnh Lớn ngay sau phần phát biểu của bà.\n\nCâu hỏi: Chức vụ hiện tại của bà Lindqvist là gì?\n(A) Giám đốc một cơ quan cảng vụ đô thị\n(B) Nhà kinh tế trưởng tại một công ty tài chính\n(C) Giám đốc điều hành sản xuất một hội nghị thương mại\n(D) Kỹ sư trưởng phụ trách tàu chở hàng tự động",
+    "explanation": "Người giới thiệu nêu rõ 'Ms. Sophia Lindqvist, Chief Economist at NordPort Capital', khớp với (B). (A) và (D) là bẫy từ khóa liên quan tới 'port authorities' và 'automated berth scheduling'.",
+    "vocab": [
+      ["symposium", "n", "hội nghị chuyên đề"],
+      ["decarbonization", "n", "quá trình khử/giảm phát thải carbon"],
+      ["hedging", "n", "nghiệp vụ phòng ngừa rủi ro tài chính"]
+    ]
+  },
+  {
+    "id": 99,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following speech:",
+    "audioScript": "Good evening, delegates, and welcome to the opening gala of the Global Maritime & Trade Finance Symposium. Tonight it is my privilege to introduce our keynote speaker, Ms. Sophia Lindqvist, Chief Economist at NordPort Capital. Over the past two decades, Ms. Lindqvist has advised container-shipping alliances and port authorities across four continents on decarbonization financing and currency-risk hedging. Her widely cited research last year demonstrated how automated berth scheduling can cut port-waiting fuel waste by nearly eighteen percent. Tonight she will share fresh findings from her upcoming book on resilient supply-chain credit—and as a reminder, signed copies will be available in the Grand Foyer immediately following her remarks.",
+    "questionText": "According to the speaker, what did Ms. Lindqvist's research last year show?",
+    "options": [
+      "Container ships are increasingly shifting away from European ports.",
+      "Automated dock scheduling significantly reduces fuel waste.",
+      "Currency hedging eliminates all maritime tariff costs.",
+      "Port authorities require larger government subsidies."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin chào buổi tối quý đại biểu và chào mừng đến với tiệc khai mạc Hội nghị Chuyên đề Tài chính Hàng hải & Thương mại Toàn cầu. Tối nay tôi rất vinh dự được giới thiệu diễn giả chính của chúng ta, bà Sophia Lindqvist, Nhà kinh tế trưởng tại NordPort Capital. Trong hai thập kỷ qua, bà Lindqvist đã cố vấn cho các liên minh vận tải container và cảng vụ trên khắp bốn châu lục về tài trợ khử carbon và phòng ngừa rủi ro tỷ giá. Nghiên cứu được trích dẫn rộng rãi của bà năm ngoái đã chứng minh cách lập lịch cầu bến tự động có thể cắt giảm lượng nhiên liệu lãng phí khi tàu chờ cập cảng tới gần mười tám phần trăm. Tối nay bà sẽ chia sẻ những phát hiện mới từ cuốn sách sắp xuất bản về tín dụng chuỗi cung ứng bền vững—và xin nhắc lại, sách có chữ ký của tác giả sẽ được bày bán tại Tiền sảnh Lớn ngay sau phần phát biểu của bà.\n\nCâu hỏi: Theo người nói, nghiên cứu năm ngoái của bà Lindqvist đã chỉ ra điều gì?\n(A) Tàu container đang dần rời bỏ các cảng châu Âu.\n(B) Việc lập lịch cầu bến tự động làm giảm đáng kể lượng nhiên liệu lãng phí.\n(C) Phòng ngừa rủi ro tiền tệ xóa bỏ toàn bộ chi phí thuế quan hàng hải.\n(D) Các cơ quan cảng vụ cần nguồn trợ cấp chính phủ lớn hơn.",
+    "explanation": "Nghiên cứu năm ngoái của bà chứng minh 'automated berth scheduling can cut port-waiting fuel waste by nearly eighteen percent' (lập lịch cầu bến tự động cắt giảm gần 18% nhiên liệu lãng phí khi chờ cảng), được paraphrase thành (B).",
+    "vocab": [
+      ["berth scheduling", "n", "lập lịch cầu bến tàu cập cảng"],
+      ["resilient", "adj", "có sức chống chịu, bền vững trước biến động"],
+      ["widely cited", "adj", "được trích dẫn rộng rãi"]
+    ]
+  },
+  {
+    "id": 100,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following speech:",
+    "audioScript": "Good evening, delegates, and welcome to the opening gala of the Global Maritime & Trade Finance Symposium. Tonight it is my privilege to introduce our keynote speaker, Ms. Sophia Lindqvist, Chief Economist at NordPort Capital. Over the past two decades, Ms. Lindqvist has advised container-shipping alliances and port authorities across four continents on decarbonization financing and currency-risk hedging. Her widely cited research last year demonstrated how automated berth scheduling can cut port-waiting fuel waste by nearly eighteen percent. Tonight she will share fresh findings from her upcoming book on resilient supply-chain credit—and as a reminder, signed copies will be available in the Grand Foyer immediately following her remarks.",
+    "questionText": "What will be available in the Grand Foyer after the speech?",
+    "options": [
+      "A networking reception for shipping executives",
+      "Signed copies of Ms. Lindqvist's book",
+      "Printed research charts on port fuel usage",
+      "Registration forms for next year's symposium"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin chào buổi tối quý đại biểu và chào mừng đến với tiệc khai mạc Hội nghị Chuyên đề Tài chính Hàng hải & Thương mại Toàn cầu. Tối nay tôi rất vinh dự được giới thiệu diễn giả chính của chúng ta, bà Sophia Lindqvist, Nhà kinh tế trưởng tại NordPort Capital. Trong hai thập kỷ qua, bà Lindqvist đã cố vấn cho các liên minh vận tải container và cảng vụ trên khắp bốn châu lục về tài trợ khử carbon và phòng ngừa rủi ro tỷ giá. Nghiên cứu được trích dẫn rộng rãi của bà năm ngoái đã chứng minh cách lập lịch cầu bến tự động có thể cắt giảm lượng nhiên liệu lãng phí khi tàu chờ cập cảng tới gần mười tám phần trăm. Tối nay bà sẽ chia sẻ những phát hiện mới từ cuốn sách sắp xuất bản về tín dụng chuỗi cung ứng bền vững—và xin nhắc lại, sách có chữ ký của tác giả sẽ được bày bán tại Tiền sảnh Lớn ngay sau phần phát biểu của bà.\n\nCâu hỏi: Thứ gì sẽ có mặt tại Tiền sảnh Lớn sau bài phát biểu?\n(A) Tiệc giao lưu kết nối cho các lãnh đạo ngành vận tải biển\n(B) Những cuốn sách có chữ ký của bà Lindqvist\n(C) Biểu đồ nghiên cứu in sẵn về mức tiêu thụ nhiên liệu tại cảng\n(D) Mẫu đăng ký tham dự hội nghị năm tới",
+    "explanation": "Câu cuối cùng nhắc rõ 'signed copies will be available in the Grand Foyer immediately following her remarks', khớp với (B).",
+    "vocab": [
+      ["foyer", "n", "tiền sảnh lớn"],
+      ["remarks", "n", "bài phát biểu, lời nhận xét"],
+      ["delegate", "n", "đại biểu tham dự"]
+    ]
+  }
+]

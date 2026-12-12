@@ -1,0 +1,140 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "imageType": "lab_technician_microscope",
+    "imageUrl": "listening/images/lv4-test-04/part1/q1.jpg",
+    "imageCaption": "Một kỹ thuật viên phòng thí nghiệm đeo kính bảo hộ đang điều chỉnh kính hiển vi đặt trên bàn thí nghiệm.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A lab technician wearing safety goggles is adjusting a microscope on a workbench.",
+      "A microscope is being packed into a cardboard shipping crate by a warehouse clerk.",
+      "Protective eyewear has been placed upside down beside a broken beaker.",
+      "Several researchers are pouring liquid from glass flasks into test tubes."
+    ],
+    "correct": "A",
+    "translation": "(A) Một kỹ thuật viên phòng thí nghiệm đeo kính bảo hộ đang điều chỉnh kính hiển vi trên bàn làm việc.\n(B) Một chiếc kính hiển vi đang được nhân viên kho đóng gói vào thùng carton vận chuyển.\n(C) Kính bảo hộ đang được đặt úp ngược bên cạnh một chiếc cốc đong bị vỡ.\n(D) Một vài nhà nghiên cứu đang rót chất lỏng từ bình cầu thủy tinh vào các ống nghiệm.",
+    "explanation": "Phương án (A) mô tả chính xác người kỹ thuật viên đang đeo kính bảo hộ ('wearing safety goggles') và thao tác chỉnh kính hiển vi trên bàn thí nghiệm. Phương án (B) sai bối cảnh và hành động vì đây là thao tác sử dụng thiết bị tại bàn thí nghiệm chứ không phải đóng thùng trong kho. Phương án (C) sai vị trí vì kính bảo hộ đang được đeo trên mắt và không có cốc vỡ. Phương án (D) sai số lượng người ('several researchers') và sai hành động rót dung dịch.",
+    "vocab": [
+      ["safety goggles", "n", "kính bảo hộ lao động"],
+      ["adjust", "v", "điều chỉnh, căn chỉnh"],
+      ["microscope", "n", "kính hiển vi"],
+      ["workbench", "n", "bàn thao tác, bàn thí nghiệm"]
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "imageType": "airport_checkin_passengers",
+    "imageUrl": "listening/images/lv4-test-04/part1/q2.jpg",
+    "imageCaption": "Hai hành khách kéo vali đang trao đổi với nhân viên quầy làm thủ tục tại sảnh sân bay.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Boarding passes are being distributed to passengers seated inside an aircraft cabin.",
+      "Two travelers with wheeled suitcases are speaking with an agent at a check-in counter.",
+      "An airport attendant is loading unattended baggage onto a moving conveyor belt.",
+      "A pair of passengers is sprinting toward a departure gate with backpacks."
+    ],
+    "correct": "B",
+    "translation": "(A) Thẻ lên máy bay đang được phát cho các hành khách ngồi bên trong khoang máy bay.\n(B) Hai hành khách mang vali kéo đang trao đổi với nhân viên tại quầy làm thủ tục.\n(C) Một nhân viên sân bay đang chất hành lý không người trông coi lên băng chuyền đang chạy.\n(D) Một cặp hành khách đang chạy nước rút về phía cửa khởi hành cùng ba lô.",
+    "explanation": "Phương án (B) diễn đạt tự nhiên cảnh hai hành khách cùng vali có bánh xe ('wheeled suitcases') đang nói chuyện với nhân viên quầy thủ tục ('check-in counter'). Phương án (A) sai địa điểm (trong khoang máy bay thay vì sảnh làm thủ tục). Phương án (C) chứa bẫy mâu thuẫn 'unattended baggage' trong khi hai hành khách vẫn đứng ngay cạnh hành lý của mình. Phương án (D) sai tư thế và hành động ('sprinting' - chạy nước rút).",
+    "vocab": [
+      ["wheeled suitcase", "n", "vali có bánh xe kéo"],
+      ["check-in counter", "n", "quầy làm thủ tục hàng không"],
+      ["conveyor belt", "n", "băng chuyền hành lý"],
+      ["departure gate", "n", "cửa khởi hành"]
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "imageType": "carpenter_measuring_plank",
+    "imageUrl": "listening/images/lv4-test-04/part1/q3.jpg",
+    "imageCaption": "Một người thợ mộc dùng thước dây đo chiều dài tấm ván gỗ đặt trên bàn cưa trong xưởng.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A woodworker is applying varnish to a finished cabinet with a wide paintbrush.",
+      "Stacks of wooden planks have been arranged outdoors beneath a metal awning.",
+      "A carpenter is measuring a wooden board on a saw table with a tape measure.",
+      "Some hand tools are hanging from a ceiling beam above an empty workshop."
+    ],
+    "correct": "C",
+    "translation": "(A) Một thợ mộc đang quét sơn bóng lên chiếc tủ hoàn thiện bằng cọ sơn bản rộng.\n(B) Những chồng ván gỗ đã được xếp ngoài trời bên dưới mái hiên kim loại.\n(C) Một người thợ mộc đang đo tấm ván gỗ trên bàn cưa bằng thước dây.\n(D) Một số dụng cụ cầm tay đang treo trên dầm trần phía trên xưởng trống không người.",
+    "explanation": "Phương án (C) mô tả đúng người thợ mộc ('carpenter') đang dùng thước dây ('tape measure') đo tấm ván trên bàn cưa trong xưởng. Phương án (A) sai dụng cụ và hành động (quét sơn bóng lên tủ thay vì đo ván gỗ). Phương án (B) sai bối cảnh trong nhà/ngoài trời ('outdoors'). Phương án (D) mâu thuẫn ở chi tiết 'empty workshop' (xưởng không người) vì rõ ràng có thợ đang làm việc.",
+    "vocab": [
+      ["wooden board", "n", "tấm ván gỗ"],
+      ["tape measure", "n", "thước dây cuộn"],
+      ["varnish", "n", "sơn bóng, véc-ni"],
+      ["awning", "n", "mái hiên che nắng mưa"]
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "imageType": "librarian_shelving_books",
+    "imageUrl": "listening/images/lv4-test-04/part1/q4.jpg",
+    "imageCaption": "Một nữ thủ thư đang xếp sách từ xe đẩy lên giá sách cao trong thư viện.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A library staff member is transferring volumes from a rolling cart onto a high shelf.",
+      "Patrons are checking out reference books at a self-service digital kiosk.",
+      "A rolling book cart has overturned, scattering magazines across the carpeted aisle.",
+      "Two librarians are seated at a study table sorting overdue notice cards."
+    ],
+    "correct": "A",
+    "translation": "(A) Một nhân viên thư viện đang chuyển các cuốn sách từ xe đẩy bánh lăn lên kệ cao.\n(B) Khách đọc sách đang làm thủ tục mượn sách tham khảo tại ki-ốt kỹ thuật số tự phục vụ.\n(C) Một chiếc xe đẩy sách đã bị lật nhào, làm văng tạp chí khắp lối đi trải thảm.\n(D) Hai thủ thư đang ngồi tại bàn học để phân loại thẻ nhắc sách quá hạn.",
+    "explanation": "Phương án (A) dùng từ đồng nghĩa trình độ cao ('library staff member' thay cho librarian, 'volumes' thay cho books, 'transferring' thay cho shelving) để mô tả chính xác việc xếp sách từ xe đẩy lên kệ cao. Phương án (B) sai đối tượng và hành động tại ki-ốt tự phục vụ. Phương án (C) bịa đặt sự cố xe bị lật ('overturned'). Phương án (D) sai số lượng người và tư thế ('seated').",
+    "vocab": [
+      ["volume", "n", "quyển sách, tập sách"],
+      ["rolling cart", "n", "xe đẩy có bánh xe"],
+      ["overturn", "v", "lật úp, lật nhào"],
+      ["overdue", "adj", "quá hạn (mượn sách)"]
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "imageType": "conference_attendees_lobby",
+    "imageUrl": "listening/images/lv4-test-04/part1/q5.jpg",
+    "imageCaption": "Nhóm người tham dự hội thảo đứng trò chuyện và cầm cốc cà phê gần bàn đăng ký ở sảnh triển lãm.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Event participants are applauding a speaker seated behind a microphone on stage.",
+      "Coffee cups have been cleared away from an unattended banquet hall.",
+      "A group of conference attendees is conversing with beverages near a registration table.",
+      "Exhibition booths are being dismantled by workers after the trade fair has ended."
+    ],
+    "correct": "C",
+    "translation": "(A) Những người tham gia sự kiện đang vỗ tay tán thưởng một diễn giả ngồi sau micro trên sân khấu.\n(B) Các cốc cà phê đã được dọn đi khỏi một phòng tiệc không có người.\n(C) Một nhóm người tham dự hội thảo đang trò chuyện cùng đồ uống gần bàn đăng ký.\n(D) Các gian hàng triển lãm đang được công nhân tháo dỡ sau khi hội chợ thương mại kết thúc.",
+    "explanation": "Phương án (C) paraphrase chuẩn xác hành động đứng trò chuyện ('conversing') với cốc cà phê ('with beverages') cạnh bàn đăng ký ở sảnh triển lãm. Phương án (A) sai không gian (sân khấu hội trường thay vì sảnh đăng ký). Phương án (B) sai hoàn toàn vì mọi người vẫn đang cầm cốc cà phê trên tay. Phương án (D) sai thời điểm và hành động (tháo dỡ gian hàng sau khi kết thúc).",
+    "vocab": [
+      ["attendee", "n", "người tham dự hội thảo"],
+      ["converse", "v", "trò chuyện, đàm đạo"],
+      ["registration table", "n", "bàn đăng ký thông tin"],
+      ["dismantle", "v", "tháo dỡ"]
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "imageType": "bicycles_brick_buildings",
+    "imageUrl": "listening/images/lv4-test-04/part1/q6.jpg",
+    "imageCaption": "Hàng xe đạp dựng ngay ngắn trên giá để xe kim loại dọc lối đi lát gạch trước dãy tòa nhà gạch, không có người.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Cyclists are locking their helmets onto the metal bicycle racks along the street.",
+      "A mechanic is repairing the front wheel of a bicycle beside a shaded walkway.",
+      "Heavy traffic is backed up along a multi-lane boulevard in front of the shops.",
+      "Bicycles are parked neatly in metal racks along a paved walkway in front of brick buildings."
+    ],
+    "correct": "D",
+    "translation": "(A) Những người đi xe đạp đang khóa mũ bảo hiểm vào các giá để xe đạp bằng kim loại dọc con phố.\n(B) Một thợ sửa xe đang sửa bánh trước của chiếc xe đạp bên cạnh lối đi râm mát.\n(C) Giao thông đông đúc đang ùn tắc dọc đại lộ nhiều làn xe trước các cửa hàng.\n(D) Những chiếc xe đạp được đỗ ngay ngắn trên giá kim loại dọc lối đi lát gạch trước các tòa nhà gạch.",
+    "explanation": "Phương án (D) mô tả đúng cảnh không có người: xe đạp dựng ngay ngắn trong giá để xe kim loại dọc lối đi lát gạch trước các tòa nhà gạch. Phương án (A) và (B) đều sai vì đưa thêm con người ('cyclists', 'mechanic') vào khung cảnh vắng người. Phương án (C) mô tả dòng xe cộ tắc nghẽn không xuất hiện trong ảnh.",
+    "vocab": [
+      ["bike rack", "n", "giá để xe đạp"],
+      ["neatly", "adv", "một cách gọn gàng, ngay ngắn"],
+      ["exterior pillar", "n", "cột trụ bên ngoài"],
+      ["boulevard", "n", "đại lộ lớn"]
+    ]
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": 71,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Mr. Alvarez. This is Priya Nair calling from Summit Commercial Bank regarding your equipment expansion loan application for Cedar Street Bakery. Our underwriting team finished reviewing your cash-flow statements and approved the requested credit line in principle. However, before we can release the funds next Tuesday, we still need a stamped copy of your municipal electrical upgrade permit for the new commercial ovens. We noticed the file you uploaded yesterday was only an application receipt rather than the final signed certificate. Please upload the official permit through our secure client portal by four P.M. tomorrow so we don't have to push your funding date into next month. Call me at extension 412 if you have trouble logging in.",
+    "questionText": "Why is the speaker calling Mr. Alvarez?",
+    "options": [
+      "To inform him that his bakery loan request was denied",
+      "To request a missing official document needed to release loan funds",
+      "To schedule an on-site bank appraisal of his bakery ovens",
+      "To confirm that loan funds have already been deposited"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin chào ông Alvarez. Tôi là Priya Nair gọi từ Ngân hàng Thương mại Summit liên quan đến hồ sơ vay mở rộng thiết bị cho Tiệm bánh Cedar Street. Đội ngũ thẩm định của chúng tôi đã xem xong báo cáo dòng tiền và phê duyệt về mặt nguyên tắc hạn mức tín dụng ông yêu cầu. Tuy nhiên, trước khi giải ngân vào thứ Ba tới, chúng tôi vẫn cần bản sao có dấu của giấy phép nâng cấp hệ thống điện cấp thành phố cho các lò nướng thương mại mới. Chúng tôi nhận thấy tệp ông tải lên hôm qua chỉ là biên nhận nộp hồ sơ chứ chưa phải chứng nhận được ký duyệt chính thức. Vui lòng tải giấy phép chính thức qua cổng khách hàng bảo mật trước bốn giờ chiều mai để chúng tôi không phải lùi ngày giải ngân sang tháng sau. Hãy gọi cho tôi theo số máy lẻ 412 nếu ông gặp khó khăn khi đăng nhập.\n\nCâu hỏi: Tại sao người nói lại gọi điện cho ông Alvarez?\n(A) Để thông báo rằng đề nghị vay vốn cho tiệm bánh của ông ấy đã bị từ chối\n(B) Để yêu cầu bổ sung một văn bản chính thức còn thiếu nhằm giải ngân khoản vay\n(C) Để đặt lịch thẩm định tại chỗ của ngân hàng đối với các lò nướng\n(D) Để xác nhận rằng tiền vay đã được chuyển vào tài khoản rồi",
+    "explanation": "Người gọi thông báo khoản vay đã được phê duyệt về nguyên tắc, nhưng trước khi giải ngân vào thứ Ba tới ngân hàng vẫn cần bản sao có dấu của giấy phép nâng cấp điện chính thức ('still need a stamped copy of your municipal electrical upgrade permit'), khớp với phương án (B). (A) sai vì hồ sơ đã được duyệt nguyên tắc; (C) không nhắc đến thẩm định tận nơi; (D) sai vì tiền chưa giải ngân.",
+    "vocab": [
+      ["underwriting", "n", "bộ phận/quy trình thẩm định tín dụng"],
+      ["in principle", "phr", "về mặt nguyên tắc"],
+      ["release funds", "phr", "giải ngân nguồn vốn"]
+    ]
+  },
+  {
+    "id": 72,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Mr. Alvarez. This is Priya Nair calling from Summit Commercial Bank regarding your equipment expansion loan application for Cedar Street Bakery. Our underwriting team finished reviewing your cash-flow statements and approved the requested credit line in principle. However, before we can release the funds next Tuesday, we still need a stamped copy of your municipal electrical upgrade permit for the new commercial ovens. We noticed the file you uploaded yesterday was only an application receipt rather than the final signed certificate. Please upload the official permit through our secure client portal by four P.M. tomorrow so we don't have to push your funding date into next month. Call me at extension 412 if you have trouble logging in.",
+    "questionText": "What issue did the bank find with yesterday's uploaded file?",
+    "options": [
+      "The scanned pages were too blurry to read.",
+      "It was a submission receipt instead of the approved certificate.",
+      "The bakery owner's signature was missing from the last page.",
+      "It listed an outdated street address for the business."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin chào ông Alvarez. Tôi là Priya Nair gọi từ Ngân hàng Thương mại Summit liên quan đến hồ sơ vay mở rộng thiết bị cho Tiệm bánh Cedar Street. Đội ngũ thẩm định của chúng tôi đã xem xong báo cáo dòng tiền và phê duyệt về mặt nguyên tắc hạn mức tín dụng ông yêu cầu. Tuy nhiên, trước khi giải ngân vào thứ Ba tới, chúng tôi vẫn cần bản sao có dấu của giấy phép nâng cấp hệ thống điện cấp thành phố cho các lò nướng thương mại mới. Chúng tôi nhận thấy tệp ông tải lên hôm qua chỉ là biên nhận nộp hồ sơ chứ chưa phải chứng nhận được ký duyệt chính thức. Vui lòng tải giấy phép chính thức qua cổng khách hàng bảo mật trước bốn giờ chiều mai để chúng tôi không phải lùi ngày giải ngân sang tháng sau. Hãy gọi cho tôi theo số máy lẻ 412 nếu ông gặp khó khăn khi đăng nhập.\n\nCâu hỏi: Ngân hàng đã phát hiện vấn đề gì với tệp được tải lên hôm qua?\n(A) Các trang quét quá mờ không thể đọc được.\n(B) Đó là biên nhận nộp đơn chứ không phải giấy chứng nhận đã được phê duyệt.\n(C) Trang cuối thiếu chữ ký của chủ tiệm bánh.\n(D) Tệp ghi địa chỉ đường phố cũ của cơ sở kinh doanh.",
+    "explanation": "Bài nói nêu rõ: 'the file you uploaded yesterday was only an application receipt rather than the final signed certificate' (tệp ông tải lên hôm qua chỉ là biên nhận nộp hồ sơ chứ không phải giấy chứng nhận cuối cùng có chữ ký phê duyệt), khớp hoàn toàn với phương án (B).",
+    "vocab": [
+      ["application receipt", "n", "biên nhận đã nộp hồ sơ"],
+      ["certificate", "n", "giấy chứng nhận"],
+      ["client portal", "n", "cổng thông tin khách hàng trực tuyến"]
+    ]
+  },
+  {
+    "id": 73,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Mr. Alvarez. This is Priya Nair calling from Summit Commercial Bank regarding your equipment expansion loan application for Cedar Street Bakery. Our underwriting team finished reviewing your cash-flow statements and approved the requested credit line in principle. However, before we can release the funds next Tuesday, we still need a stamped copy of your municipal electrical upgrade permit for the new commercial ovens. We noticed the file you uploaded yesterday was only an application receipt rather than the final signed certificate. Please upload the official permit through our secure client portal by four P.M. tomorrow so we don't have to push your funding date into next month. Call me at extension 412 if you have trouble logging in.",
+    "questionText": "What could happen if Mr. Alvarez misses tomorrow's four o'clock deadline?",
+    "options": [
+      "His approved credit line will be permanently canceled.",
+      "He will be charged an extra application processing fee.",
+      "Loan disbursement will be delayed until next month.",
+      "He will have to submit updated cash-flow statements."
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nXin chào ông Alvarez. Tôi là Priya Nair gọi từ Ngân hàng Thương mại Summit liên quan đến hồ sơ vay mở rộng thiết bị cho Tiệm bánh Cedar Street. Đội ngũ thẩm định của chúng tôi đã xem xong báo cáo dòng tiền và phê duyệt về mặt nguyên tắc hạn mức tín dụng ông yêu cầu. Tuy nhiên, trước khi giải ngân vào thứ Ba tới, chúng tôi vẫn cần bản sao có dấu của giấy phép nâng cấp hệ thống điện cấp thành phố cho các lò nướng thương mại mới. Chúng tôi nhận thấy tệp ông tải lên hôm qua chỉ là biên nhận nộp hồ sơ chứ chưa phải chứng nhận được ký duyệt chính thức. Vui lòng tải giấy phép chính thức qua cổng khách hàng bảo mật trước bốn giờ chiều mai để chúng tôi không phải lùi ngày giải ngân sang tháng sau. Hãy gọi cho tôi theo số máy lẻ 412 nếu ông gặp khó khăn khi đăng nhập.\n\nCâu hỏi: Điều gì có thể xảy ra nếu ông Alvarez trễ hạn bốn giờ chiều mai?\n(A) Hạn mức tín dụng đã duyệt của ông sẽ bị hủy vĩnh viễn.\n(B) Ông sẽ bị tính thêm một khoản phí xử lý hồ sơ.\n(C) Việc giải ngân khoản vay sẽ bị lùi sang tháng sau.\n(D) Ông sẽ phải nộp lại báo cáo dòng tiền mới cập nhật.",
+    "explanation": "Người gọi nhấn mạnh cần tải giấy phép lên trước 4 giờ chiều mai 'so we don't have to push your funding date into next month' (để chúng tôi không phải dời ngày cấp vốn của ông sang tháng sau). 'Push your funding date into next month' tương ứng với 'loan disbursement will be delayed until next month' ở phương án (C).",
+    "vocab": [
+      ["funding date", "n", "ngày giải ngân/cấp vốn"],
+      ["disbursement", "n", "việc giải ngân chi trả"],
+      ["extension", "n", "số máy lẻ nội bộ"]
+    ]
+  },
+  {
+    "id": 74,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following announcement:",
+    "audioScript": "Good morning, everyone on the Riverfront Tower crew. Before we begin our shift, please listen closely to Friday's safety update. Tomorrow morning at seven, our rigging specialists will begin dismantling the main tower crane along the west facade. Because heavy steel boom sections will be lowered by mobile crane, the entire west alley will be marked as a strict exclusion zone from six-thirty A.M. until four P.M. All masonry and glazing subcontractors must park supply vans at the east loading gate instead. Also, remember that our shaded break tent has been moved behind the site office trailer for the next two days. Please check your safety harness straps with your foreman before climbing any upper-level scaffolding.",
+    "questionText": "Who is the intended audience for this announcement?",
+    "options": [
+      "Local residents living near Riverfront Tower",
+      "Construction workers and subcontractors at a building site",
+      "City traffic inspectors monitoring downtown alleys",
+      "Delivery drivers from a steel manufacturing plant"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng toàn thể anh em tổ thi công dự án Riverfront Tower. Trước khi bắt đầu ca làm việc, mọi người hãy nghe kỹ thông báo cập nhật an toàn cho ngày thứ Sáu. Vào bảy giờ sáng mai, các chuyên viên lắp đặt sẽ bắt đầu tháo dỡ cần cẩu tháp chính dọc theo mặt tiền phía tây. Vì các đoạn cần thép nặng sẽ được hạ xuống bằng xe cẩu di động, toàn bộ con hẻm phía tây sẽ được khoanh vùng là khu vực cấm tuyệt đối từ sáu giờ ba mươi sáng đến bốn giờ chiều. Tất cả các nhà thầu phụ hạng mục xây nề và lắp kính phải đỗ xe chở vật tư tại cổng bốc hàng phía đông để thay thế. Ngoài ra, lưu ý rằng lều nghỉ trưa có mái che đã được chuyển ra phía sau lán văn phòng công trường trong hai ngày tới. Vui lòng kiểm tra dây đai an toàn cùng quản đốc trước khi leo lên bất kỳ giàn giáo tầng cao nào.\n\nCâu hỏi: Đối tượng hướng tới của thông báo này là ai?\n(A) Người dân địa phương sống gần tháp Riverfront\n(B) Công nhân xây dựng và các nhà thầu phụ tại một công trường\n(C) Thanh tra giao thông thành phố giám sát các con hẻm trung tâm\n(D) Tài xế giao hàng từ một nhà máy sản xuất thép",
+    "explanation": "Người nói mở đầu bằng cụm 'everyone on the Riverfront Tower crew', đề cập đến đội ngũ thi công, nhà thầu phụ xây nề và lắp kính, lều nghỉ công trường và kiểm tra dây đai an toàn trước khi leo giàn giáo — cho thấy đối tượng nghe là công nhân và nhà thầu phụ tại công trường, phương án (B).",
+    "vocab": [
+      ["dismantle", "v", "tháo dỡ"],
+      ["exclusion zone", "n", "khu vực cấm tiếp cận vì an toàn"],
+      ["safety harness", "n", "dây đai bảo hộ an toàn"]
+    ]
+  },
+  {
+    "id": 75,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following announcement:",
+    "audioScript": "Good morning, everyone on the Riverfront Tower crew. Before we begin our shift, please listen closely to Friday's safety update. Tomorrow morning at seven, our rigging specialists will begin dismantling the main tower crane along the west facade. Because heavy steel boom sections will be lowered by mobile crane, the entire west alley will be marked as a strict exclusion zone from six-thirty A.M. until four P.M. All masonry and glazing subcontractors must park supply vans at the east loading gate instead. Also, remember that our shaded break tent has been moved behind the site office trailer for the next two days. Please check your safety harness straps with your foreman before climbing any upper-level scaffolding.",
+    "questionText": "Why will the west alley be closed tomorrow?",
+    "options": [
+      "Fresh asphalt paving is scheduled for the morning.",
+      "Workers are installing new glass panels along the facade.",
+      "Large crane components are being lowered to the ground.",
+      "A mobile office trailer is being delivered to the site."
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng toàn thể anh em tổ thi công dự án Riverfront Tower. Trước khi bắt đầu ca làm việc, mọi người hãy nghe kỹ thông báo cập nhật an toàn cho ngày thứ Sáu. Vào bảy giờ sáng mai, các chuyên viên lắp đặt sẽ bắt đầu tháo dỡ cần cẩu tháp chính dọc theo mặt tiền phía tây. Vì các đoạn cần thép nặng sẽ được hạ xuống bằng xe cẩu di động, toàn bộ con hẻm phía tây sẽ được khoanh vùng là khu vực cấm tuyệt đối từ sáu giờ ba mươi sáng đến bốn giờ chiều. Tất cả các nhà thầu phụ hạng mục xây nề và lắp kính phải đỗ xe chở vật tư tại cổng bốc hàng phía đông để thay thế. Ngoài ra, lưu ý rằng lều nghỉ trưa có mái che đã được chuyển ra phía sau lán văn phòng công trường trong hai ngày tới. Vui lòng kiểm tra dây đai an toàn cùng quản đốc trước khi leo lên bất kỳ giàn giáo tầng cao nào.\n\nCâu hỏi: Tại sao con hẻm phía tây sẽ bị đóng vào ngày mai?\n(A) Công việc rải nhựa đường mới được lên lịch vào buổi sáng.\n(B) Công nhân đang lắp đặt các tấm kính mới dọc theo mặt tiền.\n(C) Các bộ phận lớn của cần cẩu đang được hạ xuống mặt đất.\n(D) Một lán văn phòng di động đang được chuyển tới công trường.",
+    "explanation": "Thông báo giải thích rõ: 'Because heavy steel boom sections will be lowered by mobile crane, the entire west alley will be marked as a strict exclusion zone' (Do các đoạn cần thép nặng sẽ được xe cẩu di động hạ xuống nên toàn bộ hẻm phía tây bị phong tỏa), khớp với phương án (C).",
+    "vocab": [
+      ["facade", "n", "mặt tiền tòa nhà"],
+      ["subcontractor", "n", "nhà thầu phụ"],
+      ["foreman", "n", "đốc công, quản đốc công trường"]
+    ]
+  },
+  {
+    "id": 76,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following announcement:",
+    "audioScript": "Good morning, everyone on the Riverfront Tower crew. Before we begin our shift, please listen closely to Friday's safety update. Tomorrow morning at seven, our rigging specialists will begin dismantling the main tower crane along the west facade. Because heavy steel boom sections will be lowered by mobile crane, the entire west alley will be marked as a strict exclusion zone from six-thirty A.M. until four P.M. All masonry and glazing subcontractors must park supply vans at the east loading gate instead. Also, remember that our shaded break tent has been moved behind the site office trailer for the next two days. Please check your safety harness straps with your foreman before climbing any upper-level scaffolding.",
+    "questionText": "What has temporarily changed for the next two days?",
+    "options": [
+      "The starting time of the morning shift",
+      "The location of the workers' shaded rest area",
+      "The deadline for masonry inspections",
+      "The entrance used by visitors to the office trailer"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng toàn thể anh em tổ thi công dự án Riverfront Tower. Trước khi bắt đầu ca làm việc, mọi người hãy nghe kỹ thông báo cập nhật an toàn cho ngày thứ Sáu. Vào bảy giờ sáng mai, các chuyên viên lắp đặt sẽ bắt đầu tháo dỡ cần cẩu tháp chính dọc theo mặt tiền phía tây. Vì các đoạn cần thép nặng sẽ được hạ xuống bằng xe cẩu di động, toàn bộ con hẻm phía tây sẽ được khoanh vùng là khu vực cấm tuyệt đối từ sáu giờ ba mươi sáng đến bốn giờ chiều. Tất cả các nhà thầu phụ hạng mục xây nề và lắp kính phải đỗ xe chở vật tư tại cổng bốc hàng phía đông để thay thế. Ngoài ra, lưu ý rằng lều nghỉ trưa có mái che đã được chuyển ra phía sau lán văn phòng công trường trong hai ngày tới. Vui lòng kiểm tra dây đai an toàn cùng quản đốc trước khi leo lên bất kỳ giàn giáo tầng cao nào.\n\nCâu hỏi: Điều gì đã thay đổi tạm thời trong hai ngày tới?\n(A) Giờ bắt đầu của ca làm việc buổi sáng\n(B) Vị trí khu vực lều nghỉ có bóng mát của công nhân\n(C) Thời hạn kiểm tra hạng mục xây nề\n(D) Lối vào dành cho khách đến lán văn phòng",
+    "explanation": "Thông báo cho hay: 'our shaded break tent has been moved behind the site office trailer for the next two days' (lều nghỉ có bóng mát của chúng ta đã được dời ra sau lán văn phòng công trường trong hai ngày tới), khớp với phương án (B).",
+    "vocab": [
+      ["shaded", "adj", "có mái che/bóng mát"],
+      ["break tent", "n", "lều nghỉ giải lao ngoài trời"],
+      ["upper-level", "adj", "ở tầng cao"]
+    ]
+  },
+  {
+    "id": 77,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following announcement:",
+    "audioScript": "Attention Harborview Department Store shoppers. Please note that our third-floor home goods and kitchenware department will close two hours early this evening at seven o'clock so our retail technology team can install wireless electronic shelf labels across all aisles. If you are still browsing cookware or small appliances on the third floor, please bring your items to the central registers within the next fifteen minutes. Our first-floor apparel departments and lower-level café will remain open until nine P.M. as usual. Need something from home goods after seven? Simply use the touch-screen pickup kiosks next to the main entrance to reserve any in-stock item for collection tomorrow morning with an automatic ten-percent courtesy discount.",
+    "questionText": "Why is the third-floor department closing early tonight?",
+    "options": [
+      "A seasonal inventory clearance sale is starting tomorrow.",
+      "Technicians are upgrading the price display system.",
+      "The third-floor central registers require software repairs.",
+      "Electrical wiring above the kitchenware aisles is being replaced."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin quý khách hàng tại Trung tâm Mua sắm Harborview lưu ý. Khu vực đồ gia dụng và dụng cụ nhà bếp ở tầng ba tối nay sẽ đóng cửa sớm hơn hai tiếng vào lúc bảy giờ để đội ngũ công nghệ bán lẻ của chúng tôi lắp đặt nhãn giá kệ điện tử không dây dọc tất cả các lối đi. Nếu quý khách vẫn đang xem dụng cụ nấu nướng hoặc thiết bị gia dụng nhỏ ở tầng ba, vui lòng mang sản phẩm ra các quầy thu ngân trung tâm trong vòng mười lăm phút tới. Các gian hàng thời trang ở tầng một và quán cà phê tầng hầm vẫn mở cửa đến chín giờ tối như thường lệ. Quý khách cần mua đồ gia dụng sau bảy giờ? Chỉ cần sử dụng các ki-ốt màn hình cảm ứng nhận hàng ngay cạnh lối vào chính để đặt giữ bất kỳ món hàng còn sẵn nào cho buổi sáng mai cùng ưu đãi giảm giá tự động mười phần trăm.\n\nCâu hỏi: Tại sao gian hàng tầng ba tối nay lại đóng cửa sớm?\n(A) Đợt bán xả hàng theo mùa sẽ bắt đầu vào ngày mai.\n(B) Kỹ thuật viên đang nâng cấp hệ thống hiển thị giá bán.\n(C) Các quầy thu ngân trung tâm tầng ba cần sửa lỗi phần mềm.\n(D) Dây điện phía trên các lối đi dụng cụ nhà bếp đang được thay thế.",
+    "explanation": "Thông báo nêu lý do đóng sớm tầng ba là để đội công nghệ bán lẻ lắp đặt nhãn kệ điện tử không dây ('install wireless electronic shelf labels'), tương ứng với 'upgrading the price display system' ở phương án (B).",
+    "vocab": [
+      ["kitchenware", "n", "đồ dùng nhà bếp"],
+      ["electronic shelf label", "n", "nhãn giá kệ điện tử"],
+      ["courtesy discount", "n", "mức giảm giá ưu đãi/thiện chí"]
+    ]
+  },
+  {
+    "id": 78,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following announcement:",
+    "audioScript": "Attention Harborview Department Store shoppers. Please note that our third-floor home goods and kitchenware department will close two hours early this evening at seven o'clock so our retail technology team can install wireless electronic shelf labels across all aisles. If you are still browsing cookware or small appliances on the third floor, please bring your items to the central registers within the next fifteen minutes. Our first-floor apparel departments and lower-level café will remain open until nine P.M. as usual. Need something from home goods after seven? Simply use the touch-screen pickup kiosks next to the main entrance to reserve any in-stock item for collection tomorrow morning with an automatic ten-percent courtesy discount.",
+    "questionText": "When is the store announcement being made?",
+    "options": [
+      "Around 5:00 P.M.",
+      "Around 6:45 P.M.",
+      "Around 7:15 P.M.",
+      "Around 8:45 P.M."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin quý khách hàng tại Trung tâm Mua sắm Harborview lưu ý. Khu vực đồ gia dụng và dụng cụ nhà bếp ở tầng ba tối nay sẽ đóng cửa sớm hơn hai tiếng vào lúc bảy giờ để đội ngũ công nghệ bán lẻ của chúng tôi lắp đặt nhãn giá kệ điện tử không dây dọc tất cả các lối đi. Nếu quý khách vẫn đang xem dụng cụ nấu nướng hoặc thiết bị gia dụng nhỏ ở tầng ba, vui lòng mang sản phẩm ra các quầy thu ngân trung tâm trong vòng mười lăm phút tới. Các gian hàng thời trang ở tầng một và quán cà phê tầng hầm vẫn mở cửa đến chín giờ tối như thường lệ. Quý khách cần mua đồ gia dụng sau bảy giờ? Chỉ cần sử dụng các ki-ốt màn hình cảm ứng nhận hàng ngay cạnh lối vào chính để đặt giữ bất kỳ món hàng còn sẵn nào cho buổi sáng mai cùng ưu đãi giảm giá tự động mười phần trăm.\n\nCâu hỏi: Thông báo tại cửa hàng được phát vào khoảng thời gian nào?\n(A) Khoảng 5:00 chiều\n(B) Khoảng 6:45 tối\n(C) Khoảng 7:15 tối\n(D) Khoảng 8:45 tối",
+    "explanation": "Đây là câu hỏi suy luận thời gian đặc trưng của Level 4: thông báo cho biết tầng ba đóng cửa lúc 7:00 tối và nhắc khách đang chọn hàng mang ra quầy thanh toán trong vòng 15 phút tới ('within the next fifteen minutes'). Suy ra thời điểm phát thông báo là khoảng 6:45 tối — phương án (B).",
+    "vocab": [
+      ["aisle", "n", "lối đi giữa các kệ hàng"],
+      ["apparel", "n", "quần áo, hàng may mặc"],
+      ["in-stock", "adj", "còn hàng trong kho"]
+    ]
+  },
+  {
+    "id": 79,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following announcement:",
+    "audioScript": "Attention Harborview Department Store shoppers. Please note that our third-floor home goods and kitchenware department will close two hours early this evening at seven o'clock so our retail technology team can install wireless electronic shelf labels across all aisles. If you are still browsing cookware or small appliances on the third floor, please bring your items to the central registers within the next fifteen minutes. Our first-floor apparel departments and lower-level café will remain open until nine P.M. as usual. Need something from home goods after seven? Simply use the touch-screen pickup kiosks next to the main entrance to reserve any in-stock item for collection tomorrow morning with an automatic ten-percent courtesy discount.",
+    "questionText": "What benefit do customers receive if they reserve home goods via the lobby kiosks?",
+    "options": [
+      "Free home delivery within twenty-four hours",
+      "A complimentary beverage at the lower-level café",
+      "Ten percent off their reserved purchase",
+      "Priority checkout at the first-floor registers"
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nXin quý khách hàng tại Trung tâm Mua sắm Harborview lưu ý. Khu vực đồ gia dụng và dụng cụ nhà bếp ở tầng ba tối nay sẽ đóng cửa sớm hơn hai tiếng vào lúc bảy giờ để đội ngũ công nghệ bán lẻ của chúng tôi lắp đặt nhãn giá kệ điện tử không dây dọc tất cả các lối đi. Nếu quý khách vẫn đang xem dụng cụ nấu nướng hoặc thiết bị gia dụng nhỏ ở tầng ba, vui lòng mang sản phẩm ra các quầy thu ngân trung tâm trong vòng mười lăm phút tới. Các gian hàng thời trang ở tầng một và quán cà phê tầng hầm vẫn mở cửa đến chín giờ tối như thường lệ. Quý khách cần mua đồ gia dụng sau bảy giờ? Chỉ cần sử dụng các ki-ốt màn hình cảm ứng nhận hàng ngay cạnh lối vào chính để đặt giữ bất kỳ món hàng còn sẵn nào cho buổi sáng mai cùng ưu đãi giảm giá tự động mười phần trăm.\n\nCâu hỏi: Khách hàng nhận được ưu đãi gì nếu đặt giữ đồ gia dụng qua các ki-ốt ở sảnh?\n(A) Miễn phí giao hàng tận nhà trong vòng hai mươi bốn giờ\n(B) Một đồ uống miễn phí tại quán cà phê tầng dưới\n(C) Giảm giá mười phần trăm cho món hàng đặt trước\n(D) Thanh toán ưu tiên tại các quầy thu ngân tầng một",
+    "explanation": "Cuối thông báo nêu rõ khách đặt giữ hàng qua ki-ốt cảm ứng cạnh lối vào chính để lấy sáng mai sẽ được nhận 'an automatic ten-percent courtesy discount' (giảm giá tự động 10%), khớp với phương án (C).",
+    "vocab": [
+      ["pickup kiosk", "n", "quầy ki-ốt đặt giữ nhận hàng"],
+      ["reserve", "v", "đặt giữ trước"],
+      ["collection", "n", "việc đến nhận/lấy hàng"]
+    ]
+  },
+  {
+    "id": 80,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide talk:",
+    "audioScript": "Welcome to Verdant Peak's vertical indoor berry facility. As you look down this sunlit corridor—actually, let me clarify that—none of this pink glow comes from sunlight! These twelve-tier hydroponic towers use custom-tuned LED arrays that shift between blue and deep red wavelengths depending on each plant's growth stage. That precision lets us harvest sweet strawberries year-round while using ninety percent less water than open-field farms. Just ahead on your right, please step lightly behind the yellow floor line: you'll observe our autonomous pollination drones gently vibrating flower clusters to boost fruit uniformity. Feel free to take photos without flash, and meet me at the observation deck in ten minutes for fresh berry samples.",
+    "questionText": "What makes the growing facility unusual compared with traditional farms?",
+    "options": [
+      "It grows strawberries under soil trenches outdoors.",
+      "It relies on customized LED spectrum lighting and far less water.",
+      "It uses rainwater collected on a glass greenhouse roof.",
+      "It harvests berries only during winter months."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào mừng quý vị đến với cơ sở trồng dâu tây thẳng đứng trong nhà của Verdant Peak. Khi quý vị nhìn dọc theo hành lang ngập tràn ánh nắng này—à thực ra để tôi nói rõ hơn—không chút ánh sáng hồng nào ở đây đến từ mặt trời đâu ạ! Các tháp thủy canh mười hai tầng này sử dụng dải đèn LED tinh chỉnh riêng, thay đổi giữa bước sóng xanh lam và đỏ thẫm tùy theo từng giai đoạn sinh trưởng của cây. Độ chính xác đó cho phép chúng tôi thu hoạch dâu ngọt quanh năm mà lại tiết kiệm chín mươi phần trăm lượng nước so với trang trại ngoài đồng. Ngay phía trước bên tay phải, xin quý vị bước nhẹ phía sau vạch vàng trên sàn: quý vị sẽ thấy các thiết bị bay thụ phấn tự động đang rung nhẹ các chùm hoa để tăng độ đồng đều của quả. Quý vị cứ thoải mái chụp ảnh không bật đèn flash, và hãy gặp tôi tại đài quan sát sau mười phút nữa để thưởng thức mẫu dâu tươi nhé.\n\nCâu hỏi: Điều gì khiến cơ sở trồng trọt này khác biệt so với các trang trại truyền thống?\n(A) Cơ sở trồng dâu tây dưới các rãnh đất ngoài trời.\n(B) Cơ sở sử dụng hệ thống đèn quang phổ LED tùy chỉnh và ít nước hơn nhiều.\n(C) Cơ sở dùng nước mưa thu từ mái nhà kính.\n(D) Cơ sở chỉ thu hoạch dâu tây vào các tháng mùa đông.",
+    "explanation": "Người hướng dẫn nhấn mạnh các tháp thủy canh 12 tầng dùng dàn đèn LED tinh chỉnh riêng ('custom-tuned LED arrays') giúp thu hoạch quanh năm và tiết kiệm 90% nước so với canh tác ngoài đồng, khớp với phương án (B). (A), (C) và (D) đều sai.",
+    "vocab": [
+      ["wavelength", "n", "bước sóng ánh sáng"],
+      ["year-round", "adv", "quanh năm suốt tháng"],
+      ["pollination", "n", "sự thụ phấn"]
+    ]
+  },
+  {
+    "id": 81,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide talk:",
+    "audioScript": "Welcome to Verdant Peak's vertical indoor berry facility. As you look down this sunlit corridor—actually, let me clarify that—none of this pink glow comes from sunlight! These twelve-tier hydroponic towers use custom-tuned LED arrays that shift between blue and deep red wavelengths depending on each plant's growth stage. That precision lets us harvest sweet strawberries year-round while using ninety percent less water than open-field farms. Just ahead on your right, please step lightly behind the yellow floor line: you'll observe our autonomous pollination drones gently vibrating flower clusters to boost fruit uniformity. Feel free to take photos without flash, and meet me at the observation deck in ten minutes for fresh berry samples.",
+    "questionText": "Why does the speaker ask visitors to stay behind the yellow floor line?",
+    "options": [
+      "Fresh paint was recently applied along the wall.",
+      "Robotic drones are actively pollinating strawberry blossoms nearby.",
+      "Automated watering sprayers are scheduled to turn on.",
+      "Floor tiles near the hydroponic towers are slippery."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào mừng quý vị đến với cơ sở trồng dâu tây thẳng đứng trong nhà của Verdant Peak. Khi quý vị nhìn dọc theo hành lang ngập tràn ánh nắng này—à thực ra để tôi nói rõ hơn—không chút ánh sáng hồng nào ở đây đến từ mặt trời đâu ạ! Các tháp thủy canh mười hai tầng này sử dụng dải đèn LED tinh chỉnh riêng, thay đổi giữa bước sóng xanh lam và đỏ thẫm tùy theo từng giai đoạn sinh trưởng của cây. Độ chính xác đó cho phép chúng tôi thu hoạch dâu ngọt quanh năm mà lại tiết kiệm chín mươi phần trăm lượng nước so với trang trại ngoài đồng. Ngay phía trước bên tay phải, xin quý vị bước nhẹ phía sau vạch vàng trên sàn: quý vị sẽ thấy các thiết bị bay thụ phấn tự động đang rung nhẹ các chùm hoa để tăng độ đồng đều của quả. Quý vị cứ thoải mái chụp ảnh không bật đèn flash, và hãy gặp tôi tại đài quan sát sau mười phút nữa để thưởng thức mẫu dâu tươi nhé.\n\nCâu hỏi: Tại sao người nói yêu cầu khách tham quan đứng sau vạch vàng trên sàn?\n(A) Sơn mới vừa được quét dọc theo bức tường.\n(B) Các thiết bị bay robot đang thực hiện thụ phấn cho hoa dâu ở gần đó.\n(C) Các vòi phun tưới tự động sắp đến lịch bật.\n(D) Gạch lát sàn gần các tháp thủy canh bị trơn trượt.",
+    "explanation": "Ngay sau khi nhắc khách đứng sau vạch vàng, người hướng dẫn cho biết lý do là để quan sát các thiết bị bay thụ phấn tự động đang rung chùm hoa dâu ('autonomous pollination drones gently vibrating flower clusters'), khớp với phương án (B).",
+    "vocab": [
+      ["autonomous", "adj", "tự hành, tự động hóa"],
+      ["uniformity", "n", "độ đồng đều, tính nhất quán"],
+      ["cluster", "n", "chùm (hoa/quả)"]
+    ]
+  },
+  {
+    "id": 82,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following tour guide talk:",
+    "audioScript": "Welcome to Verdant Peak's vertical indoor berry facility. As you look down this sunlit corridor—actually, let me clarify that—none of this pink glow comes from sunlight! These twelve-tier hydroponic towers use custom-tuned LED arrays that shift between blue and deep red wavelengths depending on each plant's growth stage. That precision lets us harvest sweet strawberries year-round while using ninety percent less water than open-field farms. Just ahead on your right, please step lightly behind the yellow floor line: you'll observe our autonomous pollination drones gently vibrating flower clusters to boost fruit uniformity. Feel free to take photos without flash, and meet me at the observation deck in ten minutes for fresh berry samples.",
+    "questionText": "What will visitors be able to do at the observation deck?",
+    "options": [
+      "Purchase potted strawberry plants to take home",
+      "Taste freshly harvested strawberries",
+      "Operate a miniature pollination drone",
+      "Watch a short video on solar energy"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào mừng quý vị đến với cơ sở trồng dâu tây thẳng đứng trong nhà của Verdant Peak. Khi quý vị nhìn dọc theo hành lang ngập tràn ánh nắng này—à thực ra để tôi nói rõ hơn—không chút ánh sáng hồng nào ở đây đến từ mặt trời đâu ạ! Các tháp thủy canh mười hai tầng này sử dụng dải đèn LED tinh chỉnh riêng, thay đổi giữa bước sóng xanh lam và đỏ thẫm tùy theo từng giai đoạn sinh trưởng của cây. Độ chính xác đó cho phép chúng tôi thu hoạch dâu ngọt quanh năm mà lại tiết kiệm chín mươi phần trăm lượng nước so với trang trại ngoài đồng. Ngay phía trước bên tay phải, xin quý vị bước nhẹ phía sau vạch vàng trên sàn: quý vị sẽ thấy các thiết bị bay thụ phấn tự động đang rung nhẹ các chùm hoa để tăng độ đồng đều của quả. Quý vị cứ thoải mái chụp ảnh không bật đèn flash, và hãy gặp tôi tại đài quan sát sau mười phút nữa để thưởng thức mẫu dâu tươi nhé.\n\nCâu hỏi: Khách tham quan sẽ có thể làm gì tại đài quan sát?\n(A) Mua các chậu cây dâu tây mang về nhà\n(B) Nếm thử những quả dâu tây tươi mới thu hoạch\n(C) Điều khiển thử một thiết bị bay thụ phấn thu nhỏ\n(D) Xem một đoạn phim ngắn về năng lượng mặt trời",
+    "explanation": "Ở câu cuối, hướng dẫn viên mời khách tập trung tại đài quan sát sau mười phút nữa để dùng thử dâu tươi ('for fresh berry samples'), tương ứng với 'taste freshly harvested strawberries' ở phương án (B).",
+    "vocab": [
+      ["observation deck", "n", "đài/sàn quan sát"],
+      ["sample", "n", "mẫu dùng thử"],
+      ["uniform", "adj", "đồng đều"]
+    ]
+  },
+  {
+    "id": 83,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following radio broadcast:",
+    "audioScript": "You're listening to Workplace Design Weekly on City Radio 94.5. Before we jump into today's headlines, let's preview our feature interview with acoustic engineer Mei-Ling Zhou. Five years ago, open-plan offices were praised for sparking teamwork, yet employee surveys consistently ranked background chatter as their top productivity killer. Mei-Ling spent three years developing modular phone booths lined with recycled felt and micro-perforated timber that absorb ninety-two percent of speech frequencies. Later in the program, she'll explain how companies can install these pods overnight without drilling into concrete floors. Stick around after the traffic update—and remember, you can text your studio questions to our listener line anytime during the broadcast.",
+    "questionText": "What is the main subject of Mei-Ling Zhou's interview?",
+    "options": [
+      "Training managers to lead productive team meetings",
+      "Soundproofing booths designed to reduce open-office noise",
+      "Recycling concrete materials from demolished office buildings",
+      "Acoustic standards for radio broadcasting studios"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nQuý vị đang nghe chương trình Thiết kế Nơi làm việc Hằng tuần trên sóng City Radio 94.5. Trước khi bước vào phần tin chính hôm nay, hãy cùng điểm qua cuộc phỏng vấn chuyên sâu với kỹ sư âm học Mei-Ling Zhou. Năm năm trước, văn phòng không gian mở được ca ngợi vì thúc đẩy làm việc nhóm, nhưng các khảo sát nhân viên luôn xếp tiếng ồn trò chuyện xung quanh là tác nhân hàng đầu làm giảm năng suất. Mei-Ling đã dành ba năm phát triển các buồng điện thoại dạng mô-đun lót nỉ tái chế và gỗ đục lỗ siêu nhỏ giúp hấp thụ chín mươi hai phần trăm tần số giọng nói. Ở phần sau chương trình, cô ấy sẽ giải thích cách các công ty lắp đặt những buồng này chỉ qua một đêm mà không cần khoan vào sàn bê tông. Hãy tiếp tục theo dõi sau bản tin giao thông—và nhớ rằng quý vị có thể nhắn câu hỏi trực tiếp tới đường dây thính giả bất cứ lúc nào trong buổi phát sóng.\n\nCâu hỏi: Chủ đề chính trong cuộc phỏng vấn với Mei-Ling Zhou là gì?\n(A) Đào tạo quản lý điều hành các cuộc họp nhóm hiệu quả\n(B) Các buồng cách âm được thiết kế để giảm tiếng ồn trong văn phòng mở\n(C) Tái chế vật liệu bê tông từ các tòa nhà văn phòng bị phá dỡ\n(D) Tiêu chuẩn âm học cho các phòng thu phát thanh",
+    "explanation": "Người dẫn giới thiệu Mei-Ling Zhou là người phát triển các buồng cách âm mô-đun ('modular phone booths') hấp thụ 92% tần số tiếng nói nhằm khắc phục tiếng ồn ở văn phòng không gian mở, khớp với phương án (B). (D) là bẫy từ 'studio' và 'radio'.",
+    "vocab": [
+      ["chatter", "n", "tiếng nói chuyện râm ran xung quanh"],
+      ["micro-perforated", "adj", "được đục các lỗ siêu nhỏ (tiêu âm)"],
+      ["acoustic", "adj", "thuộc âm học, cách âm"]
+    ]
+  },
+  {
+    "id": 84,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following radio broadcast:",
+    "audioScript": "You're listening to Workplace Design Weekly on City Radio 94.5. Before we jump into today's headlines, let's preview our feature interview with acoustic engineer Mei-Ling Zhou. Five years ago, open-plan offices were praised for sparking teamwork, yet employee surveys consistently ranked background chatter as their top productivity killer. Mei-Ling spent three years developing modular phone booths lined with recycled felt and micro-perforated timber that absorb ninety-two percent of speech frequencies. Later in the program, she'll explain how companies can install these pods overnight without drilling into concrete floors. Stick around after the traffic update—and remember, you can text your studio questions to our listener line anytime during the broadcast.",
+    "questionText": "What advantage of the acoustic pods does the host highlight?",
+    "options": [
+      "They cost less than traditional drywall partitions.",
+      "They can be set up rapidly without damaging the floor.",
+      "They expand automatically to seat up to ten staff members.",
+      "They include built-in air-conditioning units."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nQuý vị đang nghe chương trình Thiết kế Nơi làm việc Hằng tuần trên sóng City Radio 94.5. Trước khi bước vào phần tin chính hôm nay, hãy cùng điểm qua cuộc phỏng vấn chuyên sâu với kỹ sư âm học Mei-Ling Zhou. Năm năm trước, văn phòng không gian mở được ca ngợi vì thúc đẩy làm việc nhóm, nhưng các khảo sát nhân viên luôn xếp tiếng ồn trò chuyện xung quanh là tác nhân hàng đầu làm giảm năng suất. Mei-Ling đã dành ba năm phát triển các buồng điện thoại dạng mô-đun lót nỉ tái chế và gỗ đục lỗ siêu nhỏ giúp hấp thụ chín mươi hai phần trăm tần số giọng nói. Ở phần sau chương trình, cô ấy sẽ giải thích cách các công ty lắp đặt những buồng này chỉ qua một đêm mà không cần khoan vào sàn bê tông. Hãy tiếp tục theo dõi sau bản tin giao thông—và nhớ rằng quý vị có thể nhắn câu hỏi trực tiếp tới đường dây thính giả bất cứ lúc nào trong buổi phát sóng.\n\nCâu hỏi: Người dẫn chương trình nhấn mạnh ưu điểm nào của các buồng cách âm?\n(A) Chúng có chi phí thấp hơn vách ngăn thạch cao truyền thống.\n(B) Chúng có thể được lắp đặt nhanh chóng mà không làm hư hại mặt sàn.\n(C) Chúng tự động mở rộng để đủ chỗ cho tối đa mười nhân viên.\n(D) Chúng được tích hợp sẵn bộ phận điều hòa không khí.",
+    "explanation": "Người dẫn nêu rõ: 'companies can install these pods overnight without drilling into concrete floors' (các công ty có thể lắp đặt các buồng này qua đêm mà không cần khoan xuống sàn bê tông), được diễn đạt lại thành phương án (B).",
+    "vocab": [
+      ["modular", "adj", "lắp ghép dạng mô-đun"],
+      ["drill", "v", "khoan đục"],
+      ["recycled felt", "n", "nỉ tái chế"]
+    ]
+  },
+  {
+    "id": 85,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following radio broadcast:",
+    "audioScript": "You're listening to Workplace Design Weekly on City Radio 94.5. Before we jump into today's headlines, let's preview our feature interview with acoustic engineer Mei-Ling Zhou. Five years ago, open-plan offices were praised for sparking teamwork, yet employee surveys consistently ranked background chatter as their top productivity killer. Mei-Ling spent three years developing modular phone booths lined with recycled felt and micro-perforated timber that absorb ninety-two percent of speech frequencies. Later in the program, she'll explain how companies can install these pods overnight without drilling into concrete floors. Stick around after the traffic update—and remember, you can text your studio questions to our listener line anytime during the broadcast.",
+    "questionText": "What will listeners probably hear immediately after this announcement?",
+    "options": [
+      "A traffic report",
+      "Mei-Ling Zhou's interview",
+      "A commercial for recycled timber",
+      "Answers to listener text messages"
+    ],
+    "correct": "A",
+    "translation": "Bản dịch bài nói:\nQuý vị đang nghe chương trình Thiết kế Nơi làm việc Hằng tuần trên sóng City Radio 94.5. Trước khi bước vào phần tin chính hôm nay, hãy cùng điểm qua cuộc phỏng vấn chuyên sâu với kỹ sư âm học Mei-Ling Zhou. Năm năm trước, văn phòng không gian mở được ca ngợi vì thúc đẩy làm việc nhóm, nhưng các khảo sát nhân viên luôn xếp tiếng ồn trò chuyện xung quanh là tác nhân hàng đầu làm giảm năng suất. Mei-Ling đã dành ba năm phát triển các buồng điện thoại dạng mô-đun lót nỉ tái chế và gỗ đục lỗ siêu nhỏ giúp hấp thụ chín mươi hai phần trăm tần số giọng nói. Ở phần sau chương trình, cô ấy sẽ giải thích cách các công ty lắp đặt những buồng này chỉ qua một đêm mà không cần khoan vào sàn bê tông. Hãy tiếp tục theo dõi sau bản tin giao thông—và nhớ rằng quý vị có thể nhắn câu hỏi trực tiếp tới đường dây thính giả bất cứ lúc nào trong buổi phát sóng.\n\nCâu hỏi: Thính giả nhiều khả năng sẽ nghe thấy gì ngay sau thông báo này?\n(A) Bản tin giao thông\n(B) Cuộc phỏng vấn của Mei-Ling Zhou\n(C) Quảng cáo về gỗ tái chế\n(D) Phần giải đáp tin nhắn của thính giả",
+    "explanation": "Người dẫn nói 'Before we jump into today's headlines' ở đầu và 'Stick around after the traffic update' (Hãy nán lại nghe sau phần cập nhật giao thông) ở cuối đoạn giới thiệu. Điều đó cho thấy bản tin giao thông (phương án (A)) sẽ phát trước phần phỏng vấn chính. (Hoặc bản tin đầu giờ/giao thông — trong 4 lựa chọn, (A) là đáp án chuẩn xác nhất vì cuộc phỏng vấn diễn ra 'after the traffic update'.)",
+    "vocab": [
+      ["feature interview", "n", "bài phỏng vấn chuyên đề nổi bật"],
+      ["traffic update", "n", "bản tin cập nhật tình hình giao thông"],
+      ["stick around", "phr", "ở lại, tiếp tục theo dõi"]
+    ]
+  },
+  {
+    "id": 86,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following conference remarks:",
+    "audioScript": "Good morning, delegates, and welcome to day two of the Pacific Architecture and Green Construction Summit. Before our morning panels begin, please note one room change on your printed agenda. Due to high demand, Dr. Patel's ten-thirty workshop on flood-resistant concrete foundations has been moved from Seminar Room 105 to the Grand Theater on the mezzanine level. Also, don't forget tonight's networking harbor cruise aboard the Meridian Star. Boarding starts promptly at six-fifteen from Pier Four, just two blocks behind the convention center. If you haven't reserved a boarding pass yet, our hospitality desk in the main lobby will stop accepting sign-ups at one P.M. sharp so caterers can finalize the dinner count.",
+    "questionText": "Why was Dr. Patel's morning workshop moved to the Grand Theater?",
+    "options": [
+      "The projector in Seminar Room 105 malfunctioned.",
+      "More attendees wanted to join than Room 105 could hold.",
+      "Concrete structural samples needed a wider stage.",
+      "The Grand Theater offered better acoustics for recording."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng các đại biểu và chào mừng đến với ngày thứ hai của Hội nghị Thượng đỉnh Kiến trúc và Xây dựng Xanh Thái Bình Dương. Trước khi các phiên tọa đàm buổi sáng bắt đầu, vui lòng lưu ý một thay đổi phòng học trên lịch trình bản in của quý vị. Do nhu cầu tham dự cao, buổi hội thảo chuyên đề lúc mười giờ ba mươi của Tiến sĩ Patel về nền móng bê tông chống lũ đã được chuyển từ Phòng Hội thảo 105 sang Nhà hát Lớn ở tầng lửng. Ngoài ra, đừng quên chuyến du thuyền giao lưu trên vịnh tối nay trên tàu Meridian Star. Giờ lên tàu bắt đầu đúng sáu giờ mười lăm tại Cầu tàu Số Bốn, chỉ cách sau lưng trung tâm hội nghị hai dãy nhà. Nếu quý vị chưa đăng ký thẻ lên tàu, bàn tiếp tân ở sảnh chính sẽ ngừng nhận đăng ký đúng một giờ chiều để đơn vị tiệc chốt số lượng suất ăn tối.\n\nCâu hỏi: Tại sao buổi hội thảo buổi sáng của Tiến sĩ Patel lại được chuyển sang Nhà hát Lớn?\n(A) Máy chiếu ở Phòng Hội thảo 105 gặp trục trặc.\n(B) Số người muốn tham dự nhiều hơn sức chứa của Phòng 105.\n(C) Các mẫu kết cấu bê tông cần một sân khấu rộng hơn.\n(D) Nhà hát Lớn có âm thanh tốt hơn cho việc ghi hình.",
+    "explanation": "Người phát biểu nói rõ: 'Due to high demand, Dr. Patel's ten-thirty workshop... has been moved from Seminar Room 105 to the Grand Theater' (Do nhu cầu tham dự cao nên hội thảo được chuyển sang phòng lớn hơn), khớp với phương án (B).",
+    "vocab": [
+      ["printed agenda", "n", "chương trình nghị sự bản in"],
+      ["mezzanine level", "n", "tầng lửng"],
+      ["flood-resistant", "adj", "chống ngập lụt"]
+    ]
+  },
+  {
+    "id": 87,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following conference remarks:",
+    "audioScript": "Good morning, delegates, and welcome to day two of the Pacific Architecture and Green Construction Summit. Before our morning panels begin, please note one room change on your printed agenda. Due to high demand, Dr. Patel's ten-thirty workshop on flood-resistant concrete foundations has been moved from Seminar Room 105 to the Grand Theater on the mezzanine level. Also, don't forget tonight's networking harbor cruise aboard the Meridian Star. Boarding starts promptly at six-fifteen from Pier Four, just two blocks behind the convention center. If you haven't reserved a boarding pass yet, our hospitality desk in the main lobby will stop accepting sign-ups at one P.M. sharp so caterers can finalize the dinner count.",
+    "questionText": "What is taking place at Pier Four tonight?",
+    "options": [
+      "A keynote dinner inside a waterfront pavilion",
+      "A guided walking tour of harbor architecture",
+      "An evening social cruise for conference participants",
+      "A shuttle bus pickup back to conference hotels"
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng các đại biểu và chào mừng đến với ngày thứ hai của Hội nghị Thượng đỉnh Kiến trúc và Xây dựng Xanh Thái Bình Dương. Trước khi các phiên tọa đàm buổi sáng bắt đầu, vui lòng lưu ý một thay đổi phòng học trên lịch trình bản in của quý vị. Do nhu cầu tham dự cao, buổi hội thảo chuyên đề lúc mười giờ ba mươi của Tiến sĩ Patel về nền móng bê tông chống lũ đã được chuyển từ Phòng Hội thảo 105 sang Nhà hát Lớn ở tầng lửng. Ngoài ra, đừng quên chuyến du thuyền giao lưu trên vịnh tối nay trên tàu Meridian Star. Giờ lên tàu bắt đầu đúng sáu giờ mười lăm tại Cầu tàu Số Bốn, chỉ cách sau lưng trung tâm hội nghị hai dãy nhà. Nếu quý vị chưa đăng ký thẻ lên tàu, bàn tiếp tân ở sảnh chính sẽ ngừng nhận đăng ký đúng một giờ chiều để đơn vị tiệc chốt số lượng suất ăn tối.\n\nCâu hỏi: Hoạt động gì sẽ diễn ra tại Cầu tàu Số Bốn tối nay?\n(A) Bữa tối phát biểu chính trong một nhà triển lãm ven biển\n(B) Chuyến đi bộ tham quan kiến trúc khu vực cảng có hướng dẫn viên\n(C) Một chuyến du thuyền giao lưu buổi tối dành cho người tham dự hội nghị\n(D) Điểm đón xe buýt trung chuyển về các khách sạn hội nghị",
+    "explanation": "Thông báo nhắc đến 'tonight's networking harbor cruise aboard the Meridian Star. Boarding starts promptly at six-fifteen from Pier Four' (chuyến du thuyền giao lưu trên vịnh tối nay lên tàu tại Cầu tàu Số Bốn), tương ứng với phương án (C).",
+    "vocab": [
+      ["harbor cruise", "n", "chuyến du thuyền tham quan cảng/vịnh"],
+      ["boarding pass", "n", "thẻ lên tàu"],
+      ["caterer", "n", "đơn vị cung cấp dịch vụ ăn uống/tiệc"]
+    ]
+  },
+  {
+    "id": 88,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following conference remarks:",
+    "audioScript": "Good morning, delegates, and welcome to day two of the Pacific Architecture and Green Construction Summit. Before our morning panels begin, please note one room change on your printed agenda. Due to high demand, Dr. Patel's ten-thirty workshop on flood-resistant concrete foundations has been moved from Seminar Room 105 to the Grand Theater on the mezzanine level. Also, don't forget tonight's networking harbor cruise aboard the Meridian Star. Boarding starts promptly at six-fifteen from Pier Four, just two blocks behind the convention center. If you haven't reserved a boarding pass yet, our hospitality desk in the main lobby will stop accepting sign-ups at one P.M. sharp so caterers can finalize the dinner count.",
+    "questionText": "Why must delegates register for the cruise by one P.M.?",
+    "options": [
+      "Limited life jackets are available on the vessel.",
+      "Harbor security requires passenger IDs five hours early.",
+      "The catering company needs an exact meal headcount.",
+      "Tickets become more expensive after lunchtime."
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng các đại biểu và chào mừng đến với ngày thứ hai của Hội nghị Thượng đỉnh Kiến trúc và Xây dựng Xanh Thái Bình Dương. Trước khi các phiên tọa đàm buổi sáng bắt đầu, vui lòng lưu ý một thay đổi phòng học trên lịch trình bản in của quý vị. Do nhu cầu tham dự cao, buổi hội thảo chuyên đề lúc mười giờ ba mươi của Tiến sĩ Patel về nền móng bê tông chống lũ đã được chuyển từ Phòng Hội thảo 105 sang Nhà hát Lớn ở tầng lửng. Ngoài ra, đừng quên chuyến du thuyền giao lưu trên vịnh tối nay trên tàu Meridian Star. Giờ lên tàu bắt đầu đúng sáu giờ mười lăm tại Cầu tàu Số Bốn, chỉ cách sau lưng trung tâm hội nghị hai dãy nhà. Nếu quý vị chưa đăng ký thẻ lên tàu, bàn tiếp tân ở sảnh chính sẽ ngừng nhận đăng ký đúng một giờ chiều để đơn vị tiệc chốt số lượng suất ăn tối.\n\nCâu hỏi: Tại sao các đại biểu phải đăng ký đi du thuyền trước một giờ chiều?\n(A) Số lượng áo phao trên tàu có giới hạn.\n(B) An ninh cảng yêu cầu danh sách giấy tờ hành khách trước năm tiếng.\n(C) Công ty phục vụ tiệc cần chốt chính xác số lượng suất ăn.\n(D) Giá vé sẽ tăng cao hơn sau giờ ăn trưa.",
+    "explanation": "Câu cuối giải thích: 'our hospitality desk in the main lobby will stop accepting sign-ups at one P.M. sharp so caterers can finalize the dinner count' (bàn tiếp tân ngừng nhận đăng ký lúc 1 giờ chiều để bên cung cấp tiệc chốt số suất ăn tối), khớp với phương án (C).",
+    "vocab": [
+      ["hospitality desk", "n", "quầy đón tiếp và hỗ trợ khách"],
+      ["sign-up", "n", "lượt đăng ký tham gia"],
+      ["finalize", "v", "chốt lại lần cuối, hoàn tất"]
+    ]
+  },
+  {
+    "id": 89,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following meeting excerpt:",
+    "audioScript": "Thanks for gathering before the branch opens, everyone. Starting Monday, we're rolling out PaySwift Pocket, our bank's new mobile settlement tool tailored for independent farm-stand and pop-up retail merchants. Until now, small vendors had to wait two business days for card payments to clear into their checking accounts. With PaySwift Pocket, sellers display a dynamic QR code on their phone and receive funds instantaneously—even on Sunday afternoons. To encourage early adoption, we're waiving all merchant transaction fees for the first ninety days. Each of you has a demonstration tablet kit on your desk; please practice generating a test receipt before your first walk-in merchant asks about it.",
+    "questionText": "Who is this new banking tool primarily designed for?",
+    "options": [
+      "Corporate treasury officers at large factories",
+      "Small independent retailers and outdoor market vendors",
+      "International travelers exchanging foreign banknotes",
+      "Bank tellers processing mortgage renewals"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCảm ơn mọi người đã có mặt trước giờ mở cửa chi nhánh. Bắt đầu từ thứ Hai, chúng ta sẽ triển khai PaySwift Pocket, công cụ thanh toán di động mới của ngân hàng thiết kế riêng cho các chủ sạp nông sản độc lập và tiểu thương bán lẻ lưu động. Trước đây, các tiểu thương phải đợi hai ngày làm việc để giao dịch thẻ về tài khoản thanh toán. Với PaySwift Pocket, người bán chỉ cần hiển thị mã QR động trên điện thoại và nhận tiền tức thì—kể cả vào chiều Chủ nhật. Để khuyến khích sử dụng sớm, chúng ta miễn toàn bộ phí giao dịch cho người bán trong chín mươi ngày đầu tiên. Mỗi bạn đều có một bộ máy tính bảng dùng thử trên bàn; hãy tập tạo hóa đơn thử nghiệm trước khi vị khách tiểu thương đầu tiên bước vào hỏi thăm nhé.\n\nCâu hỏi: Công cụ ngân hàng mới này chủ yếu được thiết kế dành cho ai?\n(A) Giám đốc ngân quỹ doanh nghiệp tại các nhà máy lớn\n(B) Các nhà bán lẻ nhỏ độc lập và tiểu thương bán hàng ngoài trời\n(C) Khách du lịch quốc tế đổi tiền mặt ngoại tệ\n(D) Giao dịch viên ngân hàng xử lý gia hạn vay thế chấp",
+    "explanation": "Người nói giới thiệu PaySwift Pocket được thiết kế riêng cho 'independent farm-stand and pop-up retail merchants' (các sạp nông sản độc lập và người bán lẻ lưu động), cũng được gọi là 'small vendors', khớp với phương án (B).",
+    "vocab": [
+      ["roll out", "phr", "triển khai, tung ra sản phẩm/dịch vụ"],
+      ["settlement tool", "n", "công cụ quyết toán/thanh toán tiền"],
+      ["instantaneously", "adv", "ngay lập tức, tức thì"]
+    ]
+  },
+  {
+    "id": 90,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following meeting excerpt:",
+    "audioScript": "Thanks for gathering before the branch opens, everyone. Starting Monday, we're rolling out PaySwift Pocket, our bank's new mobile settlement tool tailored for independent farm-stand and pop-up retail merchants. Until now, small vendors had to wait two business days for card payments to clear into their checking accounts. With PaySwift Pocket, sellers display a dynamic QR code on their phone and receive funds instantaneously—even on Sunday afternoons. To encourage early adoption, we're waiving all merchant transaction fees for the first ninety days. Each of you has a demonstration tablet kit on your desk; please practice generating a test receipt before your first walk-in merchant asks about it.",
+    "questionText": "What problem does PaySwift Pocket solve for merchants?",
+    "options": [
+      "Long delays before card sales reach their bank accounts",
+      "Frequent hardware breakdowns in outdoor card readers",
+      "High monthly rental fees for wireless Wi-Fi routers",
+      "Difficulty tracking inventory across multiple warehouses"
+    ],
+    "correct": "A",
+    "translation": "Bản dịch bài nói:\nCảm ơn mọi người đã có mặt trước giờ mở cửa chi nhánh. Bắt đầu từ thứ Hai, chúng ta sẽ triển khai PaySwift Pocket, công cụ thanh toán di động mới của ngân hàng thiết kế riêng cho các chủ sạp nông sản độc lập và tiểu thương bán lẻ lưu động. Trước đây, các tiểu thương phải đợi hai ngày làm việc để giao dịch thẻ về tài khoản thanh toán. Với PaySwift Pocket, người bán chỉ cần hiển thị mã QR động trên điện thoại và nhận tiền tức thì—kể cả vào chiều Chủ nhật. Để khuyến khích sử dụng sớm, chúng ta miễn toàn bộ phí giao dịch cho người bán trong chín mươi ngày đầu tiên. Mỗi bạn đều có một bộ máy tính bảng dùng thử trên bàn; hãy tập tạo hóa đơn thử nghiệm trước khi vị khách tiểu thương đầu tiên bước vào hỏi thăm nhé.\n\nCâu hỏi: PaySwift Pocket giải quyết vấn đề gì cho các tiểu thương?\n(A) Thời gian chờ đợi lâu trước khi doanh thu thẻ về tài khoản ngân hàng của họ\n(B) Sự cố hỏng hóc phần cứng thường xuyên của máy quẹt thẻ ngoài trời\n(C) Phí thuê hằng tháng cao cho bộ phát Wi-Fi không dây\n(D) Khó khăn trong việc theo dõi hàng tồn kho giữa nhiều nhà kho",
+    "explanation": "Trước đây tiểu thương phải đợi 2 ngày làm việc tiền thẻ mới về tài khoản ('wait two business days for card payments to clear into their checking accounts'), nay dùng mã QR động sẽ nhận tiền ngay lập tức cả vào Chủ nhật — khớp với phương án (A).",
+    "vocab": [
+      ["clear", "v", "được hạch toán, tiền về tài khoản (thanh toán)"],
+      ["waive a fee", "phr", "miễn một khoản phí"],
+      ["early adoption", "n", "việc tiếp nhận sử dụng sớm"]
+    ]
+  },
+  {
+    "id": 91,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following meeting excerpt:",
+    "audioScript": "Thanks for gathering before the branch opens, everyone. Starting Monday, we're rolling out PaySwift Pocket, our bank's new mobile settlement tool tailored for independent farm-stand and pop-up retail merchants. Until now, small vendors had to wait two business days for card payments to clear into their checking accounts. With PaySwift Pocket, sellers display a dynamic QR code on their phone and receive funds instantaneously—even on Sunday afternoons. To encourage early adoption, we're waiving all merchant transaction fees for the first ninety days. Each of you has a demonstration tablet kit on your desk; please practice generating a test receipt before your first walk-in merchant asks about it.",
+    "questionText": "What are branch employees instructed to practice before opening?",
+    "options": [
+      "Printing promotional brochures for weekend markets",
+      "Creating a sample transaction receipt on their demo tablets",
+      "Calling existing farm-stand clients to waive fees",
+      "Verifying identity documents for new checking accounts"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCảm ơn mọi người đã có mặt trước giờ mở cửa chi nhánh. Bắt đầu từ thứ Hai, chúng ta sẽ triển khai PaySwift Pocket, công cụ thanh toán di động mới của ngân hàng thiết kế riêng cho các chủ sạp nông sản độc lập và tiểu thương bán lẻ lưu động. Trước đây, các tiểu thương phải đợi hai ngày làm việc để giao dịch thẻ về tài khoản thanh toán. Với PaySwift Pocket, người bán chỉ cần hiển thị mã QR động trên điện thoại và nhận tiền tức thì—kể cả vào chiều Chủ nhật. Để khuyến khích sử dụng sớm, chúng ta miễn toàn bộ phí giao dịch cho người bán trong chín mươi ngày đầu tiên. Mỗi bạn đều có một bộ máy tính bảng dùng thử trên bàn; hãy tập tạo hóa đơn thử nghiệm trước khi vị khách tiểu thương đầu tiên bước vào hỏi thăm nhé.\n\nCâu hỏi: Nhân viên chi nhánh được hướng dẫn thực hành việc gì trước giờ mở cửa?\n(A) In tờ rơi quảng cáo cho các phiên chợ cuối tuần\n(B) Tạo một hóa đơn giao dịch thử nghiệm trên máy tính bảng mẫu\n(C) Gọi điện cho các khách hàng sạp nông sản hiện có để miễn phí\n(D) Xác minh giấy tờ tùy thân cho tài khoản thanh toán mới",
+    "explanation": "Ở câu cuối, người nói dặn: 'Each of you has a demonstration tablet kit on your desk; please practice generating a test receipt before your first walk-in merchant asks about it' (Hãy tập tạo biên lai thử nghiệm trên bộ máy tính bảng mẫu), khớp với phương án (B).",
+    "vocab": [
+      ["demonstration kit", "n", "bộ thiết bị dùng để minh họa/giới thiệu"],
+      ["walk-in merchant", "n", "tiểu thương đến trực tiếp quầy giao dịch"],
+      ["transaction fee", "n", "phí giao dịch"]
+    ]
+  },
+  {
+    "id": 92,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following product demonstration:",
+    "audioScript": "Hello everyone, and thanks for stopping by the SoundCraft booth here at the Media Tech Expo. Let me show you our new FieldPro 32-bit portable audio recorder, built specifically for journalists and documentary crews working in unpredictable environments. Normally, if a sudden siren or crowd cheer interrupts a quiet street interview, your recording peaks and distorts beyond repair. Notice how the FieldPro solves that: inside this pocket-sized chassis, dual analog-to-digital converters simultaneously capture both whisper-quiet dialogue and explosive loud sounds without forcing you to touch a manual gain dial. Even better, a single pair of rechargeable batteries runs for eleven continuous hours. Pick up the demonstration unit in front of you and speak loudly into the top microphone to watch the clean waveform stay intact.",
+    "questionText": "Who is the FieldPro audio recorder primarily aimed at?",
+    "options": [
+      "Symphony orchestras recording in concert halls",
+      "Reporters and film crews capturing audio on location",
+      "Conference organizers managing auditorium speakers",
+      "Retail stores playing background music playlists"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin chào mọi người và cảm ơn đã ghé thăm gian hàng SoundCraft tại Triển lãm Công nghệ Truyền thông. Hãy để tôi giới thiệu máy thu âm di động 32-bit FieldPro mới của chúng tôi, được chế tạo riêng cho các nhà báo và đoàn làm phim tài liệu tác nghiệp trong những môi trường khó lường. Thông thường, nếu một tiếng còi hụ bất ngờ hay tiếng reo hò đám đông cắt ngang cuộc phỏng vấn trên phố yên tĩnh, bản thu sẽ bị vỡ tiếng vượt ngưỡng và hỏng không thể cứu vãn. Hãy xem FieldPro giải quyết điều đó ra sao: bên trong thân máy bỏ túi này, bộ chuyển đổi tương tự sang số kép đồng thời ghi lại cả lời thoại thì thầm lẫn âm thanh cực lớn mà không bắt bạn phải chỉnh núm khuếch đại thủ công. Tuyệt vời hơn, chỉ một cặp pin sạc có thể chạy liên tục mười một giờ. Hãy cầm thử máy mẫu trước mặt và nói thật to vào micro phía trên để xem dạng sóng âm thanh sạch giữ nguyên vẹn không bị méo nhé.\n\nCâu hỏi: Máy thu âm FieldPro chủ yếu hướng đến đối tượng nào?\n(A) Các dàn nhạc giao hưởng thu âm trong phòng hòa nhạc\n(B) Phóng viên và đoàn làm phim ghi âm tại hiện trường\n(C) Ban tổ chức hội nghị quản lý diễn giả trong khán phòng\n(D) Các cửa hàng bán lẻ phát danh sách nhạc nền",
+    "explanation": "Người giới thiệu nêu rõ thiết bị được chế tạo dành riêng cho 'journalists and documentary crews working in unpredictable environments' (nhà báo và ê-kíp làm phim tài liệu tác nghiệp ở môi trường ngoài hiện trường), tương ứng với phương án (B).",
+    "vocab": [
+      ["unpredictable", "adj", "khó lường, thay đổi bất ngờ"],
+      ["distort", "v", "bị méo tiếng, vỡ âm"],
+      ["chassis", "n", "khung vỏ thiết bị"]
+    ]
+  },
+  {
+    "id": 93,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following product demonstration:",
+    "audioScript": "Hello everyone, and thanks for stopping by the SoundCraft booth here at the Media Tech Expo. Let me show you our new FieldPro 32-bit portable audio recorder, built specifically for journalists and documentary crews working in unpredictable environments. Normally, if a sudden siren or crowd cheer interrupts a quiet street interview, your recording peaks and distorts beyond repair. Notice how the FieldPro solves that: inside this pocket-sized chassis, dual analog-to-digital converters simultaneously capture both whisper-quiet dialogue and explosive loud sounds without forcing you to touch a manual gain dial. Even better, a single pair of rechargeable batteries runs for eleven continuous hours. Pick up the demonstration unit in front of you and speak loudly into the top microphone to watch the clean waveform stay intact.",
+    "questionText": "What key technical benefit does the dual converter design provide?",
+    "options": [
+      "It eliminates the need to adjust volume gain manually during sudden noise.",
+      "It translates foreign-language interviews in real time.",
+      "It transmits audio wirelessly up to fifty meters away.",
+      "It filters out wind noise without a foam windscreen."
+    ],
+    "correct": "A",
+    "translation": "Bản dịch bài nói:\nXin chào mọi người và cảm ơn đã ghé thăm gian hàng SoundCraft tại Triển lãm Công nghệ Truyền thông. Hãy để tôi giới thiệu máy thu âm di động 32-bit FieldPro mới của chúng tôi, được chế tạo riêng cho các nhà báo và đoàn làm phim tài liệu tác nghiệp trong những môi trường khó lường. Thông thường, nếu một tiếng còi hụ bất ngờ hay tiếng reo hò đám đông cắt ngang cuộc phỏng vấn trên phố yên tĩnh, bản thu sẽ bị vỡ tiếng vượt ngưỡng và hỏng không thể cứu vãn. Hãy xem FieldPro giải quyết điều đó ra sao: bên trong thân máy bỏ túi này, bộ chuyển đổi tương tự sang số kép đồng thời ghi lại cả lời thoại thì thầm lẫn âm thanh cực lớn mà không bắt bạn phải chỉnh núm khuếch đại thủ công. Tuyệt vời hơn, chỉ một cặp pin sạc có thể chạy liên tục mười một giờ. Hãy cầm thử máy mẫu trước mặt và nói thật to vào micro phía trên để xem dạng sóng âm thanh sạch giữ nguyên vẹn không bị méo nhé.\n\nCâu hỏi: Thiết kế bộ chuyển đổi kép mang lại lợi ích kỹ thuật chính nào?\n(A) Giúp không cần phải tự xoay chỉnh độ khuếch đại âm lượng khi có tiếng ồn đột ngột.\n(B) Dịch các cuộc phỏng vấn tiếng nước ngoài theo thời gian thực.\n(C) Truyền âm thanh không dây xa tới năm mươi mét.\n(D) Lọc bỏ tiếng gió mà không cần mút chắn gió.",
+    "explanation": "Người nói giải thích bộ chuyển đổi kép ghi đồng thời cả tiếng thì thầm lẫn âm thanh cực lớn 'without forcing you to touch a manual gain dial' (không bắt bạn phải chạm vào núm chỉnh độ khuếch đại thủ công), khớp với phương án (A).",
+    "vocab": [
+      ["gain dial", "n", "núm vặn chỉnh độ khuếch đại tín hiệu"],
+      ["converter", "n", "bộ chuyển đổi tín hiệu"],
+      ["waveform", "n", "dạng sóng âm thanh"]
+    ]
+  },
+  {
+    "id": 94,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following product demonstration:",
+    "audioScript": "Hello everyone, and thanks for stopping by the SoundCraft booth here at the Media Tech Expo. Let me show you our new FieldPro 32-bit portable audio recorder, built specifically for journalists and documentary crews working in unpredictable environments. Normally, if a sudden siren or crowd cheer interrupts a quiet street interview, your recording peaks and distorts beyond repair. Notice how the FieldPro solves that: inside this pocket-sized chassis, dual analog-to-digital converters simultaneously capture both whisper-quiet dialogue and explosive loud sounds without forcing you to touch a manual gain dial. Even better, a single pair of rechargeable batteries runs for eleven continuous hours. Pick up the demonstration unit in front of you and speak loudly into the top microphone to watch the clean waveform stay intact.",
+    "questionText": "What does the speaker invite attendees to do?",
+    "options": [
+      "Sign up for an eleven-hour workshop at the expo",
+      "Test a sample recorder by speaking loudly into it",
+      "Trade in older portable recorders for a booth discount",
+      "Download sample audio tracks onto their phones"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin chào mọi người và cảm ơn đã ghé thăm gian hàng SoundCraft tại Triển lãm Công nghệ Truyền thông. Hãy để tôi giới thiệu máy thu âm di động 32-bit FieldPro mới của chúng tôi, được chế tạo riêng cho các nhà báo và đoàn làm phim tài liệu tác nghiệp trong những môi trường khó lường. Thông thường, nếu một tiếng còi hụ bất ngờ hay tiếng reo hò đám đông cắt ngang cuộc phỏng vấn trên phố yên tĩnh, bản thu sẽ bị vỡ tiếng vượt ngưỡng và hỏng không thể cứu vãn. Hãy xem FieldPro giải quyết điều đó ra sao: bên trong thân máy bỏ túi này, bộ chuyển đổi tương tự sang số kép đồng thời ghi lại cả lời thoại thì thầm lẫn âm thanh cực lớn mà không bắt bạn phải chỉnh núm khuếch đại thủ công. Tuyệt vời hơn, chỉ một cặp pin sạc có thể chạy liên tục mười một giờ. Hãy cầm thử máy mẫu trước mặt và nói thật to vào micro phía trên để xem dạng sóng âm thanh sạch giữ nguyên vẹn không bị méo nhé.\n\nCâu hỏi: Người nói mời những người tham dự làm gì?\n(A) Đăng ký một buổi hội thảo dài mười một tiếng tại triển lãm\n(B) Thử nghiệm máy thu mẫu bằng cách nói thật to vào máy\n(C) Đổi máy thu âm cũ để được giảm giá tại gian hàng\n(D) Tải các tệp âm thanh mẫu về điện thoại của họ",
+    "explanation": "Ở câu cuối, người nói mời: 'Pick up the demonstration unit in front of you and speak loudly into the top microphone to watch the clean waveform stay intact' (Cầm máy mẫu trước mặt và nói to vào micro phía trên), khớp với phương án (B).",
+    "vocab": [
+      ["intact", "adj", "nguyên vẹn, không bị biến dạng"],
+      ["rechargeable", "adj", "có thể sạc lại"],
+      ["continuous", "adj", "liên tục không ngắt quãng"]
+    ]
+  },
+  {
+    "id": 95,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following advertisement:",
+    "audioScript": "Is your growing bank or consulting firm running out of quiet meeting spaces, yet dreading months of noisy interior construction? Call Apex Modular Interiors today! Unlike traditional contractors who haul in messy concrete, dust, and drywall crews during office hours, our certified builders assemble sleek glass-and-aluminum conference suites overnight—while your staff are home asleep. Each pre-engineered room arrives ready to lock together with integrated LED lighting, fresh-air ventilation, and acoustic insulation that meets strict financial privacy standards. Best of all, because nothing is bolted permanently into leased floors, you can disassemble and move your rooms if your company relocates. Schedule a free laser floor measurement before May 31st to save fifteen percent on installation.",
+    "questionText": "What type of service is being advertised?",
+    "options": [
+      "Overnight janitorial cleaning for corporate offices",
+      "Rapid installation of movable office meeting rooms",
+      "Architectural blueprints for downtown bank lobbies",
+      "Commercial real estate leasing for growing firms"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCông ty tư vấn hay ngân hàng đang mở rộng của bạn thiếu không gian họp yên tĩnh nhưng lại ngại cảnh thi công nội thất ồn ào kéo dài hàng tháng trời? Hãy gọi ngay cho Apex Modular Interiors! Không giống các nhà thầu truyền thống chở bê tông bụi bặm và thợ thạch cao vào làm giữa giờ hành chính, đội thợ được cấp chứng chỉ của chúng tôi lắp ráp các phòng họp kính và khung nhôm tinh tế ngay trong đêm—khi nhân viên của bạn đang ngủ ở nhà. Mỗi phòng chế tạo sẵn được đưa tới để ghép khóa liền mạch với đèn LED tích hợp, thông gió khí tươi và vật liệu cách âm đạt chuẩn bảo mật tài chính nghiêm ngặt. Tuyệt vời nhất là vì không khoan bắt cố định xuống sàn thuê, bạn hoàn toàn có thể tháo rời và mang phòng theo khi công ty chuyển trụ sở. Đặt lịch đo sàn bằng tia laser miễn phí trước ngày 31 tháng 5 để tiết kiệm mười lăm phần trăm chi phí lắp đặt.\n\nCâu hỏi: Loại hình dịch vụ nào đang được quảng cáo?\n(A) Dịch vụ vệ sinh công nghiệp ban đêm cho văn phòng công ty\n(B) Lắp đặt nhanh các phòng họp văn phòng có thể di dời\n(C) Bản vẽ thiết kế kiến trúc cho sảnh ngân hàng trung tâm\n(D) Cho thuê bất động sản thương mại cho các doanh nghiệp đang phát triển",
+    "explanation": "Quảng cáo giới thiệu dịch vụ lắp ráp phòng họp kính và nhôm chế tạo sẵn ('assemble sleek glass-and-aluminum conference suites overnight') và có thể tháo dỡ di chuyển khi đổi văn phòng, khớp với phương án (B).",
+    "vocab": [
+      ["dread", "v", "ngại ngần, e sợ"],
+      ["pre-engineered", "adj", "được chế tạo sẵn theo thông số kỹ thuật"],
+      ["privacy standard", "n", "tiêu chuẩn bảo mật/riêng tư"]
+    ]
+  },
+  {
+    "id": 96,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following advertisement:",
+    "audioScript": "Is your growing bank or consulting firm running out of quiet meeting spaces, yet dreading months of noisy interior construction? Call Apex Modular Interiors today! Unlike traditional contractors who haul in messy concrete, dust, and drywall crews during office hours, our certified builders assemble sleek glass-and-aluminum conference suites overnight—while your staff are home asleep. Each pre-engineered room arrives ready to lock together with integrated LED lighting, fresh-air ventilation, and acoustic insulation that meets strict financial privacy standards. Best of all, because nothing is bolted permanently into leased floors, you can disassemble and move your rooms if your company relocates. Schedule a free laser floor measurement before May 31st to save fifteen percent on installation.",
+    "questionText": "Why are these conference rooms especially suited for leased office buildings?",
+    "options": [
+      "They use lightweight cardboard walls instead of glass.",
+      "They can be taken apart and moved without permanent floor fasteners.",
+      "Landlords automatically reimburse fifteen percent of the cost.",
+      "They connect directly to existing building sprinkler pipes."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCông ty tư vấn hay ngân hàng đang mở rộng của bạn thiếu không gian họp yên tĩnh nhưng lại ngại cảnh thi công nội thất ồn ào kéo dài hàng tháng trời? Hãy gọi ngay cho Apex Modular Interiors! Không giống các nhà thầu truyền thống chở bê tông bụi bặm và thợ thạch cao vào làm giữa giờ hành chính, đội thợ được cấp chứng chỉ của chúng tôi lắp ráp các phòng họp kính và khung nhôm tinh tế ngay trong đêm—khi nhân viên của bạn đang ngủ ở nhà. Mỗi phòng chế tạo sẵn được đưa tới để ghép khóa liền mạch với đèn LED tích hợp, thông gió khí tươi và vật liệu cách âm đạt chuẩn bảo mật tài chính nghiêm ngặt. Tuyệt vời nhất là vì không khoan bắt cố định xuống sàn thuê, bạn hoàn toàn có thể tháo rời và mang phòng theo khi công ty chuyển trụ sở. Đặt lịch đo sàn bằng tia laser miễn phí trước ngày 31 tháng 5 để tiết kiệm mười lăm phần trăm chi phí lắp đặt.\n\nCâu hỏi: Tại sao các phòng họp này đặc biệt phù hợp với các tòa nhà văn phòng thuê?\n(A) Chúng dùng vách bìa nhẹ thay vì kính.\n(B) Chúng có thể tháo rời và di chuyển mà không dùng chốt gắn cố định xuống sàn.\n(C) Chủ tòa nhà tự động hoàn trả mười lăm phần trăm chi phí.\n(D) Chúng nối trực tiếp vào đường ống phun nước chữa cháy sẵn có.",
+    "explanation": "Quảng cáo nhấn mạnh: 'because nothing is bolted permanently into leased floors, you can disassemble and move your rooms if your company relocates' (vì không bắt bu-lông cố định xuống sàn thuê nên có thể tháo rời và chuyển đi khi dời trụ sở), khớp với phương án (B).",
+    "vocab": [
+      ["bolt", "v", "bắt bu-lông, cố định chặt"],
+      ["disassemble", "v", "tháo rời từng bộ phận"],
+      ["relocate", "v", "chuyển địa điểm/trụ sở"]
+    ]
+  },
+  {
+    "id": 97,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following advertisement:",
+    "audioScript": "Is your growing bank or consulting firm running out of quiet meeting spaces, yet dreading months of noisy interior construction? Call Apex Modular Interiors today! Unlike traditional contractors who haul in messy concrete, dust, and drywall crews during office hours, our certified builders assemble sleek glass-and-aluminum conference suites overnight—while your staff are home asleep. Each pre-engineered room arrives ready to lock together with integrated LED lighting, fresh-air ventilation, and acoustic insulation that meets strict financial privacy standards. Best of all, because nothing is bolted permanently into leased floors, you can disassemble and move your rooms if your company relocates. Schedule a free laser floor measurement before May 31st to save fifteen percent on installation.",
+    "questionText": "How can callers receive a fifteen-percent installation discount?",
+    "options": [
+      "By paying the entire contract amount upfront",
+      "By booking a complimentary floor measurement by May 31",
+      "By ordering three or more conference suites together",
+      "By scheduling assembly during daytime business hours"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCông ty tư vấn hay ngân hàng đang mở rộng của bạn thiếu không gian họp yên tĩnh nhưng lại ngại cảnh thi công nội thất ồn ào kéo dài hàng tháng trời? Hãy gọi ngay cho Apex Modular Interiors! Không giống các nhà thầu truyền thống chở bê tông bụi bặm và thợ thạch cao vào làm giữa giờ hành chính, đội thợ được cấp chứng chỉ của chúng tôi lắp ráp các phòng họp kính và khung nhôm tinh tế ngay trong đêm—khi nhân viên của bạn đang ngủ ở nhà. Mỗi phòng chế tạo sẵn được đưa tới để ghép khóa liền mạch với đèn LED tích hợp, thông gió khí tươi và vật liệu cách âm đạt chuẩn bảo mật tài chính nghiêm ngặt. Tuyệt vời nhất là vì không khoan bắt cố định xuống sàn thuê, bạn hoàn toàn có thể tháo rời và mang phòng theo khi công ty chuyển trụ sở. Đặt lịch đo sàn bằng tia laser miễn phí trước ngày 31 tháng 5 để tiết kiệm mười lăm phần trăm chi phí lắp đặt.\n\nCâu hỏi: Người gọi có thể nhận mức giảm giá lắp đặt mười lăm phần trăm bằng cách nào?\n(A) Thanh toán trước toàn bộ giá trị hợp đồng\n(B) Đặt lịch đo đạc mặt sàn miễn phí trước ngày 31 tháng 5\n(C) Đặt mua từ ba phòng họp trở lên cùng lúc\n(D) Lên lịch lắp ráp trong giờ hành chính ban ngày",
+    "explanation": "Câu cuối cùng nêu rõ điều kiện nhận ưu đãi giảm 15% lắp đặt là đặt lịch đo sàn bằng laser miễn phí trước ngày 31 tháng 5 ('Schedule a free laser floor measurement before May 31st'), khớp với phương án (B).",
+    "vocab": [
+      ["laser measurement", "n", "đo đạc kích thước bằng tia laser"],
+      ["complimentary", "adj", "miễn phí"],
+      ["insulation", "n", "vật liệu cách âm/cách nhiệt"]
+    ]
+  },
+  {
+    "id": 98,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following recorded message:",
+    "audioScript": "Thank you for calling the information line for the Annual Precision Farming and Agri-Tech Expo, taking place September 18 through 20 at the Greenfield Exhibition Complex. Press one for exhibitor booth pricing; early-bird discounts on corner retail spaces end this Friday at midnight. Press two to submit outdoor flight-zone safety permits for live agricultural drone demonstrations, which must be reviewed by aviation officials at least three weeks prior to the show. Press three for visitor shuttle schedules: free electric buses will depart Central Rail Station every twenty minutes starting at seven-thirty A.M. each expo morning. To speak directly with an event coordinator about conference sponsorships, please stay on the line.",
+    "questionText": "What happens this Friday at midnight?",
+    "options": [
+      "Aviation permit applications open for drone exhibitors.",
+      "Early-bird rates for corner exhibition booths expire.",
+      "Shuttle bus reservations close for Central Rail Station.",
+      "The Greenfield Exhibition Complex closes for renovations."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCảm ơn quý vị đã gọi tới đường dây thông tin của Triển lãm Nông nghiệp Chính xác và Công nghệ Nông nghiệp Thường niên, diễn ra từ ngày 18 đến 20 tháng 9 tại Tổ hợp Triển lãm Greenfield. Nhấn phím một để xem bảng giá gian hàng triển lãm; ưu đãi đặt sớm cho các gian hàng bán lẻ vị trí góc sẽ kết thúc vào nửa đêm thứ Sáu này. Nhấn phím hai để nộp giấy phép an toàn vùng bay ngoài trời cho các màn trình diễn thiết bị bay nông nghiệp trực tiếp, hồ sơ phải được cơ quan hàng không xét duyệt ít nhất ba tuần trước sự kiện. Nhấn phím ba để nghe lịch xe trung chuyển khách tham quan: xe buýt điện miễn phí sẽ khởi hành từ Ga Tàu Trung tâm cứ hai mươi phút một chuyến bắt đầu từ bảy giờ ba mươi sáng mỗi ngày diễn ra triển lãm. Để trao đổi trực tiếp với điều phối viên sự kiện về tài trợ hội nghị, vui lòng giữ máy.\n\nCâu hỏi: Điều gì sẽ xảy ra vào nửa đêm thứ Sáu này?\n(A) Cổng nộp đơn xin phép bay cho các đơn vị trưng bày drone mở cửa.\n(B) Mức giá ưu đãi đặt sớm cho các gian hàng vị trí góc hết hạn.\n(C) Lượt đặt chỗ xe trung chuyển tại Ga Tàu Trung tâm đóng lại.\n(D) Tổ hợp Triển lãm Greenfield đóng cửa để cải tạo.",
+    "explanation": "Tin nhắn ghi âm thông báo ở lựa chọn phím 1: 'early-bird discounts on corner retail spaces end this Friday at midnight' (giảm giá đặt sớm cho các gian vị trí góc kết thúc vào nửa đêm thứ Sáu này), tương ứng với phương án (B).",
+    "vocab": [
+      ["early-bird discount", "n", "mức giảm giá ưu đãi cho người đăng ký sớm"],
+      ["exhibitor", "n", "đơn vị tham gia trưng bày triển lãm"],
+      ["flight-zone permit", "n", "giấy phép vùng bay"]
+    ]
+  },
+  {
+    "id": 99,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following recorded message:",
+    "audioScript": "Thank you for calling the information line for the Annual Precision Farming and Agri-Tech Expo, taking place September 18 through 20 at the Greenfield Exhibition Complex. Press one for exhibitor booth pricing; early-bird discounts on corner retail spaces end this Friday at midnight. Press two to submit outdoor flight-zone safety permits for live agricultural drone demonstrations, which must be reviewed by aviation officials at least three weeks prior to the show. Press three for visitor shuttle schedules: free electric buses will depart Central Rail Station every twenty minutes starting at seven-thirty A.M. each expo morning. To speak directly with an event coordinator about conference sponsorships, please stay on the line.",
+    "questionText": "Who must submit documents at least three weeks before the expo?",
+    "options": [
+      "Companies planning live drone flight demonstrations",
+      "Visitors requesting free electric shuttle rides",
+      "Sponsors seeking logo placement on stage banners",
+      "Vendors selling organic produce near the entrance"
+    ],
+    "correct": "A",
+    "translation": "Bản dịch bài nói:\nCảm ơn quý vị đã gọi tới đường dây thông tin của Triển lãm Nông nghiệp Chính xác và Công nghệ Nông nghiệp Thường niên, diễn ra từ ngày 18 đến 20 tháng 9 tại Tổ hợp Triển lãm Greenfield. Nhấn phím một để xem bảng giá gian hàng triển lãm; ưu đãi đặt sớm cho các gian hàng bán lẻ vị trí góc sẽ kết thúc vào nửa đêm thứ Sáu này. Nhấn phím hai để nộp giấy phép an toàn vùng bay ngoài trời cho các màn trình diễn thiết bị bay nông nghiệp trực tiếp, hồ sơ phải được cơ quan hàng không xét duyệt ít nhất ba tuần trước sự kiện. Nhấn phím ba để nghe lịch xe trung chuyển khách tham quan: xe buýt điện miễn phí sẽ khởi hành từ Ga Tàu Trung tâm cứ hai mươi phút một chuyến bắt đầu từ bảy giờ ba mươi sáng mỗi ngày diễn ra triển lãm. Để trao đổi trực tiếp với điều phối viên sự kiện về tài trợ hội nghị, vui lòng giữ máy.\n\nCâu hỏi: Ai phải nộp hồ sơ ít nhất ba tuần trước khi triển lãm diễn ra?\n(A) Các công ty dự định trình diễn bay thiết bị bay không người lái trực tiếp\n(B) Khách tham quan đăng ký đi xe trung chuyển điện miễn phí\n(C) Các nhà tài trợ muốn đặt logo lên băng-rôn sân khấu\n(D) Người bán nông sản hữu cơ gần khu vực lối vào",
+    "explanation": "Lựa chọn phím 2 yêu cầu nộp giấy phép an toàn vùng bay ngoài trời cho các màn trình diễn drone nông nghiệp trực tiếp ('live agricultural drone demonstrations'), và giấy phép này phải được cơ quan hàng không xét duyệt ít nhất 3 tuần trước hội chợ — khớp với phương án (A).",
+    "vocab": [
+      ["aviation official", "n", "viên chức/cơ quan quản lý hàng không"],
+      ["prior to", "prep", "trước khi"],
+      ["demonstration", "n", "màn trình diễn, thao diễn sản phẩm"]
+    ]
+  },
+  {
+    "id": 100,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following recorded message:",
+    "audioScript": "Thank you for calling the information line for the Annual Precision Farming and Agri-Tech Expo, taking place September 18 through 20 at the Greenfield Exhibition Complex. Press one for exhibitor booth pricing; early-bird discounts on corner retail spaces end this Friday at midnight. Press two to submit outdoor flight-zone safety permits for live agricultural drone demonstrations, which must be reviewed by aviation officials at least three weeks prior to the show. Press three for visitor shuttle schedules: free electric buses will depart Central Rail Station every twenty minutes starting at seven-thirty A.M. each expo morning. To speak directly with an event coordinator about conference sponsorships, please stay on the line.",
+    "questionText": "What should a caller do to inquire about sponsoring the conference?",
+    "options": [
+      "Press two for the exhibitor desk",
+      "Press three for shuttle information",
+      "Wait on the phone for a coordinator",
+      "Email the Greenfield Exhibition Complex"
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nCảm ơn quý vị đã gọi tới đường dây thông tin của Triển lãm Nông nghiệp Chính xác và Công nghệ Nông nghiệp Thường niên, diễn ra từ ngày 18 đến 20 tháng 9 tại Tổ hợp Triển lãm Greenfield. Nhấn phím một để xem bảng giá gian hàng triển lãm; ưu đãi đặt sớm cho các gian hàng bán lẻ vị trí góc sẽ kết thúc vào nửa đêm thứ Sáu này. Nhấn phím hai để nộp giấy phép an toàn vùng bay ngoài trời cho các màn trình diễn thiết bị bay nông nghiệp trực tiếp, hồ sơ phải được cơ quan hàng không xét duyệt ít nhất ba tuần trước sự kiện. Nhấn phím ba để nghe lịch xe trung chuyển khách tham quan: xe buýt điện miễn phí sẽ khởi hành từ Ga Tàu Trung tâm cứ hai mươi phút một chuyến bắt đầu từ bảy giờ ba mươi sáng mỗi ngày diễn ra triển lãm. Để trao đổi trực tiếp với điều phối viên sự kiện về tài trợ hội nghị, vui lòng giữ máy.\n\nCâu hỏi: Người gọi nên làm gì để hỏi về việc tài trợ cho hội nghị?\n(A) Nhấn phím hai để gặp bộ phận gian hàng\n(B) Nhấn phím ba để nghe thông tin xe trung chuyển\n(C) Giữ máy chờ kết nối với điều phối viên\n(D) Gửi email tới Tổ hợp Triển lãm Greenfield",
+    "explanation": "Ở câu cuối, tin nhắn hướng dẫn: 'To speak directly with an event coordinator about conference sponsorships, please stay on the line' (Để nói chuyện trực tiếp với điều phối viên sự kiện về tài trợ hội nghị, vui lòng giữ máy), khớp với phương án (C).",
+    "vocab": [
+      ["sponsorship", "n", "tài trợ sự kiện"],
+      ["stay on the line", "phr", "giữ máy chờ trên đường dây"],
+      ["shuttle", "n", "xe buýt trung chuyển"]
+    ]
+  }
+]

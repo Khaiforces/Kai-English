@@ -1,0 +1,821 @@
+[
+  {
+    "id": 32,
+    "part": 3,
+    "passageTitle": "Questions 32-34 refer to the following conversation:",
+    "audioScript": "Woman: David, have you checked the temperature log on cold-storage unit three this morning? The backup sensor triggered an alert at five thirty.\nMan: Yes, I inspected the seal right after arriving. The rubber gasket along the lower door hinge has worn thin, allowing warm air to seep in.\nWoman: That's concerning. We have forty vials of heat-sensitive enzyme reagents in there for tomorrow's clinical assay.\nMan: Don't worry, the internal core never rose above six degrees, and I already transferred all the vials to the auxiliary freezer down the hall.\nWoman: Good thinking. Let's submit an urgent work order to facility maintenance so they replace the gasket before next week's stability trials.",
+    "questionText": "What problem did the speakers discover in the laboratory?",
+    "options": [
+      "A shipment of enzyme vials arrived past its expiration date.",
+      "A refrigerator door seal deteriorated and let warm air inside.",
+      "An auxiliary freezer lost electrical power overnight.",
+      "A temperature sensor was installed in the wrong wing."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Hai người đã phát hiện ra vấn đề gì trong phòng thí nghiệm?\n(A) Một lô lọ enzyme đã được giao quá hạn sử dụng.\n(B) Gioăng cửa tủ lạnh bị mòn hỏng và để lọt khí ấm vào bên trong.\n(C) Một tủ đông dự phòng bị mất điện qua đêm.\n(D) Một cảm biến nhiệt độ đã bị lắp nhầm khu nhà.",
+    "explanation": "Người đàn ông giải thích 'The rubber gasket along the lower door hinge has worn thin, allowing warm air to seep in' (gioăng cao su dọc bản lề cửa dưới bị mòn mỏng, khiến khí ấm lọt vào), tương ứng với (B). (A) không được đề cập; (C) sai vì tủ đông dự phòng hoạt động bình thường để chuyển mẫu sang; (D) sai vì cảm biến phát cảnh báo đúng chứ không lắp nhầm khu.",
+    "vocab": [
+      ["rubber gasket", "n", "gioăng cao su làm kín"],
+      ["reagent", "n", "thuốc thử phòng thí nghiệm"],
+      ["seep in", "phr", "rò rỉ, thấm vào"]
+    ]
+  },
+  {
+    "id": 33,
+    "part": 3,
+    "passageTitle": "Questions 32-34 refer to the following conversation:",
+    "audioScript": "Woman: David, have you checked the temperature log on cold-storage unit three this morning? The backup sensor triggered an alert at five thirty.\nMan: Yes, I inspected the seal right after arriving. The rubber gasket along the lower door hinge has worn thin, allowing warm air to seep in.\nWoman: That's concerning. We have forty vials of heat-sensitive enzyme reagents in there for tomorrow's clinical assay.\nMan: Don't worry, the internal core never rose above six degrees, and I already transferred all the vials to the auxiliary freezer down the hall.\nWoman: Good thinking. Let's submit an urgent work order to facility maintenance so they replace the gasket before next week's stability trials.",
+    "questionText": "How did the man protect the enzyme reagents?",
+    "options": [
+      "He placed ice packs inside the main storage unit.",
+      "He moved the samples to another cooling unit nearby.",
+      "He rescheduled tomorrow's clinical assay for next week.",
+      "He adjusted the thermostat down to zero degrees."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người đàn ông đã bảo vệ các thuốc thử enzyme bằng cách nào?\n(A) Anh ấy đặt túi đá lạnh vào bên trong tủ lưu trữ chính.\n(B) Anh ấy chuyển các mẫu sang một thiết bị làm lạnh khác ở gần đó.\n(C) Anh ấy dời lịch xét nghiệm lâm sàng ngày mai sang tuần sau.\n(D) Anh ấy chỉnh bộ điều nhiệt xuống không độ.",
+    "explanation": "Người đàn ông nói rõ 'I already transferred all the vials to the auxiliary freezer down the hall' (tôi đã chuyển toàn bộ các lọ sang tủ đông phụ ở cuối hành lang), được paraphrase thành (B). (A), (C) và (D) đều sai chi tiết so với lời thoại.",
+    "vocab": [
+      ["clinical assay", "n", "phép thử/xét nghiệm lâm sàng"],
+      ["auxiliary", "adj", "phụ trợ, dự phòng"],
+      ["vial", "n", "lọ thủy tinh nhỏ đựng mẫu"]
+    ]
+  },
+  {
+    "id": 34,
+    "part": 3,
+    "passageTitle": "Questions 32-34 refer to the following conversation:",
+    "audioScript": "Woman: David, have you checked the temperature log on cold-storage unit three this morning? The backup sensor triggered an alert at five thirty.\nMan: Yes, I inspected the seal right after arriving. The rubber gasket along the lower door hinge has worn thin, allowing warm air to seep in.\nWoman: That's concerning. We have forty vials of heat-sensitive enzyme reagents in there for tomorrow's clinical assay.\nMan: Don't worry, the internal core never rose above six degrees, and I already transferred all the vials to the auxiliary freezer down the hall.\nWoman: Good thinking. Let's submit an urgent work order to facility maintenance so they replace the gasket before next week's stability trials.",
+    "questionText": "What will the speakers probably do next?",
+    "options": [
+      "Purchase a new backup temperature monitor",
+      "Cancel next week's stability trials",
+      "Request a repair from the maintenance department",
+      "Order forty additional vials of reagent"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Hai người có thể sẽ làm gì tiếp theo?\n(A) Mua một bộ theo dõi nhiệt độ dự phòng mới\n(B) Hủy bỏ các thử nghiệm độ ổn định vào tuần tới\n(C) Gửi yêu cầu sửa chữa tới bộ phận bảo trì\n(D) Đặt thêm bốn mươi lọ thuốc thử",
+    "explanation": "Ở câu cuối, người phụ nữ đề xuất 'Let's submit an urgent work order to facility maintenance so they replace the gasket' (hãy gửi phiếu yêu cầu công việc khẩn cấp tới bộ phận bảo trì cơ sở vật chất để họ thay gioăng), tương ứng với (C). (A), (B), (D) đều không phù hợp với hành động tiếp theo.",
+    "vocab": [
+      ["work order", "n", "phiếu yêu cầu sửa chữa/bảo trì"],
+      ["stability trial", "n", "thử nghiệm độ ổn định"],
+      ["facility maintenance", "n", "bảo trì cơ sở vật chất"]
+    ]
+  },
+  {
+    "id": 35,
+    "part": 3,
+    "passageTitle": "Questions 35-37 refer to the following conversation:",
+    "audioScript": "Man: Priya, air traffic control in Zurich just issued a four-hour ground stop because of freezing fog. That means Flight 418 carrying our surgical optics won't depart until midnight.\nWoman: Oh no—our Swiss hospital client has operating-room upgrades booked for Thursday morning. If that cargo misses the morning customs window, we'll breach the delivery penalty clause.\nMan: I checked alternative carriers, and a freighter leaving from Munich tonight has available pallet space.\nWoman: How would we get the crates from Zurich to Munich in time?\nMan: Our regional courier has an express van stationed twenty minutes from the Zurich cargo terminal. If I authorize dispatch now, it can make the Munich cutoff by nine.\nWoman: Do it right away, and email me the revised airway bill once the transfer is confirmed.",
+    "questionText": "Why is Flight 418 delayed?",
+    "options": [
+      "An aircraft mechanical check ran longer than expected.",
+      "Severe weather conditions halted departures at the airport.",
+      "Customs officers requested a secondary crate inspection.",
+      "The Munich cargo hub closed for runway resurfacing."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao Chuyến bay 418 bị trì hoãn?\n(A) Việc kiểm tra kỹ thuật máy bay kéo dài hơn dự kiến.\n(B) Điều kiện thời tiết khắc nghiệt đã làm ngừng các chuyến khởi hành tại sân bay.\n(C) Nhân viên hải quan yêu cầu kiểm tra thùng hàng lần hai.\n(D) Trung tâm hàng hóa Munich đóng cửa để trải lại mặt đường băng.",
+    "explanation": "Người đàn ông thông báo 'air traffic control in Zurich just issued a four-hour ground stop because of freezing fog' (kiểm soát không lưu Zurich vừa ra lệnh dừng bay mặt đất bốn tiếng vì sương mù đóng băng), được diễn đạt lại thành (B). (A), (C) và (D) không xuất hiện trong hội thoại.",
+    "vocab": [
+      ["ground stop", "n", "lệnh tạm dừng cất cánh tại sân bay"],
+      ["airway bill", "n", "vận đơn hàng không"],
+      ["penalty clause", "n", "điều khoản phạt vi phạm"]
+    ]
+  },
+  {
+    "id": 36,
+    "part": 3,
+    "passageTitle": "Questions 35-37 refer to the following conversation:",
+    "audioScript": "Man: Priya, air traffic control in Zurich just issued a four-hour ground stop because of freezing fog. That means Flight 418 carrying our surgical optics won't depart until midnight.\nWoman: Oh no—our Swiss hospital client has operating-room upgrades booked for Thursday morning. If that cargo misses the morning customs window, we'll breach the delivery penalty clause.\nMan: I checked alternative carriers, and a freighter leaving from Munich tonight has available pallet space.\nWoman: How would we get the crates from Zurich to Munich in time?\nMan: Our regional courier has an express van stationed twenty minutes from the Zurich cargo terminal. If I authorize dispatch now, it can make the Munich cutoff by nine.\nWoman: Do it right away, and email me the revised airway bill once the transfer is confirmed.",
+    "questionText": "What solution does the man propose?",
+    "options": [
+      "Postponing the hospital's operating-room installation",
+      "Splitting the shipment across three passenger flights",
+      "Trucking the cargo to catch a freight plane in another city",
+      "Paying an expedited fee to Zurich customs officials"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người đàn ông đề xuất giải pháp gì?\n(A) Hoãn lịch lắp đặt phòng mổ của bệnh viện\n(B) Chia nhỏ lô hàng lên ba chuyến bay chở khách\n(C) Vận chuyển lô hàng bằng xe tới kịp chuyến bay chở hàng ở thành phố khác\n(D) Trả phí xử lý nhanh cho nhân viên hải quan Zurich",
+    "explanation": "Người đàn ông đề xuất dùng xe tải tốc hành ('express van') chở kiện hàng từ Zurich sang Munich để kịp lên máy bay chở hàng ('freighter') tối nay, khớp với (C). (A) là điều cả hai đang cố tránh; (B) và (D) không được nhắc đến.",
+    "vocab": [
+      ["freighter", "n", "máy bay/tàu chở hàng"],
+      ["pallet space", "n", "chỗ chứa kiện hàng trên pallet"],
+      ["cutoff", "n", "giờ chốt nhận hàng"]
+    ]
+  },
+  {
+    "id": 37,
+    "part": 3,
+    "passageTitle": "Questions 35-37 refer to the following conversation:",
+    "audioScript": "Man: Priya, air traffic control in Zurich just issued a four-hour ground stop because of freezing fog. That means Flight 418 carrying our surgical optics won't depart until midnight.\nWoman: Oh no—our Swiss hospital client has operating-room upgrades booked for Thursday morning. If that cargo misses the morning customs window, we'll breach the delivery penalty clause.\nMan: I checked alternative carriers, and a freighter leaving from Munich tonight has available pallet space.\nWoman: How would we get the crates from Zurich to Munich in time?\nMan: Our regional courier has an express van stationed twenty minutes from the Zurich cargo terminal. If I authorize dispatch now, it can make the Munich cutoff by nine.\nWoman: Do it right away, and email me the revised airway bill once the transfer is confirmed.",
+    "questionText": "What does the woman ask the man to send her?",
+    "options": [
+      "A signed waiver from the Swiss hospital",
+      "An updated shipping document",
+      "A weather advisory for the Munich terminal",
+      "A reimbursement receipt for the courier van"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người phụ nữ yêu cầu người đàn ông gửi cho cô ấy thứ gì?\n(A) Một giấy miễn trừ có chữ ký từ bệnh viện Thụy Sĩ\n(B) Một chứng từ vận chuyển đã được cập nhật\n(C) Bản tin cảnh báo thời tiết cho nhà ga Munich\n(D) Hóa đơn hoàn tiền cho xe chuyển phát",
+    "explanation": "Ở câu cuối, người phụ nữ dặn 'email me the revised airway bill once the transfer is confirmed' (gửi email cho tôi vận đơn hàng không đã sửa đổi ngay khi việc chuyển tải được xác nhận), khớp với 'An updated shipping document' ở (B). (A), (C) và (D) đều là thông tin nhiễu.",
+    "vocab": [
+      ["dispatch", "n", "lệnh điều phối xe/hàng"],
+      ["revised", "adj", "đã chỉnh sửa, cập nhật"],
+      ["cargo terminal", "n", "nhà ga hàng hóa sân bay"]
+    ]
+  },
+  {
+    "id": 38,
+    "part": 3,
+    "passageTitle": "Questions 38-40 refer to the following conversation:",
+    "audioScript": "Woman: Welcome to Harbor Convention Center, gentlemen. I'm Hannah from exhibitor services. How is the setup going at Booth 204?\nMan: Honestly, we hit a snag. The crate with our retractable display banners arrived, but the venue power drop isn't installed in the floor box yet.\nMan 2: Right, and without electricity we can't test the interactive touchscreen kiosks before the trade show opens at nine tomorrow.\nWoman: Let me look up your work ticket on my tablet. Ah, I see your firm requested a twenty-amp circuit upgrade yesterday afternoon, so the electrical crew queued it for this evening's late shift.\nMan: Is there any chance they could prioritize our booth earlier? Our software engineer only flies in until six tonight to calibrate the demos.\nWoman: Let me radio the electrical supervisor. Since your neighbor at Booth 206 already finished wiring, the crew may be able to hook up your drop right after lunch.",
+    "questionText": "Why is the men's booth setup currently stalled?",
+    "options": [
+      "Their display banners were shipped to the wrong convention hall.",
+      "An electrical power connection has not been completed yet.",
+      "The interactive touchscreen kiosks suffered transit damage.",
+      "A software engineer missed his morning flight to the city."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao việc dựng gian hàng của hai người đàn ông hiện đang bị đình trệ?\n(A) Các băng rôn trưng bày của họ bị gửi nhầm sang hội trường khác.\n(B) Một đầu nối nguồn điện vẫn chưa được hoàn tất.\n(C) Các ki-ốt màn hình cảm ứng tương tác bị hư hỏng khi vận chuyển.\n(D) Một kỹ sư phần mềm đã lỡ chuyến bay sáng tới thành phố.",
+    "explanation": "Người đàn ông thứ nhất nói 'the venue power drop isn't installed in the floor box yet' và người thứ hai bổ sung không có điện nên không thử được ki-ốt màn hình cảm ứng, khớp với (B). (A) sai vì thùng băng rôn đã tới; (C) không nhắc đến hư hỏng; (D) sai vì kỹ sư bay tới tối nay theo kế hoạch chứ không lỡ chuyến.",
+    "vocab": [
+      ["hit a snag", "phr", "gặp trở ngại bất ngờ"],
+      ["power drop", "n", "đầu cấp nguồn điện tại gian hàng"],
+      ["work ticket", "n", "phiếu yêu cầu kỹ thuật"]
+    ]
+  },
+  {
+    "id": 39,
+    "part": 3,
+    "passageTitle": "Questions 38-40 refer to the following conversation:",
+    "audioScript": "Woman: Welcome to Harbor Convention Center, gentlemen. I'm Hannah from exhibitor services. How is the setup going at Booth 204?\nMan: Honestly, we hit a snag. The crate with our retractable display banners arrived, but the venue power drop isn't installed in the floor box yet.\nMan 2: Right, and without electricity we can't test the interactive touchscreen kiosks before the trade show opens at nine tomorrow.\nWoman: Let me look up your work ticket on my tablet. Ah, I see your firm requested a twenty-amp circuit upgrade yesterday afternoon, so the electrical crew queued it for this evening's late shift.\nMan: Is there any chance they could prioritize our booth earlier? Our software engineer only flies in until six tonight to calibrate the demos.\nWoman: Let me radio the electrical supervisor. Since your neighbor at Booth 206 already finished wiring, the crew may be able to hook up your drop right after lunch.",
+    "questionText": "According to the woman, why was the electrical work scheduled for tonight?",
+    "options": [
+      "The convention center bans wiring work during daytime hours.",
+      "The exhibitors submitted a circuit upgrade request late.",
+      "Two neighboring booths required full rewiring first.",
+      "Special twenty-amp cables had to be rented off-site."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Theo lời người phụ nữ, tại sao công việc lắp điện lại được xếp lịch vào tối nay?\n(A) Trung tâm hội nghị cấm thi công dây điện vào ban ngày.\n(B) Bên triển lãm đã gửi yêu cầu nâng cấp mạch điện muộn.\n(C) Hai gian hàng bên cạnh cần đi lại toàn bộ dây điện trước.\n(D) Dây cáp hai mươi ampe chuyên dụng phải thuê từ bên ngoài.",
+    "explanation": "Người phụ nữ tra phiếu công việc và giải thích 'your firm requested a twenty-amp circuit upgrade yesterday afternoon, so the electrical crew queued it for this evening's late shift' (công ty các anh mới yêu cầu nâng cấp mạch 20 ampe chiều qua nên đội điện xếp lịch vào ca muộn tối nay), khớp với (B). (A), (C), (D) đều không có trong bài.",
+    "vocab": [
+      ["exhibitor", "n", "đơn vị tham gia triển lãm"],
+      ["circuit upgrade", "n", "nâng cấp mạch điện"],
+      ["prioritize", "v", "ưu tiên xử lý trước"]
+    ]
+  },
+  {
+    "id": 40,
+    "part": 3,
+    "passageTitle": "Questions 38-40 refer to the following conversation:",
+    "audioScript": "Woman: Welcome to Harbor Convention Center, gentlemen. I'm Hannah from exhibitor services. How is the setup going at Booth 204?\nMan: Honestly, we hit a snag. The crate with our retractable display banners arrived, but the venue power drop isn't installed in the floor box yet.\nMan 2: Right, and without electricity we can't test the interactive touchscreen kiosks before the trade show opens at nine tomorrow.\nWoman: Let me look up your work ticket on my tablet. Ah, I see your firm requested a twenty-amp circuit upgrade yesterday afternoon, so the electrical crew queued it for this evening's late shift.\nMan: Is there any chance they could prioritize our booth earlier? Our software engineer only flies in until six tonight to calibrate the demos.\nWoman: Let me radio the electrical supervisor. Since your neighbor at Booth 206 already finished wiring, the crew may be able to hook up your drop right after lunch.",
+    "questionText": "What will the woman most likely do next?",
+    "options": [
+      "Contact the person overseeing the electrical team",
+      "Escort the software engineer from the airport",
+      "Move the exhibitors to Booth 206",
+      "Issue a refund for the circuit upgrade fee"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Người phụ nữ nhiều khả năng sẽ làm gì tiếp theo?\n(A) Liên hệ với người phụ trách đội kỹ thuật điện\n(B) Đưa đón kỹ sư phần mềm từ sân bay\n(C) Chuyển đơn vị triển lãm sang Gian hàng 206\n(D) Hoàn trả phí nâng cấp mạch điện",
+    "explanation": "Ở câu cuối, người phụ nữ nói 'Let me radio the electrical supervisor' (để tôi gọi bộ đàm cho giám sát đội điện), khớp với (A). (B) và (D) không được đề cập; (C) bẫy chi tiết Gian hàng 206 đã xong dây điện.",
+    "vocab": [
+      ["radio", "v", "liên lạc qua bộ đàm"],
+      ["hook up", "phr", "đấu nối điện/thiết bị"],
+      ["retractable", "adj", "có thể thu gọn/cuộn lại"]
+    ]
+  },
+  {
+    "id": 41,
+    "part": 3,
+    "passageTitle": "Questions 41-43 refer to the following conversation:",
+    "audioScript": "Man: Carla, did you hear that humming vibration on the horizontal panel saw while cutting the oak planks?\nWoman: Yes, I noticed it right before break. Look at the carbide teeth on the main blade—two segments along the rim are slightly chipped.\nMan: No wonder the veneer edges were splintering on the last batch. We still have thirty reception-desk panels to trim for the Crestview Hotel order.\nWoman: We shouldn't push a damaged blade any further; it's both a safety hazard and a waste of expensive timber. Do we have a spare eighty-tooth blade in the tool crib?\nMan: The last backup was sent out for sharpening on Tuesday. Fortunately, our hardware vendor is only fifteen minutes away across the industrial park.\nWoman: Call them to verify they have one in stock, and I'll drive over to pick it up while you clear the sawdust from the track.",
+    "questionText": "What caused the splintering along the edges of the oak planks?",
+    "options": [
+      "The saw table track was clogged with wet sawdust.",
+      "The wood planks had not been properly kiln-dried.",
+      "Several teeth on the circular saw blade were damaged.",
+      "The wrong speed setting was selected for oak veneer."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Điều gì đã gây ra hiện tượng tước dăm dọc mép các tấm ván gỗ sồi?\n(A) Đường ray bàn cưa bị kẹt mùn cưa ướt.\n(B) Các tấm ván gỗ chưa được sấy lò đúng chuẩn.\n(C) Một vài răng trên lưỡi cưa đĩa bị sứt mẻ.\n(D) Tốc độ cắt được chọn sai cho lớp gỗ lạng sồi.",
+    "explanation": "Người phụ nữ chỉ ra 'two segments along the rim are slightly chipped' (hai đoạn răng hợp kim trên vành lưỡi cưa hơi bị mẻ), và người đàn ông đáp 'No wonder the veneer edges were splintering' (thảo nào mép gỗ bị tước xơ), khớp với (C). (A) bẫy từ chi tiết dọn mùn cưa ở cuối bài; (B) và (D) không được đề cập.",
+    "vocab": [
+      ["carbide teeth", "n", "răng cưa hợp kim cacbua"],
+      ["splinter", "v", "bị tước dăm, nứt xơ"],
+      ["veneer", "n", "lớp gỗ lạng bề mặt"]
+    ]
+  },
+  {
+    "id": 42,
+    "part": 3,
+    "passageTitle": "Questions 41-43 refer to the following conversation:",
+    "audioScript": "Man: Carla, did you hear that humming vibration on the horizontal panel saw while cutting the oak planks?\nWoman: Yes, I noticed it right before break. Look at the carbide teeth on the main blade—two segments along the rim are slightly chipped.\nMan: No wonder the veneer edges were splintering on the last batch. We still have thirty reception-desk panels to trim for the Crestview Hotel order.\nWoman: We shouldn't push a damaged blade any further; it's both a safety hazard and a waste of expensive timber. Do we have a spare eighty-tooth blade in the tool crib?\nMan: The last backup was sent out for sharpening on Tuesday. Fortunately, our hardware vendor is only fifteen minutes away across the industrial park.\nWoman: Call them to verify they have one in stock, and I'll drive over to pick it up while you clear the sawdust from the track.",
+    "questionText": "Why is the backup saw blade unavailable in the workshop?",
+    "options": [
+      "It was lent to another carpentry crew.",
+      "It is currently undergoing sharpening service.",
+      "It has the wrong diameter for the panel saw.",
+      "It was discarded after failing an inspection."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao lưỡi cưa dự phòng không có sẵn trong xưởng?\n(A) Nó đã được cho một nhóm thợ mộc khác mượn.\n(B) Nó hiện đang được gửi đi mài sắc lại.\n(C) Nó có đường kính không khớp với máy cưa bàn.\n(D) Nó đã bị bỏ đi sau khi không đạt kiểm định.",
+    "explanation": "Người đàn ông cho biết 'The last backup was sent out for sharpening on Tuesday' (chiếc dự phòng cuối cùng đã được gửi đi mài vào thứ Ba), khớp với (B). (A), (C), (D) đều không đúng.",
+    "vocab": [
+      ["tool crib", "n", "kho dụng cụ trong xưởng"],
+      ["sharpening", "n", "việc mài sắc lưỡi cắt"],
+      ["timber", "n", "gỗ xẻ xây dựng/nội thất"]
+    ]
+  },
+  {
+    "id": 43,
+    "part": 3,
+    "passageTitle": "Questions 41-43 refer to the following conversation:",
+    "audioScript": "Man: Carla, did you hear that humming vibration on the horizontal panel saw while cutting the oak planks?\nWoman: Yes, I noticed it right before break. Look at the carbide teeth on the main blade—two segments along the rim are slightly chipped.\nMan: No wonder the veneer edges were splintering on the last batch. We still have thirty reception-desk panels to trim for the Crestview Hotel order.\nWoman: We shouldn't push a damaged blade any further; it's both a safety hazard and a waste of expensive timber. Do we have a spare eighty-tooth blade in the tool crib?\nMan: The last backup was sent out for sharpening on Tuesday. Fortunately, our hardware vendor is only fifteen minutes away across the industrial park.\nWoman: Call them to verify they have one in stock, and I'll drive over to pick it up while you clear the sawdust from the track.",
+    "questionText": "What does the woman offer to do?",
+    "options": [
+      "Contact the Crestview Hotel regarding a delivery delay",
+      "Clean the sawdust off the saw track",
+      "Drive to a nearby supplier to buy a replacement blade",
+      "Trim the remaining desk panels manually"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người phụ nữ đề nghị làm việc gì?\n(A) Liên hệ Khách sạn Crestview về việc giao hàng trễ\n(B) Dọn sạch mùn cưa khỏi đường ray máy cưa\n(C) Lái xe tới nhà cung cấp gần đó để mua lưỡi cưa thay thế\n(D) Tự gọt thủ công các tấm ván bàn lễ tân còn lại",
+    "explanation": "Ở câu cuối, người phụ nữ nói 'I'll drive over to pick it up while you clear the sawdust from the track' (tôi sẽ lái xe qua đó lấy trong khi anh dọn mùn cưa khỏi đường ray), khớp với (C). (B) là việc giao cho người đàn ông, không phải người phụ nữ.",
+    "vocab": [
+      ["industrial park", "n", "khu công nghiệp"],
+      ["in stock", "phr", "còn hàng trong kho"],
+      ["sawdust", "n", "mùn cưa"]
+    ]
+  },
+  {
+    "id": 44,
+    "part": 3,
+    "passageTitle": "Questions 44-46 refer to the following conversation:",
+    "audioScript": "Woman: Good news, Arthur. The State Heritage Council just approved our municipal library's application for a digital preservation grant.\nMan: That's fantastic! Does the award cover the full cost of scanning the nineteenth-century maritime ledgers?\nWoman: Not quite—they funded eighty percent of our equipment budget, which means we can purchase two overhead book scanners instead of three.\nMan: Well, two high-speed units are still plenty if we organize volunteer shifts efficiently. Where will we set up the imaging workstations?\nWoman: The reference annex on the third floor gets minimal foot traffic and has dedicated power outlets. Before we order anything, though, we have to submit a signed matching-funds letter from the city treasurer by October fifteenth.\nMan: I have a budget meeting with her tomorrow afternoon, so I'll bring the paperwork along for her signature.",
+    "questionText": "What did the library receive from the State Heritage Council?",
+    "options": [
+      "A collection of nineteenth-century maritime maps",
+      "Partial grant funding for a digitization project",
+      "Three donated overhead book scanners",
+      "Permission to renovate the third-floor annex"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Thư viện đã nhận được gì từ Hội đồng Di sản Bang?\n(A) Một bộ sưu tập bản đồ hàng hải thế kỷ mười chín\n(B) Khoản tài trợ một phần cho dự án số hóa\n(C) Ba máy quét sách từ trên cao được quyên tặng\n(D) Giấy phép cải tạo khu phụ tầng ba",
+    "explanation": "Người phụ nữ thông báo thư viện được duyệt khoản tài trợ bảo tồn kỹ thuật số ('digital preservation grant'), nhưng chỉ tài trợ 80% ngân sách thiết bị ('Not quite—they funded eighty percent'), tức là tài trợ một phần (partial grant funding), khớp với (B). (A) bẫy từ 'maritime ledgers'; (C) sai vì mua hai máy chứ không được tặng ba máy; (D) không đúng.",
+    "vocab": [
+      ["digital preservation", "n", "bảo tồn tài liệu bằng số hóa"],
+      ["grant", "n", "khoản tiền tài trợ"],
+      ["maritime ledger", "n", "sổ ghi chép hàng hải cổ"]
+    ]
+  },
+  {
+    "id": 45,
+    "part": 3,
+    "passageTitle": "Questions 44-46 refer to the following conversation:",
+    "audioScript": "Woman: Good news, Arthur. The State Heritage Council just approved our municipal library's application for a digital preservation grant.\nMan: That's fantastic! Does the award cover the full cost of scanning the nineteenth-century maritime ledgers?\nWoman: Not quite—they funded eighty percent of our equipment budget, which means we can purchase two overhead book scanners instead of three.\nMan: Well, two high-speed units are still plenty if we organize volunteer shifts efficiently. Where will we set up the imaging workstations?\nWoman: The reference annex on the third floor gets minimal foot traffic and has dedicated power outlets. Before we order anything, though, we have to submit a signed matching-funds letter from the city treasurer by October fifteenth.\nMan: I have a budget meeting with her tomorrow afternoon, so I'll bring the paperwork along for her signature.",
+    "questionText": "Why does the woman suggest placing the scanning equipment in the reference annex?",
+    "options": [
+      "It is close to the main public entrance.",
+      "It stays quiet and already has suitable electrical outlets.",
+      "It is equipped with climate-controlled display cases.",
+      "It has large tables built specifically for volunteers."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao người phụ nữ đề xuất đặt thiết bị quét tại khu phụ tham khảo?\n(A) Nó nằm gần lối vào chính dành cho công chúng.\n(B) Nơi đó ít người qua lại và đã có sẵn ổ cắm điện phù hợp.\n(C) Nơi đó được trang bị tủ trưng bày kiểm soát khí hậu.\n(D) Nó có những chiếc bàn lớn đóng riêng cho tình nguyện viên.",
+    "explanation": "Người phụ nữ nêu hai lý do: khu phụ tham khảo tầng ba 'gets minimal foot traffic and has dedicated power outlets' (rất ít người đi lại và có ổ cắm điện riêng), tương ứng với (B). (A) trái nghĩa với 'minimal foot traffic'; (C) và (D) không được nhắc tới.",
+    "vocab": [
+      ["foot traffic", "n", "lượng người qua lại"],
+      ["dedicated outlet", "n", "ổ cắm điện chuyên dụng"],
+      ["reference annex", "n", "khu phụ lưu trữ tài liệu tham khảo"]
+    ]
+  },
+  {
+    "id": 46,
+    "part": 3,
+    "passageTitle": "Questions 44-46 refer to the following conversation:",
+    "audioScript": "Woman: Good news, Arthur. The State Heritage Council just approved our municipal library's application for a digital preservation grant.\nMan: That's fantastic! Does the award cover the full cost of scanning the nineteenth-century maritime ledgers?\nWoman: Not quite—they funded eighty percent of our equipment budget, which means we can purchase two overhead book scanners instead of three.\nMan: Well, two high-speed units are still plenty if we organize volunteer shifts efficiently. Where will we set up the imaging workstations?\nWoman: The reference annex on the third floor gets minimal foot traffic and has dedicated power outlets. Before we order anything, though, we have to submit a signed matching-funds letter from the city treasurer by October fifteenth.\nMan: I have a budget meeting with her tomorrow afternoon, so I'll bring the paperwork along for her signature.",
+    "questionText": "What will the man do tomorrow afternoon?",
+    "options": [
+      "Place an order for two overhead scanners",
+      "Train library volunteers on the imaging software",
+      "Obtain a required signature from a city official",
+      "Catalog the maritime ledgers by publication year"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người đàn ông sẽ làm gì vào chiều mai?\n(A) Đặt mua hai máy quét sách từ trên cao\n(B) Đào tạo tình nguyện viên thư viện về phần mềm xử lý ảnh\n(C) Xin chữ ký bắt buộc từ một quan chức thành phố\n(D) Phân loại sổ cái hàng hải theo năm xuất bản",
+    "explanation": "Người đàn ông nói ngày mai có cuộc họp ngân sách với thủ quỹ thành phố ('city treasurer') nên sẽ mang giấy tờ theo để bà ký ('for her signature'), khớp với (C). (A) chưa thể làm cho tới khi nộp xong thư đối ứng vốn.",
+    "vocab": [
+      ["matching-funds", "n", "vốn đối ứng"],
+      ["city treasurer", "n", "thủ quỹ thành phố"],
+      ["paperwork", "n", "hồ sơ giấy tờ thủ tục"]
+    ]
+  },
+  {
+    "id": 47,
+    "part": 3,
+    "passageTitle": "Questions 47-49 refer to the following conversation:",
+    "audioScript": "Man: Elena, before we lock the third-quarter financial statements, can you look at the software licensing line item for the Lisbon subsidiary? It jumped forty percent over forecast.\nWoman: Oh, I caught that variance yesterday when reconciling the euro invoices. It isn't an actual spending spike.\nMan: Really? How did forty thousand dollars appear out of nowhere?\nWoman: Our regional controller accidentally entered an annual enterprise renewal into the quarterly column instead of amortizing it across four quarters. Plus, the accounting software pulled last month's outdated exchange rate.\nMan: What a relief—that explains why our net margin looked artificially depressed. Have you contacted Lisbon to issue a correcting journal entry?\nWoman: I emailed their finance lead this morning, and she promised to post the adjustment before five o'clock.",
+    "questionText": "What caused the man's concern at the start of the conversation?",
+    "options": [
+      "A subsidiary failed to submit its quarterly tax filings.",
+      "Software licensing costs appeared much higher than projected.",
+      "An enterprise subscription expired without warning.",
+      "European sales revenue fell forty percent below target."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Điều gì khiến người đàn ông lo ngại ở đầu cuộc hội thoại?\n(A) Một công ty con chưa nộp tờ khai thuế hàng quý.\n(B) Chi phí bản quyền phần mềm trông cao hơn nhiều so với dự kiến.\n(C) Một gói đăng ký doanh nghiệp đã hết hạn mà không báo trước.\n(D) Doanh thu bán hàng tại châu Âu giảm bốn mươi phần trăm so với mục tiêu.",
+    "explanation": "Người đàn ông hỏi về khoản mục bản quyền phần mềm ('software licensing line item') của chi nhánh Lisbon tăng vọt 40% so với dự báo ('jumped forty percent over forecast'), khớp với (B). (D) đảo nhầm 'chi phí tăng 40%' thành 'doanh thu giảm 40%'.",
+    "vocab": [
+      ["variance", "n", "khoản chênh lệch (so với dự toán)"],
+      ["subsidiary", "n", "công ty con, chi nhánh"],
+      ["reconcile", "v", "đối chiếu sổ sách/hóa đơn"]
+    ]
+  },
+  {
+    "id": 48,
+    "part": 3,
+    "passageTitle": "Questions 47-49 refer to the following conversation:",
+    "audioScript": "Man: Elena, before we lock the third-quarter financial statements, can you look at the software licensing line item for the Lisbon subsidiary? It jumped forty percent over forecast.\nWoman: Oh, I caught that variance yesterday when reconciling the euro invoices. It isn't an actual spending spike.\nMan: Really? How did forty thousand dollars appear out of nowhere?\nWoman: Our regional controller accidentally entered an annual enterprise renewal into the quarterly column instead of amortizing it across four quarters. Plus, the accounting software pulled last month's outdated exchange rate.\nMan: What a relief—that explains why our net margin looked artificially depressed. Have you contacted Lisbon to issue a correcting journal entry?\nWoman: I emailed their finance lead this morning, and she promised to post the adjustment before five o'clock.",
+    "questionText": "What does the woman explain about the reported figure?",
+    "options": [
+      "It included hardware purchases meant for another branch.",
+      "It resulted from a recording error and an old currency rate.",
+      "It reflected an unexpected fee charged by the software vendor.",
+      "It was based on preliminary estimates from last year."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người phụ nữ giải thích điều gì về con số được báo cáo?\n(A) Nó bao gồm chi phí mua phần cứng dành cho chi nhánh khác.\n(B) Nó bắt nguồn từ lỗi hạch toán và tỷ giá tiền tệ cũ.\n(C) Nó phản ánh một khoản phí bất ngờ do nhà cung cấp phần mềm thu.\n(D) Nó dựa trên các ước tính sơ bộ từ năm ngoái.",
+    "explanation": "Người phụ nữ nêu hai nguyên nhân: kế toán trưởng khu vực nhập nhầm khoản gia hạn cả năm vào cột quý (recording error) và phần mềm lấy tỷ giá hối đoái lỗi thời của tháng trước (old currency rate), khớp với (B). (A), (C), (D) không đúng.",
+    "vocab": [
+      ["amortize", "v", "phân bổ chi phí theo kỳ"],
+      ["exchange rate", "n", "tỷ giá hối đoái"],
+      ["journal entry", "n", "bút toán nhật ký kế toán"]
+    ]
+  },
+  {
+    "id": 49,
+    "part": 3,
+    "passageTitle": "Questions 47-49 refer to the following conversation:",
+    "audioScript": "Man: Elena, before we lock the third-quarter financial statements, can you look at the software licensing line item for the Lisbon subsidiary? It jumped forty percent over forecast.\nWoman: Oh, I caught that variance yesterday when reconciling the euro invoices. It isn't an actual spending spike.\nMan: Really? How did forty thousand dollars appear out of nowhere?\nWoman: Our regional controller accidentally entered an annual enterprise renewal into the quarterly column instead of amortizing it across four quarters. Plus, the accounting software pulled last month's outdated exchange rate.\nMan: What a relief—that explains why our net margin looked artificially depressed. Have you contacted Lisbon to issue a correcting journal entry?\nWoman: I emailed their finance lead this morning, and she promised to post the adjustment before five o'clock.",
+    "questionText": "What is expected to happen by five o'clock?",
+    "options": [
+      "The Lisbon office will enter a corrected accounting record.",
+      "The man will sign off on the third-quarter tax return.",
+      "The accounting software will receive a security patch.",
+      "The woman will fly to Lisbon for an internal audit."
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Điều gì dự kiến sẽ xảy ra trước năm giờ chiều?\n(A) Văn phòng Lisbon sẽ ghi nhận một bút toán điều chỉnh chính xác.\n(B) Người đàn ông sẽ ký duyệt tờ khai thuế quý ba.\n(C) Phần mềm kế toán sẽ nhận bản vá bảo mật.\n(D) Người phụ nữ sẽ bay tới Lisbon để kiểm toán nội bộ.",
+    "explanation": "Người phụ nữ cho biết trưởng bộ phận tài chính ở Lisbon hứa sẽ cập nhật bút toán điều chỉnh ('post the adjustment') trước năm giờ, khớp với (A). (B), (C), (D) đều không có trong lời thoại.",
+    "vocab": [
+      ["net margin", "n", "biên lợi nhuận ròng"],
+      ["correcting entry", "n", "bút toán điều chỉnh sửa sai"],
+      ["finance lead", "n", "trưởng nhóm tài chính"]
+    ]
+  },
+  {
+    "id": 50,
+    "part": 3,
+    "passageTitle": "Questions 50-52 refer to the following conversation:",
+    "audioScript": "Man: Mei and Sandra, thanks for stepping into the quality lab. Regulatory inspectors just updated the barcode legibility rule for our blister-pack cartons.\nWoman: Does that affect the prescription allergy tablets currently running on Packaging Line 2?\nMan: Yes, starting next month every carton lot number must use a high-contrast matte ink so handheld scanners never misread glossy reflections.\nWoman 2: Wait—if we switch to matte ink on that coated cardboard stock, drying time increases by two seconds per box. That could smear the ink before the cartons reach the shrink-wrap tunnel.\nMan: Good point, Sandra. Can your print engineers adjust the ultraviolet curing lamps on Line 2 to compensate?\nWoman 2: We can increase lamp intensity by fifteen percent, though we should run a two-hundred-box test batch first.\nWoman: Agreed. Once Sandra confirms there's zero smudging, I'll update the standard operating manual for the shift supervisors.",
+    "questionText": "Why is a change needed on Packaging Line 2?",
+    "options": [
+      "A new compliance rule requires clearer printed lot codes.",
+      "Customers reported torn shrink-wrap on allergy cartons.",
+      "Handheld scanners at the warehouse stopped reading barcodes.",
+      "The current ink supplier discontinued glossy packaging ink."
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Tại sao cần phải thay đổi trên Dây chuyền đóng gói số 2?\n(A) Một quy định tuân thủ mới yêu cầu mã lô in rõ nét hơn.\n(B) Khách hàng phản ánh màng co bị rách trên hộp thuốc dị ứng.\n(C) Máy quét cầm tay ở kho ngừng đọc được mã vạch.\n(D) Nhà cung cấp mực hiện tại ngừng bán mực in bóng.",
+    "explanation": "Người đàn ông mở đầu bằng việc thanh tra quy định vừa cập nhật quy tắc độ rõ của mã vạch ('barcode legibility rule'), buộc số lô phải in bằng mực mờ độ tương phản cao, khớp với (A). (B), (C), (D) đều không đúng nguyên nhân.",
+    "vocab": [
+      ["legibility", "n", "độ rõ nét dễ đọc (chữ/mã vạch)"],
+      ["blister-pack", "n", "vỉ thuốc ép màng"],
+      ["lot number", "n", "số lô sản xuất"]
+    ]
+  },
+  {
+    "id": 51,
+    "part": 3,
+    "passageTitle": "Questions 50-52 refer to the following conversation:",
+    "audioScript": "Man: Mei and Sandra, thanks for stepping into the quality lab. Regulatory inspectors just updated the barcode legibility rule for our blister-pack cartons.\nWoman: Does that affect the prescription allergy tablets currently running on Packaging Line 2?\nMan: Yes, starting next month every carton lot number must use a high-contrast matte ink so handheld scanners never misread glossy reflections.\nWoman 2: Wait—if we switch to matte ink on that coated cardboard stock, drying time increases by two seconds per box. That could smear the ink before the cartons reach the shrink-wrap tunnel.\nMan: Good point, Sandra. Can your print engineers adjust the ultraviolet curing lamps on Line 2 to compensate?\nWoman 2: We can increase lamp intensity by fifteen percent, though we should run a two-hundred-box test batch first.\nWoman: Agreed. Once Sandra confirms there's zero smudging, I'll update the standard operating manual for the shift supervisors.",
+    "questionText": "What concern does Sandra raise about switching to matte ink?",
+    "options": [
+      "It costs significantly more per carton than glossy ink.",
+      "It may not dry fast enough before the next packaging step.",
+      "It cannot adhere to recycled cardboard boxes.",
+      "It requires replacing all printheads on Line 2."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Sandra nêu ra lo ngại gì về việc chuyển sang dùng mực mờ?\n(A) Nó đắt hơn đáng kể trên mỗi hộp so với mực bóng.\n(B) Nó có thể không khô đủ nhanh trước công đoạn đóng gói tiếp theo.\n(C) Nó không bám được lên hộp bìa các-tông tái chế.\n(D) Nó đòi hỏi thay toàn bộ đầu phun in trên Dây chuyền 2.",
+    "explanation": "Sandra (`Woman 2`) cảnh báo thời gian khô tăng thêm 2 giây mỗi hộp và có thể làm nhòe mực trước khi hộp vào hầm bọc màng co ('before the cartons reach the shrink-wrap tunnel'), khớp với (B). (A), (C), (D) không được nhắc tới.",
+    "vocab": [
+      ["smear", "v", "làm nhòe mực, lem"],
+      ["curing lamp", "n", "đèn sấy khô mực (UV)"],
+      ["shrink-wrap", "n", "màng co bọc hàng"]
+    ]
+  },
+  {
+    "id": 52,
+    "part": 3,
+    "passageTitle": "Questions 50-52 refer to the following conversation:",
+    "audioScript": "Man: Mei and Sandra, thanks for stepping into the quality lab. Regulatory inspectors just updated the barcode legibility rule for our blister-pack cartons.\nWoman: Does that affect the prescription allergy tablets currently running on Packaging Line 2?\nMan: Yes, starting next month every carton lot number must use a high-contrast matte ink so handheld scanners never misread glossy reflections.\nWoman 2: Wait—if we switch to matte ink on that coated cardboard stock, drying time increases by two seconds per box. That could smear the ink before the cartons reach the shrink-wrap tunnel.\nMan: Good point, Sandra. Can your print engineers adjust the ultraviolet curing lamps on Line 2 to compensate?\nWoman 2: We can increase lamp intensity by fifteen percent, though we should run a two-hundred-box test batch first.\nWoman: Agreed. Once Sandra confirms there's zero smudging, I'll update the standard operating manual for the shift supervisors.",
+    "questionText": "What will Mei do after the test batch is verified?",
+    "options": [
+      "Order extra ultraviolet curing lamps",
+      "Notify regulatory inspectors of the completed change",
+      "Revise the written procedures for shift supervisors",
+      "Train warehouse staff to use new handheld scanners"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Mei sẽ làm gì sau khi lô chạy thử được xác nhận đạt yêu cầu?\n(A) Đặt thêm đèn sấy tia cực tím\n(B) Thông báo cho thanh tra quy định về thay đổi đã hoàn tất\n(C) Sửa đổi tài liệu quy trình chuẩn cho các giám sát viên ca\n(D) Đào tạo nhân viên kho dùng máy quét cầm tay mới",
+    "explanation": "Mei (`Woman`) kết luận 'Once Sandra confirms there's zero smudging, I'll update the standard operating manual for the shift supervisors', được paraphrase thành 'Revise the written procedures for shift supervisors' ở (C).",
+    "vocab": [
+      ["smudging", "n", "vết lem, nhòe mực"],
+      ["operating manual", "n", "sổ tay quy trình vận hành"],
+      ["shift supervisor", "n", "giám sát viên ca sản xuất"]
+    ]
+  },
+  {
+    "id": 53,
+    "part": 3,
+    "passageTitle": "Questions 53-55 refer to the following conversation:",
+    "audioScript": "Woman: Captain Morales, welcome back from Denver. Before your crew starts boarding, could you review our revised lounge-renovation notice for Concourse North?\nMan: Sure. Wait—why does it say overnight contractors will access the secure terminal through Gate 12? That's where our red-eye flight normally parks.\nWoman: That was last month's gate assignment. Because roofing crews are staging equipment near Gate 12 overnight, airport operations moved your Denver turnaround to Gate 18 through Friday.\nMan: Got it—Gate 18 actually saves our passengers a long walk from security. What about the catering truck?\nWoman: The catering ramp on the east side stays completely open, so your beverage and meal carts won't be delayed.\nMan: Excellent. I'll brief my first officer and cabin lead right after we finish the walk-around check.",
+    "questionText": "Why was the man initially surprised by the renovation notice?",
+    "options": [
+      "The lounge closure overlapped with a holiday travel peak.",
+      "Contractors were assigned to use the gate he expected for his flight.",
+      "His crew was asked to assist with security escorts overnight.",
+      "The Denver route had been transferred to another airline."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao ban đầu người đàn ông ngạc nhiên trước thông báo cải tạo?\n(A) Thời gian đóng cửa phòng chờ trùng với cao điểm đi lại dịp lễ.\n(B) Các nhà thầu được bố trí sử dụng đúng cửa ra máy bay mà anh ấy tưởng dành cho chuyến bay của mình.\n(C) Phi hành đoàn của anh ấy bị yêu cầu hỗ trợ hộ tống an ninh qua đêm.\n(D) Đường bay Denver đã được chuyển cho một hãng hàng không khác.",
+    "explanation": "Người đàn ông thốt lên ngạc nhiên khi thấy nhà thầu đi qua Gate 12 vì anh nghĩ đó là cửa đỗ thường lệ của chuyến bay đêm ('That's where our red-eye flight normally parks'), khớp với (B). (A), (C), (D) đều không xuất hiện.",
+    "vocab": [
+      ["red-eye flight", "n", "chuyến bay qua đêm"],
+      ["turnaround", "n", "quá trình quay đầu máy bay giữa hai chặng"],
+      ["walk-around check", "n", "kiểm tra trực quan quanh máy bay trước giờ bay"]
+    ]
+  },
+  {
+    "id": 54,
+    "part": 3,
+    "passageTitle": "Questions 53-55 refer to the following conversation:",
+    "audioScript": "Woman: Captain Morales, welcome back from Denver. Before your crew starts boarding, could you review our revised lounge-renovation notice for Concourse North?\nMan: Sure. Wait—why does it say overnight contractors will access the secure terminal through Gate 12? That's where our red-eye flight normally parks.\nWoman: That was last month's gate assignment. Because roofing crews are staging equipment near Gate 12 overnight, airport operations moved your Denver turnaround to Gate 18 through Friday.\nMan: Got it—Gate 18 actually saves our passengers a long walk from security. What about the catering truck?\nWoman: The catering ramp on the east side stays completely open, so your beverage and meal carts won't be delayed.\nMan: Excellent. I'll brief my first officer and cabin lead right after we finish the walk-around check.",
+    "questionText": "What does the man say is an advantage of using Gate 18?",
+    "options": [
+      "It accommodates larger wide-body aircraft.",
+      "It is closer to the passenger security checkpoint.",
+      "It offers direct access to the east catering ramp.",
+      "It features an expanded waiting lounge with extra seating."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người đàn ông nói việc sử dụng Cửa 18 có lợi thế gì?\n(A) Nó tiếp nhận được các máy bay thân rộng lớn hơn.\n(B) Nó nằm gần khu vực kiểm tra an ninh hành khách hơn.\n(C) Nó kết nối thẳng tới đường dốc tiếp suất ăn phía đông.\n(D) Nó có phòng chờ mở rộng với nhiều ghế ngồi hơn.",
+    "explanation": "Người đàn ông nhận xét 'Gate 18 actually saves our passengers a long walk from security' (Cửa 18 thực ra giúp hành khách đỡ phải đi bộ xa từ khu an ninh), khớp với 'closer to the passenger security checkpoint' ở (B).",
+    "vocab": [
+      ["concourse", "n", "sảnh chờ nối các cửa ra máy bay"],
+      ["stage equipment", "phr", "tập kết thiết bị thi công"],
+      ["catering ramp", "n", "lối xe cung ứng suất ăn hàng không"]
+    ]
+  },
+  {
+    "id": 55,
+    "part": 3,
+    "passageTitle": "Questions 53-55 refer to the following conversation:",
+    "audioScript": "Woman: Captain Morales, welcome back from Denver. Before your crew starts boarding, could you review our revised lounge-renovation notice for Concourse North?\nMan: Sure. Wait—why does it say overnight contractors will access the secure terminal through Gate 12? That's where our red-eye flight normally parks.\nWoman: That was last month's gate assignment. Because roofing crews are staging equipment near Gate 12 overnight, airport operations moved your Denver turnaround to Gate 18 through Friday.\nMan: Got it—Gate 18 actually saves our passengers a long walk from security. What about the catering truck?\nWoman: The catering ramp on the east side stays completely open, so your beverage and meal carts won't be delayed.\nMan: Excellent. I'll brief my first officer and cabin lead right after we finish the walk-around check.",
+    "questionText": "Who will the man share the updated gate information with?",
+    "options": [
+      "The roofing contractor supervisor",
+      "The airport security director",
+      "His cockpit and cabin team leaders",
+      "The evening catering truck drivers"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người đàn ông sẽ chia sẻ thông tin cửa bay mới cập nhật với ai?\n(A) Giám sát viên nhà thầu lợp mái\n(B) Giám đốc an ninh sân bay\n(C) Các trưởng nhóm buồng lái và tiếp viên khoang khách\n(D) Những tài xế xe suất ăn ca tối",
+    "explanation": "Người đàn ông nói 'I'll brief my first officer and cabin lead' (tôi sẽ phổ biến cho cơ phó và tiếp viên trưởng), được paraphrase chuẩn xác thành 'His cockpit and cabin team leaders' ở (C).",
+    "vocab": [
+      ["first officer", "n", "cơ phó trên chuyến bay"],
+      ["cabin lead", "n", "tiếp viên trưởng khoang hành khách"],
+      ["brief", "v", "thông báo tóm tắt, phổ biến nhanh"]
+    ]
+  },
+  {
+    "id": 56,
+    "part": 3,
+    "passageTitle": "Questions 56-58 refer to the following conversation:",
+    "audioScript": "Man: Dr. Patel, I just reviewed the particulate-count readout for Cleanroom 4, and the micron reading crept up to the upper threshold after lunch.\nWoman: Hmm, that shouldn't happen unless a ceiling filter seal is loose or someone opened the airlock doors simultaneously.\nMan: I checked the access log—no door violations occurred today. However, the maintenance team replaced two fluorescent ballast units in the ceiling grid yesterday evening.\nWoman: That explains it. When electricians lower ceiling tiles, they sometimes disturb the pressurized gasket frame around the HEPA filter. Let's pause wafer coating in Cleanroom 4 for an hour.\nMan: Should I call the cleanroom vendor for an emergency recertification?\nWoman: No, we can run our own laser particle sweep right after facilities tightens the ceiling clamps. If the baseline returns to normal, we'll resume production at three.",
+    "questionText": "What do the speakers suspect caused the higher particle reading?",
+    "options": [
+      "Two staff members entered the airlock at the same time.",
+      "Ceiling electrical repairs disrupted an air filter seal.",
+      "A wafer coating machine released exhaust inside the room.",
+      "The laser particle counter needed factory recalibration."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Hai người nghi ngờ điều gì đã gây ra chỉ số hạt bụi tăng cao?\n(A) Hai nhân viên đã bước vào buồng đệm khí cùng lúc.\n(B) Việc sửa chữa điện trên trần đã làm xê dịch gioăng lọc khí.\n(C) Một máy phủ tấm bán dẫn xả khí thải vào trong phòng.\n(D) Máy đếm hạt laser cần hiệu chuẩn lại tại nhà máy.",
+    "explanation": "Người đàn ông nói hôm qua thợ bảo trì thay chấn lưu đèn trần, và nữ tiến sĩ suy luận khi hạ tấm trần xuống họ đã làm xê dịch khung gioăng chịu áp quanh bộ lọc HEPA ('disturb the pressurized gasket frame around the HEPA filter'), khớp với (B). (A) bị bác bỏ rõ ràng vì nhật ký ra vào không ghi nhận vi phạm cửa.",
+    "vocab": [
+      ["particulate-count", "n", "chỉ số đếm hạt bụi siêu nhỏ"],
+      ["cleanroom", "n", "phòng sạch sản xuất"],
+      ["airlock", "n", "buồng đệm ngăn cách áp suất"]
+    ]
+  },
+  {
+    "id": 57,
+    "part": 3,
+    "passageTitle": "Questions 56-58 refer to the following conversation:",
+    "audioScript": "Man: Dr. Patel, I just reviewed the particulate-count readout for Cleanroom 4, and the micron reading crept up to the upper threshold after lunch.\nWoman: Hmm, that shouldn't happen unless a ceiling filter seal is loose or someone opened the airlock doors simultaneously.\nMan: I checked the access log—no door violations occurred today. However, the maintenance team replaced two fluorescent ballast units in the ceiling grid yesterday evening.\nWoman: That explains it. When electricians lower ceiling tiles, they sometimes disturb the pressurized gasket frame around the HEPA filter. Let's pause wafer coating in Cleanroom 4 for an hour.\nMan: Should I call the cleanroom vendor for an emergency recertification?\nWoman: No, we can run our own laser particle sweep right after facilities tightens the ceiling clamps. If the baseline returns to normal, we'll resume production at three.",
+    "questionText": "What does the woman mean when she says, \"That explains it\"?",
+    "options": [
+      "She agrees the access log software needs an update.",
+      "She realizes why the ceiling lights have been flickering.",
+      "She understands the likely source of the contamination.",
+      "She approves the maintenance team's overtime hours."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người phụ nữ có ý gì khi nói \"Điều đó giải thích được vấn đề rồi\"?\n(A) Cô ấy đồng ý phần mềm nhật ký ra vào cần cập nhật.\n(B) Cô ấy nhận ra lý do tại sao đèn trần bị nhấp nháy.\n(C) Cô ấy hiểu ra nguồn gốc có khả năng gây nhiễm bụi.\n(D) Cô ấy phê duyệt giờ làm thêm của đội bảo trì.",
+    "explanation": "Câu 'That explains it' xuất hiện ngay sau khi người đàn ông nhắc tới việc thợ bảo trì thay chấn lưu trần hôm qua, cho thấy cô đã tìm ra nguyên nhân khiến chỉ số hạt bụi tăng cao, khớp với (C).",
+    "vocab": [
+      ["upper threshold", "n", "ngưỡng giới hạn trên"],
+      ["ballast", "n", "chấn lưu đèn huỳnh quang"],
+      ["contamination", "n", "sự nhiễm bẩn/nhiễm tạp chất"]
+    ]
+  },
+  {
+    "id": 58,
+    "part": 3,
+    "passageTitle": "Questions 56-58 refer to the following conversation:",
+    "audioScript": "Man: Dr. Patel, I just reviewed the particulate-count readout for Cleanroom 4, and the micron reading crept up to the upper threshold after lunch.\nWoman: Hmm, that shouldn't happen unless a ceiling filter seal is loose or someone opened the airlock doors simultaneously.\nMan: I checked the access log—no door violations occurred today. However, the maintenance team replaced two fluorescent ballast units in the ceiling grid yesterday evening.\nWoman: That explains it. When electricians lower ceiling tiles, they sometimes disturb the pressurized gasket frame around the HEPA filter. Let's pause wafer coating in Cleanroom 4 for an hour.\nMan: Should I call the cleanroom vendor for an emergency recertification?\nWoman: No, we can run our own laser particle sweep right after facilities tightens the ceiling clamps. If the baseline returns to normal, we'll resume production at three.",
+    "questionText": "Why does the woman decline to call an outside vendor?",
+    "options": [
+      "The vendor's service contract expired last month.",
+      "The facility already possesses equipment to test air quality.",
+      "Production in Cleanroom 4 is finished for the week.",
+      "Emergency visits are not covered under the warranty."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao người phụ nữ từ chối gọi nhà cung cấp bên ngoài?\n(A) Hợp đồng dịch vụ của nhà cung cấp đã hết hạn tháng trước.\n(B) Cơ sở đã có sẵn thiết bị để tự kiểm tra chất lượng không khí.\n(C) Hoạt động sản xuất trong Phòng sạch 4 đã xong cho cả tuần.\n(D) Các chuyến kiểm tra khẩn cấp không nằm trong bảo hành.",
+    "explanation": "Người phụ nữ trả lời 'No, we can run our own laser particle sweep right after facilities tightens the ceiling clamps' (Không, chúng ta có thể tự chạy máy quét hạt laser ngay sau khi bộ phận cơ sở vật chất siết lại kẹp trần), khớp với (B).",
+    "vocab": [
+      ["recertification", "n", "việc cấp chứng nhận lại"],
+      ["clamp", "n", "kẹp giữ, ngàm siết"],
+      ["baseline", "n", "mức chuẩn ban đầu"]
+    ]
+  },
+  {
+    "id": 59,
+    "part": 3,
+    "passageTitle": "Questions 59-61 refer to the following conversation:",
+    "audioScript": "Woman: Liam, the transit crate holding the three landscape oil paintings from the Vienna Museum just cleared customs at the loading bay.\nMan: Wonderful! Let's keep the wooden crate sealed inside the acclimation room for twenty-four hours before uncrating the canvases.\nWoman: Definitely—their conservation loan agreement strictly forbids exposing the frames to gallery humidity right away. By the way, have the insurance underwriters sent the revised exhibition rider yet?\nMan: Yes, it arrived this morning after we added two extra overnight security patrols.\nWoman: Perfect. I'll notify our curator so she can schedule the official condition report with the Vienna courier tomorrow afternoon.",
+    "questionText": "Where do the speakers most likely work?",
+    "options": [
+      "At an international freight forwarding warehouse",
+      "At an art museum or exhibition gallery",
+      "At an insurance underwriting agency",
+      "At a custom picture-framing workshop"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Hai người nhiều khả năng làm việc ở đâu?\n(A) Tại một kho giao nhận vận tải quốc tế\n(B) Tại một bảo tàng nghệ thuật hoặc phòng triển lãm\n(C) Tại một công ty thẩm định bảo hiểm\n(D) Tại một xưởng đóng khung tranh đặt riêng",
+    "explanation": "Các chi tiết như tiếp nhận tranh sơn dầu cho mượn từ Bảo tàng Vienna, phòng thích nghi khí hậu ('acclimation room'), hợp đồng bảo tồn ('conservation loan agreement'), phòng trưng bày ('gallery') và giám tuyển ('curator') chứng tỏ họ làm việc tại bảo tàng hoặc phòng triển lãm nghệ thuật, khớp với (B).",
+    "vocab": [
+      ["acclimation", "n", "sự thích nghi điều kiện môi trường"],
+      ["loan agreement", "n", "thỏa thuận cho mượn hiện vật"],
+      ["curator", "n", "giám tuyển bảo tàng/triển lãm"]
+    ]
+  },
+  {
+    "id": 60,
+    "part": 3,
+    "passageTitle": "Questions 59-61 refer to the following conversation:",
+    "audioScript": "Woman: Liam, the transit crate holding the three landscape oil paintings from the Vienna Museum just cleared customs at the loading bay.\nMan: Wonderful! Let's keep the wooden crate sealed inside the acclimation room for twenty-four hours before uncrating the canvases.\nWoman: Definitely—their conservation loan agreement strictly forbids exposing the frames to gallery humidity right away. By the way, have the insurance underwriters sent the revised exhibition rider yet?\nMan: Yes, it arrived this morning after we added two extra overnight security patrols.\nWoman: Perfect. I'll notify our curator so she can schedule the official condition report with the Vienna courier tomorrow afternoon.",
+    "questionText": "Why will the wooden crate remain unopened until tomorrow?",
+    "options": [
+      "The Vienna courier's flight into the city was delayed.",
+      "The museum's conservation policy requires gradual climate adjustment.",
+      "Customs inspectors have not finished verifying the manifest.",
+      "The gallery wall mounts are still being painted."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Tại sao thùng gỗ vẫn sẽ được đóng kín cho đến ngày mai?\n(A) Chuyến bay của nhân viên áp tải từ Vienna bị hoãn.\n(B) Chính sách bảo tồn của bảo tàng đòi hỏi việc thích nghi khí hậu từ từ.\n(C) Thanh tra hải quan chưa kiểm tra xong bảng kê hàng.\n(D) Giá treo tường phòng trưng bày vẫn đang được sơn.",
+    "explanation": "Người đàn ông nói giữ nguyên niêm phong thùng 24 giờ trong phòng thích nghi trước khi mở, và người phụ nữ xác nhận thỏa thuận cho mượn cấm đưa khung tranh tiếp xúc ngay với độ ẩm phòng trưng bày, khớp với (B). (C) sai vì kiện hàng đã thông quan ('just cleared customs').",
+    "vocab": [
+      ["uncrate", "v", "mở thùng gỗ đóng hàng"],
+      ["canvas", "n", "bức tranh vải bố"],
+      ["condition report", "n", "biên bản kiểm tra tình trạng hiện vật"]
+    ]
+  },
+  {
+    "id": 61,
+    "part": 3,
+    "passageTitle": "Questions 59-61 refer to the following conversation:",
+    "audioScript": "Woman: Liam, the transit crate holding the three landscape oil paintings from the Vienna Museum just cleared customs at the loading bay.\nMan: Wonderful! Let's keep the wooden crate sealed inside the acclimation room for twenty-four hours before uncrating the canvases.\nWoman: Definitely—their conservation loan agreement strictly forbids exposing the frames to gallery humidity right away. By the way, have the insurance underwriters sent the revised exhibition rider yet?\nMan: Yes, it arrived this morning after we added two extra overnight security patrols.\nWoman: Perfect. I'll notify our curator so she can schedule the official condition report with the Vienna courier tomorrow afternoon.",
+    "questionText": "What did the museum do to obtain the revised insurance rider?",
+    "options": [
+      "It installed motion-activated floodlights in the loading bay.",
+      "It paid an extra deposit to the Vienna Museum.",
+      "It increased overnight security guard rounds.",
+      "It shortened the duration of the public exhibition."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Bảo tàng đã làm gì để nhận được phụ lục bảo hiểm sửa đổi?\n(A) Lắp đèn pha cảm biến chuyển động tại bến bốc hàng.\n(B) Nộp thêm một khoản đặt cọc cho Bảo tàng Vienna.\n(C) Tăng cường các lượt tuần tra bảo vệ ban đêm.\n(D) Rút ngắn thời gian mở cửa triển lãm công cộng.",
+    "explanation": "Người đàn ông cho biết phụ lục bảo hiểm sửa đổi đã tới sáng nay sau khi bảo tàng bổ sung thêm hai lượt tuần tra an ninh ban đêm ('added two extra overnight security patrols'), khớp với (C).",
+    "vocab": [
+      ["underwriter", "n", "chuyên viên thẩm định bảo hiểm"],
+      ["exhibition rider", "n", "điều khoản bổ sung bảo hiểm triển lãm"],
+      ["security patrol", "n", "lượt tuần tra an ninh"]
+    ]
+  },
+  {
+    "id": 62,
+    "part": 3,
+    "passageTitle": "Questions 62-64 refer to the following conversation:",
+    "audioScript": "Woman: Omar and Kevin, our branch's new mortgage underwriting software rolls out this Monday, and headquarters wants all loan officers logged in before eight thirty.\nMan: Wait—I thought IT was migrating our historical client files over the weekend. Are the legacy accounts already visible in the staging portal?\nMan 2: Actually, I tested my login an hour ago, and commercial loan portfolios transferred cleanly, though residential escrow records are still indexing.\nWoman: Right, headquarters sent a memo saying residential records won't finish syncing until Sunday at six. That shouldn't hold up commercial consultations on Monday morning.\nMan: What if a residential applicant walks in asking for a payoff quote at nine?\nMan 2: Good catch, Omar. I'll keep read-only access open on the old mainframe until noon Monday just in case the sync runs behind.",
+    "questionText": "What are the speakers mainly discussing?",
+    "options": [
+      "Hiring new residential loan officers for the branch",
+      "Preparing for a transition to a new banking software platform",
+      "Auditing commercial mortgage interest rates",
+      "Resolving a customer complaint about an escrow account"
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Các nhân vật chủ yếu đang thảo luận về vấn đề gì?\n(A) Tuyển dụng thêm chuyên viên cho vay mua nhà mới cho chi nhánh\n(B) Chuẩn bị cho việc chuyển đổi sang nền tảng phần mềm ngân hàng mới\n(C) Kiểm toán lãi suất thế chấp thương mại\n(D) Giải quyết khiếu nại của khách hàng về tài khoản ký quỹ",
+    "explanation": "Cuộc trò chuyện xoay quanh việc triển khai phần mềm thẩm định thế chấp mới vào thứ Hai, kiểm tra dữ liệu đã chuyển sang hệ thống mới chưa và phương án dự phòng, khớp với (B).",
+    "vocab": [
+      ["mortgage underwriting", "n", "thẩm định hồ sơ vay thế chấp"],
+      ["migrate", "v", "di chuyển/chuyển đổi dữ liệu"],
+      ["staging portal", "n", "cổng thử nghiệm trước khi chạy chính thức"]
+    ]
+  },
+  {
+    "id": 63,
+    "part": 3,
+    "passageTitle": "Questions 62-64 refer to the following conversation:",
+    "audioScript": "Woman: Omar and Kevin, our branch's new mortgage underwriting software rolls out this Monday, and headquarters wants all loan officers logged in before eight thirty.\nMan: Wait—I thought IT was migrating our historical client files over the weekend. Are the legacy accounts already visible in the staging portal?\nMan 2: Actually, I tested my login an hour ago, and commercial loan portfolios transferred cleanly, though residential escrow records are still indexing.\nWoman: Right, headquarters sent a memo saying residential records won't finish syncing until Sunday at six. That shouldn't hold up commercial consultations on Monday morning.\nMan: What if a residential applicant walks in asking for a payoff quote at nine?\nMan 2: Good catch, Omar. I'll keep read-only access open on the old mainframe until noon Monday just in case the sync runs behind.",
+    "questionText": "What issue does Kevin note about the data migration?",
+    "options": [
+      "Commercial loan files failed to upload properly.",
+      "Login passwords from headquarters have expired.",
+      "Residential escrow files are still being processed.",
+      "Some historical tax documents were accidentally deleted."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Kevin nêu ra vấn đề gì về quá trình chuyển đổi dữ liệu?\n(A) Hồ sơ vay thương mại bị lỗi khi tải lên.\n(B) Mật khẩu đăng nhập từ trụ sở chính đã hết hạn.\n(C) Hồ sơ ký quỹ nhà ở vẫn đang được xử lý lập chỉ mục.\n(D) Một số chứng từ thuế cũ đã vô tình bị xóa mất.",
+    "explanation": "Kevin (`Man 2`) nói 'commercial loan portfolios transferred cleanly, though residential escrow records are still indexing' (danh mục vay thương mại đã chuyển xong gọn gàng, nhưng hồ sơ ký quỹ nhà ở vẫn đang lập chỉ mục), khớp với (C). (A) trái ngược với nội dung hội thoại.",
+    "vocab": [
+      ["escrow", "n", "tài khoản ký quỹ trung gian"],
+      ["index", "v", "lập chỉ mục dữ liệu"],
+      ["payoff quote", "n", "bảng báo số tiền tất toán khoản vay"]
+    ]
+  },
+  {
+    "id": 64,
+    "part": 3,
+    "passageTitle": "Questions 62-64 refer to the following conversation:",
+    "audioScript": "Woman: Omar and Kevin, our branch's new mortgage underwriting software rolls out this Monday, and headquarters wants all loan officers logged in before eight thirty.\nMan: Wait—I thought IT was migrating our historical client files over the weekend. Are the legacy accounts already visible in the staging portal?\nMan 2: Actually, I tested my login an hour ago, and commercial loan portfolios transferred cleanly, though residential escrow records are still indexing.\nWoman: Right, headquarters sent a memo saying residential records won't finish syncing until Sunday at six. That shouldn't hold up commercial consultations on Monday morning.\nMan: What if a residential applicant walks in asking for a payoff quote at nine?\nMan 2: Good catch, Omar. I'll keep read-only access open on the old mainframe until noon Monday just in case the sync runs behind.",
+    "questionText": "How does Kevin address Omar's concern about Monday morning clients?",
+    "options": [
+      "He will keep the previous system viewable until midday.",
+      "He will schedule all residential appointments after noon.",
+      "He will print paper payoff tables for every loan officer.",
+      "He will ask IT to cancel Monday's software launch."
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Kevin xử lý mối lo ngại của Omar về khách hàng sáng thứ Hai bằng cách nào?\n(A) Anh ấy sẽ giữ quyền xem trên hệ thống cũ cho đến trưa.\n(B) Anh ấy sẽ xếp tất cả lịch hẹn vay nhà ở vào sau buổi trưa.\n(C) Anh ấy sẽ in bảng tất toán giấy cho từng chuyên viên tín dụng.\n(D) Anh ấy sẽ yêu cầu bộ phận IT hủy lễ ra mắt phần mềm thứ Hai.",
+    "explanation": "Kevin nói 'I'll keep read-only access open on the old mainframe until noon Monday' (tôi sẽ giữ quyền truy cập chỉ đọc trên hệ thống máy chủ cũ đến trưa thứ Hai), được paraphrase thành (A).",
+    "vocab": [
+      ["read-only access", "n", "quyền truy cập chỉ đọc (không sửa)"],
+      ["mainframe", "n", "hệ thống máy chủ lớn"],
+      ["run behind", "phr", "bị chậm tiến độ"]
+    ]
+  },
+  {
+    "id": 65,
+    "part": 3,
+    "passageTitle": "Questions 65-67 refer to the following conversation:",
+    "audioScript": "Man: Nora, our aluminum extrusion team just wrapped up the five hundred solar-panel frames for the Mesa Ridge utility project.\nWoman: Great timing—the flatbed trucks arrive at the loading dock tomorrow morning. Did the weld-strength test pass on every sample?\nMan: Every frame met spec, except I noticed twenty pieces in Pallet 14 have faint surface scratches along the anodized finish.\nWoman: Hm, Mesa Ridge's engineering spec doesn't penalize minor cosmetic marks on the underside, right?\nMan: True, but these scuffs sit right on the top mounting rail where inspectors look first. Replacing twenty frames from spare stock will only take forty minutes.\nWoman: Let's swap them out right away. That way we won't risk having the whole pallet rejected upon delivery.",
+    "questionText": "What did the man notice during the inspection of Pallet 14?",
+    "options": [
+      "Several aluminum frames failed the weld-strength test.",
+      "Twenty frames showed visible scratches on a prominent edge.",
+      "The shipment was short by forty mounting brackets.",
+      "The anodized coating was applied in the wrong color."
+    ],
+    "correct": "B",
+    "translation": "Câu hỏi: Người đàn ông đã phát hiện điều gì khi kiểm tra Kiện hàng số 14?\n(A) Một số khung nhôm không đạt bài kiểm tra độ bền mối hàn.\n(B) Hai mươi khung có vết xước nhìn thấy được ở phần cạnh dễ thấy.\n(C) Lô hàng bị thiếu bốn mươi giá đỡ lắp đặt.\n(D) Lớp phủ anốt hóa bị sơn sai màu.",
+    "explanation": "Người đàn ông báo có 20 khung trên Kiện hàng 14 bị trầy xước nhẹ bề mặt ngay trên thanh lắp đặt phía trên nơi thanh tra nhìn đầu tiên ('top mounting rail where inspectors look first'), khớp với (B). (A) sai vì mọi khung đều đạt chuẩn độ bền mối hàn.",
+    "vocab": [
+      ["extrusion", "n", "quá trình ép đùn kim loại"],
+      ["anodized finish", "n", "lớp phủ bề mặt anốt hóa"],
+      ["cosmetic mark", "n", "vết lỗi thẩm mỹ bề mặt"]
+    ]
+  },
+  {
+    "id": 66,
+    "part": 3,
+    "passageTitle": "Questions 65-67 refer to the following conversation:",
+    "audioScript": "Man: Nora, our aluminum extrusion team just wrapped up the five hundred solar-panel frames for the Mesa Ridge utility project.\nWoman: Great timing—the flatbed trucks arrive at the loading dock tomorrow morning. Did the weld-strength test pass on every sample?\nMan: Every frame met spec, except I noticed twenty pieces in Pallet 14 have faint surface scratches along the anodized finish.\nWoman: Hm, Mesa Ridge's engineering spec doesn't penalize minor cosmetic marks on the underside, right?\nMan: True, but these scuffs sit right on the top mounting rail where inspectors look first. Replacing twenty frames from spare stock will only take forty minutes.\nWoman: Let's swap them out right away. That way we won't risk having the whole pallet rejected upon delivery.",
+    "questionText": "Why do the speakers decide to replace the scratched frames?",
+    "options": [
+      "They want to prevent the client from rejecting the entire pallet.",
+      "The scratches could weaken the structural strength of the rails.",
+      "The flatbed trucking company refuses to insure damaged freight.",
+      "Spare stock in the warehouse must be cleared before Friday."
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Tại sao hai người quyết định thay thế các khung bị trầy xước?\n(A) Họ muốn tránh việc khách hàng từ chối nhận cả kiện hàng.\n(B) Các vết xước có thể làm yếu độ bền kết cấu của thanh ray.\n(C) Công ty xe tải sàn phẳng từ chối bảo hiểm hàng bị lỗi.\n(D) Hàng tồn dự phòng trong kho phải được dọn trống trước thứ Sáu.",
+    "explanation": "Người phụ nữ kết luận 'That way we won't risk having the whole pallet rejected upon delivery' (nhờ vậy ta sẽ không gặp rủi ro bị trả lại cả kiện hàng khi giao), khớp với (A).",
+    "vocab": [
+      ["flatbed truck", "n", "xe tải sàn phẳng chở hàng công nghiệp"],
+      ["scuff", "n", "vết trầy xước nhẹ"],
+      ["swap out", "phr", "đổi lấy cái khác thay thế"]
+    ]
+  },
+  {
+    "id": 67,
+    "part": 3,
+    "passageTitle": "Questions 65-67 refer to the following conversation:",
+    "audioScript": "Man: Nora, our aluminum extrusion team just wrapped up the five hundred solar-panel frames for the Mesa Ridge utility project.\nWoman: Great timing—the flatbed trucks arrive at the loading dock tomorrow morning. Did the weld-strength test pass on every sample?\nMan: Every frame met spec, except I noticed twenty pieces in Pallet 14 have faint surface scratches along the anodized finish.\nWoman: Hm, Mesa Ridge's engineering spec doesn't penalize minor cosmetic marks on the underside, right?\nMan: True, but these scuffs sit right on the top mounting rail where inspectors look first. Replacing twenty frames from spare stock will only take forty minutes.\nWoman: Let's swap them out right away. That way we won't risk having the whole pallet rejected upon delivery.",
+    "questionText": "How long does the man estimate the replacement will take?",
+    "options": [
+      "Fifteen minutes",
+      "Twenty minutes",
+      "Forty minutes",
+      "One hour"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Người đàn ông ước tính việc thay thế sẽ mất bao lâu?\n(A) Mười lăm phút\n(B) Hai mươi phút\n(C) Bốn mươi phút\n(D) Một giờ",
+    "explanation": "Người đàn ông nói rõ 'Replacing twenty frames from spare stock will only take forty minutes' (thay 20 khung từ hàng dự phòng chỉ mất 40 phút), khớp với (C). (B) là bẫy số lượng 20 khung.",
+    "vocab": [
+      ["spare stock", "n", "hàng dự phòng có sẵn"],
+      ["mounting rail", "n", "thanh ray gá lắp"],
+      ["reject", "v", "từ chối nhận hàng, loại bỏ"]
+    ]
+  },
+  {
+    "id": 68,
+    "part": 3,
+    "passageTitle": "Questions 68-70 refer to the following conversation:",
+    "audioScript": "Woman: Professor Lin, did you get a chance to review the library committee's redesign proposal for the East Reading Hall?\nMan: I did, and the individual study carrels with built-in task lamps look wonderful. My only reservation is the terrazzo flooring around the central stairwell.\nWoman: You're worried about footsteps echoing across the quiet zone?\nMan: Exactly. When thirty graduate students walk upstairs between seminars, hard stone carries every heel click across the reading tables.\nWoman: We already factored that into the furnishings budget—carpet runners with rubber backing will cover the main traffic lane, and we're adding felt acoustic clouds above the stairwell.\nMan: That resolves my concern completely. Have the contractors confirmed whether noise from the installation will disrupt midterms next week?\nWoman: Yes, all drilling and carpet laying are scheduled strictly for Friday night and Saturday.",
+    "questionText": "What concern does Professor Lin express about the library redesign?",
+    "options": [
+      "The task lamps may create glare on computer screens.",
+      "Study carrels will reduce the total seating capacity.",
+      "Hard stone flooring near the stairs could generate noise.",
+      "The furnishings budget exceeds university guidelines."
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Giáo sư Lin bày tỏ lo ngại gì về bản thiết kế lại thư viện?\n(A) Đèn làm việc có thể gây chói trên màn hình máy tính.\n(B) Các bàn học cá nhân sẽ làm giảm tổng số chỗ ngồi.\n(C) Sàn đá cứng gần cầu thang có thể tạo ra tiếng ồn.\n(D) Ngân sách nội thất vượt quá quy định của trường đại học.",
+    "explanation": "Giáo sư Lin lo ngại về sàn đá mài ('terrazzo flooring') quanh cầu thang trung tâm vì tiếng bước chân sẽ vang khắp khu vực yên tĩnh, khớp với (C). (A), (B), (D) đều không đúng.",
+    "vocab": [
+      ["study carrel", "n", "bàn học có vách ngăn cá nhân"],
+      ["terrazzo", "n", "đá mài lát sàn"],
+      ["carpet runner", "n", "thảm dài trải lối đi"]
+    ]
+  },
+  {
+    "id": 69,
+    "part": 3,
+    "passageTitle": "Questions 68-70 refer to the following conversation:",
+    "audioScript": "Woman: Professor Lin, did you get a chance to review the library committee's redesign proposal for the East Reading Hall?\nMan: I did, and the individual study carrels with built-in task lamps look wonderful. My only reservation is the terrazzo flooring around the central stairwell.\nWoman: You're worried about footsteps echoing across the quiet zone?\nMan: Exactly. When thirty graduate students walk upstairs between seminars, hard stone carries every heel click across the reading tables.\nWoman: We already factored that into the furnishings budget—carpet runners with rubber backing will cover the main traffic lane, and we're adding felt acoustic clouds above the stairwell.\nMan: That resolves my concern completely. Have the contractors confirmed whether noise from the installation will disrupt midterms next week?\nWoman: Yes, all drilling and carpet laying are scheduled strictly for Friday night and Saturday.",
+    "questionText": "How does the library plan to address the acoustics issue?",
+    "options": [
+      "By installing padded runners and ceiling sound absorbers",
+      "By relocating the graduate seminar rooms to another building",
+      "By replacing the terrazzo floor with hardwood planks",
+      "By limiting stairwell access during midterm exams"
+    ],
+    "correct": "A",
+    "translation": "Câu hỏi: Thư viện dự định giải quyết vấn đề âm học bằng cách nào?\n(A) Bằng cách lắp thảm lót lối đi và tấm tiêu âm trần\n(B) Bằng cách dời các phòng hội thảo sau đại học sang tòa nhà khác\n(C) Bằng cách thay sàn đá mài bằng ván gỗ cứng\n(D) Bằng cách hạn chế lối cầu thang trong kỳ thi giữa kỳ",
+    "explanation": "Người phụ nữ giải thích sẽ trải 'carpet runners with rubber backing' (thảm lối đi có đế cao su) và treo 'felt acoustic clouds' (tấm nỉ tiêu âm trần), được paraphrase thành (A).",
+    "vocab": [
+      ["reservation", "n", "sự băn khoăn, dè dặt"],
+      ["acoustic cloud", "n", "tấm tiêu âm treo trần"],
+      ["factor into", "phr", "tính toán đưa vào (ngân sách/kế hoạch)"]
+    ]
+  },
+  {
+    "id": 70,
+    "part": 3,
+    "passageTitle": "Questions 68-70 refer to the following conversation:",
+    "audioScript": "Woman: Professor Lin, did you get a chance to review the library committee's redesign proposal for the East Reading Hall?\nMan: I did, and the individual study carrels with built-in task lamps look wonderful. My only reservation is the terrazzo flooring around the central stairwell.\nWoman: You're worried about footsteps echoing across the quiet zone?\nMan: Exactly. When thirty graduate students walk upstairs between seminars, hard stone carries every heel click across the reading tables.\nWoman: We already factored that into the furnishings budget—carpet runners with rubber backing will cover the main traffic lane, and we're adding felt acoustic clouds above the stairwell.\nMan: That resolves my concern completely. Have the contractors confirmed whether noise from the installation will disrupt midterms next week?\nWoman: Yes, all drilling and carpet laying are scheduled strictly for Friday night and Saturday.",
+    "questionText": "When will the installation work take place?",
+    "options": [
+      "Between graduate seminars on Monday",
+      "During the morning quiet hours",
+      "Over Friday evening and Saturday",
+      "Immediately after midterm exams conclude"
+    ],
+    "correct": "C",
+    "translation": "Câu hỏi: Công việc lắp đặt sẽ diễn ra khi nào?\n(A) Giữa các buổi hội thảo sau đại học vào thứ Hai\n(B) Trong khung giờ yên tĩnh buổi sáng\n(C) Vào tối thứ Sáu và thứ Bảy\n(D) Ngay sau khi kỳ thi giữa kỳ kết thúc",
+    "explanation": "Ở câu cuối, người phụ nữ khẳng định 'all drilling and carpet laying are scheduled strictly for Friday night and Saturday' (mọi việc khoan và trải thảm chỉ xếp lịch vào tối thứ Sáu và thứ Bảy), khớp với (C). (D) sai vì thi công diễn ra trước hoặc cuối tuần để không ảnh hưởng kỳ thi tuần tới chứ không đợi thi xong.",
+    "vocab": [
+      ["midterm", "n", "kỳ thi giữa kỳ"],
+      ["disrupt", "v", "làm gián đoạn, xáo trộn"],
+      ["strictly", "adv", "nghiêm ngặt, hoàn toàn chỉ"]
+    ]
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "imageType": "bank_consultation",
+    "imageUrl": "listening/images/lv4-test-05/part1/q1.jpg",
+    "imageCaption": "Nữ nhân viên ngân hàng ngồi sau bàn làm việc chỉ vào tài liệu giải thích cho khách hàng nam.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A bank representative seated behind a desk is pointing to a document while speaking with a client.",
+      "A teller is inserting a stack of banknotes into an automated cash dispenser.",
+      "Two customers are filling out deposit slips at a standing counter near the entrance.",
+      "An office desk has been cleared of all paperwork and stationery items."
+    ],
+    "correct": "A",
+    "translation": "(A) Một nhân viên ngân hàng ngồi sau bàn làm việc đang chỉ vào một tài liệu trong lúc trao đổi với khách hàng.\n(B) Một giao dịch viên đang đưa một xấp tiền giấy vào máy rút tiền tự động.\n(C) Hai khách hàng đang điền phiếu gửi tiền tại quầy đứng gần lối vào.\n(D) Một chiếc bàn làm việc đã được dọn sạch toàn bộ giấy tờ và đồ văn phòng phẩm.",
+    "explanation": "Phương án (A) mô tả chính xác hành động nữ nhân viên ngân hàng ngồi sau bàn làm việc, chỉ tay vào tài liệu để giải thích cho khách hàng nam. Phương án (B) sai đối tượng và hành động vì không có giao dịch viên nào đang nạp tiền vào máy ATM. Phương án (C) sai số lượng người và tư thế vì khách hàng đang ngồi nghe tư vấn chứ không phải hai người đứng ở quầy gần cửa. Phương án (D) sai trạng thái vì trên bàn vẫn đang có tài liệu được mở ra để trao đổi.",
+    "vocab": [
+      ["representative", "n", "nhân viên đại diện"],
+      ["deposit slip", "n", "phiếu gửi tiền"],
+      ["automated cash dispenser", "n", "máy rút tiền tự động (ATM)"],
+      ["stationery", "n", "đồ văn phòng phẩm"]
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "imageType": "construction_framework",
+    "imageUrl": "listening/images/lv4-test-05/part1/q2.jpg",
+    "imageCaption": "Hai công nhân đội mũ bảo hộ lắp đặt khung kim loại gần giàn giáo ngoài trời.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Workers are dismantling wooden crates inside a dimly lit storage warehouse.",
+      "Two workers wearing hard hats are assembling a metal framework near outdoor scaffolding.",
+      "A crane operator is lowering concrete slabs onto the roof of a finished building.",
+      "Several safety helmets have been hung neatly along a chain-link fence."
+    ],
+    "correct": "B",
+    "translation": "(A) Các công nhân đang tháo dỡ những thùng gỗ bên trong một nhà kho thiếu sáng.\n(B) Hai công nhân đội mũ bảo hộ đang lắp ráp một khung kim loại gần giàn giáo ngoài trời.\n(C) Một người vận hành cần cẩu đang hạ các tấm bê tông xuống mái của một tòa nhà đã hoàn thiện.\n(D) Vài chiếc mũ bảo hộ đã được treo gọn gàng dọc theo hàng rào lưới thép.",
+    "explanation": "Phương án (B) diễn đạt chuẩn xác cảnh hai công nhân đội mũ cứng đang lắp đặt bộ khung kim loại cạnh giàn giáo ngoài trời. Phương án (A) sai bối cảnh (trong nhà kho tối thay vì ngoài trời) và sai vật liệu (thùng gỗ thay vì khung kim loại). Phương án (C) nhắc đến cần cẩu và tòa nhà hoàn thiện không có trong ảnh. Phương án (D) đánh lừa bằng chi tiết 'safety helmets' nhưng thực tế mũ đang được công nhân đội trên đầu chứ không treo trên hàng rào.",
+    "vocab": [
+      ["hard hat", "n", "mũ bảo hộ lao động"],
+      ["framework", "n", "khung sườn, kết cấu khung"],
+      ["scaffolding", "n", "giàn giáo xây dựng"],
+      ["dismantle", "v", "tháo dỡ"]
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "imageType": "retail_shirt_display",
+    "imageUrl": "listening/images/lv4-test-05/part1/q3.jpg",
+    "imageCaption": "Nhân viên bán hàng sắp xếp áo sơ mi gấp gọn lên kệ trưng bày trong cửa hàng thời trang.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A shopper is trying on a tailored jacket in front of a full-length mirror.",
+      "Garments are being packed into cardboard shipping cartons on the floor.",
+      "A store associate is arranging folded shirts on a retail display shelf.",
+      "A cashier is scanning price tags at a checkout register near the window."
+    ],
+    "correct": "C",
+    "translation": "(A) Một người mua sắm đang thử áo khoác may đo trước một chiếc gương toàn thân.\n(B) Quần áo đang được đóng gói vào các thùng các-tông vận chuyển trên sàn nhà.\n(C) Một nhân viên cửa hàng đang sắp xếp những chiếc áo sơ mi gấp gọn lên kệ trưng bày bán lẻ.\n(D) Một thu ngân đang quét mã giá tại quầy thanh toán gần cửa sổ.",
+    "explanation": "Phương án (C) mô tả đúng nhân viên bán hàng ('store associate') đang xếp áo sơ mi gấp gọn lên kệ trưng bày trong cửa hàng thời trang. Phương án (A) sai nhân vật và hành động vì đây là nhân viên sắp đồ chứ không phải khách thử áo trước gương. Phương án (B) dùng cấu trúc bị động 'are being packed' để bẫy hành động đóng thùng các-tông dưới sàn. Phương án (D) sai khu vực vì không có quầy thu ngân hay thao tác quét mã.",
+    "vocab": [
+      ["store associate", "n", "nhân viên bán hàng"],
+      ["folded", "adj", "được gấp gọn"],
+      ["display shelf", "n", "kệ trưng bày"],
+      ["tailored", "adj", "may đo vừa vặn"]
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "imageType": "greenhouse_watering",
+    "imageUrl": "listening/images/lv4-test-05/part1/q4.jpg",
+    "imageCaption": "Người đàn ông tưới nước cho các chậu hoa xếp dọc lối đi trong nhà kính trồng cây.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A gardener is trimming overgrown hedges beside an outdoor stone patio.",
+      "Rows of empty flowerpots are stacked upside down on a wooden bench.",
+      "A tractor is being driven across a newly plowed agricultural field.",
+      "A man is watering potted flowers arranged along a walkway inside a greenhouse."
+    ],
+    "correct": "D",
+    "translation": "(A) Một người làm vườn đang tỉa các hàng rào cây rậm rạp bên cạnh sân hiên lát đá ngoài trời.\n(B) Những hàng chậu hoa trống đang được xếp úp ngược trên một băng ghế gỗ.\n(C) Một chiếc máy kéo đang được lái băng qua một cánh đồng nông nghiệp mới cày.\n(D) Một người đàn ông đang tưới nước cho các chậu hoa xếp dọc theo lối đi bên trong nhà kính.",
+    "explanation": "Phương án (D) khớp hoàn toàn với hình ảnh người đàn ông chăm sóc, tưới nước cho các chậu hoa dọc lối đi trong nhà kính. Phương án (A) sai cả dụng cụ lẫn bối cảnh (tỉa hàng rào ngoài sân đá). Phương án (B) miêu tả sai trạng thái chậu hoa (trống và úp ngược) trong khi thực tế chậu đang trồng hoa tươi. Phương án (C) đưa yếu tố máy kéo ngoài cánh đồng hoàn toàn không liên quan đến khung cảnh nhà kính.",
+    "vocab": [
+      ["potted flower", "n", "chậu hoa"],
+      ["walkway", "n", "lối đi bộ"],
+      ["greenhouse", "n", "nhà kính trồng cây"],
+      ["overgrown", "adj", "mọc um tùm, rậm rạp"]
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "imageType": "audio_mixing_studio",
+    "imageUrl": "listening/images/lv4-test-05/part1/q5.jpg",
+    "imageCaption": "Kỹ sư âm thanh điều chỉnh các nút gạt trên bàn trộn âm thanh trong phòng thu.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "An audio engineer is adjusting controls on a mixing console in a studio.",
+      "A musician is tuning an acoustic guitar beside a microphone stand.",
+      "Several broadcast cameras have been mounted on tripods facing an empty stage.",
+      "A technician is coiling thick power cables across a concrete studio floor."
+    ],
+    "correct": "A",
+    "translation": "(A) Một kỹ sư âm thanh đang điều chỉnh các nút điều khiển trên bàn trộn âm thanh trong phòng thu.\n(B) Một nhạc sĩ đang lên dây đàn guitar mộc bên cạnh chân đế micro.\n(C) Vài máy quay truyền hình đã được gắn trên chân máy hướng về một sân khấu trống.\n(D) Một kỹ thuật viên đang cuộn các sợi dây cáp điện dày trên sàn bê tông phòng thu.",
+    "explanation": "Phương án (A) miêu tả chính xác kỹ sư âm thanh đang thao tác với các nút điều khiển ('controls') trên bàn trộn âm ('mixing console') trong phòng thu. Phương án (B) nhầm sang nhạc sĩ chơi đàn guitar. Phương án (C) mô tả máy quay truyền hình và sân khấu trống không có trong ảnh. Phương án (D) sai hành động khi nói về việc cuộn dây cáp điện trên sàn.",
+    "vocab": [
+      ["audio engineer", "n", "kỹ sư âm thanh"],
+      ["sliding control", "n", "nút gạt điều chỉnh trượt"],
+      ["mixing console", "n", "bàn trộn âm thanh"],
+      ["coil", "v", "cuộn lại (dây cáp)"]
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "imageType": "empty_conference_auditorium",
+    "imageUrl": "listening/images/lv4-test-05/part1/q6.jpg",
+    "imageCaption": "Những hàng ghế trống được xếp ngay ngắn trong hội trường hướng về sân khấu lớn có hai màn chiếu.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Conference attendees are applauding a keynote speaker standing at a podium.",
+      "Rows of unoccupied chairs in a conference hall face a stage with large projection screens.",
+      "Maintenance staff are stacking folded tables against the back wall of the hall.",
+      "A panel of presenters is seated around a circular table beneath bright spotlights."
+    ],
+    "correct": "B",
+    "translation": "(A) Các đại biểu hội nghị đang vỗ tay tán thưởng diễn giả chính đứng tại bục phát biểu.\n(B) Những hàng ghế trống trong hội trường hướng về một sân khấu có các màn chiếu lớn.\n(C) Nhân viên bảo trì đang xếp chồng các bàn gấp dựa vào bức tường phía sau hội trường.\n(D) Một nhóm diễn giả đang ngồi quanh chiếc bàn tròn bên dưới ánh đèn rọi sáng.",
+    "explanation": "Phương án (B) mô tả chính xác khung cảnh các hàng ghế trống ('unoccupied chairs') được xếp đều hướng lên sân khấu có hai màn chiếu lớn ('projection screens'). Phương án (A), (C) và (D) đều sai vì mô tả các hoạt động hoặc bố cục (khán giả vỗ tay, xếp bàn gấp dựa tường, diễn giả ngồi bàn tròn) không phù hợp với bức ảnh.",
+    "vocab": [
+      ["unoccupied", "adj", "trống, không có người ngồi"],
+      ["auditorium", "n", "khán phòng hội trường"],
+      ["lectern", "n", "bục phát biểu"],
+      ["projection screen", "n", "màn chiếu"]
+    ]
+  }
+]

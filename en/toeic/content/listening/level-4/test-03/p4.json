@@ -1,0 +1,632 @@
+[
+  {
+    "id": 71,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Ms. Morales. This is Dr. Kenji Watanabe calling from MedTech Diagnostics regarding the mobile ultrasound unit scheduled for preventive calibration at Harborview Clinic. Our senior field engineer noticed on your service ticket that your team also reported intermittent screen flickering during portable scans. Because diagnosing the display cable requires specialized testing instruments, we would like to bump your Wednesday morning appointment up to Tuesday at two o'clock so we can finish before your afternoon outpatient rush. Please ask your front-desk coordinator to clear Bay Three for about ninety minutes and confirm this earlier time slot by emailing service@medtechdiag.com before five today.",
+    "questionText": "Why is the speaker calling Ms. Morales?",
+    "options": [
+      "To request an earlier time for an equipment service visit",
+      "To confirm payment for a recently purchased scanner",
+      "To explain how to operate a new display monitor",
+      "To cancel an appointment due to missing testing tools"
+    ],
+    "correct": "A",
+    "translation": "Bản dịch bài nói:\nXin chào cô Morales. Tôi là Tiến sĩ Kenji Watanabe gọi từ công ty MedTech Diagnostics liên quan đến máy siêu âm di động được lên lịch hiệu chuẩn định kỳ tại Phòng khám Harborview. Kỹ sư hiện trường cấp cao của chúng tôi thấy trên phiếu yêu cầu dịch vụ rằng đội của cô cũng báo cáo tình trạng màn hình nhấp nháy gián đoạn khi quét di động. Vì việc chẩn đoán cáp màn hình đòi hỏi thiết bị kiểm tra chuyên dụng, chúng tôi muốn đẩy lịch hẹn sáng thứ Tư lên hai giờ chiều thứ Ba để hoàn tất trước giờ cao điểm bệnh nhân ngoại trú buổi chiều. Vui lòng nhờ điều phối viên quầy lễ tân dọn trống Khoang Ba trong khoảng chín mươi phút và xác nhận khung giờ sớm hơn này bằng cách gửi email tới service@medtechdiag.com trước năm giờ chiều nay.\n\nCâu hỏi: Tại sao người nói lại gọi cho cô Morales?\n(A) Để đề nghị đẩy lịch bảo trì thiết bị lên sớm hơn\n(B) Để xác nhận thanh toán cho một máy quét mới mua\n(C) Để hướng dẫn cách vận hành màn hình hiển thị mới\n(D) Để hủy lịch hẹn do thiếu dụng cụ kiểm tra",
+    "explanation": "Người gọi cho biết muốn 'bump your Wednesday morning appointment up to Tuesday at two o'clock' (đẩy lịch hẹn sáng thứ Tư lên 2 giờ chiều thứ Ba), khớp với (A). (B) và (C) không được nhắc tới; (D) sai vì họ có thiết bị chuyên dụng chứ không hủy lịch.",
+    "vocab": [
+      ["preventive calibration", "n", "hiệu chuẩn phòng ngừa định kỳ"],
+      ["intermittent", "adj", "chập chờn, gián đoạn từng lúc"],
+      ["outpatient", "n", "bệnh nhân ngoại trú"]
+    ]
+  },
+  {
+    "id": 72,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Ms. Morales. This is Dr. Kenji Watanabe calling from MedTech Diagnostics regarding the mobile ultrasound unit scheduled for preventive calibration at Harborview Clinic. Our senior field engineer noticed on your service ticket that your team also reported intermittent screen flickering during portable scans. Because diagnosing the display cable requires specialized testing instruments, we would like to bump your Wednesday morning appointment up to Tuesday at two o'clock so we can finish before your afternoon outpatient rush. Please ask your front-desk coordinator to clear Bay Three for about ninety minutes and confirm this earlier time slot by emailing service@medtechdiag.com before five today.",
+    "questionText": "What additional problem was mentioned on the service ticket?",
+    "options": [
+      "The ultrasound unit's wheels failed to lock properly.",
+      "The monitor occasionally flickered during mobile use.",
+      "Calibration software could not be updated remotely.",
+      "Battery charging took longer than ninety minutes."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin chào cô Morales. Tôi là Tiến sĩ Kenji Watanabe gọi từ công ty MedTech Diagnostics liên quan đến máy siêu âm di động được lên lịch hiệu chuẩn định kỳ tại Phòng khám Harborview. Kỹ sư hiện trường cấp cao của chúng tôi thấy trên phiếu yêu cầu dịch vụ rằng đội của cô cũng báo cáo tình trạng màn hình nhấp nháy gián đoạn khi quét di động. Vì việc chẩn đoán cáp màn hình đòi hỏi thiết bị kiểm tra chuyên dụng, chúng tôi muốn đẩy lịch hẹn sáng thứ Tư lên hai giờ chiều thứ Ba để hoàn tất trước giờ cao điểm bệnh nhân ngoại trú buổi chiều. Vui lòng nhờ điều phối viên quầy lễ tân dọn trống Khoang Ba trong khoảng chín mươi phút và xác nhận khung giờ sớm hơn này bằng cách gửi email tới service@medtechdiag.com trước năm giờ chiều nay.\n\nCâu hỏi: Vấn đề bổ sung nào đã được nêu trên phiếu yêu cầu dịch vụ?\n(A) Bánh xe của máy siêu âm không khóa chặt được.\n(B) Màn hình thỉnh thoảng bị nhấp nháy khi sử dụng di động.\n(C) Phần mềm hiệu chuẩn không thể cập nhật từ xa.\n(D) Thời gian sạc pin kéo dài hơn chín mươi phút.",
+    "explanation": "Phiếu dịch vụ ghi nhận 'intermittent screen flickering during portable scans' (màn hình nhấp nháy chập chờn khi quét di động), tương ứng paraphrase 'The monitor occasionally flickered during mobile use' ở (B).",
+    "vocab": [
+      ["service ticket", "n", "phiếu yêu cầu hỗ trợ kỹ thuật"],
+      ["flicker", "v", "nhấp nháy, chập chờn"],
+      ["diagnose", "v", "chẩn đoán (lỗi/bệnh)"]
+    ]
+  },
+  {
+    "id": 73,
+    "part": 4,
+    "passageTitle": "Questions 71-73 refer to the following telephone message:",
+    "audioScript": "Hello, Ms. Morales. This is Dr. Kenji Watanabe calling from MedTech Diagnostics regarding the mobile ultrasound unit scheduled for preventive calibration at Harborview Clinic. Our senior field engineer noticed on your service ticket that your team also reported intermittent screen flickering during portable scans. Because diagnosing the display cable requires specialized testing instruments, we would like to bump your Wednesday morning appointment up to Tuesday at two o'clock so we can finish before your afternoon outpatient rush. Please ask your front-desk coordinator to clear Bay Three for about ninety minutes and confirm this earlier time slot by emailing service@medtechdiag.com before five today.",
+    "questionText": "What is Ms. Morales asked to do by five o'clock today?",
+    "options": [
+      "Send a confirmation email accepting the new schedule",
+      "Deliver the mobile ultrasound unit to MedTech's workshop",
+      "Call the field engineer with a diagnostic error code",
+      "Rebook Wednesday morning's outpatient appointments"
+    ],
+    "correct": "A",
+    "translation": "Bản dịch bài nói:\nXin chào cô Morales. Tôi là Tiến sĩ Kenji Watanabe gọi từ công ty MedTech Diagnostics liên quan đến máy siêu âm di động được lên lịch hiệu chuẩn định kỳ tại Phòng khám Harborview. Kỹ sư hiện trường cấp cao của chúng tôi thấy trên phiếu yêu cầu dịch vụ rằng đội của cô cũng báo cáo tình trạng màn hình nhấp nháy gián đoạn khi quét di động. Vì việc chẩn đoán cáp màn hình đòi hỏi thiết bị kiểm tra chuyên dụng, chúng tôi muốn đẩy lịch hẹn sáng thứ Tư lên hai giờ chiều thứ Ba để hoàn tất trước giờ cao điểm bệnh nhân ngoại trú buổi chiều. Vui lòng nhờ điều phối viên quầy lễ tân dọn trống Khoang Ba trong khoảng chín mươi phút và xác nhận khung giờ sớm hơn này bằng cách gửi email tới service@medtechdiag.com trước năm giờ chiều nay.\n\nCâu hỏi: Cô Morales được yêu cầu làm gì trước năm giờ chiều nay?\n(A) Gửi email xác nhận chấp nhận lịch hẹn mới\n(B) Chuyển máy siêu âm di động tới xưởng của MedTech\n(C) Gọi cho kỹ sư hiện trường báo mã lỗi chẩn đoán\n(D) Đặt lại lịch khám ngoại trú vào sáng thứ Tư",
+    "explanation": "Câu cuối cùng yêu cầu: 'confirm this earlier time slot by emailing service@medtechdiag.com before five today', khớp với (A).",
+    "vocab": [
+      ["time slot", "n", "khung giờ hẹn"],
+      ["clear", "v", "dọn trống (không gian/khu vực)"],
+      ["field engineer", "n", "kỹ sư hiện trường"]
+    ]
+  },
+  {
+    "id": 74,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following announcement:",
+    "audioScript": "Attention passengers on the Blue Line Express heading to Northgate Terminal. Due to unscheduled signal maintenance just south of Riverfront Station, northbound trains are currently being diverted onto Track Four, which adds roughly twelve minutes to the total journey. Passengers connecting to international flights at Northgate Airport are advised to disembark at Central Plaza and board the complimentary express shuttle bus waiting outside Exit B. That shuttle uses the dedicated transit lane and arrives directly at Departures Level Two in fifteen minutes. Regular train service is expected to resume around seven-thirty p.m. We appreciate your patience as crews complete this safety inspection.",
+    "questionText": "Why are northbound trains being rerouted?",
+    "options": [
+      "Heavy rainfall flooded Riverfront Station.",
+      "Unplanned signal work is underway near a station.",
+      "An express shuttle broke down on the tracks.",
+      "Airport terminal construction closed Track Four."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin lưu ý hành khách trên tuyến tốc hành Blue Line đi Ga Northgate. Do công tác bảo trì tín hiệu ngoài kế hoạch ngay phía nam Ga Riverfront, các đoàn tàu hướng bắc hiện đang được điều hướng sang Đường ray Số Bốn, làm tổng thời gian hành trình tăng thêm khoảng mười hai phút. Hành khách nối chuyến bay quốc tế tại Sân bay Northgate được khuyến cáo xuống tàu tại Quảng trường Trung tâm và lên xe buýt trung chuyển tốc hành miễn phí đang đợi ngoài Cửa ra B. Xe trung chuyển đó đi làn đường ưu tiên và tới thẳng Tầng Khởi hành Số Hai trong mười lăm phút. Dịch vụ tàu bình thường dự kiến khôi phục vào khoảng bảy giờ ba mươi tối. Chúng tôi trân trọng sự kiên nhẫn của quý khách trong khi đội kỹ thuật hoàn tất kiểm tra an toàn này.\n\nCâu hỏi: Tại sao các chuyến tàu hướng bắc lại bị chuyển hướng đường ray?\n(A) Mưa lớn làm ngập Ga Riverfront.\n(B) Công tác sửa chữa tín hiệu ngoài kế hoạch đang diễn ra gần một nhà ga.\n(C) Một xe buýt trung chuyển tốc hành bị hỏng trên đường ray.\n(D) Việc thi công nhà ga sân bay làm đóng cửa Đường ray Số Bốn.",
+    "explanation": "Thông báo nêu rõ lý do là 'Due to unscheduled signal maintenance just south of Riverfront Station', khớp với 'Unplanned signal work is underway near a station' ở (B). (D) sai vì tàu đang chuyển sang chạy trên Track Four chứ Track Four không đóng.",
+    "vocab": [
+      ["divert", "v", "điều hướng, chuyển tuyến"],
+      ["disembark", "v", "xuống tàu/máy bay"],
+      ["dedicated transit lane", "n", "làn đường dành riêng cho phương tiện công cộng"]
+    ]
+  },
+  {
+    "id": 75,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following announcement:",
+    "audioScript": "Attention passengers on the Blue Line Express heading to Northgate Terminal. Due to unscheduled signal maintenance just south of Riverfront Station, northbound trains are currently being diverted onto Track Four, which adds roughly twelve minutes to the total journey. Passengers connecting to international flights at Northgate Airport are advised to disembark at Central Plaza and board the complimentary express shuttle bus waiting outside Exit B. That shuttle uses the dedicated transit lane and arrives directly at Departures Level Two in fifteen minutes. Regular train service is expected to resume around seven-thirty p.m. We appreciate your patience as crews complete this safety inspection.",
+    "questionText": "What should passengers traveling to Northgate Airport do?",
+    "options": [
+      "Purchase a shuttle voucher at Exit B",
+      "Stay on the train until Track Four ends",
+      "Transfer to a free shuttle bus at Central Plaza",
+      "Wait at Riverfront Station until seven-thirty p.m."
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nXin lưu ý hành khách trên tuyến tốc hành Blue Line đi Ga Northgate. Do công tác bảo trì tín hiệu ngoài kế hoạch ngay phía nam Ga Riverfront, các đoàn tàu hướng bắc hiện đang được điều hướng sang Đường ray Số Bốn, làm tổng thời gian hành trình tăng thêm khoảng mười hai phút. Hành khách nối chuyến bay quốc tế tại Sân bay Northgate được khuyến cáo xuống tàu tại Quảng trường Trung tâm và lên xe buýt trung chuyển tốc hành miễn phí đang đợi ngoài Cửa ra B. Xe trung chuyển đó đi làn đường ưu tiên và tới thẳng Tầng Khởi hành Số Hai trong mười lăm phút. Dịch vụ tàu bình thường dự kiến khôi phục vào khoảng bảy giờ ba mươi tối. Chúng tôi trân trọng sự kiên nhẫn của quý khách trong khi đội kỹ thuật hoàn tất kiểm tra an toàn này.\n\nCâu hỏi: Hành khách đi tới Sân bay Northgate nên làm gì?\n(A) Mua phiếu đi xe trung chuyển tại Cửa ra B\n(B) Ngồi nguyên trên tàu cho tới hết Đường ray Số Bốn\n(C) Chuyển sang xe buýt trung chuyển miễn phí tại Quảng trường Trung tâm\n(D) Đợi ở Ga Riverfront cho tới bảy giờ ba mươi tối",
+    "explanation": "Thông báo hướng dẫn hành khách bay quốc tế 'disembark at Central Plaza and board the complimentary express shuttle bus' ('complimentary' = miễn phí), khớp với (C). (A) là bẫy từ 'complimentary' (miễn phí chứ không cần mua phiếu).",
+    "vocab": [
+      ["complimentary", "adj", "miễn phí, tặng kèm"],
+      ["connect to", "phr", "nối chuyến sang"],
+      ["resume", "v", "hoạt động trở lại, tiếp tục"]
+    ]
+  },
+  {
+    "id": 76,
+    "part": 4,
+    "passageTitle": "Questions 74-76 refer to the following announcement:",
+    "audioScript": "Attention passengers on the Blue Line Express heading to Northgate Terminal. Due to unscheduled signal maintenance just south of Riverfront Station, northbound trains are currently being diverted onto Track Four, which adds roughly twelve minutes to the total journey. Passengers connecting to international flights at Northgate Airport are advised to disembark at Central Plaza and board the complimentary express shuttle bus waiting outside Exit B. That shuttle uses the dedicated transit lane and arrives directly at Departures Level Two in fifteen minutes. Regular train service is expected to resume around seven-thirty p.m. We appreciate your patience as crews complete this safety inspection.",
+    "questionText": "What is noted about the express shuttle bus?",
+    "options": [
+      "It departs every twelve minutes.",
+      "It travels along a reserved bus lane.",
+      "It stops at all local stations along the line.",
+      "It drops passengers off at Arrivals Level One."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin lưu ý hành khách trên tuyến tốc hành Blue Line đi Ga Northgate. Do công tác bảo trì tín hiệu ngoài kế hoạch ngay phía nam Ga Riverfront, các đoàn tàu hướng bắc hiện đang được điều hướng sang Đường ray Số Bốn, làm tổng thời gian hành trình tăng thêm khoảng mười hai phút. Hành khách nối chuyến bay quốc tế tại Sân bay Northgate được khuyến cáo xuống tàu tại Quảng trường Trung tâm và lên xe buýt trung chuyển tốc hành miễn phí đang đợi ngoài Cửa ra B. Xe trung chuyển đó đi làn đường ưu tiên và tới thẳng Tầng Khởi hành Số Hai trong mười lăm phút. Dịch vụ tàu bình thường dự kiến khôi phục vào khoảng bảy giờ ba mươi tối. Chúng tôi trân trọng sự kiên nhẫn của quý khách trong khi đội kỹ thuật hoàn tất kiểm tra an toàn này.\n\nCâu hỏi: Điều gì được nêu về xe buýt trung chuyển tốc hành?\n(A) Xe khởi hành mỗi mười hai phút một chuyến.\n(B) Xe di chuyển trên làn đường dành riêng cho giao thông công cộng.\n(C) Xe dừng tại tất cả các ga địa phương dọc tuyến.\n(D) Xe trả khách tại Tầng Đến Số Một.",
+    "explanation": "Thông báo nói xe buýt 'uses the dedicated transit lane' (đi làn trung chuyển dành riêng), khớp với 'travels along a reserved bus lane' ở (B). (A) bẫy con số 12 phút (là thời gian tàu bị chậm thêm); (D) sai vì xe tới 'Departures Level Two'.",
+    "vocab": [
+      ["departures level", "n", "tầng/sảnh khởi hành"],
+      ["unscheduled", "adj", "ngoài kế hoạch, đột xuất"],
+      ["inspection", "n", "kiểm tra kỹ thuật/an toàn"]
+    ]
+  },
+  {
+    "id": 77,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following recorded message:",
+    "audioScript": "Thank you for calling Oakwood Neighborhood Pharmacy and Walk-In Clinic. Our pharmacy counter is open Monday through Saturday from eight a.m. to eight p.m., and Sundays from ten to four. Please note that our drive-through pickup window is temporarily closed this week while contractors repave the east parking lane; all prescription pickups must be made inside at Counter Two. To request an automatic refill, press one and enter your ten-digit prescription number. To schedule a seasonal vaccination or speak directly with a clinical pharmacist about dosage questions, press two. For billing inquiries or insurance verification, stay on the line.",
+    "questionText": "Why is the drive-through window currently unavailable?",
+    "options": [
+      "A staffing shortage closed the outdoor counter.",
+      "The adjacent parking lane is being resurfaced.",
+      "The automated dispensing machine is under repair.",
+      "Drive-through service is offered only on Sundays."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCảm ơn quý khách đã gọi tới Hiệu thuốc Khu phố Oakwood và Phòng khám Không cần hẹn trước. Quầy thuốc của chúng tôi mở cửa từ thứ Hai đến thứ Bảy, từ tám giờ sáng đến tám giờ tối, và Chủ nhật từ mười giờ đến bốn giờ chiều. Xin lưu ý rằng cửa sổ nhận thuốc qua ô tô (drive-through) tạm thời đóng cửa tuần này trong thời gian nhà thầu trải lại mặt đường làn đỗ xe phía đông; mọi lượt nhận thuốc theo đơn phải thực hiện bên trong tại Quầy Hai. Để yêu cầu cấp lại đơn thuốc tự động, nhấn phím một và nhập mã đơn thuốc mười chữ số. Để đặt lịch tiêm chủng theo mùa hoặc trao đổi trực tiếp với dược sĩ lâm sàng về câu hỏi liều dùng, nhấn phím hai. Đối với thắc mắc hóa đơn hoặc xác minh bảo hiểm, vui lòng giữ máy.\n\nCâu hỏi: Tại sao cửa sổ nhận thuốc trực tiếp trên xe hiện không hoạt động?\n(A) Tình trạng thiếu nhân sự khiến quầy ngoài trời phải đóng.\n(B) Làn đỗ xe kế bên đang được trải lại mặt đường.\n(C) Máy cấp phát thuốc tự động đang được sửa chữa.\n(D) Dịch vụ nhận thuốc trên xe chỉ phục vụ vào Chủ nhật.",
+    "explanation": "Thông điệp giải thích cửa sổ drive-through tạm đóng 'while contractors repave the east parking lane' ('repave' = trải lại mặt đường), tương ứng paraphrase 'is being resurfaced' ở (B).",
+    "vocab": [
+      ["repave", "v", "trải lại mặt đường/nhựa"],
+      ["prescription refill", "n", "cấp lại đơn thuốc"],
+      ["dosage", "n", "liều lượng thuốc"]
+    ]
+  },
+  {
+    "id": 78,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following recorded message:",
+    "audioScript": "Thank you for calling Oakwood Neighborhood Pharmacy and Walk-In Clinic. Our pharmacy counter is open Monday through Saturday from eight a.m. to eight p.m., and Sundays from ten to four. Please note that our drive-through pickup window is temporarily closed this week while contractors repave the east parking lane; all prescription pickups must be made inside at Counter Two. To request an automatic refill, press one and enter your ten-digit prescription number. To schedule a seasonal vaccination or speak directly with a clinical pharmacist about dosage questions, press two. For billing inquiries or insurance verification, stay on the line.",
+    "questionText": "How can callers ask a pharmacist about medication dosages?",
+    "options": [
+      "By entering a ten-digit prescription code",
+      "By pressing two on their telephone keypad",
+      "By visiting Counter Two before eight p.m.",
+      "By remaining on the line for an operator"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCảm ơn quý khách đã gọi tới Hiệu thuốc Khu phố Oakwood và Phòng khám Không cần hẹn trước. Quầy thuốc của chúng tôi mở cửa từ thứ Hai đến thứ Bảy, từ tám giờ sáng đến tám giờ tối, và Chủ nhật từ mười giờ đến bốn giờ chiều. Xin lưu ý rằng cửa sổ nhận thuốc qua ô tô (drive-through) tạm thời đóng cửa tuần này trong thời gian nhà thầu trải lại mặt đường làn đỗ xe phía đông; mọi lượt nhận thuốc theo đơn phải thực hiện bên trong tại Quầy Hai. Để yêu cầu cấp lại đơn thuốc tự động, nhấn phím một và nhập mã đơn thuốc mười chữ số. Để đặt lịch tiêm chủng theo mùa hoặc trao đổi trực tiếp với dược sĩ lâm sàng về câu hỏi liều dùng, nhấn phím hai. Đối với thắc mắc hóa đơn hoặc xác minh bảo hiểm, vui lòng giữ máy.\n\nCâu hỏi: Người gọi có thể hỏi dược sĩ về liều dùng thuốc bằng cách nào?\n(A) Nhập mã đơn thuốc gồm mười chữ số\n(B) Nhấn phím hai trên bàn phím điện thoại\n(C) Đến Quầy Hai trước tám giờ tối\n(D) Giữ máy chờ tổng đài viên",
+    "explanation": "Đoạn ghi âm hướng dẫn: 'speak directly with a clinical pharmacist about dosage questions, press two', khớp với (B). (A) là phím 1 cho cấp lại đơn; (D) là cho hóa đơn và bảo hiểm.",
+    "vocab": [
+      ["vaccination", "n", "tiêm chủng vắc-xin"],
+      ["verification", "n", "sự xác minh"],
+      ["walk-in clinic", "n", "phòng khám tiếp nhận không cần đặt lịch trước"]
+    ]
+  },
+  {
+    "id": 79,
+    "part": 4,
+    "passageTitle": "Questions 77-79 refer to the following recorded message:",
+    "audioScript": "Thank you for calling Oakwood Neighborhood Pharmacy and Walk-In Clinic. Our pharmacy counter is open Monday through Saturday from eight a.m. to eight p.m., and Sundays from ten to four. Please note that our drive-through pickup window is temporarily closed this week while contractors repave the east parking lane; all prescription pickups must be made inside at Counter Two. To request an automatic refill, press one and enter your ten-digit prescription number. To schedule a seasonal vaccination or speak directly with a clinical pharmacist about dosage questions, press two. For billing inquiries or insurance verification, stay on the line.",
+    "questionText": "What should a customer do to pick up a filled prescription this week?",
+    "options": [
+      "Go inside the building to Counter Two",
+      "Wait in the east parking lane for a clerk",
+      "Submit an insurance form online first",
+      "Arrive before four o'clock on weekdays"
+    ],
+    "correct": "A",
+    "translation": "Bản dịch bài nói:\nCảm ơn quý khách đã gọi tới Hiệu thuốc Khu phố Oakwood và Phòng khám Không cần hẹn trước. Quầy thuốc của chúng tôi mở cửa từ thứ Hai đến thứ Bảy, từ tám giờ sáng đến tám giờ tối, và Chủ nhật từ mười giờ đến bốn giờ chiều. Xin lưu ý rằng cửa sổ nhận thuốc qua ô tô (drive-through) tạm thời đóng cửa tuần này trong thời gian nhà thầu trải lại mặt đường làn đỗ xe phía đông; mọi lượt nhận thuốc theo đơn phải thực hiện bên trong tại Quầy Hai. Để yêu cầu cấp lại đơn thuốc tự động, nhấn phím một và nhập mã đơn thuốc mười chữ số. Để đặt lịch tiêm chủng theo mùa hoặc trao đổi trực tiếp với dược sĩ lâm sàng về câu hỏi liều dùng, nhấn phím hai. Đối với thắc mắc hóa đơn hoặc xác minh bảo hiểm, vui lòng giữ máy.\n\nCâu hỏi: Khách hàng nên làm gì để lấy đơn thuốc đã pha sẵn trong tuần này?\n(A) Đi vào bên trong tòa nhà tới Quầy Hai\n(B) Đợi ở làn đỗ xe phía đông để gặp nhân viên\n(C) Nộp biểu mẫu bảo hiểm trực tuyến trước\n(D) Đến trước bốn giờ vào các ngày trong tuần",
+    "explanation": "Bản ghi âm nêu rõ: 'all prescription pickups must be made inside at Counter Two', khớp với (A). (D) bẫy giờ đóng cửa Chủ nhật (4 giờ chiều).",
+    "vocab": [
+      ["pickup", "n", "việc đến nhận hàng/đơn thuốc"],
+      ["temporarily", "adv", "tạm thời"],
+      ["billing inquiry", "n", "thắc mắc về hóa đơn thanh toán"]
+    ]
+  },
+  {
+    "id": 80,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following excerpt from a meeting:",
+    "audioScript": "Before we wrap up today's operations briefing, let's review the results from our two-week pilot of autonomous pallet movers in Zone C. Overall, order-picking speed climbed by twenty-two percent, and aisle collisions dropped to zero. However, team leads flagged one recurring bottleneck: whenever outbound freight trailers back into Docks Seven and Eight simultaneously, human forklift drivers have to cross the robots' magnetic floor guide path, which triggers an automatic safety pause on the bots. To eliminate those pauses, Facilities will paint a dedicated forklift bypass corridor along the west wall this Sunday. Starting Monday morning, all manual forklifts must use that west corridor, leaving Zone C aisles strictly for automated units.",
+    "questionText": "What was a positive outcome of the pilot program in Zone C?",
+    "options": [
+      "Overtime hours in the shipping department fell by half.",
+      "Warehouse staff picked orders faster with no aisle collisions.",
+      "Trailer loading times at Dock Seven improved dramatically.",
+      "Magnetic floor strips lasted longer than expected."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nTrước khi kết thúc buổi họp giao ban vận hành hôm nay, hãy cùng điểm qua kết quả đợt thử nghiệm hai tuần đối với xe kéo pallet tự hành tại Khu C. Nhìn chung, tốc độ nhặt đơn hàng tăng hai mươi hai phần trăm và số vụ va chạm trong lối đi giảm xuống bằng không. Tuy nhiên, các trưởng nhóm đã báo cáo một điểm nghẽn lặp đi lặp lại: bất cứ khi nào xe đầu kéo chở hàng đi lùi vào Bến Bảy và Tám cùng lúc, tài xế xe nâng thủ công buộc phải cắt ngang đường dẫn hướng từ tính dưới sàn của robot, kích hoạt chế độ tạm dừng an toàn tự động trên các robot. Để loại bỏ tình trạng dừng đột ngột đó, bộ phận Cơ sở vật chất sẽ sơn một hành lang vòng tránh riêng cho xe nâng dọc bức tường phía tây vào Chủ nhật này. Bắt đầu từ sáng thứ Hai, toàn bộ xe nâng thủ công phải đi hành lang phía tây đó, dành riêng các lối đi Khu C cho thiết bị tự động.\n\nCâu hỏi: Kết quả tích cực của chương trình thử nghiệm tại Khu C là gì?\n(A) Giờ làm thêm ở bộ phận giao hàng giảm một nửa.\n(B) Kho hàng nhặt đơn nhanh hơn và không có va chạm trong lối đi.\n(C) Thời gian chất hàng lên xe kéo tại Bến Bảy cải thiện đáng kể.\n(D) Dải từ dẫn hướng dưới sàn bền hơn dự kiến.",
+    "explanation": "Người nói báo cáo: 'order-picking speed climbed by twenty-two percent, and aisle collisions dropped to zero', khớp với (B).",
+    "vocab": [
+      ["autonomous", "adj", "tự hành, tự động"],
+      ["order-picking", "n", "công đoạn lấy/nhặt hàng theo đơn"],
+      ["collision", "n", "va chạm"]
+    ]
+  },
+  {
+    "id": 81,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following excerpt from a meeting:",
+    "audioScript": "Before we wrap up today's operations briefing, let's review the results from our two-week pilot of autonomous pallet movers in Zone C. Overall, order-picking speed climbed by twenty-two percent, and aisle collisions dropped to zero. However, team leads flagged one recurring bottleneck: whenever outbound freight trailers back into Docks Seven and Eight simultaneously, human forklift drivers have to cross the robots' magnetic floor guide path, which triggers an automatic safety pause on the bots. To eliminate those pauses, Facilities will paint a dedicated forklift bypass corridor along the west wall this Sunday. Starting Monday morning, all manual forklifts must use that west corridor, leaving Zone C aisles strictly for automated units.",
+    "questionText": "What causes the autonomous robots to stop unexpectedly?",
+    "options": [
+      "Low battery sensors along the west wall",
+      "Manual forklifts crossing their floor guide path",
+      "Heavy pallets blocking Docks Seven and Eight",
+      "Wireless interference from outbound trailers"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nTrước khi kết thúc buổi họp giao ban vận hành hôm nay, hãy cùng điểm qua kết quả đợt thử nghiệm hai tuần đối với xe kéo pallet tự hành tại Khu C. Nhìn chung, tốc độ nhặt đơn hàng tăng hai mươi hai phần trăm và số vụ va chạm trong lối đi giảm xuống bằng không. Tuy nhiên, các trưởng nhóm đã báo cáo một điểm nghẽn lặp đi lặp lại: bất cứ khi nào xe đầu kéo chở hàng đi lùi vào Bến Bảy và Tám cùng lúc, tài xế xe nâng thủ công buộc phải cắt ngang đường dẫn hướng từ tính dưới sàn của robot, kích hoạt chế độ tạm dừng an toàn tự động trên các robot. Để loại bỏ tình trạng dừng đột ngột đó, bộ phận Cơ sở vật chất sẽ sơn một hành lang vòng tránh riêng cho xe nâng dọc bức tường phía tây vào Chủ nhật này. Bắt đầu từ sáng thứ Hai, toàn bộ xe nâng thủ công phải đi hành lang phía tây đó, dành riêng các lối đi Khu C cho thiết bị tự động.\n\nCâu hỏi: Điều gì khiến các robot tự hành dừng đột ngột?\n(A) Cảm biến pin yếu dọc theo bức tường phía tây\n(B) Xe nâng điều khiển thủ công cắt ngang đường dẫn hướng trên sàn của chúng\n(C) Các pallet hàng nặng chắn Bến Bảy và Tám\n(D) Nhiễu sóng không dây từ các xe đầu kéo xuất kho",
+    "explanation": "Bài nói giải thích khi tài xế xe nâng 'cross the robots' magnetic floor guide path', điều đó 'triggers an automatic safety pause on the bots', khớp với (B).",
+    "vocab": [
+      ["magnetic guide path", "n", "đường dẫn hướng từ tính"],
+      ["bypass corridor", "n", "hành lang đi vòng tránh"],
+      ["trigger", "v", "kích hoạt, gây ra"]
+    ]
+  },
+  {
+    "id": 82,
+    "part": 4,
+    "passageTitle": "Questions 80-82 refer to the following excerpt from a meeting:",
+    "audioScript": "Before we wrap up today's operations briefing, let's review the results from our two-week pilot of autonomous pallet movers in Zone C. Overall, order-picking speed climbed by twenty-two percent, and aisle collisions dropped to zero. However, team leads flagged one recurring bottleneck: whenever outbound freight trailers back into Docks Seven and Eight simultaneously, human forklift drivers have to cross the robots' magnetic floor guide path, which triggers an automatic safety pause on the bots. To eliminate those pauses, Facilities will paint a dedicated forklift bypass corridor along the west wall this Sunday. Starting Monday morning, all manual forklifts must use that west corridor, leaving Zone C aisles strictly for automated units.",
+    "questionText": "What policy takes effect on Monday morning?",
+    "options": [
+      "Manual forklifts will be restricted to a new west lane.",
+      "Zone C will be closed for floor repainting.",
+      "Only one trailer may dock at Docks Seven and Eight.",
+      "Autonomous pallet movers will operate only on weekends."
+    ],
+    "correct": "A",
+    "translation": "Bản dịch bài nói:\nTrước khi kết thúc buổi họp giao ban vận hành hôm nay, hãy cùng điểm qua kết quả đợt thử nghiệm hai tuần đối với xe kéo pallet tự hành tại Khu C. Nhìn chung, tốc độ nhặt đơn hàng tăng hai mươi hai phần trăm và số vụ va chạm trong lối đi giảm xuống bằng không. Tuy nhiên, các trưởng nhóm đã báo cáo một điểm nghẽn lặp đi lặp lại: bất cứ khi nào xe đầu kéo chở hàng đi lùi vào Bến Bảy và Tám cùng lúc, tài xế xe nâng thủ công buộc phải cắt ngang đường dẫn hướng từ tính dưới sàn của robot, kích hoạt chế độ tạm dừng an toàn tự động trên các robot. Để loại bỏ tình trạng dừng đột ngột đó, bộ phận Cơ sở vật chất sẽ sơn một hành lang vòng tránh riêng cho xe nâng dọc bức tường phía tây vào Chủ nhật này. Bắt đầu từ sáng thứ Hai, toàn bộ xe nâng thủ công phải đi hành lang phía tây đó, dành riêng các lối đi Khu C cho thiết bị tự động.\n\nCâu hỏi: Quy định nào có hiệu lực từ sáng thứ Hai?\n(A) Xe nâng thủ công sẽ bị giới hạn đi vào làn mới phía tây.\n(B) Khu C sẽ đóng cửa để sơn lại mặt sàn.\n(C) Chỉ một xe đầu kéo được phép đỗ tại Bến Bảy và Tám.\n(D) Xe kéo pallet tự hành sẽ chỉ hoạt động vào cuối tuần.",
+    "explanation": "Câu cuối nêu rõ: 'Starting Monday morning, all manual forklifts must use that west corridor', khớp với (A). Việc sơn vạch diễn ra vào Chủ nhật.",
+    "vocab": [
+      ["manual", "adj", "vận hành thủ công"],
+      ["strictly", "adv", "nghiêm ngặt, dành riêng hoàn toàn"],
+      ["take effect", "phr", "bắt đầu có hiệu lực"]
+    ]
+  },
+  {
+    "id": 83,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following radio broadcast:",
+    "audioScript": "Good morning, listeners—this is Maya Lin with the Metro Business Report. Earlier today, Lakeside Municipal Utilities officially switched on a six-megawatt solar microgrid built directly atop the roofs of three city bus depots. Unlike traditional solar installations that feed power straight into distant regional lines, this microgrid pairs high-efficiency panels with industrial battery banks on-site. According to project director Omar Haddad, the batteries store surplus midday electricity to recharge forty electric city buses overnight, cutting peak grid demand by nearly thirty-five percent. City officials say if winter performance meets projections, two additional transit garages on the south side will receive matching rooftop arrays next spring.",
+    "questionText": "What is the main subject of the radio report?",
+    "options": [
+      "A fare increase on electric city buses",
+      "The launch of a municipal solar microgrid system",
+      "Repairs to regional power lines after a winter storm",
+      "The opening of three new bus depots downtown"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng quý thính giả—tôi là Maya Lin cùng Bản tin Kinh doanh Đô thị. Sáng nay, Công ty Tiện ích Đô thị Lakeside đã chính thức đóng điện vận hành lưới điện vi mô năng lượng mặt trời công suất sáu megawatt được xây dựng ngay trên mái của ba bến xe buýt thành phố. Khác với các hệ thống điện mặt trời truyền thống truyền thẳng điện lên đường dây khu vực ở xa, lưới điện vi mô này kết hợp các tấm pin hiệu suất cao với cụm ắc quy công nghiệp ngay tại chỗ. Theo giám đốc dự án Omar Haddad, các cụm pin lưu trữ lượng điện dư vào buổi trưa để sạc cho bốn mươi xe buýt điện của thành phố qua đêm, giúp giảm nhu cầu phụ tải đỉnh từ lưới điện gần ba mươi lăm phần trăm. Các quan chức thành phố cho biết nếu hiệu suất mùa đông đạt đúng dự báo, hai nhà để xe buýt nữa ở phía nam sẽ được lắp hệ thống pin mái tương tự vào mùa xuân tới.\n\nCâu hỏi: Chủ đề chính của bản tin phát thanh là gì?\n(A) Việc tăng giá vé trên các tuyến xe buýt điện thành phố\n(B) Sự ra mắt của một hệ thống lưới điện vi mô mặt trời cấp đô thị\n(C) Công tác sửa chữa đường dây điện khu vực sau bão mùa đông\n(D) Việc khánh thành ba bến xe buýt mới ở trung tâm thành phố",
+    "explanation": "Bản tin mở đầu bằng việc Lakeside Municipal Utilities chính thức vận hành 'a six-megawatt solar microgrid built directly atop the roofs of three city bus depots', khớp với (B).",
+    "vocab": [
+      ["microgrid", "n", "lưới điện vi mô độc lập"],
+      ["battery bank", "n", "cụm pin/ắc quy lưu trữ công nghiệp"],
+      ["peak demand", "n", "nhu cầu phụ tải cao điểm"]
+    ]
+  },
+  {
+    "id": 84,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following radio broadcast:",
+    "audioScript": "Good morning, listeners—this is Maya Lin with the Metro Business Report. Earlier today, Lakeside Municipal Utilities officially switched on a six-megawatt solar microgrid built directly atop the roofs of three city bus depots. Unlike traditional solar installations that feed power straight into distant regional lines, this microgrid pairs high-efficiency panels with industrial battery banks on-site. According to project director Omar Haddad, the batteries store surplus midday electricity to recharge forty electric city buses overnight, cutting peak grid demand by nearly thirty-five percent. City officials say if winter performance meets projections, two additional transit garages on the south side will receive matching rooftop arrays next spring.",
+    "questionText": "How is this system different from conventional solar installations?",
+    "options": [
+      "It generates power only during evening hours.",
+      "It stores electricity locally in on-site battery banks.",
+      "It sells all midday power to neighboring towns.",
+      "It operates without connecting to bus depots."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng quý thính giả—tôi là Maya Lin cùng Bản tin Kinh doanh Đô thị. Sáng nay, Công ty Tiện ích Đô thị Lakeside đã chính thức đóng điện vận hành lưới điện vi mô năng lượng mặt trời công suất sáu megawatt được xây dựng ngay trên mái của ba bến xe buýt thành phố. Khác với các hệ thống điện mặt trời truyền thống truyền thẳng điện lên đường dây khu vực ở xa, lưới điện vi mô này kết hợp các tấm pin hiệu suất cao với cụm ắc quy công nghiệp ngay tại chỗ. Theo giám đốc dự án Omar Haddad, các cụm pin lưu trữ lượng điện dư vào buổi trưa để sạc cho bốn mươi xe buýt điện của thành phố qua đêm, giúp giảm nhu cầu phụ tải đỉnh từ lưới điện gần ba mươi lăm phần trăm. Các quan chức thành phố cho biết nếu hiệu suất mùa đông đạt đúng dự báo, hai nhà để xe buýt nữa ở phía nam sẽ được lắp hệ thống pin mái tương tự vào mùa xuân tới.\n\nCâu hỏi: Hệ thống này khác gì so với các hệ thống điện mặt trời thông thường?\n(A) Nó chỉ tạo ra điện vào các giờ buổi tối.\n(B) Nó lưu trữ điện tại chỗ trong các cụm ắc quy ngay tại cơ sở.\n(C) Nó bán toàn bộ điện buổi trưa cho các thị trấn lân cận.\n(D) Nó vận hành mà không kết nối với các bến xe buýt.",
+    "explanation": "Bài tin đối chiếu: 'Unlike traditional solar installations that feed power straight into distant regional lines, this microgrid pairs high-efficiency panels with industrial battery banks on-site', khớp với (B).",
+    "vocab": [
+      ["bus depot", "n", "bến/nhà để xe buýt"],
+      ["on-site", "adv", "ngay tại chỗ, tại hiện trường"],
+      ["rooftop array", "n", "dàn pin mặt trời lắp trên mái"]
+    ]
+  },
+  {
+    "id": 85,
+    "part": 4,
+    "passageTitle": "Questions 83-85 refer to the following radio broadcast:",
+    "audioScript": "Good morning, listeners—this is Maya Lin with the Metro Business Report. Earlier today, Lakeside Municipal Utilities officially switched on a six-megawatt solar microgrid built directly atop the roofs of three city bus depots. Unlike traditional solar installations that feed power straight into distant regional lines, this microgrid pairs high-efficiency panels with industrial battery banks on-site. According to project director Omar Haddad, the batteries store surplus midday electricity to recharge forty electric city buses overnight, cutting peak grid demand by nearly thirty-five percent. City officials say if winter performance meets projections, two additional transit garages on the south side will receive matching rooftop arrays next spring.",
+    "questionText": "What will determine whether the city expands the project next spring?",
+    "options": [
+      "Feedback from bus passengers on the south side",
+      "Approval of a federal transit grant in January",
+      "How well the system performs during winter",
+      "Whether battery prices drop by thirty-five percent"
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng quý thính giả—tôi là Maya Lin cùng Bản tin Kinh doanh Đô thị. Sáng nay, Công ty Tiện ích Đô thị Lakeside đã chính thức đóng điện vận hành lưới điện vi mô năng lượng mặt trời công suất sáu megawatt được xây dựng ngay trên mái của ba bến xe buýt thành phố. Khác với các hệ thống điện mặt trời truyền thống truyền thẳng điện lên đường dây khu vực ở xa, lưới điện vi mô này kết hợp các tấm pin hiệu suất cao với cụm ắc quy công nghiệp ngay tại chỗ. Theo giám đốc dự án Omar Haddad, các cụm pin lưu trữ lượng điện dư vào buổi trưa để sạc cho bốn mươi xe buýt điện của thành phố qua đêm, giúp giảm nhu cầu phụ tải đỉnh từ lưới điện gần ba mươi lăm phần trăm. Các quan chức thành phố cho biết nếu hiệu suất mùa đông đạt đúng dự báo, hai nhà để xe buýt nữa ở phía nam sẽ được lắp hệ thống pin mái tương tự vào mùa xuân tới.\n\nCâu hỏi: Yếu tố nào sẽ quyết định việc thành phố có mở rộng dự án vào mùa xuân tới hay không?\n(A) Phản hồi từ hành khách đi xe buýt ở khu vực phía nam\n(B) Sự phê duyệt khoản tài trợ giao thông liên bang vào tháng Giêng\n(C) Mức độ vận hành hiệu quả của hệ thống trong mùa đông\n(D) Liệu giá pin lưu trữ có giảm ba mươi lăm phần trăm hay không",
+    "explanation": "Câu cuối nêu: 'if winter performance meets projections, two additional transit garages... will receive matching rooftop arrays next spring', khớp với (C).",
+    "vocab": [
+      ["projection", "n", "dự báo, mức dự kiến"],
+      ["transit garage", "n", "nhà xưởng/bãi đỗ xe giao thông công cộng"],
+      ["surplus", "adj", "dư thừa"]
+    ]
+  },
+  {
+    "id": 86,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following tour guide talk:",
+    "audioScript": "Welcome, everyone, to the Glass Pavilion at the Pacific Botanical Conservatory. Constructed in 1998 using curved laminated glass and steel ribs, this dome recreates a misty cloud-forest climate year-round. As you step onto the elevated canopy walkway, please keep personal belongings clear of the railings so misting nozzles mounted below the handrail can spray freely every twenty minutes. Right now, our horticulture team is hosting a rare highland orchid showcase along the upper terrace, featuring forty-two species donated by partner gardens in Ecuador. Feel free to take photographs without flash, and remember that our cafe on the lower concourse offers complimentary botanical guidebooks until five o'clock.",
+    "questionText": "Why does the guide ask visitors to keep bags away from the walkway railings?",
+    "options": [
+      "The curved glass panels along the handrail are fragile.",
+      "Automated misting nozzles are installed underneath.",
+      "Highland orchids grow directly over the railing.",
+      "Walkway space is needed for maintenance carts."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào mừng tất cả quý khách đến với Nhà kính Thủy tinh tại Vườn bảo tồn Thực vật Thái Bình Dương. Được xây dựng năm 1998 bằng kính dán cong và khung sườn thép, mái vòm này tái tạo khí hậu rừng mây sương mù quanh năm. Khi quý khách bước lên lối đi trên cao tán cây, xin vui lòng giữ tư trang tránh xa lan can để các vòi phun sương lắp bên dưới tay vịn có thể phun tự do mỗi hai mươi phút. Hiện tại, đội ngũ làm vườn thực vật của chúng tôi đang trưng bày bộ sưu tập hoa lan vùng cao quý hiếm dọc theo sân thượng tầng trên, giới thiệu bốn mươi hai loài do các vườn đối tác tại Ecuador trao tặng. Quý khách có thể thoải mái chụp ảnh không bật đèn flash, và xin lưu ý quán cà phê ở tầng sảnh dưới có tặng miễn phí sách hướng dẫn thực vật cho tới năm giờ chiều.\n\nCâu hỏi: Tại sao hướng dẫn viên yêu cầu du khách giữ túi xách tránh xa lan can lối đi?\n(A) Các tấm kính cong dọc theo tay vịn rất dễ vỡ.\n(B) Các vòi phun sương tự động được lắp đặt bên dưới.\n(C) Hoa lan vùng cao mọc trực tiếp trùm lên lan can.\n(D) Không gian lối đi cần nhường cho xe đẩy bảo trì.",
+    "explanation": "Hướng dẫn viên giải thích: 'so misting nozzles mounted below the handrail can spray freely every twenty minutes', khớp với (B).",
+    "vocab": [
+      ["conservatory", "n", "nhà kính bảo tồn thực vật"],
+      ["canopy walkway", "n", "lối đi bộ trên cao ngang tán cây"],
+      ["misting nozzle", "n", "vòi phun sương"]
+    ]
+  },
+  {
+    "id": 87,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following tour guide talk:",
+    "audioScript": "Welcome, everyone, to the Glass Pavilion at the Pacific Botanical Conservatory. Constructed in 1998 using curved laminated glass and steel ribs, this dome recreates a misty cloud-forest climate year-round. As you step onto the elevated canopy walkway, please keep personal belongings clear of the railings so misting nozzles mounted below the handrail can spray freely every twenty minutes. Right now, our horticulture team is hosting a rare highland orchid showcase along the upper terrace, featuring forty-two species donated by partner gardens in Ecuador. Feel free to take photographs without flash, and remember that our cafe on the lower concourse offers complimentary botanical guidebooks until five o'clock.",
+    "questionText": "What is featured in the current showcase on the upper terrace?",
+    "options": [
+      "Historic architectural blueprints from 1998",
+      "Orchid varieties contributed by gardens in Ecuador",
+      "Indoor cactus specimens from desert regions",
+      "Interactive workshops on residential gardening"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào mừng tất cả quý khách đến với Nhà kính Thủy tinh tại Vườn bảo tồn Thực vật Thái Bình Dương. Được xây dựng năm 1998 bằng kính dán cong và khung sườn thép, mái vòm này tái tạo khí hậu rừng mây sương mù quanh năm. Khi quý khách bước lên lối đi trên cao tán cây, xin vui lòng giữ tư trang tránh xa lan can để các vòi phun sương lắp bên dưới tay vịn có thể phun tự do mỗi hai mươi phút. Hiện tại, đội ngũ làm vườn thực vật của chúng tôi đang trưng bày bộ sưu tập hoa lan vùng cao quý hiếm dọc theo sân thượng tầng trên, giới thiệu bốn mươi hai loài do các vườn đối tác tại Ecuador trao tặng. Quý khách có thể thoải mái chụp ảnh không bật đèn flash, và xin lưu ý quán cà phê ở tầng sảnh dưới có tặng miễn phí sách hướng dẫn thực vật cho tới năm giờ chiều.\n\nCâu hỏi: Điều gì đang được trưng bày trong triển lãm hiện tại ở sân thượng tầng trên?\n(A) Các bản vẽ kiến trúc lịch sử từ năm 1998\n(B) Các giống hoa lan do những khu vườn ở Ecuador đóng góp\n(C) Các mẫu xương rồng trong nhà từ vùng sa mạc\n(D) Các buổi hội thảo tương tác về làm vườn tại nhà",
+    "explanation": "Bài nói nêu: 'a rare highland orchid showcase along the upper terrace, featuring forty-two species donated by partner gardens in Ecuador', khớp với (B).",
+    "vocab": [
+      ["horticulture", "n", "nghề làm vườn, ngành thực vật học ứng dụng"],
+      ["showcase", "n", "buổi trưng bày chuyên đề"],
+      ["species", "n", "loài (sinh vật/thực vật)"]
+    ]
+  },
+  {
+    "id": 88,
+    "part": 4,
+    "passageTitle": "Questions 86-88 refer to the following tour guide talk:",
+    "audioScript": "Welcome, everyone, to the Glass Pavilion at the Pacific Botanical Conservatory. Constructed in 1998 using curved laminated glass and steel ribs, this dome recreates a misty cloud-forest climate year-round. As you step onto the elevated canopy walkway, please keep personal belongings clear of the railings so misting nozzles mounted below the handrail can spray freely every twenty minutes. Right now, our horticulture team is hosting a rare highland orchid showcase along the upper terrace, featuring forty-two species donated by partner gardens in Ecuador. Feel free to take photographs without flash, and remember that our cafe on the lower concourse offers complimentary botanical guidebooks until five o'clock.",
+    "questionText": "What can visitors obtain for free at the lower concourse cafe?",
+    "options": [
+      "Herbal tea samples",
+      "Botanical guidebooks",
+      "Waterproof camera covers",
+      "Discounted entry passes"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào mừng tất cả quý khách đến với Nhà kính Thủy tinh tại Vườn bảo tồn Thực vật Thái Bình Dương. Được xây dựng năm 1998 bằng kính dán cong và khung sườn thép, mái vòm này tái tạo khí hậu rừng mây sương mù quanh năm. Khi quý khách bước lên lối đi trên cao tán cây, xin vui lòng giữ tư trang tránh xa lan can để các vòi phun sương lắp bên dưới tay vịn có thể phun tự do mỗi hai mươi phút. Hiện tại, đội ngũ làm vườn thực vật của chúng tôi đang trưng bày bộ sưu tập hoa lan vùng cao quý hiếm dọc theo sân thượng tầng trên, giới thiệu bốn mươi hai loài do các vườn đối tác tại Ecuador trao tặng. Quý khách có thể thoải mái chụp ảnh không bật đèn flash, và xin lưu ý quán cà phê ở tầng sảnh dưới có tặng miễn phí sách hướng dẫn thực vật cho tới năm giờ chiều.\n\nCâu hỏi: Du khách có thể nhận miễn phí thứ gì tại quán cà phê ở tầng sảnh dưới?\n(A) Mẫu trà thảo mộc dùng thử\n(B) Sách hướng dẫn về thực vật\n(C) Túi bọc máy ảnh chống nước\n(D) Vé vào cửa giảm giá",
+    "explanation": "Câu cuối cùng nêu rõ: 'our cafe on the lower concourse offers complimentary botanical guidebooks until five o'clock', khớp với (B).",
+    "vocab": [
+      ["concourse", "n", "sảnh lớn, khu vực trung tâm"],
+      ["guidebook", "n", "sách hướng dẫn tham quan"],
+      ["year-round", "adv", "quanh năm"]
+    ]
+  },
+  {
+    "id": 89,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following talk:",
+    "audioScript": "Thank you all for joining this afternoon's HR benefits briefing. Starting next quarter, we are expanding our professional development stipend to cover industry-recognized technical certifications in addition to traditional university courses. Full-time employees with at least six months of tenure may claim up to two thousand five hundred dollars per calendar year. One important change this year is the reimbursement process: instead of waiting until course completion to submit receipts, staff can now request direct tuition billing for pre-approved partner institutes, eliminating out-of-pocket expenses. To qualify for direct billing, simply upload your acceptance letter to the HR portal three weeks before your program begins.",
+    "questionText": "Who is the intended audience for this talk?",
+    "options": [
+      "University admissions officers",
+      "Company employees",
+      "Job applicants at a career fair",
+      "External accounting auditors"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCảm ơn tất cả các bạn đã tham gia buổi phổ biến phúc lợi nhân sự chiều nay. Bắt đầu từ quý tới, chúng tôi sẽ mở rộng khoản trợ cấp phát triển chuyên môn để chi trả cho các chứng chỉ kỹ thuật được công nhận trong ngành bên cạnh các khóa học đại học truyền thống. Nhân viên toàn thời gian có thâm niên từ sáu tháng trở lên có thể đăng ký mức hỗ trợ tối đa hai nghìn năm trăm đô la mỗi năm dương lịch. Một thay đổi quan trọng trong năm nay là quy trình hoàn chi phí: thay vì phải chờ học xong mới nộp hóa đơn, nhân viên giờ đây có thể yêu cầu thanh toán học phí trực tiếp cho các học viện đối tác đã được phê duyệt trước, giúp không phải tự bỏ tiền túi chi trước. Để đủ điều kiện thanh toán trực tiếp, bạn chỉ cần tải thư trúng tuyển lên cổng nhân sự ba tuần trước khi chương trình bắt đầu.\n\nCâu hỏi: Đối tượng khán giả mục tiêu của bài nói này là ai?\n(A) Nhân viên tuyển sinh đại học\n(B) Nhân viên của công ty\n(C) Ứng viên tìm việc tại ngày hội việc làm\n(D) Kiểm toán viên kế toán bên ngoài",
+    "explanation": "Bài nói là buổi phổ biến phúc lợi nhân sự ('HR benefits briefing') dành cho nhân viên toàn thời gian của công ty ('Full-time employees... staff can now request...'), khớp với (B).",
+    "vocab": [
+      ["stipend", "n", "khoản trợ cấp, phụ cấp"],
+      ["tenure", "n", "thâm niên công tác"],
+      ["out-of-pocket", "adj", "tự bỏ tiền túi chi trả"]
+    ]
+  },
+  {
+    "id": 90,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following talk:",
+    "audioScript": "Thank you all for joining this afternoon's HR benefits briefing. Starting next quarter, we are expanding our professional development stipend to cover industry-recognized technical certifications in addition to traditional university courses. Full-time employees with at least six months of tenure may claim up to two thousand five hundred dollars per calendar year. One important change this year is the reimbursement process: instead of waiting until course completion to submit receipts, staff can now request direct tuition billing for pre-approved partner institutes, eliminating out-of-pocket expenses. To qualify for direct billing, simply upload your acceptance letter to the HR portal three weeks before your program begins.",
+    "questionText": "How is the reimbursement procedure changing?",
+    "options": [
+      "Annual stipend limits are being lowered to two thousand dollars.",
+      "The company can now pay approved institutes directly up front.",
+      "Employees must earn passing grades before applying.",
+      "Only university degree programs qualify for funding."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCảm ơn tất cả các bạn đã tham gia buổi phổ biến phúc lợi nhân sự chiều nay. Bắt đầu từ quý tới, chúng tôi sẽ mở rộng khoản trợ cấp phát triển chuyên môn để chi trả cho các chứng chỉ kỹ thuật được công nhận trong ngành bên cạnh các khóa học đại học truyền thống. Nhân viên toàn thời gian có thâm niên từ sáu tháng trở lên có thể đăng ký mức hỗ trợ tối đa hai nghìn năm trăm đô la mỗi năm dương lịch. Một thay đổi quan trọng trong năm nay là quy trình hoàn chi phí: thay vì phải chờ học xong mới nộp hóa đơn, nhân viên giờ đây có thể yêu cầu thanh toán học phí trực tiếp cho các học viện đối tác đã được phê duyệt trước, giúp không phải tự bỏ tiền túi chi trước. Để đủ điều kiện thanh toán trực tiếp, bạn chỉ cần tải thư trúng tuyển lên cổng nhân sự ba tuần trước khi chương trình bắt đầu.\n\nCâu hỏi: Quy trình hoàn chi phí đang thay đổi như thế nào?\n(A) Hạn mức trợ cấp hằng năm bị giảm xuống còn hai nghìn đô la.\n(B) Công ty giờ đây có thể thanh toán trực tiếp trước cho các học viện được duyệt.\n(C) Nhân viên phải đạt điểm qua môn trước khi nộp đơn xin hỗ trợ.\n(D) Chỉ các chương trình cấp bằng đại học mới đủ điều kiện tài trợ.",
+    "explanation": "Bài nói nêu thay đổi lớn: 'staff can now request direct tuition billing for pre-approved partner institutes, eliminating out-of-pocket expenses', khớp với (B). (A) sai vì mức tối đa là 2.500 USD; (D) sai vì mở rộng thêm cả chứng chỉ kỹ thuật.",
+    "vocab": [
+      ["direct billing", "n", "thanh toán trực tiếp cho đơn vị cung cấp"],
+      ["pre-approved", "adj", "đã được phê duyệt trước"],
+      ["certification", "n", "chứng chỉ chuyên môn"]
+    ]
+  },
+  {
+    "id": 91,
+    "part": 4,
+    "passageTitle": "Questions 89-91 refer to the following talk:",
+    "audioScript": "Thank you all for joining this afternoon's HR benefits briefing. Starting next quarter, we are expanding our professional development stipend to cover industry-recognized technical certifications in addition to traditional university courses. Full-time employees with at least six months of tenure may claim up to two thousand five hundred dollars per calendar year. One important change this year is the reimbursement process: instead of waiting until course completion to submit receipts, staff can now request direct tuition billing for pre-approved partner institutes, eliminating out-of-pocket expenses. To qualify for direct billing, simply upload your acceptance letter to the HR portal three weeks before your program begins.",
+    "questionText": "What must staff submit three weeks before a course starts?",
+    "options": [
+      "A manager's performance review",
+      "An official program acceptance letter",
+      "An itemized receipt for textbooks",
+      "A signed two-year employment contract"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nCảm ơn tất cả các bạn đã tham gia buổi phổ biến phúc lợi nhân sự chiều nay. Bắt đầu từ quý tới, chúng tôi sẽ mở rộng khoản trợ cấp phát triển chuyên môn để chi trả cho các chứng chỉ kỹ thuật được công nhận trong ngành bên cạnh các khóa học đại học truyền thống. Nhân viên toàn thời gian có thâm niên từ sáu tháng trở lên có thể đăng ký mức hỗ trợ tối đa hai nghìn năm trăm đô la mỗi năm dương lịch. Một thay đổi quan trọng trong năm nay là quy trình hoàn chi phí: thay vì phải chờ học xong mới nộp hóa đơn, nhân viên giờ đây có thể yêu cầu thanh toán học phí trực tiếp cho các học viện đối tác đã được phê duyệt trước, giúp không phải tự bỏ tiền túi chi trước. Để đủ điều kiện thanh toán trực tiếp, bạn chỉ cần tải thư trúng tuyển lên cổng nhân sự ba tuần trước khi chương trình bắt đầu.\n\nCâu hỏi: Nhân viên phải nộp gì trước khi khóa học bắt đầu ba tuần?\n(A) Bản đánh giá hiệu suất của quản lý\n(B) Thư chấp nhận nhập học chính thức của chương trình\n(C) Hóa đơn chi tiết tiền mua giáo trình\n(D) Hợp đồng lao động hai năm đã ký",
+    "explanation": "Câu cuối cùng hướng dẫn: 'upload your acceptance letter to the HR portal three weeks before your program begins', khớp với (B).",
+    "vocab": [
+      ["acceptance letter", "n", "thư chấp nhận/trúng tuyển khóa học"],
+      ["tuition", "n", "học phí"],
+      ["qualify for", "phr", "đủ điều kiện hưởng"]
+    ]
+  },
+  {
+    "id": 92,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following advertisement:",
+    "audioScript": "Tired of taking important client calls from noisy coffee shops? Discover Summit Workspace, conveniently located two blocks from Union Station. Our newly opened fifth-floor wing features twelve acoustically isolated video-conference pods, gigabit fiber internet, and two broadcast-ready podcast studios equipped with studio condenser microphones. Unlike rigid annual leases, Summit Workspace lets startups and remote teams book private day offices or boardrooms by the hour through our mobile app. Reserve your first flexible corporate pass at summitworkspace.com before Friday and receive fifty percent off your team's initial month of studio access.",
+    "questionText": "What type of business is being advertised?",
+    "options": [
+      "An audio equipment retail store",
+      "A flexible shared office facility",
+      "A specialty coffee roastery",
+      "A downtown boutique hotel"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nBạn mệt mỏi vì phải nghe các cuộc gọi quan trọng với khách hàng ở những quán cà phê ồn ào? Hãy khám phá Summit Workspace, tọa lạc thuận tiện cách Ga Union chỉ hai dãy nhà. Khu vực tầng năm mới khai trương của chúng tôi có mười hai buồng họp video cách âm hoàn toàn, internet cáp quang tốc độ gigabit và hai phòng thu podcast sẵn sàng phát sóng được trang bị micro thu âm chuyên dụng. Khác với các hợp đồng thuê hằng năm cứng nhắc, Summit Workspace cho phép các công ty khởi nghiệp và nhóm làm việc từ xa đặt văn phòng riêng theo ngày hoặc phòng họp theo giờ thông qua ứng dụng di động. Hãy đặt thẻ doanh nghiệp linh hoạt đầu tiên tại summitworkspace.com trước thứ Sáu để nhận ưu đãi giảm năm mươi phần trăm cho tháng đầu tiên sử dụng phòng thu của nhóm bạn.\n\nCâu hỏi: Loại hình doanh nghiệp nào đang được quảng cáo?\n(A) Cửa hàng bán lẻ thiết bị âm thanh\n(B) Cơ sở văn phòng chia sẻ linh hoạt\n(C) Tiệm rang xay cà phê đặc sản\n(D) Khách sạn boutique khu trung tâm",
+    "explanation": "Quảng cáo giới thiệu Summit Workspace với buồng họp video, phòng thu podcast, cho phép đặt văn phòng riêng theo ngày hoặc phòng họp theo giờ thay vì hợp đồng thuê năm cứng nhắc, khớp với 'flexible shared office facility' ở (B). (C) là bẫy từ câu mở đầu 'noisy coffee shops'.",
+    "vocab": [
+      ["acoustically isolated", "adj", "cách âm hoàn toàn"],
+      ["rigid", "adj", "cứng nhắc, thiếu linh hoạt"],
+      ["corporate pass", "n", "thẻ thành viên dành cho doanh nghiệp"]
+    ]
+  },
+  {
+    "id": 93,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following advertisement:",
+    "audioScript": "Tired of taking important client calls from noisy coffee shops? Discover Summit Workspace, conveniently located two blocks from Union Station. Our newly opened fifth-floor wing features twelve acoustically isolated video-conference pods, gigabit fiber internet, and two broadcast-ready podcast studios equipped with studio condenser microphones. Unlike rigid annual leases, Summit Workspace lets startups and remote teams book private day offices or boardrooms by the hour through our mobile app. Reserve your first flexible corporate pass at summitworkspace.com before Friday and receive fifty percent off your team's initial month of studio access.",
+    "questionText": "What advantage of Summit Workspace is emphasized?",
+    "options": [
+      "Free parking next to Union Station",
+      "Short-term bookings via a mobile application",
+      "Round-the-clock barista coffee service",
+      "Discounts on multi-year commercial leases"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nBạn mệt mỏi vì phải nghe các cuộc gọi quan trọng với khách hàng ở những quán cà phê ồn ào? Hãy khám phá Summit Workspace, tọa lạc thuận tiện cách Ga Union chỉ hai dãy nhà. Khu vực tầng năm mới khai trương của chúng tôi có mười hai buồng họp video cách âm hoàn toàn, internet cáp quang tốc độ gigabit và hai phòng thu podcast sẵn sàng phát sóng được trang bị micro thu âm chuyên dụng. Khác với các hợp đồng thuê hằng năm cứng nhắc, Summit Workspace cho phép các công ty khởi nghiệp và nhóm làm việc từ xa đặt văn phòng riêng theo ngày hoặc phòng họp theo giờ thông qua ứng dụng di động. Hãy đặt thẻ doanh nghiệp linh hoạt đầu tiên tại summitworkspace.com trước thứ Sáu để nhận ưu đãi giảm năm mươi phần trăm cho tháng đầu tiên sử dụng phòng thu của nhóm bạn.\n\nCâu hỏi: Ưu điểm nào của Summit Workspace được nhấn mạnh?\n(A) Đỗ xe miễn phí ngay cạnh Ga Union\n(B) Đặt chỗ ngắn hạn thông qua ứng dụng di động\n(C) Dịch vụ pha chế cà phê suốt ngày đêm\n(D) Giảm giá cho các hợp đồng thuê thương mại nhiều năm",
+    "explanation": "Quảng cáo nhấn mạnh sự khác biệt so với hợp đồng năm cứng nhắc: khách có thể 'book private day offices or boardrooms by the hour through our mobile app', khớp với (B).",
+    "vocab": [
+      ["podcast studio", "n", "phòng thu podcast"],
+      ["by the hour", "phr", "tính theo giờ"],
+      ["remote team", "n", "nhóm làm việc từ xa"]
+    ]
+  },
+  {
+    "id": 94,
+    "part": 4,
+    "passageTitle": "Questions 92-94 refer to the following advertisement:",
+    "audioScript": "Tired of taking important client calls from noisy coffee shops? Discover Summit Workspace, conveniently located two blocks from Union Station. Our newly opened fifth-floor wing features twelve acoustically isolated video-conference pods, gigabit fiber internet, and two broadcast-ready podcast studios equipped with studio condenser microphones. Unlike rigid annual leases, Summit Workspace lets startups and remote teams book private day offices or boardrooms by the hour through our mobile app. Reserve your first flexible corporate pass at summitworkspace.com before Friday and receive fifty percent off your team's initial month of studio access.",
+    "questionText": "What incentive is offered to customers who reserve before Friday?",
+    "options": [
+      "A complimentary studio microphone",
+      "Half off the first month of studio access",
+      "Two free day passes for visiting clients",
+      "Priority access to fifth-floor parking"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nBạn mệt mỏi vì phải nghe các cuộc gọi quan trọng với khách hàng ở những quán cà phê ồn ào? Hãy khám phá Summit Workspace, tọa lạc thuận tiện cách Ga Union chỉ hai dãy nhà. Khu vực tầng năm mới khai trương của chúng tôi có mười hai buồng họp video cách âm hoàn toàn, internet cáp quang tốc độ gigabit và hai phòng thu podcast sẵn sàng phát sóng được trang bị micro thu âm chuyên dụng. Khác với các hợp đồng thuê hằng năm cứng nhắc, Summit Workspace cho phép các công ty khởi nghiệp và nhóm làm việc từ xa đặt văn phòng riêng theo ngày hoặc phòng họp theo giờ thông qua ứng dụng di động. Hãy đặt thẻ doanh nghiệp linh hoạt đầu tiên tại summitworkspace.com trước thứ Sáu để nhận ưu đãi giảm năm mươi phần trăm cho tháng đầu tiên sử dụng phòng thu của nhóm bạn.\n\nCâu hỏi: Ưu đãi nào được dành cho khách hàng đặt trước thứ Sáu?\n(A) Tặng kèm một micro phòng thu miễn phí\n(B) Giảm một nửa chi phí tháng đầu tiên sử dụng phòng thu\n(C) Hai vé ngày miễn phí cho khách đến thăm\n(D) Quyền ưu tiên sử dụng bãi đỗ xe tầng năm",
+    "explanation": "Câu cuối nêu: 'receive fifty percent off your team's initial month of studio access' ('fifty percent off' = giảm một nửa), khớp với (B).",
+    "vocab": [
+      ["initial", "adj", "ban đầu, đầu tiên"],
+      ["reserve", "v", "đặt trước"],
+      ["studio access", "n", "quyền sử dụng phòng thu"]
+    ]
+  },
+  {
+    "id": 95,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following introduction:",
+    "audioScript": "Good morning, everyone, and welcome to the opening keynote of the Global Digital Security Forum. Before our speaker takes the stage, please remember to silence mobile devices and pick up wireless translation headsets at the rear foyer if needed. Today, we are honored to host Priya Nair, Chief Information Security Officer at Horizon Payments. Over the past decade, Ms. Nair led the engineering division that built real-time fraud detection networks protecting over four hundred regional banks across Asia and Europe. This morning, she will share lessons from her team's transition to passwordless authentication and examine how midsize firms can defend against automated phishing attacks. Please join me in welcoming Priya Nair.",
+    "questionText": "What is Priya Nair's current position?",
+    "options": [
+      "Director of a regional banking association",
+      "Chief Information Security Officer at a payments firm",
+      "Lead organizer of the Digital Security Forum",
+      "Software engineer at a European consulting agency"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng tất cả quý vị, chào mừng đến với bài phát biểu khai mạc của Diễn đàn An ninh Số Toàn cầu. Trước khi diễn giả bước lên sân khấu, xin vui lòng tắt chuông thiết bị di động và nhận tai nghe phiên dịch không dây tại tiền sảnh phía sau nếu cần. Hôm nay, chúng tôi vinh dự được đón tiếp bà Priya Nair, Giám đốc An ninh Thông tin tại Horizon Payments. Trong thập kỷ qua, bà Nair đã dẫn dắt bộ phận kỹ thuật xây dựng mạng lưới phát hiện gian lận thời gian thực bảo vệ hơn bốn trăm ngân hàng khu vực trên khắp châu Á và châu Âu. Sáng nay, bà sẽ chia sẻ bài học từ quá trình chuyển đổi sang xác thực không cần mật khẩu của nhóm mình và phân tích cách các doanh nghiệp quy mô vừa có thể phòng chống các cuộc tấn công lừa đảo tự động. Xin mời quý vị cùng chào đón bà Priya Nair.\n\nCâu hỏi: Chức vụ hiện tại của bà Priya Nair là gì?\n(A) Giám đốc một hiệp hội ngân hàng khu vực\n(B) Giám đốc An ninh Thông tin tại một công ty thanh toán\n(C) Trưởng ban tổ chức Diễn đàn An ninh Số\n(D) Kỹ sư phần mềm tại một công ty tư vấn châu Âu",
+    "explanation": "Người giới thiệu nêu rõ chức danh của bà là 'Chief Information Security Officer at Horizon Payments', khớp với (B). (A) là bẫy từ 'four hundred regional banks'.",
+    "vocab": [
+      ["foyer", "n", "tiền sảnh, khu vực sảnh chờ"],
+      ["fraud detection", "n", "phát hiện gian lận"],
+      ["authentication", "n", "xác thực danh tính"]
+    ]
+  },
+  {
+    "id": 96,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following introduction:",
+    "audioScript": "Good morning, everyone, and welcome to the opening keynote of the Global Digital Security Forum. Before our speaker takes the stage, please remember to silence mobile devices and pick up wireless translation headsets at the rear foyer if needed. Today, we are honored to host Priya Nair, Chief Information Security Officer at Horizon Payments. Over the past decade, Ms. Nair led the engineering division that built real-time fraud detection networks protecting over four hundred regional banks across Asia and Europe. This morning, she will share lessons from her team's transition to passwordless authentication and examine how midsize firms can defend against automated phishing attacks. Please join me in welcoming Priya Nair.",
+    "questionText": "What will Ms. Nair primarily discuss in her keynote address?",
+    "options": [
+      "Expanding mobile payment networks into new markets",
+      "Passwordless sign-in systems and phishing defense",
+      "Recruiting cybersecurity talent in Asia and Europe",
+      "Complying with international banking fee regulations"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng tất cả quý vị, chào mừng đến với bài phát biểu khai mạc của Diễn đàn An ninh Số Toàn cầu. Trước khi diễn giả bước lên sân khấu, xin vui lòng tắt chuông thiết bị di động và nhận tai nghe phiên dịch không dây tại tiền sảnh phía sau nếu cần. Hôm nay, chúng tôi vinh dự được đón tiếp bà Priya Nair, Giám đốc An ninh Thông tin tại Horizon Payments. Trong thập kỷ qua, bà Nair đã dẫn dắt bộ phận kỹ thuật xây dựng mạng lưới phát hiện gian lận thời gian thực bảo vệ hơn bốn trăm ngân hàng khu vực trên khắp châu Á và châu Âu. Sáng nay, bà sẽ chia sẻ bài học từ quá trình chuyển đổi sang xác thực không cần mật khẩu của nhóm mình và phân tích cách các doanh nghiệp quy mô vừa có thể phòng chống các cuộc tấn công lừa đảo tự động. Xin mời quý vị cùng chào đón bà Priya Nair.\n\nCâu hỏi: Bà Nair sẽ thảo luận chủ yếu về vấn đề gì trong bài phát biểu chính?\n(A) Mở rộng mạng lưới thanh toán di động sang các thị trường mới\n(B) Hệ thống đăng nhập không mật khẩu và phòng chống tấn công lừa đảo\n(C) Tuyển dụng nhân tài an ninh mạng tại châu Á và châu Âu\n(D) Tuân thủ các quy định về phí ngân hàng quốc tế",
+    "explanation": "Người giới thiệu cho biết sáng nay bà sẽ chia sẻ về 'transition to passwordless authentication' và 'defend against automated phishing attacks', khớp với (B).",
+    "vocab": [
+      ["passwordless", "adj", "không cần dùng mật khẩu"],
+      ["phishing attack", "n", "tấn công lừa đảo đánh cắp thông tin"],
+      ["real-time", "adj", "theo thời gian thực"]
+    ]
+  },
+  {
+    "id": 97,
+    "part": 4,
+    "passageTitle": "Questions 95-97 refer to the following introduction:",
+    "audioScript": "Good morning, everyone, and welcome to the opening keynote of the Global Digital Security Forum. Before our speaker takes the stage, please remember to silence mobile devices and pick up wireless translation headsets at the rear foyer if needed. Today, we are honored to host Priya Nair, Chief Information Security Officer at Horizon Payments. Over the past decade, Ms. Nair led the engineering division that built real-time fraud detection networks protecting over four hundred regional banks across Asia and Europe. This morning, she will share lessons from her team's transition to passwordless authentication and examine how midsize firms can defend against automated phishing attacks. Please join me in welcoming Priya Nair.",
+    "questionText": "Where can attendees collect translation equipment?",
+    "options": [
+      "At the registration counter outside",
+      "At the rear foyer",
+      "Beside the main stage podium",
+      "From Horizon Payments volunteers"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nChào buổi sáng tất cả quý vị, chào mừng đến với bài phát biểu khai mạc của Diễn đàn An ninh Số Toàn cầu. Trước khi diễn giả bước lên sân khấu, xin vui lòng tắt chuông thiết bị di động và nhận tai nghe phiên dịch không dây tại tiền sảnh phía sau nếu cần. Hôm nay, chúng tôi vinh dự được đón tiếp bà Priya Nair, Giám đốc An ninh Thông tin tại Horizon Payments. Trong thập kỷ qua, bà Nair đã dẫn dắt bộ phận kỹ thuật xây dựng mạng lưới phát hiện gian lận thời gian thực bảo vệ hơn bốn trăm ngân hàng khu vực trên khắp châu Á và châu Âu. Sáng nay, bà sẽ chia sẻ bài học từ quá trình chuyển đổi sang xác thực không cần mật khẩu của nhóm mình và phân tích cách các doanh nghiệp quy mô vừa có thể phòng chống các cuộc tấn công lừa đảo tự động. Xin mời quý vị cùng chào đón bà Priya Nair.\n\nCâu hỏi: Người tham dự có thể nhận thiết bị phiên dịch ở đâu?\n(A) Tại quầy đăng ký bên ngoài\n(B) Tại tiền sảnh phía sau\n(C) Bên cạnh bục phát biểu sân khấu chính\n(D) Từ các tình nguyện viên của Horizon Payments",
+    "explanation": "Lời mở đầu nhắc khán giả 'pick up wireless translation headsets at the rear foyer', khớp chính xác với (B).",
+    "vocab": [
+      ["translation headset", "n", "tai nghe phiên dịch"],
+      ["keynote", "n", "bài phát biểu chủ đề chính"],
+      ["midsize firm", "n", "doanh nghiệp quy mô vừa"]
+    ]
+  },
+  {
+    "id": 98,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following voicemail message:",
+    "audioScript": "Hi, Mr. Bennett, this is Sonia from Saffron Grove Catering calling to confirm final logistics for your company's shareholder luncheon this Friday at Meridian Tower. Our executive chef adjusted the appetizer order just as you requested—replacing the smoked salmon flatbreads with wild mushroom tartlets so all passed hors d'oeuvres are nut-free and vegetarian. Because Meridian Tower restricts freight elevator access after ten-thirty a.m., our delivery van will arrive at nine-fifteen sharp to set up the hot chafing stations in the Skyline Suite. Please make sure building security has both our driver's name and vehicle plate on the loading dock roster so we aren't held up at the gate. Call me at extension 408 if any table counts change.",
+    "questionText": "Why was the appetizer menu modified?",
+    "options": [
+      "Smoked salmon became unavailable from the supplier.",
+      "The client wanted meatless and nut-free options.",
+      "The Skyline Suite lacks refrigeration for seafood.",
+      "Fewer shareholders confirmed attendance than expected."
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin chào ông Bennett, tôi là Sonia từ công ty tiệc Saffron Grove Catering gọi để xác nhận công tác hậu cần cuối cùng cho bữa trưa cổ đông của công ty ông vào thứ Sáu này tại Tòa nhà Meridian. Bếp trưởng của chúng tôi đã điều chỉnh đơn món khai vị đúng như ông yêu cầu—thay bánh mì dẹt cá hồi xông khói bằng bánh tart nấm rừng để toàn bộ các món khai vị bưng tay đều không chứa hạt và ăn chay được. Vì Tòa nhà Meridian hạn chế sử dụng thang máy chở hàng sau mười giờ ba mươi sáng, xe tải giao hàng của chúng tôi sẽ đến đúng chín giờ mười lăm để lắp đặt các quầy giữ nóng thức ăn tại Phòng Skyline. Vui lòng đảm bảo bộ phận an ninh tòa nhà có cả tên tài xế lẫn biển số xe của chúng tôi trong danh sách khu bốc dỡ hàng để chúng tôi không bị giữ lại ở cổng. Hãy gọi cho tôi theo máy lẻ 408 nếu số lượng bàn có bất kỳ thay đổi nào.\n\nCâu hỏi: Tại sao thực đơn món khai vị lại được điều chỉnh?\n(A) Cá hồi xông khói bị hết hàng từ nhà cung cấp.\n(B) Khách hàng muốn các món không thịt và không chứa hạt.\n(C) Phòng Skyline thiếu tủ làm lạnh cho hải sản.\n(D) Ít cổ đông xác nhận tham dự hơn dự kiến.",
+    "explanation": "Sonia nói đã thay cá hồi bằng bánh tart nấm theo yêu cầu của ông Bennett 'so all passed hors d'oeuvres are nut-free and vegetarian', khớp với (B).",
+    "vocab": [
+      ["appetizer", "n", "món khai vị"],
+      ["hors d'oeuvres", "n", "món ăn nhẹ khai vị trước bữa chính"],
+      ["vegetarian", "adj", "chay, không thịt cá"]
+    ]
+  },
+  {
+    "id": 99,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following voicemail message:",
+    "audioScript": "Hi, Mr. Bennett, this is Sonia from Saffron Grove Catering calling to confirm final logistics for your company's shareholder luncheon this Friday at Meridian Tower. Our executive chef adjusted the appetizer order just as you requested—replacing the smoked salmon flatbreads with wild mushroom tartlets so all passed hors d'oeuvres are nut-free and vegetarian. Because Meridian Tower restricts freight elevator access after ten-thirty a.m., our delivery van will arrive at nine-fifteen sharp to set up the hot chafing stations in the Skyline Suite. Please make sure building security has both our driver's name and vehicle plate on the loading dock roster so we aren't held up at the gate. Call me at extension 408 if any table counts change.",
+    "questionText": "Why is the catering team arriving at nine-fifteen a.m.?",
+    "options": [
+      "The shareholder luncheon begins at ten o'clock.",
+      "Building security locks the main entrance at ten-thirty.",
+      "Freight elevator use is restricted later in the morning.",
+      "Hot food stations require two hours to assemble."
+    ],
+    "correct": "C",
+    "translation": "Bản dịch bài nói:\nXin chào ông Bennett, tôi là Sonia từ công ty tiệc Saffron Grove Catering gọi để xác nhận công tác hậu cần cuối cùng cho bữa trưa cổ đông của công ty ông vào thứ Sáu này tại Tòa nhà Meridian. Bếp trưởng của chúng tôi đã điều chỉnh đơn món khai vị đúng như ông yêu cầu—thay bánh mì dẹt cá hồi xông khói bằng bánh tart nấm rừng để toàn bộ các món khai vị bưng tay đều không chứa hạt và ăn chay được. Vì Tòa nhà Meridian hạn chế sử dụng thang máy chở hàng sau mười giờ ba mươi sáng, xe tải giao hàng của chúng tôi sẽ đến đúng chín giờ mười lăm để lắp đặt các quầy giữ nóng thức ăn tại Phòng Skyline. Vui lòng đảm bảo bộ phận an ninh tòa nhà có cả tên tài xế lẫn biển số xe của chúng tôi trong danh sách khu bốc dỡ hàng để chúng tôi không bị giữ lại ở cổng. Hãy gọi cho tôi theo máy lẻ 408 nếu số lượng bàn có bất kỳ thay đổi nào.\n\nCâu hỏi: Tại sao đội phục vụ tiệc lại đến vào lúc chín giờ mười lăm sáng?\n(A) Bữa trưa cổ đông bắt đầu lúc mười giờ.\n(B) An ninh tòa nhà khóa lối vào chính lúc mười giờ ba mươi.\n(C) Việc sử dụng thang máy chở hàng bị hạn chế vào cuối buổi sáng.\n(D) Các quầy thức ăn nóng cần hai tiếng để lắp đặt.",
+    "explanation": "Sonia giải thích: 'Because Meridian Tower restricts freight elevator access after ten-thirty a.m., our delivery van will arrive at nine-fifteen sharp', khớp với (C).",
+    "vocab": [
+      ["shareholder luncheon", "n", "tiệc trưa dành cho cổ đông"],
+      ["freight elevator", "n", "thang máy vận chuyển hàng hóa"],
+      ["chafing station", "n", "quầy khay hâm nóng thức ăn"]
+    ]
+  },
+  {
+    "id": 100,
+    "part": 4,
+    "passageTitle": "Questions 98-100 refer to the following voicemail message:",
+    "audioScript": "Hi, Mr. Bennett, this is Sonia from Saffron Grove Catering calling to confirm final logistics for your company's shareholder luncheon this Friday at Meridian Tower. Our executive chef adjusted the appetizer order just as you requested—replacing the smoked salmon flatbreads with wild mushroom tartlets so all passed hors d'oeuvres are nut-free and vegetarian. Because Meridian Tower restricts freight elevator access after ten-thirty a.m., our delivery van will arrive at nine-fifteen sharp to set up the hot chafing stations in the Skyline Suite. Please make sure building security has both our driver's name and vehicle plate on the loading dock roster so we aren't held up at the gate. Call me at extension 408 if any table counts change.",
+    "questionText": "What does Sonia ask Mr. Bennett to verify with building security?",
+    "options": [
+      "Whether parking fees for delivery vans are waived",
+      "Whether the driver and vehicle details are on the entry list",
+      "Whether the Skyline Suite tables are already arranged",
+      "Whether catering staff need temporary visitor badges"
+    ],
+    "correct": "B",
+    "translation": "Bản dịch bài nói:\nXin chào ông Bennett, tôi là Sonia từ công ty tiệc Saffron Grove Catering gọi để xác nhận công tác hậu cần cuối cùng cho bữa trưa cổ đông của công ty ông vào thứ Sáu này tại Tòa nhà Meridian. Bếp trưởng của chúng tôi đã điều chỉnh đơn món khai vị đúng như ông yêu cầu—thay bánh mì dẹt cá hồi xông khói bằng bánh tart nấm rừng để toàn bộ các món khai vị bưng tay đều không chứa hạt và ăn chay được. Vì Tòa nhà Meridian hạn chế sử dụng thang máy chở hàng sau mười giờ ba mươi sáng, xe tải giao hàng của chúng tôi sẽ đến đúng chín giờ mười lăm để lắp đặt các quầy giữ nóng thức ăn tại Phòng Skyline. Vui lòng đảm bảo bộ phận an ninh tòa nhà có cả tên tài xế lẫn biển số xe của chúng tôi trong danh sách khu bốc dỡ hàng để chúng tôi không bị giữ lại ở cổng. Hãy gọi cho tôi theo máy lẻ 408 nếu số lượng bàn có bất kỳ thay đổi nào.\n\nCâu hỏi: Sonia yêu cầu ông Bennett kiểm tra xác nhận điều gì với an ninh tòa nhà?\n(A) Liệu phí đỗ xe cho xe tải giao hàng có được miễn không\n(B) Liệu thông tin tài xế và xe đã có trong danh sách ra vào chưa\n(C) Liệu bàn tiệc trong Phòng Skyline đã được kê sẵn chưa\n(D) Liệu nhân viên tiệc có cần thẻ khách tạm thời không",
+    "explanation": "Sonia dặn: 'Please make sure building security has both our driver's name and vehicle plate on the loading dock roster so we aren't held up at the gate', khớp với (B).",
+    "vocab": [
+      ["vehicle plate", "n", "biển số xe"],
+      ["roster", "n", "danh sách đăng ký, phân công"],
+      ["held up", "phr", "bị giữ lại, làm chậm trễ"]
+    ]
+  }
+]

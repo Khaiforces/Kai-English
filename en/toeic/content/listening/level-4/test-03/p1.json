@@ -1,0 +1,140 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "imageType": "pharmacist_checking_medicine",
+    "imageUrl": "listening/images/lv4-test-03/part1/q1.jpg",
+    "imageCaption": "Nữ dược sĩ mặc áo blouse trắng đang kiểm tra các lọ thuốc trên kệ trong hiệu thuốc.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A pharmacist in a white lab coat is inspecting a bottle of medication near the shelves.",
+      "Several customers are lining up in front of a pharmacy counter to pick up prescriptions.",
+      "Prescription bottles are being boxed up inside a darkened storage warehouse.",
+      "A laboratory technician is pouring liquid chemicals into a glass beaker."
+    ],
+    "correct": "A",
+    "translation": "(A) Một nữ dược sĩ mặc áo blouse trắng đang kiểm tra một lọ thuốc gần các kệ hàng.\n(B) Một vài khách hàng đang xếp hàng trước quầy thuốc để nhận đơn thuốc.\n(C) Các lọ thuốc kê đơn đang được đóng thùng bên trong một nhà kho tối đèn.\n(D) Một kỹ thuật viên phòng thí nghiệm đang rót hóa chất lỏng vào cốc thủy tinh.",
+    "explanation": "Phương án (A) mô tả chính xác hành động và trang phục của nữ dược sĩ đang kiểm tra lọ thuốc bên cạnh kệ trong hiệu thuốc. Phương án (B) là bẫy suy diễn bối cảnh hiệu thuốc khi thêm khách hàng xếp hàng dù ảnh chỉ có một dược sĩ. Phương án (C) sai bối cảnh (nhà kho tối) và sai hành động (đóng thùng). Phương án (D) bẫy liên tưởng từ chiếc áo blouse trắng sang kỹ thuật viên rót hóa chất vào cốc thí nghiệm.",
+    "vocab": [
+      ["pharmacist", "n", "dược sĩ"],
+      ["lab coat", "n", "áo blouse phòng thí nghiệm / y tế"],
+      ["inspect", "v", "kiểm tra kỹ lưỡng"],
+      ["prescription", "n", "đơn thuốc kê toa"]
+    ]
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "imageType": "warehouse_barcode_scanning",
+    "imageUrl": "listening/images/lv4-test-03/part1/q2.jpg",
+    "imageCaption": "Hai nhân viên kho mặc áo gile bảo hộ đang quét mã vạch các thùng carton xếp trên pallet.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Cartons stacked on wooden pallets are being scanned by workers in safety vests.",
+      "Two delivery drivers are unloading wooden crates from the back of a cargo van.",
+      "A forklift operator is hoisting shipping containers onto an overhead steel rack.",
+      "Employees are sealing empty cardboard boxes with clear packing tape on a conveyor."
+    ],
+    "correct": "A",
+    "translation": "(A) Các thùng carton xếp trên pallet gỗ đang được những nhân viên mặc áo gile bảo hộ quét mã.\n(B) Hai tài xế giao hàng đang dỡ các thùng gỗ từ phía sau một xe tải chở hàng.\n(C) Một người lái xe nâng đang cẩu các container vận chuyển lên giá thép trên cao.\n(D) Các nhân viên đang dán kín các hộp bìa cứng rỗng bằng băng keo trong trên băng chuyền.",
+    "explanation": "Phương án (A) dùng cấu trúc bị động tiếp diễn ('are being scanned') để mô tả chính xác việc hai nhân viên mặc áo gile bảo hộ đang quét mã vạch các thùng carton trên pallet gỗ. Phương án (B) sai đối tượng và phương tiện (xe tải giao hàng, thùng gỗ). Phương án (C) sai thiết bị và vật thể (xe nâng, container). Phương án (D) sai hành động (dán băng keo hộp rỗng trên băng chuyền).",
+    "vocab": [
+      ["pallet", "n", "kệ gỗ/nhựa kê hàng"],
+      ["safety vest", "n", "áo gile bảo hộ"],
+      ["barcode", "n", "mã vạch"],
+      ["cargo van", "n", "xe tải chở hàng cỡ nhỏ"]
+    ]
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "imageType": "boardroom_chart_presentation",
+    "imageUrl": "listening/images/lv4-test-03/part1/q3.jpg",
+    "imageCaption": "Người đàn ông mặc vest đang thuyết trình biểu đồ trên màn hình lớn trước nhóm đồng nghiệp ngồi quanh bàn họp.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Audience members are applauding a speaker standing at an outdoor podium.",
+      "A presenter in a suit is gesturing toward a chart displayed on a large screen.",
+      "Colleagues are rearranging folding chairs in an empty conference hall.",
+      "A technician is mounting a flat-panel monitor onto a brick wall."
+    ],
+    "correct": "B",
+    "translation": "(A) Các khán giả đang vỗ tay tán thưởng một diễn giả đứng tại bục phát biểu ngoài trời.\n(B) Một người thuyết trình mặc vest đang chỉ tay hướng về biểu đồ hiển thị trên màn hình lớn.\n(C) Các đồng nghiệp đang sắp xếp lại những chiếc ghế gấp trong một hội trường trống.\n(D) Một kỹ thuật viên đang gắn màn hình phẳng lên một bức tường gạch.",
+    "explanation": "Phương án (B) diễn đạt chuẩn xác hình ảnh người đàn ông mặc vest đang trình bày biểu đồ trên màn hình lớn trước các đồng nghiệp quanh bàn họp. Phương án (A) bẫy bối cảnh thuyết trình nhưng sai địa điểm ('outdoor podium' - ngoài trời) và hành động (vỗ tay). Phương án (C) sai vì mọi người đang ngồi họp chứ không dọn ghế gấp trong phòng trống. Phương án (D) sai hành động khi biến màn hình trình chiếu thành việc lắp đặt thiết bị.",
+    "vocab": [
+      ["presenter", "n", "người thuyết trình"],
+      ["gesture", "v", "ra hiệu, chỉ tay minh họa"],
+      ["conference hall", "n", "hội trường hội nghị"],
+      ["mount", "v", "gắn, lắp đặt cố định"]
+    ]
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "imageType": "maintenance_ceiling_light",
+    "imageUrl": "listening/images/lv4-test-03/part1/q4.jpg",
+    "imageCaption": "Nhân viên bảo trì đứng trên thang chữ A đang thay bóng đèn trần tại hành lang văn phòng.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A maintenance worker is standing on a stepladder to replace an overhead light fixture.",
+      "An electrician is kneeling on the hallway carpet to repair a wall outlet.",
+      "A janitor is mopping a freshly waxed tile floor beside an elevator.",
+      "An office worker is hanging framed certificates along a corridor wall."
+    ],
+    "correct": "A",
+    "translation": "(A) Một nhân viên bảo trì đang đứng trên thang chữ A để thay bộ đèn chiếu sáng trên trần.\n(B) Một thợ điện đang quỳ trên thảm hành lang để sửa ổ cắm gắn tường.\n(C) Một nhân viên tạp vụ đang lau sàn gạch mới đánh bóng cạnh thang máy.\n(D) Một nhân viên văn phòng đang treo các bằng khen đóng khung dọc theo tường hành lang.",
+    "explanation": "Phương án (A) miêu tả đúng tư thế ('standing on a stepladder') và công việc ('replace an overhead light fixture' - thay đèn trần) trong hành lang văn phòng. Phương án (B) bẫy từ khóa liên quan đến điện nhưng sai tư thế (quỳ dưới sàn) và vị trí (ổ cắm tường). Phương án (C) và (D) bẫy bối cảnh hành lang văn phòng nhưng sai hoàn toàn người và hành động.",
+    "vocab": [
+      ["stepladder", "n", "thang chữ A"],
+      ["light fixture", "n", "bộ đèn chiếu sáng"],
+      ["overhead", "adj", "ở phía trên đầu, trên trần"],
+      ["corridor", "n", "hành lang"]
+    ]
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "imageType": "chef_plating_dish",
+    "imageUrl": "listening/images/lv4-test-03/part1/q5.jpg",
+    "imageCaption": "Nữ đầu bếp đang trang trí đĩa thức ăn trên quầy inox trong bếp nhà hàng.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "A diner is cutting a steak at a candlelit table in a crowded restaurant.",
+      "A server is clearing soiled dishes from a stainless-steel dining cart.",
+      "A female chef is garnishing a plated dish on a stainless-steel kitchen counter.",
+      "A baker is kneading bread dough inside a wooden mixing bowl."
+    ],
+    "correct": "C",
+    "translation": "(A) Một thực khách đang cắt bít tết tại bàn ăn thắp nến trong một nhà hàng đông đúc.\n(B) Một nhân viên phục vụ đang dọn bát đĩa bẩn khỏi xe đẩy ăn bằng inox.\n(C) Một nữ đầu bếp đang trang trí một đĩa thức ăn trên quầy bếp bằng thép không gỉ.\n(D) Một thợ làm bánh đang nhào bột mì bên trong một chiếc tô trộn bằng gỗ.",
+    "explanation": "Phương án (C) mô tả chính xác nữ đầu bếp đang trang trí ('garnishing') món ăn đã bày sẵn trên đĩa ('a plated dish') tại quầy bếp inox. Phương án (A) nhầm sang khách ăn tại khu vực bàn ăn. Phương án (B) dùng bẫy chất liệu 'stainless-steel' nhưng sai vai trò (nhân viên dọn đĩa bẩn). Phương án (D) sai loại đồ ăn và dụng cụ (nhào bột bánh mì trong tô gỗ).",
+    "vocab": [
+      ["garnish", "v", "trang trí món ăn"],
+      ["stainless steel", "n", "thép không gỉ (inox)"],
+      ["counter", "n", "quầy chế biến, mặt bàn bếp"],
+      ["soiled", "adj", "bẩn, đã qua sử dụng"]
+    ]
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "imageType": "cafe_patio_tables",
+    "imageUrl": "listening/images/lv4-test-03/part1/q6.jpg",
+    "imageCaption": "Những chiếc bàn tròn và ghế ngoài trời được xếp gọn dưới những chiếc ô che nắng lớn, không có người.",
+    "questionText": "Look at the picture and choose the statement that best describes it.",
+    "options": [
+      "Patio chairs have been arranged neatly around round tables under large umbrellas.",
+      "Patrons are sipping beverages while seated at the outdoor tables.",
+      "Waitstaff are wiping down outdoor tabletops before the morning rush.",
+      "Several umbrellas are being folded up along a cobblestone walkway."
+    ],
+    "correct": "A",
+    "translation": "(A) Những chiếc ghế ngoài trời đã được sắp xếp gọn gàng quanh các bàn tròn dưới những chiếc ô lớn.\n(B) Thực khách đang nhâm nhi đồ uống khi ngồi tại các bàn ngoài trời.\n(C) Nhân viên phục vụ đang lau sạch mặt bàn ngoài trời trước giờ cao điểm buổi sáng.\n(D) Nhiều chiếc ô đang được gấp lại dọc theo một lối đi lát đá cuội.",
+    "explanation": "Phương án (A) dùng cấu trúc hiện tại hoàn thành bị động ('have been arranged') để miêu tả đúng trạng thái không có người của bàn tròn và ghế xếp gọn dưới tán ô lớn ngoài trời. Phương án (B), (C) và (D) đều chứa các hành động tiếp diễn ('are sipping', 'are wiping', 'are being folded') làm bẫy kinh điển của Part 1 cho bức ảnh không có người.",
+    "vocab": [
+      ["patio", "n", "sân hiên ngoài trời"],
+      ["patron", "n", "khách hàng quen, thực khách"],
+      ["fold up", "v", "gấp lại"],
+      ["tabletop", "n", "mặt bàn"]
+    ]
+  }
+]

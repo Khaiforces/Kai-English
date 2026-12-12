@@ -1,0 +1,477 @@
+[
+  {
+    "id": 7,
+    "part": 2,
+    "questionScript": "Who is leading the morning briefing on the new mortgage rates?",
+    "questionVi": "Ai sẽ chủ trì buổi họp ngắn buổi sáng về lãi suất thế chấp mới?",
+    "options": [
+      "The regional lending director will cover that.",
+      "Yes, interest rates dropped slightly last quarter.",
+      "In the main branch conference room at nine."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Ai sẽ chủ trì buổi họp ngắn buổi sáng về lãi suất thế chấp mới?\n(A) Giám đốc tín dụng khu vực sẽ phụ trách phần đó.\n(B) Vâng, lãi suất đã giảm nhẹ vào quý trước.\n(C) Tại phòng họp chi nhánh chính lúc chín giờ.",
+    "explanation": "Câu hỏi 'Who' yêu cầu xác định người chủ trì nên phương án (A) nêu rõ chức danh giám đốc tín dụng khu vực và dùng động từ 'cover' (phụ trách) là đáp án chính xác. Phương án (B) mắc bẫy trả lời 'Yes' cho câu hỏi có từ để hỏi Wh- và liên tưởng từ 'rates'. Phương án (C) trả lời địa điểm và thời gian thay vì con người.",
+    "vocab": [
+      ["briefing", "n", "buổi họp giao ban ngắn"],
+      ["mortgage rate", "n", "lãi suất vay thế chấp"],
+      ["lending director", "n", "giám đốc mảng cho vay/tín dụng"]
+    ]
+  },
+  {
+    "id": 8,
+    "part": 2,
+    "questionScript": "Has the safety inspector signed off on the steel scaffolding yet?",
+    "questionVi": "Thanh tra an toàn đã ký duyệt hệ thống giàn giáo thép chưa?",
+    "options": [
+      "The steel prices increased twice this year.",
+      "She's still reviewing the load-bearing calculations.",
+      "Please sign the visitor log at the front gate."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Thanh tra an toàn đã ký duyệt hệ thống giàn giáo thép chưa?\n(A) Giá thép đã tăng hai lần trong năm nay.\n(B) Cô ấy vẫn đang xem xét các số liệu tính toán chịu tải.\n(C) Vui lòng ký vào sổ khách ra vào ở cổng chính.",
+    "explanation": "Đây là câu trả lời gián tiếp điển hình ở trình độ 700–800: phương án (B) ngụ ý 'chưa ký duyệt' vì nữ thanh tra vẫn đang kiểm tra các phép tính chịu lực ('load-bearing calculations'). Phương án (A) lặp lại từ 'steel' nhưng sai trọng tâm. Phương án (C) bẫy từ 'sign' (ký tên vào sổ khách vs 'sign off on' là ký phê duyệt).",
+    "vocab": [
+      ["sign off on", "phr", "ký duyệt, phê chuẩn chính thức"],
+      ["load-bearing", "adj", "chịu tải, chịu lực"],
+      ["inspector", "n", "thanh tra viên"]
+    ]
+  },
+  {
+    "id": 9,
+    "part": 2,
+    "questionScript": "Why did the downtown flagship store extend its weekend hours?",
+    "questionVi": "Tại sao cửa hàng chủ lực ở trung tâm lại kéo dài giờ mở cửa cuối tuần?",
+    "options": [
+      "No, it was closed for window repairs.",
+      "To accommodate the spring clearance crowds.",
+      "About two blocks from the subway station."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Tại sao cửa hàng chủ lực ở trung tâm lại kéo dài giờ mở cửa cuối tuần?\n(A) Không, nơi đó đã đóng cửa để sửa kính cửa sổ.\n(B) Để phục vụ lượng khách đông đảo dịp xả hàng mùa xuân.\n(C) Cách ga tàu điện ngầm khoảng hai dãy nhà.",
+    "explanation": "Câu hỏi 'Why' được đáp lại chuẩn xác bằng cụm chỉ mục đích 'To + V' ở phương án (B) nhằm giải thích lý do mở thêm giờ phục vụ khách mua sắm đợt xả kho. Phương án (A) sai vì dùng 'No' cho câu hỏi 'Why'. Phương án (C) trả lời câu hỏi 'Where' bằng khoảng cách địa lý.",
+    "vocab": [
+      ["flagship store", "n", "cửa hàng chủ lực tiêu biểu"],
+      ["accommodate", "v", "đáp ứng, phục vụ đủ cho"],
+      ["clearance", "n", "đợt bán xả hàng tồn"]
+    ]
+  },
+  {
+    "id": 10,
+    "part": 2,
+    "questionScript": "Where should I store the spare moisture sensors for Greenhouse Three?",
+    "questionVi": "Tôi nên cất các cảm biến độ ẩm dự phòng cho Nhà kính số Ba ở đâu?",
+    "options": [
+      "On the top shelf of the climate-control cabinet.",
+      "Actually, the humidity level looks ideal today.",
+      "They were delivered before the afternoon storm."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Tôi nên cất các cảm biến độ ẩm dự phòng cho Nhà kính số Ba ở đâu?\n(A) Trên kệ cao nhất của tủ thiết bị kiểm soát khí hậu.\n(B) Thực ra độ ẩm hôm nay trông rất lý tưởng.\n(C) Chúng đã được giao trước cơn bão buổi chiều.",
+    "explanation": "Câu hỏi 'Where' hỏi vị trí cất giữ được trả lời trực tiếp bằng cụm giới từ chỉ nơi chốn ở phương án (A). Phương án (B) liên tưởng từ 'moisture' sang 'humidity level' nhưng không chỉ chỗ cất. Phương án (C) trả lời thời điểm giao hàng thay vì địa điểm.",
+    "vocab": [
+      ["moisture sensor", "n", "cảm biến độ ẩm"],
+      ["climate-control", "adj", "điều khiển/kiểm soát khí hậu"],
+      ["cabinet", "n", "tủ đựng đồ, tủ thiết bị"]
+    ]
+  },
+  {
+    "id": 11,
+    "part": 2,
+    "questionScript": "Could you check whether the studio microphone cables have been tested?",
+    "questionVi": "Bạn kiểm tra xem dây cáp micro trong phòng thu đã được thử nghiệm chưa nhé?",
+    "options": [
+      "The concert hall seats five hundred guests.",
+      "Sure, I'll run a quick sound check right now.",
+      "It costs forty dollars per hour to rent."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Bạn kiểm tra xem dây cáp micro trong phòng thu đã được thử nghiệm chưa nhé?\n(A) Phòng hòa nhạc có sức chứa năm trăm khách.\n(B) Chắc chắn rồi, tôi sẽ kiểm tra âm thanh nhanh ngay bây giờ.\n(C) Chi phí thuê là bốn mươi đô la mỗi giờ.",
+    "explanation": "Câu yêu cầu lịch sự 'Could you check...' được phản hồi bằng sự đồng ý kèm hành động cụ thể ở phương án (B) ('run a quick sound check'). Phương án (A) sai ngữ cảnh sang sức chứa hội trường. Phương án (C) trả lời giá thuê thay vì nhận lời kiểm tra.",
+    "vocab": [
+      ["sound check", "n", "việc kiểm tra chất lượng âm thanh"],
+      ["cable", "n", "dây cáp"],
+      ["whether", "conj", "liệu rằng, xem có... hay không"]
+    ]
+  },
+  {
+    "id": 12,
+    "part": 2,
+    "questionScript": "When are the conference keynote slides supposed to be uploaded?",
+    "questionVi": "Khi nào các trang trình chiếu cho bài phát biểu chính của hội nghị phải được tải lên?",
+    "options": [
+      "The auditorium projector was replaced yesterday.",
+      "We uploaded the budget spreadsheet twice.",
+      "By noon on Friday so tech support can test them."
+    ],
+    "correct": "C",
+    "translation": "Hỏi: Khi nào các trang trình chiếu cho bài phát biểu chính của hội nghị phải được tải lên?\n(A) Máy chiếu của khán phòng đã được thay mới hôm qua.\n(B) Chúng tôi đã tải bảng tính ngân sách lên hai lần rồi.\n(C) Trước trưa thứ Sáu để bộ phận hỗ trợ kỹ thuật kịp kiểm tra.",
+    "explanation": "Câu hỏi 'When' được trả lời đúng bằng mốc hạn chót 'By noon on Friday' kèm lý do hợp lý ở phương án (C). Phương án (A) nói về việc thay máy chiếu ở quá khứ. Phương án (B) lặp lại động từ 'uploaded' nhưng lại nói về bảng tính ngân sách.",
+    "vocab": [
+      ["keynote", "adj", "chính, chủ đạo (bài phát biểu)"],
+      ["be supposed to", "phr", "được yêu cầu, dự kiến phải"],
+      ["tech support", "n", "bộ phận hỗ trợ kỹ thuật"]
+    ]
+  },
+  {
+    "id": 13,
+    "part": 2,
+    "questionScript": "Should we process the commercial loan application today or wait for the tax returns?",
+    "questionVi": "Chúng ta nên xử lý hồ sơ vay thương mại hôm nay hay đợi tờ khai thuế?",
+    "options": [
+      "Let's hold off until we receive the verified tax records.",
+      "The return flight departs from Terminal Two.",
+      "Yes, the loan officer works on the second floor."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Chúng ta nên xử lý hồ sơ vay thương mại hôm nay hay đợi tờ khai thuế?\n(A) Hãy tạm hoãn cho đến khi chúng ta nhận được hồ sơ thuế đã xác minh.\n(B) Chuyến bay khứ hồi khởi hành từ Nhà ga số Hai.\n(C) Vâng, nhân viên tín dụng làm việc ở tầng hai.",
+    "explanation": "Câu hỏi lựa chọn 'or' được trả lời rõ ràng ở phương án (A) khi chọn vế thứ hai bằng cụm từ đồng nghĩa 'hold off until we receive...' (tạm đợi cho đến khi nhận được...). Phương án (B) bẫy từ 'return' (tax returns: tờ khai thuế vs return flight: chuyến bay khứ hồi). Phương án (C) dùng 'Yes' sai cho câu hỏi lựa chọn.",
+    "vocab": [
+      ["commercial loan", "n", "khoản vay thương mại"],
+      ["tax return", "n", "tờ khai quyết toán thuế"],
+      ["hold off", "phr", "tạm hoãn, chần chừ chưa làm"]
+    ]
+  },
+  {
+    "id": 14,
+    "part": 2,
+    "questionScript": "Don't we need a separate permit for overnight crane operation?",
+    "questionVi": "Chẳng phải chúng ta cần một giấy phép riêng cho việc vận hành cần cẩu ban đêm sao?",
+    "options": [
+      "The municipal office already issued one last week.",
+      "Cranes are usually parked near the south perimeter.",
+      "No, the night shift ended at six this morning."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Chẳng phải chúng ta cần một giấy phép riêng cho việc vận hành cần cẩu ban đêm sao?\n(A) Văn phòng thành phố đã cấp một giấy phép từ tuần trước rồi.\n(B) Cần cẩu thường được đỗ gần chu vi phía nam.\n(C) Không, ca đêm đã kết thúc lúc sáu giờ sáng nay.",
+    "explanation": "Với câu hỏi phủ định 'Don't we need...', phương án (A) phản hồi gián tiếp rất tự nhiên: xác nhận là có cần và đã được cơ quan thành phố cấp ('issued one') từ tuần trước rồi. Phương án (B) lặp từ 'crane' để bẫy sang vị trí đỗ xe. Phương án (C) đánh lạc hướng bằng từ 'night' nối với 'overnight'.",
+    "vocab": [
+      ["permit", "n", "giấy phép"],
+      ["crane operation", "n", "việc vận hành cần cẩu"],
+      ["municipal", "adj", "thuộc chính quyền thành phố/đô thị"]
+    ]
+  },
+  {
+    "id": 15,
+    "part": 2,
+    "questionScript": "How did shoppers respond to the self-checkout kiosks we installed?",
+    "questionVi": "Người mua sắm phản ứng thế nào với các quầy tự thanh toán mà chúng ta đã lắp đặt?",
+    "options": [
+      "I checked out two books from the library.",
+      "Queue times dropped noticeably during peak hours.",
+      "Installation took almost three afternoons."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Người mua sắm phản ứng thế nào với các quầy tự thanh toán mà chúng ta đã lắp đặt?\n(A) Tôi đã mượn hai cuốn sách từ thư viện.\n(B) Thời gian xếp hàng giảm rõ rệt vào giờ cao điểm.\n(C) Việc lắp đặt mất gần ba buổi chiều.",
+    "explanation": "Phương án (B) trả lời gián tiếp hiệu quả và sự đón nhận tích cực đối với quầy tự thanh toán bằng kết quả thực tế: thời gian chờ giảm mạnh giờ cao điểm. Phương án (A) bẫy cụm 'checked out' (thanh toán hàng vs mượn sách thư viện). Phương án (C) bẫy gần âm/cùng gốc từ 'installed' – 'installation' nhưng lại nói về thời gian thi công.",
+    "vocab": [
+      ["self-checkout kiosk", "n", "quầy tự thanh toán"],
+      ["queue time", "n", "thời gian xếp hàng chờ"],
+      ["peak hours", "n", "giờ cao điểm"]
+    ]
+  },
+  {
+    "id": 16,
+    "part": 2,
+    "questionScript": "Why don't we switch the irrigation schedule to early morning?",
+    "questionVi": "Sao chúng ta không chuyển lịch tưới tiêu sang sáng sớm nhỉ?",
+    "options": [
+      "Because the water pump was repaired yesterday.",
+      "That would cut evaporation losses significantly.",
+      "The morning train arrives slightly behind schedule."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Sao chúng ta không chuyển lịch tưới tiêu sang sáng sớm nhỉ?\n(A) Bởi vì máy bơm nước đã được sửa hôm qua.\n(B) Điều đó sẽ giúp giảm đáng kể lượng nước thất thoát do bay hơi.\n(C) Chuyến tàu buổi sáng đến trễ hơn lịch một chút.",
+    "explanation": "Cấu trúc 'Why don't we...' là lời đề xuất chứ không hỏi nguyên nhân, nên phương án (B) tán thành đề xuất bằng cách nêu lợi ích ('giảm thất thoát bay hơi') là đáp án chuẩn xác. Phương án (A) mắc bẫy trả lời 'Because...' như câu hỏi nguyên nhân. Phương án (C) lặp lại hai từ 'morning' và 'schedule' sai ngữ cảnh.",
+    "vocab": [
+      ["irrigation", "n", "hệ thống/việc tưới tiêu"],
+      ["evaporation loss", "n", "hao hụt do bay hơi"],
+      ["significantly", "adv", "một cách đáng kể"]
+    ]
+  },
+  {
+    "id": 17,
+    "part": 2,
+    "questionScript": "This new podcast episode still has noticeable background hiss, doesn't it?",
+    "questionVi": "Tập podcast mới này vẫn còn tiếng rè nền khá rõ phải không?",
+    "options": [
+      "Let me apply a noise-reduction filter before exporting.",
+      "His microphone is sitting inside the travel case.",
+      "Over ten thousand listeners downloaded last week's show."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Tập podcast mới này vẫn còn tiếng rè nền khá rõ phải không?\n(A) Để tôi áp dụng bộ lọc khử nhiễu trước khi xuất tệp.\n(B) Micro của anh ấy đang nằm trong hộp đựng mang đi.\n(C) Hơn mười nghìn thính giả đã tải chương trình tuần trước.",
+    "explanation": "Câu hỏi đuôi dạng nhận xét về lỗi âm thanh được phản hồi bằng giải pháp khắc phục ngay ở phương án (A). Phương án (B) bẫy đồng âm giữa 'hiss' (tiếng xì, tiếng rè) và 'his' (của anh ấy). Phương án (C) nói về lượt tải tập tuần trước, không xử lý vấn đề âm thanh.",
+    "vocab": [
+      ["background hiss", "n", "tiếng xì/rè nền"],
+      ["noise-reduction filter", "n", "bộ lọc giảm nhiễu"],
+      ["export", "v", "xuất tệp (âm thanh/dữ liệu)"]
+    ]
+  },
+  {
+    "id": 18,
+    "part": 2,
+    "questionScript": "Which breakout room was assigned to the fintech security panel?",
+    "questionVi": "Phòng thảo luận nhóm nào đã được phân cho tọa đàm về bảo mật công nghệ tài chính?",
+    "options": [
+      "The panel discussion begins right after lunch.",
+      "All attendees received digital security badges.",
+      "Room 402, right across from the registration desk."
+    ],
+    "correct": "C",
+    "translation": "Hỏi: Phòng thảo luận nhóm nào đã được phân cho tọa đàm về bảo mật công nghệ tài chính?\n(A) Phiên tọa đàm bắt đầu ngay sau bữa trưa.\n(B) Tất cả đại biểu đều đã nhận thẻ an ninh điện tử.\n(C) Phòng 402, ngay đối diện quầy đăng ký.",
+    "explanation": "Câu hỏi 'Which breakout room' hỏi tên/vị trí phòng nên phương án (C) nêu cụ thể số phòng và chỉ dẫn vị trí là chính xác. Phương án (A) trả lời thời gian thay vì địa điểm và lặp từ 'panel'. Phương án (B) lặp lại từ 'security' nhưng nói về thẻ đeo đại biểu.",
+    "vocab": [
+      ["breakout room", "n", "phòng thảo luận nhóm nhỏ"],
+      ["panel", "n", "nhóm diễn giả/phiên tọa đàm"],
+      ["registration desk", "n", "quầy đăng ký"]
+    ]
+  },
+  {
+    "id": 19,
+    "part": 2,
+    "questionScript": "Do you know how long it takes to calibrate the drone's thermal camera?",
+    "questionVi": "Bạn có biết mất bao lâu để hiệu chuẩn camera nhiệt của máy bay không người lái không?",
+    "options": [
+      "I think the flight manual is saved in our shared drive.",
+      "Yes, we purchased two agricultural drones last month.",
+      "About fifteen minutes if the weather is calm."
+    ],
+    "correct": "C",
+    "translation": "Hỏi: Bạn có biết mất bao lâu để hiệu chuẩn camera nhiệt của máy bay không người lái không?\n(A) Tôi nghĩ sách hướng dẫn bay được lưu trong ổ đĩa dùng chung.\n(B) Vâng, chúng tôi đã mua hai thiết bị bay nông nghiệp tháng trước.\n(C) Khoảng mười lăm phút nếu thời tiết lặng gió.",
+    "explanation": "Trọng tâm câu hỏi gián tiếp 'Do you know how long...' là khoảng thời gian, nên phương án (C) trả lời 'About fifteen minutes...' là đúng nhất. Phương án (A) đề cập tài liệu hướng dẫn chung chung. Phương án (B) bẫy 'Yes' cho câu hỏi lấy thông tin thời lượng và lặp từ 'drone'.",
+    "vocab": [
+      ["calibrate", "v", "hiệu chuẩn, cân chỉnh thông số"],
+      ["thermal camera", "n", "camera cảm biến nhiệt"],
+      ["shared drive", "n", "ổ đĩa lưu trữ dùng chung"]
+    ]
+  },
+  {
+    "id": 20,
+    "part": 2,
+    "questionScript": "We haven't received the revised concrete mix test results from the lab.",
+    "questionVi": "Chúng tôi vẫn chưa nhận được kết quả kiểm định cấp phối bê tông sửa đổi từ phòng thí nghiệm.",
+    "options": [
+      "I'll call the lab supervisor before my next meeting.",
+      "The concrete walkway needs another coat of paint.",
+      "Yes, the mix of snacks at the reception was great."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Chúng tôi vẫn chưa nhận được kết quả kiểm định cấp phối bê tông sửa đổi từ phòng thí nghiệm.\n(A) Tôi sẽ gọi cho người phụ trách phòng thí nghiệm trước cuộc họp tiếp theo.\n(B) Lối đi bằng bê tông cần sơn thêm một lớp nữa.\n(C) Vâng, món đồ ăn nhẹ kết hợp ở buổi tiếp đón rất ngon.",
+    "explanation": "Trước câu trần thuật nêu vấn đề chưa nhận được kết quả kiểm định, phương án (A) đưa ra hành động hỗ trợ xử lý ngay lập tức là hợp lý nhất. Phương án (B) lặp lại từ 'concrete' nhưng nói về sơn lối đi. Phương án (C) chơi chữ/lặp từ 'mix' (cấp phối vật liệu vs đồ ăn hỗn hợp) và trả lời 'Yes' không phù hợp.",
+    "vocab": [
+      ["concrete mix", "n", "cấp phối/hỗn hợp bê tông"],
+      ["supervisor", "n", "người giám sát, phụ trách"],
+      ["coat of paint", "n", "lớp sơn"]
+    ]
+  },
+  {
+    "id": 21,
+    "part": 2,
+    "questionScript": "Who should I contact if a customer disputes a wire transfer fee?",
+    "questionVi": "Tôi nên liên hệ với ai nếu khách hàng khiếu nại về phí chuyển khoản điện tử?",
+    "options": [
+      "The fee varies depending on the destination currency.",
+      "Forward the case directly to our compliance team.",
+      "Please wire the funds before four o'clock."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Tôi nên liên hệ với ai nếu khách hàng khiếu nại về phí chuyển khoản điện tử?\n(A) Mức phí thay đổi tùy theo loại tiền tệ đích.\n(B) Hãy chuyển tiếp hồ sơ đó thẳng sang bộ phận tuân thủ của chúng ta.\n(C) Vui lòng chuyển khoản tiền trước bốn giờ chiều.",
+    "explanation": "Câu hỏi 'Who' được đáp lại bằng tên bộ phận phụ trách ('compliance team') kèm chỉ dẫn xử lý ở phương án (B). Phương án (A) giải thích cách tính phí nhưng không chỉ người liên hệ. Phương án (C) lặp lại động từ 'wire' sai ngữ cảnh.",
+    "vocab": [
+      ["dispute", "v", "khiếu nại, tranh chấp"],
+      ["wire transfer", "n", "chuyển khoản điện tử"],
+      ["compliance team", "n", "bộ phận kiểm soát tuân thủ"]
+    ]
+  },
+  {
+    "id": 22,
+    "part": 2,
+    "questionScript": "Would you prefer to record the voice-over in Studio A or Studio B?",
+    "questionVi": "Bạn muốn thu âm phần lời bình ở Phòng thu A hay Phòng thu B?",
+    "options": [
+      "Whichever room has better soundproofing.",
+      "The radio host will read the script aloud.",
+      "Yes, I recorded my voice on Monday morning."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Bạn muốn thu âm phần lời bình ở Phòng thu A hay Phòng thu B?\n(A) Phòng nào cách âm tốt hơn thì chọn phòng đó.\n(B) Người dẫn chương trình phát thanh sẽ đọc to kịch bản.\n(C) Vâng, tôi đã thu giọng mình vào sáng thứ Hai.",
+    "explanation": "Với câu hỏi lựa chọn 'A or B', việc dùng 'Whichever...' (Bất kỳ phòng nào...) kèm tiêu chí cụ thể ở phương án (A) là kiểu phản hồi kinh điển ở TOEIC Level 4. Phương án (B) chỉ nói chung về người đọc kịch bản. Phương án (C) mắc bẫy 'Yes' và lặp từ 'record'.",
+    "vocab": [
+      ["voice-over", "n", "lời bình/giọng thuyết minh thu âm"],
+      ["soundproofing", "n", "khả năng cách âm"],
+      ["script", "n", "kịch bản, lời thoại"]
+    ]
+  },
+  {
+    "id": 23,
+    "part": 2,
+    "questionScript": "When will the autumn sportswear collection arrive at our distribution center?",
+    "questionVi": "Khi nào bộ sưu tập đồ thể thao mùa thu sẽ về tới trung tâm phân phối của chúng ta?",
+    "options": [
+      "The sports arena is downtown near the river.",
+      "Our logistics partner confirmed a Thursday morning drop-off.",
+      "Twenty percent off all winter coats this week."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Khi nào bộ sưu tập đồ thể thao mùa thu sẽ về tới trung tâm phân phối của chúng ta?\n(A) Nhà thi đấu thể thao nằm ở trung tâm gần bờ sông.\n(B) Đối tác hậu cần của chúng ta đã xác nhận lịch giao hàng vào sáng thứ Năm.\n(C) Tuần này giảm hai mươi phần trăm cho toàn bộ áo khoác mùa đông.",
+    "explanation": "Câu hỏi 'When' được trả lời gián tiếp bằng câu xác nhận thời điểm giao hàng ('Thursday morning drop-off') từ đối tác logistics ở phương án (B). Phương án (A) bẫy từ đồng gốc 'sportswear' – 'sports arena'. Phương án (C) đưa thông tin khuyến mãi không trả lời thời gian hàng về.",
+    "vocab": [
+      ["distribution center", "n", "trung tâm phân phối"],
+      ["logistics partner", "n", "đối tác hậu cần/vận chuyển"],
+      ["drop-off", "n", "chuyến giao/trả hàng"]
+    ]
+  },
+  {
+    "id": 24,
+    "part": 2,
+    "questionScript": "Can you verify if the conference registration badges are printed alphabetically?",
+    "questionVi": "Bạn có thể kiểm tra xem thẻ đăng ký hội nghị có được in theo thứ tự bảng chữ cái không?",
+    "options": [
+      "Wait, let me check the tray behind the counter.",
+      "Registration fees include two coffee breaks.",
+      "The printer ran out of blue ink yesterday."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Bạn có thể kiểm tra xem thẻ đăng ký hội nghị có được in theo thứ tự bảng chữ cái không?\n(A) Đợi chút, để tôi kiểm tra khay đựng phía sau quầy.\n(B) Phí đăng ký đã bao gồm hai giờ giải lao uống cà phê.\n(C) Máy in đã hết mực xanh ngày hôm qua.",
+    "explanation": "Yêu cầu kiểm tra 'Can you verify...' được đáp lại bằng hành động kiểm tra trực tiếp tại khay đựng thẻ ở phương án (A). Phương án (B) lặp lại từ 'registration' nhưng chuyển sang quyền lợi phí tham dự. Phương án (C) nhắc tới 'printer' để bẫy từ 'printed' nhưng không trả lời câu hỏi hiện tại.",
+    "vocab": [
+      ["alphabetically", "adv", "theo thứ tự bảng chữ cái"],
+      ["verify", "v", "kiểm tra, xác minh"],
+      ["tray", "n", "khay đựng"]
+    ]
+  },
+  {
+    "id": 25,
+    "part": 2,
+    "questionScript": "How often does the automated nutrient dispenser run in the vertical farm?",
+    "questionVi": "Bộ phân phối dinh dưỡng tự động hoạt động bao lâu một lần trong trang trại thẳng đứng?",
+    "options": [
+      "The farm sells organic lettuce to local grocers.",
+      "Every four hours based on real-time sensor data.",
+      "About three hundred square meters of growing racks."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Bộ phân phối dinh dưỡng tự động hoạt động bao lâu một lần trong trang trại thẳng đứng?\n(A) Trang trại bán rau xà lách hữu cơ cho các tiệm tạp hóa địa phương.\n(B) Bốn tiếng một lần dựa trên dữ liệu cảm biến theo thời gian thực.\n(C) Khoảng ba trăm mét vuông giá trồng cây.",
+    "explanation": "Câu hỏi tần suất 'How often' được trả lời trực tiếp bằng chu kỳ 'Every four hours' ở phương án (B). Phương án (A) nói về đầu ra sản phẩm của trang trại. Phương án (C) cung cấp diện tích thay vì tần suất.",
+    "vocab": [
+      ["nutrient dispenser", "n", "bộ châm/phân phối dinh dưỡng"],
+      ["vertical farm", "n", "trang trại canh tác thẳng đứng"],
+      ["real-time", "adj", "theo thời gian thực"]
+    ]
+  },
+  {
+    "id": 26,
+    "part": 2,
+    "questionScript": "Wasn't the exterior brickwork supposed to be finished by Friday?",
+    "questionVi": "Chẳng phải phần xây gạch mặt ngoài dự kiến phải xong trước thứ Sáu sao?",
+    "options": [
+      "Heavy rain delayed the masonry crew by two days.",
+      "Yes, the brick wall surrounds the parking lot.",
+      "Let's meet outside the main lobby on Thursday."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Chẳng phải phần xây gạch mặt ngoài dự kiến phải xong trước thứ Sáu sao?\n(A) Mưa lớn đã làm đội thợ xây gạch bị chậm tiến độ mất hai ngày.\n(B) Đúng vậy, bức tường gạch bao quanh bãi đỗ xe.\n(C) Hãy gặp nhau bên ngoài sảnh chính vào thứ Năm nhé.",
+    "explanation": "Phương án (A) giải thích nguyên nhân gián tiếp lý do hạng mục chưa xong đúng hạn (mưa lớn làm đội thợ nề chậm 2 ngày). Phương án (B) bẫy từ 'brick' (gạch) nhưng không liên quan đến tiến độ hoàn thành. Phương án (C) đánh lừa bằng thứ tự ngày trong tuần và từ 'outside' gần nghĩa với 'exterior'.",
+    "vocab": [
+      ["brickwork", "n", "hạng mục xây tường gạch"],
+      ["masonry crew", "n", "đội thợ xây nề"],
+      ["delay", "v", "làm chậm trễ"]
+    ]
+  },
+  {
+    "id": 27,
+    "part": 2,
+    "questionScript": "Why was the bank's mobile check deposit feature unavailable last night?",
+    "questionVi": "Tại sao tính năng gửi séc qua ứng dụng di động của ngân hàng lại không dùng được tối qua?",
+    "options": [
+      "You can deposit cash at any ATM.",
+      "Please check your luggage before boarding.",
+      "Scheduled server maintenance ran from midnight to three."
+    ],
+    "correct": "C",
+    "translation": "Hỏi: Tại sao tính năng gửi séc qua ứng dụng di động của ngân hàng lại không dùng được tối qua?\n(A) Bạn có thể nộp tiền mặt tại bất kỳ máy ATM nào.\n(B) Vui lòng ký gửi hành lý trước khi lên máy bay.\n(C) Đợt bảo trì máy chủ định kỳ diễn ra từ nửa đêm đến ba giờ sáng.",
+    "explanation": "Phương án (C) nêu rõ nguyên nhân kỹ thuật là bảo trì máy chủ định kỳ vào khung giờ đêm qua, giải thích trọn vẹn câu hỏi 'Why'. Phương án (A) lặp lại từ 'deposit' nhưng chuyển sang hướng dẫn nộp tiền ở ATM. Phương án (B) bẫy đa nghĩa của từ 'check' (tờ séc vs ký gửi hành lý).",
+    "vocab": [
+      ["mobile check deposit", "n", "gửi séc qua ứng dụng di động"],
+      ["unavailable", "adj", "không khả dụng, ngừng hoạt động"],
+      ["server maintenance", "n", "bảo trì máy chủ"]
+    ]
+  },
+  {
+    "id": 28,
+    "part": 2,
+    "questionScript": "Could I ask the audio technician to lower the stage monitor volume?",
+    "questionVi": "Tôi có thể nhờ kỹ thuật viên âm thanh giảm âm lượng loa kiểm âm sân khấu được không?",
+    "options": [
+      "I'll signal her right away from the mixing booth.",
+      "We monitored the weather forecast all morning.",
+      "The lower shelves hold discounted merchandise."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Tôi có thể nhờ kỹ thuật viên âm thanh giảm âm lượng loa kiểm âm sân khấu được không?\n(A) Tôi sẽ ra hiệu cho cô ấy ngay từ buồng điều khiển âm thanh.\n(B) Chúng tôi đã theo dõi dự báo thời tiết suốt cả buổi sáng.\n(C) Các kệ bên dưới bày hàng hóa giảm giá.",
+    "explanation": "Lời đề nghị 'Could I ask...' được hỗ trợ ngay ở phương án (A) khi người nghe nhận lời ra hiệu cho nữ kỹ thuật viên từ buồng bàn trộn ('mixing booth'). Phương án (B) bẫy từ đồng âm/đa nghĩa 'monitor' (loa kiểm âm vs động từ theo dõi). Phương án (C) lặp lại từ 'lower' (vặn nhỏ xuống vs kệ thấp hơn).",
+    "vocab": [
+      ["stage monitor", "n", "loa kiểm âm trên sân khấu"],
+      ["signal", "v", "ra hiệu, báo hiệu"],
+      ["mixing booth", "n", "buồng kỹ thuật trộn âm thanh"]
+    ]
+  },
+  {
+    "id": 29,
+    "part": 2,
+    "questionScript": "Where are the winter coats from the window display being moved?",
+    "questionVi": "Những chiếc áo khoác mùa đông từ tủ kính trưng bày đang được chuyển đi đâu vậy?",
+    "options": [
+      "Back to the stockroom on the lower level.",
+      "The window washer comes every Tuesday morning.",
+      "Coat the surface evenly before it dries."
+    ],
+    "correct": "A",
+    "translation": "Hỏi: Những chiếc áo khoác mùa đông từ tủ kính trưng bày đang được chuyển đi đâu vậy?\n(A) Chuyển lại vào kho hàng ở tầng dưới.\n(B) Người lau cửa kính đến vào mỗi sáng thứ Ba.\n(C) Hãy phủ đều bề mặt trước khi nó khô.",
+    "explanation": "Câu hỏi 'Where' được trả lời trực tiếp bằng nơi chuyển đến là kho hàng tầng dưới ở phương án (A). Phương án (B) lặp lại từ 'window' sang người lau kính. Phương án (C) bẫy từ đồng âm khác nghĩa 'coat' (áo khoác vs động từ sơn phủ).",
+    "vocab": [
+      ["window display", "n", "khu vực trưng bày tủ kính mặt tiền"],
+      ["stockroom", "n", "phòng kho chứa hàng"],
+      ["lower level", "n", "tầng dưới"]
+    ]
+  },
+  {
+    "id": 30,
+    "part": 2,
+    "questionScript": "How many guests confirmed attendance for Thursday's agricultural summit?",
+    "questionVi": "Có bao nhiêu khách đã xác nhận tham dự hội nghị thượng đỉnh nông nghiệp vào thứ Năm?",
+    "options": [
+      "Yes, Thursday works better for the keynote speaker.",
+      "The final headcount hasn't been tallied yet.",
+      "The summit focuses on soil conservation."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Có bao nhiêu khách đã xác nhận tham dự hội nghị thượng đỉnh nông nghiệp vào thứ Năm?\n(A) Vâng, thứ Năm thuận tiện hơn cho diễn giả chính.\n(B) Tổng số người tham dự cuối cùng vẫn chưa được thống kê xong.\n(C) Hội nghị tập trung vào việc bảo tồn đất.",
+    "explanation": "Với câu hỏi số lượng 'How many', phương án (B) là dạng trả lời gián tiếp 'chưa biết' chuẩn xác khi cho biết tổng số lượng ('headcount') vẫn chưa chốt xong ('tallied'). Phương án (A) mắc bẫy 'Yes' và lặp từ 'Thursday'. Phương án (C) nói về chủ đề hội nghị chứ không trả lời số lượng khách.",
+    "vocab": [
+      ["headcount", "n", "số lượng đầu người/khách tham dự"],
+      ["tally", "v", "kiểm đếm, tổng hợp số liệu"],
+      ["soil conservation", "n", "bảo tồn tài nguyên đất"]
+    ]
+  },
+  {
+    "id": 31,
+    "part": 2,
+    "questionScript": "Let's review the revised blueprint before the contractors arrive.",
+    "questionVi": "Chúng ta hãy xem lại bản vẽ thiết kế đã chỉnh sửa trước khi các nhà thầu đến nhé.",
+    "options": [
+      "The blue shirts sold out on Saturday afternoon.",
+      "I placed a copy in your inbox ten minutes ago.",
+      "They signed a two-year maintenance contract."
+    ],
+    "correct": "B",
+    "translation": "Hỏi: Chúng ta hãy xem lại bản vẽ thiết kế đã chỉnh sửa trước khi các nhà thầu đến nhé.\n(A) Những chiếc áo xanh dương đã bán hết vào chiều thứ Bảy.\n(B) Tôi đã gửi một bản sao vào hộp thư đến của bạn mười phút trước rồi.\n(C) Họ đã ký hợp đồng bảo trì kéo dài hai năm.",
+    "explanation": "Trước lời rủ cùng xem lại bản vẽ, phương án (B) phản hồi hợp lý rằng đã gửi sẵn bản sao vào hộp thư để tiện xem ngay. Phương án (A) bẫy gần âm 'blue' (màu xanh) với 'blueprint' (bản vẽ kỹ thuật). Phương án (C) bẫy từ cùng gốc 'contractors' – 'contract'.",
+    "vocab": [
+      ["revised", "adj", "đã được chỉnh sửa, cập nhật"],
+      ["blueprint", "n", "bản vẽ thiết kế kỹ thuật"],
+      ["contractor", "n", "nhà thầu"]
+    ]
+  }
+]
