@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /tools/
-Disallow: /content/
+Disallow: /en/toeic/content/
 Disallow: /server.js

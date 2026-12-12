@@ -181,7 +181,7 @@ const server = http.createServer(async (req, res) => {
         // Nếu người dùng chưa điền Client ID & Client Secret của Google Cloud Console,
         // chuyển đến trang hướng dẫn / cấu hình nhanh hoặc Cổng mô phỏng OAuth 4 bước
         if (!config.clientId || !config.clientSecret) {
-            res.writeHead(302, { Location: "/#login?setup_oauth=1" });
+            res.writeHead(302, { Location: "/en/toeic/#login?setup_oauth=1" });
             return res.end();
         }
 
@@ -215,7 +215,7 @@ const server = http.createServer(async (req, res) => {
 
         if (error || !code) {
             console.warn("[OAuth Bước 3] Người dùng từ chối hoặc lỗi từ Google:", error);
-            res.writeHead(302, { Location: `/#login?oauth_error=${encodeURIComponent(error || "missing_code")}` });
+            res.writeHead(302, { Location: `/en/toeic/#login?oauth_error=${encodeURIComponent(error || "missing_code")}` });
             return res.end();
         }
 
@@ -329,14 +329,14 @@ const server = http.createServer(async (req, res) => {
 
             // Chuyển hướng người dùng về lại trang học tập kèm thông báo thành công
             res.writeHead(302, {
-                Location: `/#home?oauth_success=1&session=${sessionToken}`,
+                Location: `/en/toeic/#home?oauth_success=1&session=${sessionToken}`,
                 "Set-Cookie": `kai_session=${sessionToken}; Path=/; Max-Age=2592000; SameSite=Lax`
             });
             return res.end();
         } catch (err) {
             console.error("[OAuth Bước 4 Lỗi]:", err.message);
             res.writeHead(302, {
-                Location: `/#login?oauth_error=${encodeURIComponent(err.message)}`
+                Location: `/en/toeic/#login?oauth_error=${encodeURIComponent(err.message)}`
             });
             return res.end();
         }
@@ -452,9 +452,16 @@ const server = http.createServer(async (req, res) => {
     // -------------------------------------------------------------------------
     // PHỤC VỤ FILE TĨNH CỦA ỨNG DỤNG (index.html, app.js, data.js, vocab_data.js...)
     // -------------------------------------------------------------------------
+    if (pathname === "/en/toeic") {
+        res.writeHead(301, { Location: "/en/toeic/" + (parsedUrl.search || "") });
+        return res.end();
+    }
+    const cleanPath = pathname.replace(/\/+$/, "") || "/";
     let safePath = path.normalize(pathname).replace(/^(\.\.[\/\\])+/, "");
-    if (safePath === "/" || safePath === "\\" || safePath === "/login") {
+    if (cleanPath === "/" || cleanPath === "/login") {
         safePath = "/index.html";
+    } else if (pathname === "/en/toeic/" || cleanPath === "/en/toeic/login") {
+        safePath = "/en/toeic/index.html";
     }
 
     const filePath = path.join(ROOT_DIR, safePath);
@@ -507,8 +514,10 @@ const server = http.createServer(async (req, res) => {
         if (req.method === "HEAD") res.end();
         else fs.createReadStream(filePath).pipe(res);
     } else {
-        // SPA Fallback: trả về index.html cho mọi đường dẫn client-side
-        const indexHtmlPath = path.join(ROOT_DIR, "index.html");
+        // SPA Fallback: trả về index.html tương ứng cho đường dẫn client-side
+        const indexHtmlPath = cleanPath.startsWith("/en/toeic")
+            ? path.join(ROOT_DIR, "en", "toeic", "index.html")
+            : path.join(ROOT_DIR, "index.html");
         res.writeHead(200, { "Content-Type": "text/html; charset=utf-8" });
         fs.createReadStream(indexHtmlPath).pipe(res);
     }

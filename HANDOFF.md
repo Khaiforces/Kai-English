@@ -1,6 +1,6 @@
 # Bộ 3 đề TOEIC tự soạn (600 câu) + audio neural TTS + ảnh Part 1
 
-Cập nhật: 10/11/2026
+Cập nhật: 12/12/2026 — **Đã chuyển toàn bộ phần TOEIC vào `en/toeic/`** (giữ `assets/images/brand/`, `favicon.ico`, `privacy.html`, `server.js`, `tools/` ở root; root `index.html` chuyển hướng sang `/en/toeic/`).
 
 ## Thành phẩm
 

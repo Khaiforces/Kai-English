@@ -43,7 +43,7 @@ NARRATOR_VOICE = "en-US-ChristopherNeural"
 NARRATOR_RATE = "-8%"
 NARRATOR_PITCH = "-3Hz"
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "en", "toeic")
 AUDIO_DIR = os.path.join(ROOT, "assets", "audio", "tests")
 
 

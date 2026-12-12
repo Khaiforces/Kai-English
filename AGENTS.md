@@ -40,16 +40,17 @@
 
 | File / Thư mục | Quy mô | Vai trò |
 |---|---|---|
-| `index.html` | ~730 dòng | Khung SPA + thứ tự nạp script + modal/CSS |
-| `app.js` | Toàn bộ logic SPA | Object `app` (không phải ES module) |
-| `data/data.js` | ~1.100 dòng | `window.DAU_DATA` (đề, nghe, đọc, nói/viết, từ vựng, ngữ pháp) |
-| `data/mock_tests_data.js` | ~1,6 MB | Các đề tự soạn — **sinh tự động, không sửa tay** |
-| `data/vocab_data.js` | ~1.100 dòng | `window.BARRONS_600_TOPICS` — 50 chủ đề × 12 từ |
-| `data/phrasal_verbs_data.js` | ~560 dòng | `window.PHRASAL_VERBS_300_TOPICS` — 25 chủ đề |
-| `data/grammar_lectures.js` | ~1.800 dòng | `window.GRAMMAR_LECTURES` — 22 bài giảng |
-| `content/test-1..4/` | JSON | Dữ liệu nguồn đề thi thử |
-| `content/listening/` | JSON | Dữ liệu nguồn Luyện nghe theo level |
-| `content/reading/` | JSON | Dữ liệu nguồn Luyện đọc theo level |
+| `en/toeic/index.html` | ~789 dòng | Khung SPA TOEIC + thứ tự nạp script + modal/CSS |
+| `en/toeic/app.js` | Toàn bộ logic SPA | Object `app` (không phải ES module) |
+| `en/toeic/js/*.js` | Các module SPA | Exam, Listening, Reading/SW, Vocab, Grammar, Translator |
+| `en/toeic/data/data.js` | ~1.100 dòng | `window.DAU_DATA` (đề, nghe, đọc, nói/viết, từ vựng, ngữ pháp) |
+| `en/toeic/data/mock_tests_data.js` | ~1,6 MB | Các đề tự soạn — **sinh tự động, không sửa tay** |
+| `en/toeic/data/vocab_data.js` | ~1.100 dòng | `window.BARRONS_600_TOPICS` — 50 chủ đề × 12 từ |
+| `en/toeic/data/phrasal_verbs_data.js` | ~560 dòng | `window.PHRASAL_VERBS_300_TOPICS` — 25 chủ đề |
+| `en/toeic/data/grammar_lectures.js` | ~1.800 dòng | `window.GRAMMAR_LECTURES` — 22 bài giảng |
+| `en/toeic/content/test-1..4/` | JSON | Dữ liệu nguồn đề thi thử |
+| `en/toeic/content/listening/` | JSON | Dữ liệu nguồn Luyện nghe theo level |
+| `en/toeic/content/reading/` | JSON | Dữ liệu nguồn Luyện đọc theo level |
 | `server.js` | ~527 dòng | Express / HTTP server: OAuth demo, static, API |
 | `HANDOFF.md` | — | Trạng thái bàn giao (không phải quy tắc) |
 
@@ -57,7 +58,7 @@
 
 ## 3. Kiến trúc dữ liệu 3 đề tự soạn
 
-Nguồn: `content/test-1|2|3/` (mỗi đề 8 file, **không có** `meta.json`):
+Nguồn: `en/toeic/content/test-1|2|3/` (mỗi đề 8 file, **không có** `meta.json`):
 
 | File | Nội dung |
 |---|---|
@@ -71,9 +72,9 @@ Nguồn: `content/test-1|2|3/` (mỗi đề 8 file, **không có** `meta.json`):
 | `p7b.json` | Part 7 đa, Q176–Q200 (2 bộ Double Passages 176–185, 3 bộ Triple Passages 186–200) |
 | `audio-manifest.json` | map `questionId → audioUrl` (100 mục/đề) |
 
-**Ảnh Part 1:** `assets/images/test-0{1,2,3}/part1/q{1..6}.jpg` — ảnh xám (grayscale) 4:3, 960×720. Credit lưu ở `assets/images/test-01/part1/credits.json`.
+**Ảnh Part 1:** `en/toeic/assets/images/test-0{1,2,3}/part1/q{1..6}.jpg` — ảnh xám (grayscale) 4:3, 960×720. Credit lưu ở `en/toeic/assets/images/test-01/part1/credits.json`.
 
-**Audio:** 162 MP3 tại `assets/audio/tests/test-0{1,2,3}/` (Part 1–4; Part 3/4 dùng chung file theo nhóm).
+**Audio:** 162 MP3 tại `en/toeic/assets/audio/tests/test-0{1,2,3}/` (Part 1–4; Part 3/4 dùng chung file theo nhóm).
 
 > ⚠️ **Bảo toàn audio:** sửa `audioScript` / `audioVoiceText` / `options` của Part 1–4 = phải tạo lại MP3 tương ứng (`python tools/build_audio.py <test>` sau khi xoá file cũ), nếu không audio sẽ lệch với đề.
 

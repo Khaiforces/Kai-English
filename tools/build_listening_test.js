@@ -7,7 +7,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const ROOT = path.resolve(__dirname, '..');
+const ROOT = path.resolve(__dirname, '..', 'en', 'toeic');
 
 const PART_NAMES = {
   1: 'Part 1: Mô tả hình ảnh (Photographs)',

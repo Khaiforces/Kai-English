@@ -374,25 +374,35 @@ const app = {
             this.supabaseClient = window.supabase.createClient(sbUrl, sbKey);
 
             // Lắng nghe sự kiện đăng nhập thành công từ Supabase (OAuth Google Redirect hoặc Email/Password)
-            this.supabaseClient.auth.onAuthStateChange(async (event, session) => {
+            // Lưu ý: KHÔNG await trực tiếp các lệnh Supabase trong callback onAuthStateChange để tránh deadlock lock nội bộ của supabase-js v2
+            this.supabaseClient.auth.onAuthStateChange((event, session) => {
+                if (event === "SIGNED_OUT") {
+                    this._lastSupabaseSyncUid = null;
+                    return;
+                }
                 if ((event === "SIGNED_IN" || event === "INITIAL_SESSION") && session && session.user) {
                     const sbUser = session.user;
+                    if (this._lastSupabaseSyncUid === sbUser.id && this.state.user?.email === sbUser.email) return;
+                    this._lastSupabaseSyncUid = sbUser.id;
                     const meta = sbUser.user_metadata || {};
-                    await this.loadFromCloudOrLocalForUser({
-                        uid: sbUser.id,
-                        name: meta.full_name || meta.name || (sbUser.email ? sbUser.email.split("@")[0] : "Học viên Witkivo"),
-                        email: sbUser.email,
-                        photoURL: meta.avatar_url || meta.picture || "",
-                        provider: "supabase-google"
-                    });
+                    setTimeout(async () => {
+                        await this.loadFromCloudOrLocalForUser({
+                            uid: sbUser.id,
+                            sbUid: sbUser.id,
+                            name: meta.full_name || meta.name || (sbUser.email ? sbUser.email.split("@")[0] : "Học viên Witkivo"),
+                            email: sbUser.email,
+                            photoURL: meta.avatar_url || meta.picture || "",
+                            provider: "supabase-google"
+                        });
 
-                    // Đồng bộ với cơ chế localStorage.getItem("auth_redirect") sau khi OAuth quay về
-                    const pendingRedirect = localStorage.getItem("auth_redirect");
-                    if (pendingRedirect) {
-                        localStorage.removeItem("auth_redirect");
-                        this.showToast(`🎉 Đăng nhập thành công (${sbUser.email})! Đã tự động đồng bộ dữ liệu học tập.`);
-                        this.navigate("home");
-                    }
+                        // Đồng bộ với cơ chế localStorage.getItem("auth_redirect") sau khi OAuth quay về
+                        const pendingRedirect = localStorage.getItem("auth_redirect");
+                        if (pendingRedirect) {
+                            localStorage.removeItem("auth_redirect");
+                            this.showToast(`🎉 Đăng nhập thành công (${sbUser.email})! Đã tự động đồng bộ dữ liệu học tập.`);
+                            this.navigate("home");
+                        }
+                    }, 0);
                 }
             });
         } catch (err) {
@@ -587,8 +597,11 @@ const app = {
         // Ưu tiên 1: Thử tải dữ liệu từ Supabase (đồng bộ đa thiết bị cho mọi người dùng)
         if (this.supabaseClient) {
             try {
-                const { data: sessData } = await this.supabaseClient.auth.getSession();
-                const sbUid = sessData?.session?.user?.id;
+                let sbUid = googleUser.sbUid;
+                if (!sbUid) {
+                    const { data: sessData } = await this.supabaseClient.auth.getSession();
+                    sbUid = sessData?.session?.user?.id;
+                }
                 if (sbUid) {
                     const { data: row, error } = await this.supabaseClient
                         .from("user_progress")
@@ -1249,7 +1262,7 @@ const app = {
                         <div class="mx-auto w-full max-w-md">
                             <!-- Logo Brand -->
                             <a href="#home" onclick="app.navigate('home'); return false;" class="inline-flex items-center gap-2.5 mb-7 group">
-                                <img src="assets/images/brand/icon.png?v=20261211" alt="Witkivo Logo" class="w-10 h-10 rounded-xl shadow-sm object-cover group-hover:scale-105 transition" />
+                                <img src="/assets/images/brand/icon.png?v=20261211" alt="Witkivo Logo" class="w-10 h-10 rounded-xl shadow-sm object-cover group-hover:scale-105 transition" />
                                 <span class="text-xl font-extrabold tracking-tight text-slate-900">Wit<span class="text-brand-600">kivo</span></span>
                             </a>
 
@@ -1380,7 +1393,7 @@ const app = {
 
     // Hàm xử lý khi bấm nút "Đăng nhập với Google" trên trang /login (Tuân thủ Quy trình 4 Bước OAuth 2.0)
     async signInWithGoogleDauEnglish() {
-        localStorage.setItem("auth_redirect", "/");
+        localStorage.setItem("auth_redirect", "/en/toeic/");
 
         // Ưu tiên 1: Nếu đang chạy qua Backend Server (server.js) và đã cấu hình Client ID + Client Secret
         // -> Chuyển hướng (302 Redirect) trình duyệt sang /auth/google (Bước 1 -> Bước 2 -> Bước 3 -> Bước 4)
@@ -1472,7 +1485,7 @@ const app = {
             return;
         }
         try {
-            localStorage.setItem("auth_redirect", "/");
+            localStorage.setItem("auth_redirect", "/en/toeic/");
             // Supabase OAuth yêu cầu URL http(s); khi mở bằng file:// thì dùng popup Google
             if (window.location.protocol === "file:") {
                 this.triggerRealGoogleSignIn();
@@ -1835,7 +1848,7 @@ const app = {
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
                         <div class="lg:col-span-7 space-y-6">
                             <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-brand-200 shadow-sm text-xs sm:text-sm font-bold text-brand-700">
-                                <img src="assets/images/brand/icon.png?v=20261211" alt="Witkivo" class="w-5 h-5 rounded-md object-cover" />
+                                <img src="/assets/images/brand/icon.png?v=20261211" alt="Witkivo" class="w-5 h-5 rounded-md object-cover" />
                                 <span>Witkivo • Nền tảng tự học ngoại ngữ miễn phí</span>
                             </div>
                             <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight text-slate-900">
@@ -1877,7 +1890,7 @@ const app = {
                             <div class="bg-white rounded-2xl p-6 shadow-xl shadow-slate-200/70 border border-slate-200/90 space-y-4">
                                 <div class="flex items-center justify-between border-b border-slate-100 pb-4">
                                     <div class="flex items-center gap-3">
-                                        <img src="assets/images/brand/icon.png?v=20261211" alt="Witkivo" class="w-10 h-10 rounded-xl shadow-sm object-cover" />
+                                        <img src="/assets/images/brand/icon.png?v=20261211" alt="Witkivo" class="w-10 h-10 rounded-xl shadow-sm object-cover" />
                                         <div>
                                             <h3 class="font-extrabold text-slate-900 text-base">Bắt đầu học nhanh</h3>
                                             <p class="text-xs text-slate-500">Chọn kỹ năng bạn muốn luyện ngay hôm nay</p>

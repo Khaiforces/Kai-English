@@ -10,7 +10,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const ROOT = path.resolve(__dirname, '..');
+const ROOT = path.resolve(__dirname, '..', 'en', 'toeic');
 
 const PART_NAMES = {
   5: 'Part 5: Hoàn thành câu (Incomplete Sentences)',

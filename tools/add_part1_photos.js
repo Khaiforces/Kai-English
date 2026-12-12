@@ -5,7 +5,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const ROOT = path.resolve(__dirname, '..');
+const ROOT = path.resolve(__dirname, '..', 'en', 'toeic');
 const file = path.join(ROOT, 'content', 'test-1', 'p1.json');
 const questions = JSON.parse(fs.readFileSync(file, 'utf8'));
 const credits = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/images/test-01/part1/credits.json'), 'utf8').replace(/^\\uFEFF/, ''));

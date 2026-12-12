@@ -25,7 +25,8 @@ FORCE = "--force" in sys.argv
 TARGET = next((a for a in sys.argv[1:] if not a.startswith("-")), "600")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT_DIR = os.path.join(ROOT, "assets", "audio", "vocab")
+TOEIC_ROOT = os.path.join(ROOT, "en", "toeic")
+OUT_DIR = os.path.join(TOEIC_ROOT, "assets", "audio", "vocab")
 
 
 def load_words(target):
@@ -60,7 +61,7 @@ def load_words(target):
     js_code = "global.window={}; const list=[]; " + " ".join(parts) + " console.log(JSON.stringify(list));"
     res = subprocess.run(
         ["node", "-e", js_code],
-        cwd=ROOT,
+        cwd=TOEIC_ROOT,
         capture_output=True,
         text=True,
         encoding="utf-8",

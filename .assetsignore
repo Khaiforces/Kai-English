@@ -1,7 +1,7 @@
 .git
 .github
 .vscode
-content
+en/toeic/content
 tools
 graphify-out
 node_modules
@@ -14,4 +14,4 @@ wrangler.jsonc
 .assetsignore
 .env
 .env.*
-voice-samples.html
+en/toeic/voice-samples.html

@@ -9,7 +9,7 @@ const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
 
-const ROOT = path.resolve(__dirname, '..');
+const ROOT = path.resolve(__dirname, '..', 'en', 'toeic');
 const LISTENING_PARTS = ['p1', 'p2', 'p3', 'p4'];
 const READING_PARTS = ['p5', 'p6', 'p7a', 'p7b'];
 const ALL_PARTS = [...LISTENING_PARTS, ...READING_PARTS];
